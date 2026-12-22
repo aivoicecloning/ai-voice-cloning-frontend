@@ -48,7 +48,7 @@ async function replaceGoogle(page: Page) {
 test("a visitor records a voice, signs in and the recording starts by itself", async ({ page }) => {
   const orders = await replaceGoogle(page);
   await page.goto("/");
-  await page.getByRole("button", { name: "Add your voice" }).click();
+  await page.getByRole("button", { name: "Your voice" }).click();
 
   const newVoice = page.getByRole("dialog", { name: "Add a voice" });
   await newVoice.getByRole("button", { name: "Start recording" }).click();
@@ -117,10 +117,10 @@ for (const address of ["/", "/ru"]) {
     await expect(page.getByRole("radio").first()).toBeAttached();
     for (const width of [320, 375, 640, 768, 1024, 1100, 1280]) {
       await page.setViewportSize({ width, height: 900 });
-      const clipped = await page.locator("main button:visible").evaluateAll((buttons) =>
-        buttons
-          .filter((button) => button.scrollHeight > button.clientHeight || button.scrollWidth > button.clientWidth)
-          .map((button) => button.textContent),
+      const clipped = await page.locator("main button:visible, main button:visible span").evaluateAll((elements) =>
+        elements
+          .filter((element) => element.scrollHeight > element.clientHeight || element.scrollWidth > element.clientWidth)
+          .map((element) => element.textContent),
       );
       expect(clipped, `width ${width}`).toEqual([]);
     }

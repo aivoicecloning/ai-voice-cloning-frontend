@@ -35,7 +35,7 @@
   },
   "studio": {
     "voices": "Voice",
-    "recordOwn": "Add your voice",
+    "recordOwn": "Your voice",
     "recordOwnHint": "Record or upload",
     "filter": "Voice language",
     "allLanguages": "All languages",
