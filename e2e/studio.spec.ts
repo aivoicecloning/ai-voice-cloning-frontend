@@ -17,7 +17,13 @@ test("a guest records a voice and gets speech without signing up", async ({ page
 
   await page.getByRole("textbox", { name: "Text" }).fill("Hello from the test");
   await expect(page.getByText("Costs 19 tokens")).toBeVisible();
+  await page.getByLabel(/partner service/).check();
   await page.getByRole("button", { name: "Generate speech" }).click();
+
+  // The same text cannot be ordered twice while it is being recorded.
+  await expect(page.getByRole("button", { name: "Generating…" })).toBeDisabled();
+  await expect(page.getByText("Ready to play")).toBeVisible({ timeout: 20_000 });
+  await expect(page.getByRole("button", { name: "Generate speech" })).toBeEnabled();
 
   const recording = page.getByRole("listitem").filter({ hasText: "Hello from the test" });
   await recording.getByRole("button", { name: "Play" }).click({ timeout: 20_000 });

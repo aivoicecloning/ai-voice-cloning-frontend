@@ -1,0 +1,74 @@
+"use client";
+
+import { useTranslations } from "next-intl";
+import { useEffect, useRef, useState } from "react";
+import { Icon } from "@/components/icons";
+import { iconButton } from "@/components/styles";
+import { api, type Recording } from "@/lib/api";
+import { useErrorText } from "@/lib/use-error-text";
+import { formatTime } from "./audio";
+import { Player } from "./player";
+import { SoundWave } from "./sound-wave";
+
+type Props = {
+  /** Missing while the request is on its way to the server. */
+  recording: Recording | undefined;
+  isFast: boolean;
+};
+
+/** Follows the recording that was just ordered, next to the button that ordered it. */
+export function CurrentRecording({ recording, isFast }: Props) {
+  const t = useTranslations("studio");
+  const errorText = useErrorText();
+  const panel = useRef<HTMLDivElement>(null);
+  const status = recording?.status ?? "sending";
+  const isFinished = status === "completed" || status === "failed";
+
+  useEffect(() => {
+    panel.current?.scrollIntoView({ block: "nearest" });
+  }, []);
+
+  return (
+    <div ref={panel} className="scroll-mb-4 rounded-xl bg-accent-soft p-4 lg:col-span-3">
+      <div className={`flex items-center gap-3 ${status === "failed" ? "text-record" : "text-accent"}`}>
+        {!isFinished && <SoundWave />}
+        <p role="status" className="text-lg font-semibold">
+          {t(`progress.${status}`)}
+        </p>
+        {!isFinished && <Elapsed />}
+      </div>
+      {!isFinished && <p className="mt-1 text-[15px] text-muted">{t(isFast ? "progressFast" : "progressSlow")}</p>}
+      {recording?.errorCode && <p className="mt-1 text-[15px] text-muted">{errorText(recording.errorCode)}</p>}
+      {recording?.status === "completed" && (
+        <div className="mt-3 flex items-center gap-1">
+          <Player src={api.audioUrl(recording.id)} />
+          <a
+            href={api.audioUrl(recording.id)}
+            download={`${recording.id}.mp3`}
+            aria-label={t("download")}
+            className={iconButton}
+          >
+            <Icon name="download" />
+          </a>
+        </div>
+      )}
+    </div>
+  );
+}
+
+function Elapsed() {
+  const [seconds, setSeconds] = useState(0);
+
+  useEffect(() => {
+    const startedAt = Date.now();
+    const timer = setInterval(() => setSeconds((Date.now() - startedAt) / 1000), 1000);
+    return () => clearInterval(timer);
+  }, []);
+
+  // Hidden from screen readers, which would read out every second.
+  return (
+    <span aria-hidden className="ml-auto text-lg tabular-nums">
+      {formatTime(seconds)}
+    </span>
+  );
+}

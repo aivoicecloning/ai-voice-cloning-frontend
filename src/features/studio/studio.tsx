@@ -2,20 +2,28 @@
 
 import { useTranslations } from "next-intl";
 import dynamic from "next/dynamic";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { card, field, primaryButton, secondaryButton } from "@/components/styles";
 import { useTrack } from "@/features/analytics/track";
 import { useSession } from "@/features/session/session";
 import { Link } from "@/i18n/navigation";
-import { api, ApiError, type Voice } from "@/lib/api";
+import { api, ApiError, type NewRecording, type Voice } from "@/lib/api";
 import { FREE_LIMITS } from "@/lib/site";
 import { useErrorText } from "@/lib/use-error-text";
 import { useLanguageNames } from "@/lib/use-language-names";
 import { useLoad } from "@/lib/use-load";
+import { CurrentRecording } from "./current-recording";
 import { RecordingItem } from "./recording-item";
+import { SoundWave } from "./sound-wave";
 import { TextPanel } from "./text-panel";
-import { useRecordings } from "./use-recordings";
+import { isActive, useRecordings } from "./use-recordings";
 import { VoicePicker } from "./voice-picker";
+
+/** The latest order. The identifier is known once the server has accepted it. */
+type Order = { number: number; request: NewRecording; recordingId?: string };
+
+const isSame = (a: NewRecording, b: NewRecording) =>
+  a.voiceId === b.voiceId && a.text === b.text && a.language === b.language && a.allowExternal === b.allowExternal;
 
 const NewVoiceDialog = dynamic(() => import("./new-voice-dialog").then((module) => module.NewVoiceDialog));
 
@@ -32,13 +40,13 @@ export function Studio() {
   const refreshQuietly = useCallback(() => void refresh().catch(() => {}), [refresh]);
   const { recordings, hasMore, showMore, reload: reloadRecordings } = useRecordings(refreshQuietly);
 
-  const recordingsSection = useRef<HTMLElement>(null);
   const [voiceId, setVoiceId] = useState<string>();
   const [text, setText] = useState("");
   const [language, setLanguage] = useState("");
   const [allowExternal, setAllowExternal] = useState(false);
   const [isAddingVoice, setIsAddingVoice] = useState(false);
   const [isSending, setIsSending] = useState(false);
+  const [order, setOrder] = useState<Order>();
   const [error, setError] = useState<unknown>();
 
   // Another account has other voices and recordings.
@@ -52,7 +60,12 @@ export function Studio() {
 
   const maxLength = session?.maxCharacters ?? FREE_LIMITS.guestCharacters;
   const cost = text.trim().length;
-  const canGenerate = voiceId !== undefined && cost > 0 && text.length <= maxLength && !isSending;
+  const request = voiceId ? { voiceId, text, language: language || null, allowExternal } : undefined;
+  const ordered = recordings.find(({ id }) => id === order?.recordingId);
+  // The same text cannot be ordered twice by impatient clicks, but a changed one can join the queue.
+  const isGenerating =
+    isSending || (ordered !== undefined && isActive(ordered) && !!request && isSame(request, order!.request));
+  const canGenerate = request !== undefined && cost > 0 && text.length <= maxLength && !isGenerating;
 
   async function attempt(action: () => Promise<unknown>) {
     setError(undefined);
@@ -63,15 +76,21 @@ export function Studio() {
     }
   }
 
-  async function generate() {
+  async function generate(request: NewRecording) {
+    const next = { number: (order?.number ?? 0) + 1, request };
     setIsSending(true);
+    setOrder(next);
     await attempt(async () => {
-      await ensure();
-      await api.createRecording({ voiceId: voiceId!, text, language: language || null, allowExternal });
+      try {
+        await ensure();
+        const { id } = await api.createRecording(request);
+        setOrder({ ...next, recordingId: id });
+      } catch (reason) {
+        setOrder(undefined);
+        throw reason;
+      }
       track("speech_created");
       await Promise.all([reloadRecordings(), refresh()]);
-      // The new recording appears below the edge of most screens.
-      recordingsSection.current?.scrollIntoView({ block: "nearest" });
     });
     setIsSending(false);
   }
@@ -143,12 +162,25 @@ export function Studio() {
               onChange={(event) => setAllowExternal(event.target.checked)}
               className="mt-1 size-4 shrink-0 accent-accent"
             />
-            {t("allowExternal")}
+            <span>
+              {t("allowExternal")}
+              {!allowExternal && <span className="block text-sm">{t("allowExternalHint")}</span>}
+            </span>
           </label>
         </div>
-        <button type="button" onClick={generate} disabled={!canGenerate} className={`${primaryButton} min-h-13 px-8 text-lg`}>
-          {isSending ? t("generating") : t("generate")}
+        <button
+          type="button"
+          onClick={() => generate(request!)}
+          disabled={!canGenerate}
+          aria-busy={isGenerating}
+          className={`${primaryButton} min-h-13 min-w-48 px-8 text-lg aria-busy:cursor-progress aria-busy:opacity-100`}
+        >
+          {isGenerating && <SoundWave />}
+          {t(isGenerating ? "generating" : "generate")}
         </button>
+        {order && (isSending || ordered) && (
+          <CurrentRecording key={order.number} recording={ordered} isFast={order.request.allowExternal} />
+        )}
         {error !== undefined && (
           <p role="alert" className="text-record lg:col-span-3">
             {errorText(error)}{" "}
@@ -161,7 +193,7 @@ export function Studio() {
         )}
       </div>
 
-      <section ref={recordingsSection} aria-labelledby="recordings-title" className="mt-10">
+      <section aria-labelledby="recordings-title" className="mt-10">
         <h2 id="recordings-title" className="text-lg font-semibold">
           {t("recordings")}
         </h2>

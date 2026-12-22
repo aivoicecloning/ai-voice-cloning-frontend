@@ -5,7 +5,7 @@ import { useLoad } from "@/lib/use-load";
 const PAGE_SIZE = 10;
 const POLL_MS = 2000;
 
-const isActive = ({ status }: Recording) => status === "queued" || status === "running";
+export const isActive = ({ status }: Recording) => status === "queued" || status === "running";
 
 /** The list of recordings, which follows unfinished ones until they are done. */
 export function useRecordings(onFinished: () => void) {

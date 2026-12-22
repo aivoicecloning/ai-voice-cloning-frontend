@@ -41,6 +41,17 @@
   --color-record: var(--record);
   --color-on-record: var(--on-record);
   --font-sans: var(--font-onest);
+  --animate-sound-wave: sound-wave 0.9s ease-in-out infinite;
+
+  @keyframes sound-wave {
+    0%,
+    100% {
+      transform: scaleY(0.25);
+    }
+    50% {
+      transform: scaleY(1);
+    }
+  }
 }
 
 @layer base {
