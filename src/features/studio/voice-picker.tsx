@@ -20,7 +20,7 @@ type Props = {
 };
 
 const SKELETON_TILES = 7;
-const tile = "relative h-28 rounded-xl border p-3 text-left transition-colors";
+const tile = "relative min-h-28 rounded-xl border p-3 text-left transition-colors";
 
 export function VoicePicker({ voices, hasFailed, selectedId, onSelect, onAdd, onDelete, onRetry }: Props) {
   const t = useTranslations("studio");
@@ -69,16 +69,16 @@ export function VoicePicker({ voices, hasFailed, selectedId, onSelect, onAdd, on
         </select>
       </div>
 
-      <div className="-m-1 grid max-h-[23rem] grid-cols-2 content-start gap-3 overflow-y-auto p-1 sm:grid-cols-3 lg:min-h-[23rem]">
+      <div className="-m-1 grid max-h-[23rem] auto-rows-max grid-cols-2 content-start gap-3 overflow-y-auto p-1 sm:grid-cols-3 lg:min-h-[23rem]">
         <button
           type="button"
           onClick={onAdd}
-          className={`${tile} flex flex-col justify-between border-transparent bg-accent text-on-accent hover:bg-accent/85`}
+          className={`${tile} flex flex-col justify-between gap-2 border-transparent bg-accent text-on-accent hover:bg-accent/85`}
         >
           <Icon name="microphone" className="size-6" />
           <span>
             <span className="block leading-tight font-medium">{t("recordOwn")}</span>
-            <span className="block text-sm opacity-80">{t("recordOwnHint")}</span>
+            <span className="mt-0.5 block text-sm leading-tight opacity-80">{t("recordOwnHint")}</span>
           </span>
         </button>
 

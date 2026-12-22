@@ -45,3 +45,19 @@ test("a text file longer than the limit cannot be sent", async ({ page }) => {
   await expect(page.getByText("599 из 300 символов")).toBeVisible();
   await expect(page.getByRole("button", { name: "Озвучить", exact: true })).toBeDisabled();
 });
+
+for (const address of ["/", "/ru"]) {
+  test(`buttons of ${address} fit their text at any width`, async ({ page }) => {
+    await page.goto(address);
+    await expect(page.getByRole("radio").first()).toBeAttached();
+    for (const width of [320, 375, 640, 768, 1024, 1100, 1280]) {
+      await page.setViewportSize({ width, height: 900 });
+      const clipped = await page.locator("main button:visible").evaluateAll((buttons) =>
+        buttons
+          .filter((button) => button.scrollHeight > button.clientHeight || button.scrollWidth > button.clientWidth)
+          .map((button) => button.textContent),
+      );
+      expect(clipped, `width ${width}`).toEqual([]);
+    }
+  });
+}
