@@ -14,7 +14,9 @@ export const PUBLIC_PATHS = [
   "/terms",
 ];
 
-export const absoluteUrl = (locale: Locale, path: string) => `${site.url}/${locale}${path}`;
+const languagePrefix = (locale: Locale) => (locale === routing.defaultLocale ? "" : `/${locale}`);
+
+export const absoluteUrl = (locale: Locale, path: string) => `${site.url}${languagePrefix(locale)}${path}`;
 
 export function languageAlternates(path: string): Record<string, string> {
   return {

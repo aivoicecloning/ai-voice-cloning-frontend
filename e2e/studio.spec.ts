@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 test("a guest records a voice and gets speech without signing up", async ({ page }) => {
-  await page.goto("/en");
+  await page.goto("/");
   await page.getByRole("button", { name: "Add your voice" }).click();
 
   const dialog = page.getByRole("dialog");
