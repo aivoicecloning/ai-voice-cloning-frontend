@@ -17,9 +17,8 @@ export function Packages({ packages }: { packages: TokenPackage[] }) {
   const format = useFormatter();
   const errorText = useErrorText();
   const track = useTrack();
-  const { session } = useSession();
+  const { isSignedIn } = useSession();
   const [error, setError] = useState("");
-  const canBuy = session !== null && !session.isGuest;
 
   async function buy(packageId: string) {
     setError("");
@@ -43,13 +42,13 @@ export function Packages({ packages }: { packages: TokenPackage[] }) {
           <p className="mt-3 text-4xl font-semibold tabular-nums">{price(total, currency)}</p>
           <p className="mt-3">{t("tokens", { tokens })}</p>
           <p className="mt-1 mb-6 text-muted">{t("perThousand", { price: price((total / tokens) * 1000, currency) })}</p>
-          <button type="button" onClick={() => buy(id)} disabled={!canBuy} className={`${primaryButton} mt-auto`}>
+          <button type="button" onClick={() => buy(id)} disabled={!isSignedIn} className={`${primaryButton} mt-auto`}>
             {t("buy")}
           </button>
         </li>
       ))}
       <li className="col-span-full empty:hidden">
-        {!canBuy && <p className="text-muted">{t("signInFirst")}</p>}
+        {!isSignedIn && <p className="text-muted">{t("signInFirst")}</p>}
         {error && (
           <p role="alert" className="text-record">
             {error}

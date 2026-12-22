@@ -6,6 +6,7 @@ import { useCallback, useEffect, useState } from "react";
 import { card, field, primaryButton, secondaryButton } from "@/components/styles";
 import { useTrack } from "@/features/analytics/track";
 import { useSession } from "@/features/session/session";
+import { SignInDialog } from "@/features/session/sign-in-dialog";
 import { Link } from "@/i18n/navigation";
 import { api, ApiError, type NewRecording, type Voice } from "@/lib/api";
 import { FREE_LIMITS } from "@/lib/site";
@@ -33,7 +34,7 @@ export function Studio() {
   const errorText = useErrorText();
   const track = useTrack();
   const { nameOf, sort } = useLanguageNames();
-  const { session, ensure, refresh } = useSession();
+  const { session, isSignedIn, refresh } = useSession();
 
   const voices = useLoad(api.getVoices);
   const languages = useLoad(api.getLanguages);
@@ -47,6 +48,7 @@ export function Studio() {
   const [isAddingVoice, setIsAddingVoice] = useState(false);
   const [isSending, setIsSending] = useState(false);
   const [order, setOrder] = useState<Order>();
+  const [requestToSignInFor, setRequestToSignInFor] = useState<NewRecording>();
   const [error, setError] = useState<unknown>();
 
   // Another account has other voices and recordings.
@@ -58,7 +60,7 @@ export function Studio() {
     void reloadRecordings();
   }, [account, reloadVoices, reloadRecordings]);
 
-  const maxLength = session?.maxCharacters ?? FREE_LIMITS.guestCharacters;
+  const maxLength = session?.maxCharacters ?? FREE_LIMITS.characters;
   const cost = text.trim().length;
   const request = voiceId ? { voiceId, text, language: language || null, allowExternal } : undefined;
   const ordered = recordings.find(({ id }) => id === order?.recordingId);
@@ -77,12 +79,15 @@ export function Studio() {
   }
 
   async function generate(request: NewRecording) {
+    if (!isSignedIn) {
+      setRequestToSignInFor(request);
+      return;
+    }
     const next = { number: (order?.number ?? 0) + 1, request };
     setIsSending(true);
     setOrder(next);
     await attempt(async () => {
       try {
-        await ensure();
         const { id } = await api.createRecording(request);
         setOrder({ ...next, recordingId: id });
       } catch (reason) {
@@ -152,7 +157,7 @@ export function Studio() {
         <div className="grid gap-2 text-[15px]">
           <p className="tabular-nums" aria-live="polite">
             {voiceId ? t("cost", { tokens: cost }) : t("chooseVoice")}
-            {session && <span className="text-muted">, {t("balance", { tokens: session.balance })}</span>}
+            {session && isSignedIn && <span className="text-muted">, {t("balance", { tokens: session.balance })}</span>}
             {language && <span className="block text-muted">{t("translateHint")}</span>}
           </p>
           <label className="flex gap-2 text-muted">
@@ -213,6 +218,16 @@ export function Studio() {
         )}
       </section>
 
+      {requestToSignInFor && (
+        <SignInDialog
+          cost={requestToSignInFor.text.trim().length}
+          onSignedIn={() => {
+            setRequestToSignInFor(undefined);
+            void generate(requestToSignInFor);
+          }}
+          onClose={() => setRequestToSignInFor(undefined)}
+        />
+      )}
       {isAddingVoice && (
         <NewVoiceDialog
           languages={languages.data ?? []}

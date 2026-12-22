@@ -38,7 +38,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[locale]">)
   const locale = await getLocale();
   const t = await getTranslations("nav");
   // Only the texts of interactive parts are sent to the browser.
-  const { account, admin, errors, nav, newVoice, pricing, studio } = await getMessages();
+  const { account, admin, dialog, errors, nav, newVoice, pricing, signIn, studio } = await getMessages();
 
   return (
     <html lang={locale} className={onest.variable} suppressHydrationWarning>
@@ -51,7 +51,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[locale]">)
         <a href="#content" className="sr-only focus:not-sr-only focus:absolute focus:z-30 focus:bg-surface focus:p-3">
           {t("skip")}
         </a>
-        <NextIntlClientProvider messages={{ account, admin, errors, nav, newVoice, pricing, studio }}>
+        <NextIntlClientProvider messages={{ account, admin, dialog, errors, nav, newVoice, pricing, signIn, studio }}>
           <SessionProvider>
             <Header />
             <main id="content">{children}</main>

@@ -1,48 +1,113 @@
-import { expect, test } from "@playwright/test";
+import { expect, test, type Page } from "@playwright/test";
 
-test("a guest records a voice and gets speech without signing up", async ({ page }) => {
+/** Google and the paid part of the backend are replaced, everything before signing in is real. */
+async function replaceGoogle(page: Page) {
+  const account = { isGuest: false, email: "maria@example.com", displayName: "Maria", maxCharacters: 5000, isAdmin: false };
+  const recordings: object[] = [];
+  const orders: { voiceId: string; text: string }[] = [];
+  let isSignedIn = false;
+  const session = () => ({ ...account, balance: 3000 - orders.reduce((sum, { text }) => sum + text.length, 0) });
+
+  await page.route("https://accounts.google.com/gsi/client", (route) =>
+    route.fulfill({
+      contentType: "text/javascript",
+      body: `
+        let callback;
+        window.google = { accounts: { id: {
+          initialize: (options) => { callback = options.callback; },
+          renderButton: (parent) => {
+            const button = document.createElement("button");
+            button.type = "button";
+            button.textContent = "Google";
+            button.onclick = () => callback({ credential: "test" });
+            parent.replaceChildren(button);
+          },
+        } } };`,
+    }),
+  );
+  await page.route("**/api/session/google", (route) => {
+    isSignedIn = true;
+    return route.fulfill({ json: session() });
+  });
+  await page.route("**/api/session", (route) => (isSignedIn ? route.fulfill({ json: session() }) : route.fallback()));
+  await page.route(/\/api\/speech(\?|$)/, (route) => {
+    if (route.request().method() === "GET")
+      return route.fulfill({ json: { items: recordings, total: recordings.length } });
+    const order = route.request().postDataJSON();
+    const recording = {
+      id: "1", voiceName: "Test voice", text: order.text, translatedText: null, language: "en", status: "completed",
+      cost: order.text.length, usedFallback: false, errorCode: null, createdAt: new Date().toISOString(),
+    };
+    orders.push(order);
+    recordings.unshift(recording);
+    return route.fulfill({ status: 202, json: recording });
+  });
+  return orders;
+}
+
+test("a visitor records a voice, signs in and the recording starts by itself", async ({ page }) => {
+  const orders = await replaceGoogle(page);
   await page.goto("/");
   await page.getByRole("button", { name: "Add your voice" }).click();
 
-  const dialog = page.getByRole("dialog");
-  await dialog.getByRole("button", { name: "Start recording" }).click();
-  await expect(dialog.getByRole("button", { name: "Stop" })).toContainText("0:06", { timeout: 10_000 });
-  await dialog.getByRole("button", { name: "Stop" }).click();
-  await dialog.getByLabel("Voice name").fill("Test voice");
-  await dialog.getByLabel(/my own voice/).check();
-  await dialog.getByRole("button", { name: "Save the voice" }).click();
-
-  await expect(dialog).toBeHidden();
-  await expect(page.getByRole("radio", { name: /Test voice/ })).toBeChecked();
+  const newVoice = page.getByRole("dialog", { name: "Add a voice" });
+  await newVoice.getByRole("button", { name: "Start recording" }).click();
+  await expect(newVoice.getByRole("button", { name: "Stop" })).toContainText("0:06", { timeout: 10_000 });
+  await newVoice.getByRole("button", { name: "Stop" }).click();
+  await newVoice.getByLabel("Voice name").fill("Test voice");
+  await newVoice.getByLabel(/my own voice/).check();
+  const saved = page.waitForResponse((response) => response.url().endsWith("/api/voices") && response.request().method() === "POST");
+  await newVoice.getByRole("button", { name: "Save the voice" }).click();
+  const { id: voiceId } = await (await saved).json();
+  await expect(newVoice).toBeHidden();
+  const voice = page.getByRole("radio", { name: /Test voice/ });
+  await expect(voice).toBeChecked();
 
   await page.getByRole("textbox", { name: "Text" }).fill("Hello from the test");
   await expect(page.getByText("Costs 19 tokens")).toBeVisible();
-  await page.getByLabel(/partner service/).check();
+
+  // Closing the window orders nothing and keeps the text.
+  const signIn = page.getByRole("dialog", { name: "Almost ready" });
   await page.getByRole("button", { name: "Generate speech" }).click();
+  await signIn.getByRole("button", { name: "Close" }).click();
+  await expect(signIn).toBeHidden();
+  await expect(page.getByRole("textbox", { name: "Text" })).toHaveValue("Hello from the test");
+  expect(orders).toHaveLength(0);
 
-  // The same text cannot be ordered twice while it is being recorded.
-  await expect(page.getByRole("button", { name: "Generating…" })).toBeDisabled();
-  await expect(page.getByText("Ready to play")).toBeVisible({ timeout: 20_000 });
-  await expect(page.getByRole("button", { name: "Generate speech" })).toBeEnabled();
+  await page.getByRole("button", { name: "Generate speech" }).click();
+  await expect(signIn).toContainText("3,000 free tokens");
+  await signIn.getByRole("button", { name: "Google" }).click();
 
-  const recording = page.getByRole("listitem").filter({ hasText: "Hello from the test" });
-  await recording.getByRole("button", { name: "Play" }).click({ timeout: 20_000 });
-  await expect(recording.getByRole("button", { name: "Pause" })).toBeVisible();
-  await expect(page.getByText("481 left")).toBeVisible();
+  await expect(signIn).toBeHidden();
+  await expect(page.getByText("Ready to play")).toBeVisible();
+  await expect(page.getByText("2,981 left")).toBeVisible();
+  await expect(voice).toBeChecked();
+  expect(orders).toHaveLength(1);
+  expect(orders[0]).toMatchObject({ voiceId, text: "Hello from the test" });
 
+  // The voice is real, so it is removed.
   page.on("dialog", (confirmation) => confirmation.accept());
-  await recording.getByRole("button", { name: "Delete" }).click();
-  await expect(recording).toBeHidden();
   await page.getByRole("button", { name: "Delete the voice Test voice" }).click();
-  await expect(page.getByRole("radio", { name: /Test voice/ })).toBeHidden();
+  await expect(voice).toBeHidden();
+});
+
+test("speech cannot be ordered past the website without signing in", async ({ request }) => {
+  await request.post("/api/session");
+  const [voice] = await (await request.get("/api/voices")).json();
+  const response = await request.post("/api/speech", {
+    data: { voiceId: voice.id, text: "Hello", language: null, allowExternal: false },
+  });
+  expect(response.status()).toBe(401);
+  expect((await response.json()).code).toBe("sign_in_required");
+  await request.delete("/api/session/account");
 });
 
 test("a text file longer than the limit cannot be sent", async ({ page }) => {
   await page.goto("/ru");
   await page
     .getByLabel("Открыть текстовый файл")
-    .setInputFiles({ name: "text.txt", mimeType: "text/plain", buffer: Buffer.from("слово ".repeat(100)) });
-  await expect(page.getByText("599 из 300 символов")).toBeVisible();
+    .setInputFiles({ name: "text.txt", mimeType: "text/plain", buffer: Buffer.from("слово ".repeat(1000)) });
+  await expect(page.getByText("5 999 из 5 000 символов")).toBeVisible();
   await expect(page.getByRole("button", { name: "Озвучить", exact: true })).toBeDisabled();
 });
 

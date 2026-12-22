@@ -41,9 +41,7 @@ export default function PricingPage() {
         <li className={`${card} flex flex-col p-6`}>
           <h2 className="text-lg font-medium">{t("freeName")}</h2>
           <p className="mt-3 text-4xl font-semibold">{t("free")}</p>
-          <p className="mt-3 mb-6">
-            {t("freeTokens", { guest: FREE_LIMITS.guestTokens, signUp: FREE_LIMITS.signUpTokens })}
-          </p>
+          <p className="mt-3 mb-6">{t("freeTokens", { tokens: FREE_LIMITS.signUpTokens })}</p>
           <Link href="/" className={`${secondaryButton} mt-auto`}>
             {t("freeName")}
           </Link>

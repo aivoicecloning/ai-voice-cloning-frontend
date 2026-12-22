@@ -1,9 +1,10 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
-import { useEffect, useMemo, useRef, useState, type ChangeEvent, type FormEvent } from "react";
+import { useEffect, useMemo, useState, type ChangeEvent, type FormEvent } from "react";
+import { Dialog } from "@/components/dialog";
 import { Icon } from "@/components/icons";
-import { field, iconButton, primaryButton, secondaryButton } from "@/components/styles";
+import { field, primaryButton, secondaryButton } from "@/components/styles";
 import { useTrack } from "@/features/analytics/track";
 import { useSession } from "@/features/session/session";
 import { api, type Voice } from "@/lib/api";
@@ -25,13 +26,10 @@ export function NewVoiceDialog({ languages, onCreated, onClose }: Props) {
   const track = useTrack();
   const { ensure } = useSession();
   const { nameOf, sort } = useLanguageNames();
-  const dialog = useRef<HTMLDialogElement>(null);
   const [source, setSource] = useState<(typeof SOURCES)[number]>("record");
   const [recording, setRecording] = useState<File | null>(null);
   const [isSaving, setIsSaving] = useState(false);
   const [error, setError] = useState("");
-
-  useEffect(() => dialog.current!.showModal(), []);
 
   const recorder = useRecorder((file, seconds) => {
     if (seconds < MIN_SECONDS) setError(t("tooShort", { seconds: MIN_SECONDS }));
@@ -82,21 +80,7 @@ export function NewVoiceDialog({ languages, onCreated, onClose }: Props) {
   }
 
   return (
-    <dialog
-      ref={dialog}
-      onClose={onClose}
-      aria-labelledby="new-voice-title"
-      className="m-auto max-h-[92dvh] w-[min(36rem,calc(100vw-2rem))] rounded-3xl bg-surface p-6 text-ink sm:p-8"
-    >
-      <div className="flex items-center justify-between">
-        <h2 id="new-voice-title" className="text-2xl font-semibold">
-          {t("title")}
-        </h2>
-        <button type="button" onClick={() => dialog.current!.close()} aria-label={t("close")} className={iconButton}>
-          <Icon name="close" />
-        </button>
-      </div>
-
+    <Dialog title={t("title")} onClose={onClose} className="w-[min(36rem,calc(100vw-2rem))]">
       <form onSubmit={save} className="mt-5 grid gap-5">
         <div className="grid grid-cols-2 gap-1 rounded-xl bg-bg p-1">
           {SOURCES.map((value) => (
@@ -188,7 +172,7 @@ export function NewVoiceDialog({ languages, onCreated, onClose }: Props) {
           {isSaving ? t("saving") : t("save")}
         </button>
       </form>
-    </dialog>
+    </Dialog>
   );
 }
 

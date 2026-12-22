@@ -6,8 +6,11 @@ import { api, type Session } from "@/lib/api";
 type SessionContextValue = {
   /** Null until it is loaded and for visitors who have not done anything yet. */
   session: Session | null;
+  isSignedIn: boolean;
+  /** Why the last attempt to sign in failed. */
+  signInError: unknown;
   refresh: () => Promise<void>;
-  /** Creates a guest account if there is no account, so that visitors can start without signing up. */
+  /** Creates a guest account if there is no account, so that visitors can save a voice before signing in. */
   ensure: () => Promise<void>;
   signIn: (idToken: string) => Promise<void>;
   signOut: () => Promise<void>;
@@ -24,6 +27,7 @@ export function useSession(): SessionContextValue {
 
 export function SessionProvider({ children }: { children: ReactNode }) {
   const [session, setSession] = useState<Session | null>(null);
+  const [signInError, setSignInError] = useState<unknown>();
   const hasSession = session !== null;
 
   const refresh = useCallback(() => api.getSession().then(setSession), []);
@@ -36,11 +40,21 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   const value = useMemo(
     () => ({
       session,
+      isSignedIn: session !== null && !session.isGuest,
+      signInError,
       refresh,
       ensure: async () => {
         if (!hasSession) setSession(await api.startSession());
       },
-      signIn: async (idToken: string) => setSession(await api.signInWithGoogle(idToken)),
+      signIn: async (idToken: string) => {
+        setSignInError(undefined);
+        try {
+          setSession(await api.signInWithGoogle(idToken));
+        } catch (reason) {
+          setSignInError(reason);
+          throw reason;
+        }
+      },
       signOut: async () => {
         await api.signOut();
         setSession(null);
@@ -50,7 +64,7 @@ export function SessionProvider({ children }: { children: ReactNode }) {
         setSession(null);
       },
     }),
-    [session, hasSession, refresh],
+    [session, signInError, hasSession, refresh],
   );
 
   return <SessionContext value={value}>{children}</SessionContext>;

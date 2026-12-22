@@ -26,10 +26,9 @@ export function GoogleButton() {
   const locale = useLocale();
   const errorText = useErrorText();
   const track = useTrack();
-  const { signIn } = useSession();
+  const { signIn, signInError } = useSession();
   const container = useRef<HTMLDivElement>(null);
   const [isReady, setIsReady] = useState(false);
-  const [error, setError] = useState("");
 
   useEffect(() => {
     if (!isReady || !container.current) return;
@@ -39,11 +38,11 @@ export function GoogleButton() {
       callback: ({ credential }) =>
         signIn(credential).then(
           () => track("signed_in"),
-          (reason) => setError(errorText(reason)),
+          () => {}, // The reason is in signInError: Google keeps one callback for all buttons of the page.
         ),
     });
     id.renderButton(container.current, { theme: "outline", size: "large", width: 254, locale });
-  }, [isReady, signIn, track, errorText, locale]);
+  }, [isReady, signIn, track, locale]);
 
   if (!site.googleClientId) return <p className="text-sm text-muted">{t("signInUnavailable")}</p>;
 
@@ -51,9 +50,9 @@ export function GoogleButton() {
     <>
       <Script src="https://accounts.google.com/gsi/client" onReady={() => setIsReady(true)} />
       <div ref={container} className="min-h-11" />
-      {error && (
+      {signInError !== undefined && (
         <p role="alert" className="text-sm text-record">
-          {error}
+          {errorText(signInError)}
         </p>
       )}
     </>

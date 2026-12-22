@@ -1,7 +1,7 @@
 {
   "home": {
     "metaTitle": "AI voice cloning online: your voice in 30 languages",
-    "metaDescription": "Record 10 seconds of speech, type a text and get it spoken in the same voice, in the original language or in one of 30 others. Free to try, no sign-up.",
+    "metaDescription": "Record 10 seconds of speech, type a text and get it spoken in the same voice, in the original language or in one of 30 others. Free tokens to start with.",
     "title": "Your voice, saying anything",
     "lead": "Record a few seconds, type a text and hear it in your own voice, in any of 30 languages.",
     "howTitle": "From a short recording to finished speech",
@@ -17,7 +17,7 @@
       { "question": "How does voice cloning work?", "answer": "A speech model listens to your sample and picks up what makes the voice recognisable: its timbre, pace and manner of speaking. Then it reads a new text in that manner. The model is not trained on your voice, the sample is only used at the moment of synthesis." },
       { "question": "Which recording gives the best result?", "answer": "One person, a quiet room, an even distance from the microphone and no music. Speak the way the result should sound: a calm sample gives calm speech. MP3, WAV, M4A, OGG, FLAC and WebM are accepted, and between 5 and 30 seconds are used." },
       { "question": "Can the voice speak a language I do not know?", "answer": "Yes. Choose the language, and your text will be translated and spoken in your voice. A slight accent of the original may remain. Have a native speaker check important texts, because machine translation makes mistakes." },
-      { "question": "Is it free?", "answer": "You get free tokens at once, without signing up, and more after you sign in. One token is one character of text. When they run out, you can buy a package; there is no subscription." },
+      { "question": "Is it free?", "answer": "You can record a voice and write a text without an account. To hear the result, sign in with Google: a new account gets 3,000 free tokens. One token is one character of text. When they run out, you can buy a package; there is no subscription." },
       { "question": "How is it different from ordinary text to speech?", "answer": "Ordinary services read with a fixed set of announcer voices. Here the voice is yours, so listeners who know you will recognise you. Ready voices are available too if you do not want to use your own." },
       { "question": "Who can hear my voice sample?", "answer": "Only you. The sample is stored in your account, is not shown to other users and is not used to train models. You can delete a voice or the whole account at any moment, and the files are deleted with it." },
       { "question": "May I clone someone else’s voice?", "answer": "Only with that person’s permission. Copying a voice to deceive people or to pass oneself off as someone else is forbidden, and such accounts are closed." }

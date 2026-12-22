@@ -8,4 +8,4 @@ export const site = {
 };
 
 /** Mirrors the Billing and Speech settings of the backend. */
-export const FREE_LIMITS = { guestTokens: 500, signUpTokens: 3000, guestCharacters: 300, characters: 5000 };
+export const FREE_LIMITS = { signUpTokens: 3000, characters: 5000 };

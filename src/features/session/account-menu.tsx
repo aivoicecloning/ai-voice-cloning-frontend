@@ -12,8 +12,7 @@ const item = "rounded-lg px-2 py-2 text-left transition-colors hover:bg-accent-s
 
 export function AccountMenu() {
   const t = useTranslations("account");
-  const { session, signOut, deleteAccount } = useSession();
-  const isSignedIn = session !== null && !session.isGuest;
+  const { session, isSignedIn, signOut, deleteAccount } = useSession();
 
   function confirmDeletion() {
     if (window.confirm(t("deleteConfirm"))) void deleteAccount().then(() => window.location.reload());
@@ -22,7 +21,7 @@ export function AccountMenu() {
   return (
     <Dropdown label={t("title")} trigger={<Icon name="user" />}>
       <div className="grid gap-3">
-        {isSignedIn ? (
+        {session && isSignedIn ? (
           <div>
             <p className="font-medium">{session.displayName}</p>
             <p className="truncate text-sm text-muted">{session.email}</p>
@@ -36,7 +35,9 @@ export function AccountMenu() {
         )}
         {session && (
           <div className="-mx-2 flex flex-col border-t border-line pt-3 text-[15px]">
-            <p className="px-2 pb-2 text-lg font-semibold tabular-nums">{t("balance", { tokens: session.balance })}</p>
+            {isSignedIn && (
+              <p className="px-2 pb-2 text-lg font-semibold tabular-nums">{t("balance", { tokens: session.balance })}</p>
+            )}
             <Link href="/pricing" className={item}>
               {t("buy")}
             </Link>

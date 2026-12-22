@@ -15,10 +15,16 @@
     "language": "Language",
     "theme": "Switch between light and dark"
   },
+  "dialog": { "close": "Close" },
+  "signIn": {
+    "title": "Almost ready",
+    "lead": "Sign in with Google, and we will generate your speech right away. Your voice and text stay in place.",
+    "tokens": "A new account gets {free, number} free tokens. This text costs {cost, number}."
+  },
   "account": {
     "title": "Account",
-    "guest": "You are using a guest account. Sign in to keep your voices and get {tokens, number} more tokens.",
-    "retention": "Guest voices and recordings are deleted after 30 days without a visit.",
+    "guest": "Sign in to generate speech. A new account gets {tokens, number} free tokens.",
+    "retention": "Voices saved without signing in are deleted after 30 days.",
     "signInUnavailable": "Signing in is not set up on this site yet.",
     "balance": "{tokens, plural, one {# token} other {# tokens}}",
     "buy": "Buy tokens",
@@ -74,7 +80,6 @@
   },
   "newVoice": {
     "title": "Add a voice",
-    "close": "Close",
     "record": "Record",
     "upload": "Upload a file",
     "recordHint": "Speak for 10 to 30 seconds in a quiet room. You can read this aloud:",
@@ -100,7 +105,7 @@
   "pricing": {
     "free": "Free",
     "freeName": "To try",
-    "freeTokens": "{guest, number} tokens at once and {signUp, number} more after you sign in",
+    "freeTokens": "{tokens, number} tokens after you sign in with Google",
     "buy": "Buy",
     "signInFirst": "Sign in to buy tokens",
     "tokens": "{tokens, number} tokens",
