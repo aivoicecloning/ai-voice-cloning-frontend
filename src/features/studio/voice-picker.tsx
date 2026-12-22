@@ -1,6 +1,6 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { useRef, useState } from "react";
 import { Icon } from "@/components/icons";
 import { card, iconButton, secondaryButton } from "@/components/styles";
@@ -24,13 +24,18 @@ const tile = "relative h-28 rounded-xl border p-3 text-left transition-colors";
 
 export function VoicePicker({ voices, hasFailed, selectedId, onSelect, onAdd, onDelete, onRetry }: Props) {
   const t = useTranslations("studio");
+  const locale = useLocale();
   const { nameOf, sort } = useLanguageNames();
   const [language, setLanguage] = useState("");
   const [playingId, setPlayingId] = useState<string | null>(null);
   const audio = useRef<HTMLAudioElement>(null);
 
   const languages = sort([...new Set(voices?.map((voice) => voice.language))]);
-  const shown = voices?.filter((voice) => !language || voice.language === language);
+  // The visitor's own voices come first, then ready voices in the language of the site.
+  const rank = (voice: Voice) => (!voice.isPreset ? 0 : voice.language === locale ? 1 : 2);
+  const shown = voices
+    ?.filter((voice) => !language || voice.language === language)
+    .toSorted((a, b) => rank(a) - rank(b));
 
   function toggleSample(id: string) {
     const player = audio.current!;
