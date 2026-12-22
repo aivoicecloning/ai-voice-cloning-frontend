@@ -1,11 +1,12 @@
 "use client";
 
-import { useFormatter, useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { useSearchParams } from "next/navigation";
 import { useState } from "react";
 import { card, primaryButton } from "@/components/styles";
 import { useTrack } from "@/features/analytics/track";
 import { useSession } from "@/features/session/session";
+import { isKnownToBrowsers } from "@/i18n/browser-support";
 import { api, type TokenPackage } from "@/lib/api";
 import { useErrorText } from "@/lib/use-error-text";
 
@@ -14,7 +15,7 @@ type PackageName = Parameters<ReturnType<typeof useTranslations<"pricing.package
 export function Packages({ packages }: { packages: TokenPackage[] }) {
   const t = useTranslations("pricing");
   const tPackage = useTranslations("pricing.packages");
-  const format = useFormatter();
+  const locale = useLocale();
   const errorText = useErrorText();
   const track = useTrack();
   const { isSignedIn } = useSession();
@@ -32,7 +33,12 @@ export function Packages({ packages }: { packages: TokenPackage[] }) {
   }
 
   const price = (value: number, currency: string) =>
-    format.number(value, { style: "currency", currency, minimumFractionDigits: 0, maximumFractionDigits: 3 });
+    new Intl.NumberFormat(isKnownToBrowsers(locale) ? locale : "en", {
+      style: "currency",
+      currency,
+      minimumFractionDigits: 0,
+      maximumFractionDigits: 3,
+    }).format(value);
 
   return (
     <>

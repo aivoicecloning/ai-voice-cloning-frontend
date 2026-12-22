@@ -1,0 +1,31 @@
+{
+  "privacy": {
+    "metaTitle": "Tietosuojakäytäntö",
+    "metaDescription": "Mitä tietoja äänenkloonauspalvelu tallentaa, kuka niitä käsittelee, kuinka kauan niitä säilytetään ja miten ne poistetaan.",
+    "title": "Tietosuojakäytäntö",
+    "sections": [
+      { "title": "Mitä tallennamme", "text": "Ääninäytteet ja niiden nimet, kirjoittamasi tekstit, valmiit tallenteet sekä tokenien saldon ja ostot. Jos kirjaudut Googlella, saamme myös nimesi, sähköpostiosoitteesi ja tilisi tunnisteen." },
+      { "title": "Miksi", "text": "Tehdäksemme pyytämäsi tallenteet ja näyttääksemme ne sinulle. Emme myy tietoja, emme näytä niihin perustuvaa mainontaa emmekä kouluta malleja äänelläsi." },
+      { "title": "Ääni biometrisenä tietona", "text": "Joissakin maissa ääninäyte katsotaan biometriseksi tiedoksi. Käsittelemme sitä vain suostumuksellasi, jonka annat ääntä lisätessäsi, ja vain puheen luomiseen. Voit perua suostumuksen poistamalla äänen." },
+      { "title": "Kumppanipalvelut", "text": "Jos sallit sen erillisellä valintaruudulla, ääninäyte ja teksti lähetetään ulkopuoliseen puhepalveluun, joka tekee tallenteen nopeammin. Ilman lupaa niitä ei lähetetä, ja tallenne tehdään hallitsemillamme palvelimilla, joista osa voi olla vuokrattuja. Maksut hoitaa maksupalvelu, emmekä näe korttinumeroita." },
+      { "title": "Kuinka kauan tietoja säilytetään", "text": "Tilin tietoja säilytetään, kunnes poistat ne. Ilman kirjautumista tallennettu ääni poistetaan 30 päivän kuluttua." },
+      { "title": "Tilastot", "text": "Laskemme käynnit itse ilman ulkopuolisia laskureita. Siihen käytetään selaimesi satunnaista tunnistetta, sivun osoitetta ja sen sivuston nimeä, jolta tulit. Tunnistetta ei yhdistetä tiliisi." },
+      { "title": "Evästeet", "text": "Yksi eväste pitää sinut kirjautuneena, eikä sivusto toimi ilman sitä. Mainosevästeitä ei ole." },
+      { "title": "Oikeutesi", "text": "Voit kuunnella ja ladata tietosi, poistaa minkä tahansa äänen tai tallenteen ja poistaa koko tilin tilivalikosta. Tiedostot poistetaan heti." }
+    ]
+  },
+  "terms": {
+    "metaTitle": "Käyttöehdot",
+    "metaDescription": "Äänenkloonauspalvelun säännöt: kenen äänen saa kloonata, mikä on kiellettyä, oikeudet tallenteisiin, tokenit ja palautukset.",
+    "title": "Käyttöehdot",
+    "sections": [
+      { "title": "Kuka palvelua voi käyttää", "text": "18 vuotta täyttäneet aikuiset. Käyttämällä palvelua hyväksyt nämä ehdot." },
+      { "title": "Kenen äänen saa kloonata", "text": "Oman äänesi tai sellaisen henkilön, joka on antanut selvän luvan. Vastaat siitä, että lupa on olemassa, ja sinun pitää pystyä osoittamaan se." },
+      { "title": "Mikä on kiellettyä", "text": "Ihmisten huijaaminen tai toisena henkilönä esiintyminen, petokset, häirintä, väärät lausunnot todellisten ihmisten nimissä, äänitunnistuksen kiertäminen ja kaikki lain kieltämä. Poistamme tällaiset tallenteet, suljemme tilit ja vastaamme viranomaisten laillisiin pyyntöihin." },
+      { "title": "Oikeudet tallenteisiin", "text": "Tallenteet kuuluvat sinulle lain sallimassa laajuudessa, ja voit käyttää niitä kaupallisesti. Vastaat tekstistä ja siitä, että kuulijoille kerrotaan äänen olevan synteettinen, kun sitä vaaditaan." },
+      { "title": "Tokenit ja maksaminen", "text": "Tokeneita kuluu tekstisi merkkeihin. Jos tallennus epäonnistuu, ne palautetaan automaattisesti. Käyttämättömät paketit voi palauttaa 14 päivän kuluessa ostosta." },
+      { "title": "Laatu", "text": "Puhesynteesi ja käännös ovat automaattisia ja voivat sisältää virheitä. Tarkista tallenteet ennen julkaisua. Palvelu tarjotaan sellaisenaan ilman takuuta keskeytyksettömästä toiminnasta." },
+      { "title": "Muutokset", "text": "Voimme muuttaa näitä ehtoja ja julkaisemme uuden version tällä sivulla." }
+    ]
+  }
+}

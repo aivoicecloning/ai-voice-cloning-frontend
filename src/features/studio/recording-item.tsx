@@ -24,7 +24,7 @@ export function RecordingItem({ recording, onDelete }: Props) {
         <p className="text-sm text-muted">
           {recording.voiceName} · {nameOf(recording.language)}
         </p>
-        <p className="mt-1 line-clamp-2">{recording.text}</p>
+        <p dir="auto" className="mt-1 line-clamp-2">{recording.text}</p>
         {recording.translatedText && (
           <p className="mt-1 line-clamp-2 text-muted">
             <span className="sr-only">{t("translation")}: </span>

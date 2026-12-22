@@ -26,12 +26,12 @@ export function Header() {
   return (
     <header className="sticky top-0 z-20 border-b border-line bg-bg/90 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center gap-2 px-4 sm:px-6">
-        <Link href="/" className="mr-auto flex items-center gap-2 text-lg leading-tight font-semibold tracking-tight">
+        <Link href="/" className="me-auto flex items-center gap-2 text-lg leading-tight font-semibold tracking-tight">
           {/* eslint-disable-next-line @next/next/no-img-element -- a tiny vector file needs no optimisation */}
           <img src="/icon.svg" alt="" width={28} height={28} />
           {site.name}
         </Link>
-        <nav aria-label={t("main")} className="mr-2 hidden text-[15px] lg:flex">
+        <nav aria-label={t("main")} className="me-2 hidden text-[15px] lg:flex">
           {links}
         </nav>
         <LocaleSwitch />

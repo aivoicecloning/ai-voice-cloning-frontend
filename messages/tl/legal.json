@@ -1,0 +1,31 @@
+{
+  "privacy": {
+    "metaTitle": "Patakaran sa privacy",
+    "metaDescription": "Anong data ang itinatago ng serbisyo ng voice cloning, sino ang nagpoproseso nito, gaano ito katagal itinatago, at paano ito burahin.",
+    "title": "Patakaran sa privacy",
+    "sections": [
+      { "title": "Ano ang itinatago namin", "text": "Mga sample ng boses at pangalan ng mga ito, mga tekstong inilagay mo, mga natapos na recording, balanse, at mga pagbili ng token. Kung mag-sign in ka gamit ang Google, natatanggap din namin ang pangalan, email address, at identifier ng account mo." },
+      { "title": "Para saan", "text": "Para gawin ang mga recording na hinihiling mo at ipakita sa iyo ang mga ito. Hindi kami nagbebenta ng data, hindi nagpapakita ng patalastas batay dito, at hindi nagsasanay ng mga model sa boses mo." },
+      { "title": "Ang boses bilang biometric data", "text": "Sa ilang bansa, itinuturing na biometric data ang sample ng boses. Pinoproseso lang namin ito nang may pahintulot mo, na ibinibigay kapag nagdaragdag ng boses, at para lang gumawa ng pagsasalita. Puwede mong bawiin ang pahintulot sa pamamagitan ng pagbura ng boses." },
+      { "title": "Mga partner na serbisyo", "text": "Kung papayagan mo ito sa hiwalay na checkbox, ipinapadala ang sample ng boses at ang teksto sa serbisyo ng pagsasalita ng third party na mas mabilis gumawa ng recording. Kung wala ang pahintulot na ito, hindi ipinapadala ang mga ito, at ginagawa ang mga recording sa mga server na kontrolado namin, na maaaring inuupahan ang ilan. Payment provider ang nag-aasikaso ng mga bayad, at hindi namin nakikita ang numero ng card." },
+      { "title": "Gaano katagal itinatago ang data", "text": "Itinatago ang data ng account hanggang burahin mo ito. Binubura pagkatapos ng 30 araw ang mga boses na na-save nang hindi naka-sign in." },
+      { "title": "Estadistika", "text": "Kami mismo ang nagbibilang ng mga pagbisita, nang walang pambilang ng third party. Gumagamit kami ng random na identifier sa browser mo, kasama ang address ng page at pangalan ng site na pinanggalingan mo. Hindi ito nakaugnay sa account mo." },
+      { "title": "Cookies", "text": "Isang cookie ang nagpapanatiling naka-sign in ka, at hindi gagana ang site kung wala ito. Walang cookies para sa patalastas." },
+      { "title": "Mga karapatan mo", "text": "Puwede mong pakinggan at i-download ang data mo, burahin ang anumang boses o recording, at burahin ang buong account sa menu ng account. Agad na binubura ang mga file." }
+    ]
+  },
+  "terms": {
+    "metaTitle": "Mga tuntunin ng paggamit",
+    "metaDescription": "Mga patakaran ng serbisyo ng voice cloning: kaninong boses ang puwedeng i-clone, ano ang bawal, mga karapatan sa recording, token, at refund.",
+    "title": "Mga tuntunin ng paggamit",
+    "sections": [
+      { "title": "Sino ang puwedeng gumamit ng serbisyo", "text": "Mga nasa hustong gulang na 18 taon pataas. Sa paggamit ng serbisyo, tinatanggap mo ang mga tuntuning ito." },
+      { "title": "Kaninong boses ang puwedeng i-clone", "text": "Ang sarili mong boses, o boses ng taong nagbigay ng malinaw na pahintulot. Pananagutan mong magkaroon ng pahintulot na iyon at dapat mo itong mapatunayan." },
+      { "title": "Ano ang bawal", "text": "Panlilinlang ng mga tao o pagpapanggap na ibang tao, panloloko, panliligalig, pekeng pahayag sa ngalan ng mga totoong tao, paglusot sa pagkilala ng boses, at anumang ipinagbabawal ng batas. Binubura namin ang ganoong mga recording, isinasara ang mga account, at sinasagot ang mga legal na kahilingan ng awtoridad." },
+      { "title": "Mga karapatan sa mga recording", "text": "Sa iyo ang mga recording hanggang sa pinapayagan ng batas, at puwede mong gamitin sa komersiyo. Pananagutan mo ang teksto at ang pagsasabi sa mga nakikinig na sintetiko ang boses kung saan ito hinihingi." },
+      { "title": "Mga token at bayad", "text": "Ginagamit ang mga token sa mga character ng teksto mo. Kung mabigo ang recording, kusang ibinabalik ang mga ito. Puwedeng i-refund ang hindi nagamit na package sa loob ng 14 na araw pagkabili." },
+      { "title": "Kalidad", "text": "Awtomatiko ang paggawa ng pagsasalita at pagsasalin at maaaring may mga mali. Suriin ang recording bago ito ilabas. Ibinibigay ang serbisyo sa kasalukuyan nitong anyo, nang walang garantiya ng tuloy-tuloy na paggana." },
+      { "title": "Mga pagbabago", "text": "Maaari naming baguhin ang mga tuntuning ito at ilalathala namin ang bagong bersiyon sa page na ito." }
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "home": {
+    "metaTitle": "Stimme klonen mit KI online: Ihre Stimme in 30 Sprachen",
+    "metaDescription": "10 Sekunden aufnehmen, Text eingeben und in derselben Stimme anhören, in der Originalsprache oder in 30 weiteren. Mit kostenlosen Token zum Start.",
+    "title": "Ihre Stimme kann alles sagen",
+    "lead": "Nehmen Sie ein paar Sekunden auf, geben Sie einen Text ein und hören Sie ihn mit Ihrer eigenen Stimme in einer von 30 Sprachen.",
+    "howTitle": "Von der kurzen Aufnahme zum fertigen Ton",
+    "steps": [
+      { "title": "Probe geben", "text": "Lesen Sie ein paar Zeilen ins Mikrofon oder laden Sie eine saubere Aufnahme hoch. Zehn Sekunden genügen, dreißig sind besser." },
+      { "title": "Text schreiben", "text": "Tippen, einfügen oder eine Datei öffnen. Wählen Sie eine andere Sprache, wird der Text vor dem Sprechen übersetzt." },
+      { "title": "Aufnahme mitnehmen", "text": "Nach ein bis zwei Minuten steht die Aufnahme in Ihrer Liste. Anhören, als MP3 herunterladen und verwenden, wo Sie möchten." }
+    ],
+    "useCasesTitle": "Was man mit einer geklonten Stimme macht",
+    "useCaseMore": "Mehr erfahren",
+    "faqTitle": "Fragen und Antworten",
+    "faq": [
+      { "question": "Wie funktioniert das Klonen einer Stimme?", "answer": "Ein Sprachmodell hört sich Ihre Probe an und erfasst, was die Stimme erkennbar macht: Klang, Tempo und Sprechweise. Dann liest es einen neuen Text auf dieselbe Art. Das Modell wird nicht mit Ihrer Stimme trainiert, die Probe wird nur im Moment der Synthese verwendet." },
+      { "question": "Welche Aufnahme liefert das beste Ergebnis?", "answer": "Eine Person, ein ruhiger Raum, gleichbleibender Abstand zum Mikrofon und keine Musik. Sprechen Sie so, wie das Ergebnis klingen soll: Eine ruhige Probe ergibt ruhige Sprache. Möglich sind MP3, WAV, M4A, OGG, FLAC und WebM; verwendet werden 5 bis 30 Sekunden." },
+      { "question": "Kann die Stimme eine Sprache sprechen, die ich nicht kann?", "answer": "Ja. Wählen Sie die Sprache, und Ihr Text wird übersetzt und mit Ihrer Stimme gesprochen. Ein leichter Akzent kann bleiben. Lassen Sie wichtige Texte von Muttersprachlern prüfen, denn maschinelle Übersetzung macht Fehler." },
+      { "question": "Ist es kostenlos?", "answer": "Eine Stimme aufnehmen und einen Text schreiben können Sie ohne Konto. Um das Ergebnis zu hören, melden Sie sich mit Google an: Ein neues Konto erhält 3.000 kostenlose Token. Ein Token entspricht einem Zeichen. Sind sie aufgebraucht, können Sie ein Paket kaufen; ein Abo gibt es nicht." },
+      { "question": "Was ist der Unterschied zu gewöhnlicher Sprachausgabe?", "answer": "Gewöhnliche Dienste lesen mit einer festen Auswahl an Sprecherstimmen. Hier ist es Ihre Stimme, und wer Sie kennt, erkennt Sie. Wenn Sie Ihre eigene nicht verwenden möchten, gibt es auch fertige Stimmen." },
+      { "question": "Wer kann meine Stimmprobe hören?", "answer": "Nur Sie. Die Probe liegt in Ihrem Konto, wird anderen Nutzern nicht gezeigt und nicht zum Trainieren von Modellen verwendet. Sie können eine Stimme oder das ganze Konto jederzeit löschen, die Dateien werden mitgelöscht." },
+      { "question": "Darf ich die Stimme einer anderen Person klonen?", "answer": "Nur mit deren Erlaubnis. Eine Stimme zu kopieren, um Menschen zu täuschen oder sich als jemand anderes auszugeben, ist verboten, und solche Konten werden geschlossen." }
+    ]
+  },
+  "useCases": {
+    "metaTitle": "Wofür man Stimmen klont: sechs praktische Beispiele",
+    "metaDescription": "Hörbücher, Telefonansagen, Synchronisation, Assistenten, Blogs und Werbung: wo eine geklonte Stimme Zeit spart und worauf Sie jeweils achten sollten.",
+    "title": "Wo eine geklonte Stimme hilft",
+    "lead": "Sechs Arten von Arbeit, bei denen es zu lange dauert, alles von Hand aufzunehmen, mit Tipps für jede.",
+    "tryIt": "Mit der eigenen Stimme testen",
+    "tipsTitle": "So gelingt ein gutes Ergebnis",
+    "otherTitle": "Weitere Anwendungen",
+    "items": {
+      "audiobooks": {
+        "name": "Hörbücher",
+        "summary": "Einmal eine Probe lesen und das ganze Buch vertonen. Ein korrigierter Absatz bedeutet keinen weiteren Tag im Studio mehr.",
+        "metaTitle": "Hörbücher mit einer geklonten Stimme einlesen",
+        "metaDescription": "Aus dem Manuskript ein Hörbuch mit der Stimme des Autors machen: Text vorbereiten, Ton gleichmäßig halten und Fehler ohne neue Aufnahme beheben.",
+        "title": "Ein Buch mit der eigenen Stimme einlesen",
+        "intro": "Ein Roman ergibt zehn oder mehr Stunden fertigen Ton, und eine Stunde kostet meist mehrere Stunden Aufnahme und Schnitt. Mit einer geklonten Stimme bleibt der Autor der Erzähler, arbeitet aber mit Text statt mit dem Mikrofon.",
+        "sections": [
+          { "title": "Korrekturen sind kein Problem mehr", "text": "Ein Name in Kapitel drei hat sich geändert? Erzeugen Sie den Absatz neu und setzen Sie ihn an die Stelle des alten. Stimme, Lautstärke und Ton bleiben gleich, was schwer gelingt, wenn man nach einem Monat ans Mikrofon zurückkehrt." },
+          { "title": "Ein Erzähler, mehrere Sprachen", "text": "Dieselbe Stimme kann eine übersetzte Ausgabe lesen. Ein kleiner Verlag kann so einen ausländischen Markt testen, bevor er eine komplette Produktion bezahlt." },
+          { "title": "Dialoge", "text": "Legen Sie mehrere Stimmen an: eine für den Erzähler, weitere für die Hauptfiguren. Erzeugen Sie die Sätze einzeln und fügen Sie sie in einem beliebigen Audioeditor zusammen." }
+        ],
+        "tips": ["Nehmen Sie die Probe im Ton des künftigen Buches auf, nicht im Plauderton.", "Vertonen Sie das Buch absatzweise: Absätze lassen sich leichter prüfen und ersetzen.", "Schreiben Sie Zahlen und Abkürzungen aus, wenn es auf ihre Aussprache ankommt."],
+        "scene": [["Kapitel 1", "Das Haus am Fluss"], ["Kapitel 2", "Ein Brief ohne Namen"], ["Kapitel 3", "Was der Fährmann wusste"]]
+      },
+      "customer-support": {
+        "name": "Kundenservice",
+        "summary": "Begrüßung, Menü und Hinweise mit einer Stimme. Neue Öffnungszeiten? Die Ansage ist in wenigen Minuten fertig.",
+        "metaTitle": "Telefonansagen für Hotline und Sprachmenü",
+        "metaDescription": "Telefonmenüs, Begrüßungen und Hinweise mit einheitlicher Stimme aufnehmen, in Minuten aktualisieren und neue Sprachen ohne Sprecher ergänzen.",
+        "title": "Eine Stimme für jeden Anruf",
+        "intro": "Telefonansagen werden über die Jahre oft von verschiedenen Personen aufgenommen, und das hört man. Mit einer geklonten Stimme klingen Menü, Begrüßung und dringender Hinweis nach einem Unternehmen.",
+        "sections": [
+          { "title": "Änderungen am selben Tag", "text": "Feiertage, eine Störung, eine neue Filiale: Text eintippen und die Datei in die Telefonanlage laden. Für einen einzelnen Satz muss kein Sprecher gebucht werden." },
+          { "title": "Service in der Sprache der Kunden", "text": "Dieselben Ansagen lassen sich in 30 Sprachen vorbereiten, und Anrufer hören in jeder davon eine vertraute Stimme." },
+          { "title": "Die Stimme eines echten Mitarbeiters", "text": "Mit schriftlicher Einwilligung kann es die Stimme eines Menschen sein, den Ihre Kunden schon kennen. Vereinbaren Sie vorab, wo sie verwendet wird und was beim Ausscheiden geschieht." }
+        ],
+        "tips": ["Halten Sie jede Ansage unter zwanzig Sekunden.", "Nennen Sie erst die Aktion, dann die Taste: „Für Lieferungen drücken Sie die Eins“.", "Weisen Sie Anrufer auf die synthetische Stimme hin, wenn das Recht Ihres Landes es verlangt."],
+        "scene": [["Begrüßung", "Guten Tag, Sie sind mit der Klinik verbunden"], ["Menü", "Für einen Termin drücken Sie die Eins"], ["Hinweis", "Am Freitag haben wir bis drei Uhr geöffnet"]]
+      },
+      "video-and-games": {
+        "name": "Videos und Spiele",
+        "summary": "Ein Video synchronisieren oder einer Figur eine Stimme geben, ohne für jede Drehbuchfassung alle ins Studio zu holen.",
+        "metaTitle": "Videos synchronisieren und Spiele mit KI vertonen",
+        "metaDescription": "Filme, Kurse und Spielfiguren mit der Stimme des Originalschauspielers in anderen Sprachen. Entwürfe in Minuten, fertige Sätze ohne Studio.",
+        "title": "Figuren, die in jeder Sprache ihre Stimme behalten",
+        "intro": "Bei der Synchronisation wird der Schauspieler ersetzt, und damit verschwindet ein Teil der Figur. Eine geklonte Stimme spricht eine andere Sprache und bleibt erkennbar, und Entwürfe sind fertig, während das Drehbuch noch entsteht.",
+        "sections": [
+          { "title": "Entwürfe für das Drehbuch", "text": "Hören Sie eine Szene vor der Aufnahme. Sätze, die auf dem Papier gut aussahen und falsch klingen, fallen rechtzeitig auf, wenn eine Änderung noch nichts kostet." },
+          { "title": "Lokalisierung für ein kleines Team", "text": "Ein Independent-Spiel hat selten Geld für Sprecher in fünf Sprachen. Klonen Sie die Stimmen Ihres Ensembles mit dessen Einwilligung und vertonen Sie jede Fassung selbst." },
+          { "title": "Viele kurze Sätze", "text": "Wachen, Händler und Passanten sagen Hunderte von Sätzen. Erzeugen Sie sie stapelweise und behalten Sie die Studioaufnahme den Hauptrollen vor." }
+        ],
+        "tips": ["Halten Sie die Nutzung der Stimme im Vertrag fest: Sprachen, Projekte und Dauer.", "Machen Sie für Flüstern, Wut oder Freude eine eigene Probe, denn die Sprechweise stammt aus der Probe.", "Planen Sie im Schnitt Reserve ein: Ein übersetzter Satz kann ein Drittel länger sein."],
+        "scene": [["EN", "We should not have come here"], ["ES", "No debimos venir aquí"], ["DE", "Wir hätten nicht herkommen sollen"]]
+      },
+      "assistants": {
+        "name": "Persönliche Assistenten",
+        "summary": "Eine Erinnerung in vertrauter Stimme wird eher bemerkt. Sie hilft auch Menschen, die ihre eigene Stimme verlieren.",
+        "metaTitle": "Eine vertraute Stimme für Assistenten und Erinnerungen",
+        "metaDescription": "Erinnerungen, Anleitungen und Sätze für den Heimassistenten in vertrauter Stimme vorbereiten oder die eigene bewahren, bevor eine Krankheit sie nimmt.",
+        "title": "Technik, die nach einem nahen Menschen klingt",
+        "intro": "Die meisten Assistenten sprechen mit denselben wenigen Stimmen. Sätzen in einer vertrauten Stimme glaubt man leichter, besonders Kinder und ältere Angehörige.",
+        "sections": [
+          { "title": "Erinnerungen, die ankommen", "text": "„Mama, Zeit für deine Tabletten“ von der Tochter wirkt besser als ein Signalton. Bereiten Sie einige Sätze vor und fügen Sie sie dem Smart Home oder dem Telefon hinzu." },
+          { "title": "Eine Stimme bewahren", "text": "Manche Krankheiten nehmen die Sprache nach und nach. Eine rechtzeitige Aufnahme lässt einen Menschen über ein Gerät weiter mit der eigenen Stimme sprechen." },
+          { "title": "Lernen und Anleitungen", "text": "Bedienschritte, Übungen nach einer Verletzung oder Vokabeln versteht man leichter, wenn eine bekannte Lehrkraft sie vorliest." }
+        ],
+        "tips": ["Nehmen Sie an verschiedenen Tagen mehrere Proben auf: Stimmung und Müdigkeit verändern die Stimme.", "Verwenden Sie kurze Sätze mit jeweils einem Gedanken.", "Bitten Sie alle um Einwilligung, deren Stimme Sie verwenden, auch Angehörige."],
+        "scene": [["8:00", "Guten Morgen, nimm deine Tabletten"], ["13:30", "Zeit, den Rücken zu dehnen"], ["19:00", "Ruf Anna an, sie hat Geburtstag"]]
+      },
+      "content-creators": {
+        "name": "Blogs und Podcasts",
+        "summary": "Einen Versprecher beheben, ohne das Mikrofon neu aufzubauen, Artikel vertonen und in mehr Sprachen veröffentlichen.",
+        "metaTitle": "Stimme klonen für Podcasts, Blogs und Videos",
+        "metaDescription": "Versprecher in fertigen Folgen korrigieren, Artikel vertonen und Videos in mehreren Sprachen veröffentlichen, alles mit der Stimme des Autors.",
+        "title": "Öfter veröffentlichen, weniger aufnehmen",
+        "intro": "Das Publikum folgt einem Menschen, und die Stimme macht viel davon aus. Ein Klon übernimmt die Routine: Korrekturen, Ankündigungen und Fassungen in anderen Sprachen.",
+        "sections": [
+          { "title": "Korrekturen nach dem Schnitt", "text": "Ein falsches Datum in einer fertigen Folge? Erzeugen Sie einen Satz und setzen Sie ihn ein. Niemand muss Raum, Mikrofon und Stimmung jenes Tages wiederherstellen." },
+          { "title": "Artikel zum Anhören", "text": "Ergänzen Sie jeden Beitrag um eine Hörfassung. Man hört sie auf dem Weg zur Arbeit, und Besucher bleiben länger auf der Seite." },
+          { "title": "Ein zweites Publikum", "text": "Veröffentlichen Sie dasselbe Video auf Englisch oder Spanisch mit Ihrer eigenen Stimme. Beginnen Sie mit Ihrem besten Material und schauen Sie, wie es ankommt." }
+        ],
+        "tips": ["Nehmen Sie die Probe aus der eigenen Folge: Dann passt die Einfügung zum Klang.", "Lesen Sie den Text vor dem Erzeugen laut: Geschriebene Sätze sind zum Sprechen oft zu lang.", "Sagen Sie dem Publikum, dass Sie eine synthetische Stimme nutzen; die meisten Plattformen verlangen es."],
+        "scene": [["02:14", "2019 zogen wir nach Lissabon"], ["02:19", "Korrigiert: 2018"], ["02:23", "Und das hat alles verändert"]]
+      },
+      "advertising": {
+        "name": "Werbung",
+        "summary": "Zehn Fassungen eines Spots statt einer. Erst die Formulierung testen, dann die Sendezeit bezahlen.",
+        "metaTitle": "Werbespots in mehreren Fassungen vertonen",
+        "metaDescription": "Viele Fassungen eines Spots mit einer Stimme vorbereiten, Angebote testen und die Kampagne für andere Länder anpassen, bevor Sie ein Studio buchen.",
+        "title": "Zehn Fassungen testen, bevor Sie eine bezahlen",
+        "intro": "Die Worte eines Angebots entscheiden oft mehr als das Bild, doch Neuaufnahmen verhindern die meisten Experimente. Mit einer geklonten Stimme kostet eine neue Fassung nur das Tippen.",
+        "sections": [
+          { "title": "Angebote vergleichen", "text": "Ändern Sie einen einzigen Satz und lassen Sie den Rest: Gleiche Stimme und gleiches Tempo machen den Vergleich fair. Der Gewinner kann danach im Studio aufgenommen werden." },
+          { "title": "Lokale Fassungen", "text": "Städtenamen, Adressen und Preise jeder Filiale kommen in ein gemeinsames Skript, und jede Region erhält ihren eigenen Spot." },
+          { "title": "Kampagnen im Ausland", "text": "Der Gründer oder das Gesicht der Marke spricht mit Kunden in deren Sprache. Lassen Sie die Übersetzung prüfen: Witze und Redewendungen überleben selten." }
+        ],
+        "tips": ["Klären Sie die Rechte an der Stimme für Werbung gesondert, das ist nicht dasselbe wie die Einwilligung zum Klonen.", "Rechnen Sie mit der Länge: Dreißig Sekunden sind etwa siebzig Wörter.", "Prüfen Sie die Werberegeln Ihres Landes für synthetische Stimmen."],
+        "scene": [["A", "Lieferung in einer Stunde"], ["B", "Jetzt bestellen, um sieben essen"], ["C", "Das Abendessen ist schon unterwegs"]]
+      }
+    }
+  },
+  "pricingPage": {
+    "metaTitle": "Preise fürs Stimmenklonen: einmal zahlen, kein Abo",
+    "metaDescription": "Kostenlose Token zum Start und Pakete ohne Abo. Ein Token ist ein Zeichen, und Token verfallen nie.",
+    "title": "Für Text zahlen, nicht für Monate",
+    "lead": "Ein Token entspricht einem Zeichen. Ein Paket wird einmal gekauft, und Token verfallen nicht.",
+    "faq": [
+      { "question": "Wie viel Ton ist das?", "answer": "Tausend Zeichen sind ungefähr eine Minute Sprache. Die genaue Länge hängt von der Sprache und dem Tempo der Stimme ab." },
+      { "question": "Was kostet eine Übersetzung?", "answer": "Nichts extra. Sie zahlen für die Zeichen des eingegebenen Textes, egal in welcher Sprache er gesprochen wird." },
+      { "question": "Was, wenn eine Aufnahme fehlschlägt?", "answer": "Die Token kommen automatisch auf Ihr Konto zurück." }
+    ]
+  },
+  "about": {
+    "metaTitle": "Über den Dienst",
+    "metaDescription": "Für wen der Dienst zum Stimmenklonen gedacht ist, wie er mit Aufnahmen umgeht und warum sein Code offen ist.",
+    "title": "Ein einfaches Werkzeug zum Sprechen mit der eigenen Stimme",
+    "sections": [
+      { "title": "Was er macht", "text": "Der Dienst kopiert eine Stimme aus einer kurzen Aufnahme und liest damit jeden Text, in der Originalsprache oder übersetzt. Es gibt eine Seite, einen Knopf und keinen Kurs vorab." },
+      { "title": "Wie er mit Ihrer Stimme umgeht", "text": "Eine Stimme gehört zu den persönlichen Daten, deshalb sind die Regeln streng: Proben sieht nur ihr Besitzer, sie trainieren kein Modell, und Löschen heißt Löschen. Muss eine Aufnahme von einem Partnerdienst erstellt werden, fragen wir vorher um Erlaubnis." },
+      { "title": "Offener Code", "text": "Der Code der Website und des Servers ist unter der AGPL-Lizenz offen. Jeder kann prüfen, wie mit Daten umgegangen wird, eine Änderung vorschlagen oder eine eigene Kopie betreiben." },
+      { "title": "Was wir nicht erlauben", "text": "Klonen einer Stimme ohne Erlaubnis ihres Besitzers, Betrug, Identitätstäuschung und Belästigung. Diese Regeln stehen in den Nutzungsbedingungen, und Konten, die dagegen verstoßen, werden geschlossen." }
+    ]
+  },
+  "notFound": {
+    "title": "Diese Seite gibt es nicht",
+    "text": "Vielleicht wurde sie verschoben, oder die Adresse enthält einen Fehler.",
+    "home": "Zur Startseite"
+  }
+}

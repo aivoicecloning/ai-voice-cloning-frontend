@@ -34,6 +34,7 @@ export function TextPanel({ text, maxLength, onChange }: Props) {
         </label>
       </div>
       <textarea
+        dir={text ? "auto" : undefined}
         aria-labelledby="text-title"
         aria-describedby="text-counter"
         value={text}
@@ -43,7 +44,7 @@ export function TextPanel({ text, maxLength, onChange }: Props) {
       />
       <p
         id="text-counter"
-        className={`mt-3 text-right text-sm tabular-nums ${text.length > maxLength ? "text-record" : "text-muted"}`}
+        className={`mt-3 text-end text-sm tabular-nums ${text.length > maxLength ? "text-record" : "text-muted"}`}
       >
         {isUnreadable ? t("fileUnreadable") : t("counter", { count: text.length, max: maxLength })}
       </p>

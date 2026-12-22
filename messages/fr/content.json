@@ -1,0 +1,154 @@
+{
+  "home": {
+    "metaTitle": "Clonage de voix par IA en ligne : votre voix en 30 langues",
+    "metaDescription": "Enregistrez 10 secondes, saisissez un texte et écoutez-le avec la même voix, dans la langue d’origine ou dans 30 autres. Jetons gratuits pour commencer.",
+    "title": "Votre voix peut tout dire",
+    "lead": "Enregistrez quelques secondes, saisissez un texte et écoutez-le avec votre propre voix, dans l’une des 30 langues.",
+    "howTitle": "D’un court enregistrement à l’audio terminé",
+    "steps": [
+      { "title": "Donnez un échantillon", "text": "Lisez quelques lignes au micro ou envoyez un enregistrement propre. Dix secondes suffisent, trente donnent encore mieux." },
+      { "title": "Écrivez le texte", "text": "Saisissez-le, collez-le ou ouvrez un fichier. Si vous choisissez une autre langue, le texte est traduit avant d’être lu." },
+      { "title": "Récupérez l’audio", "text": "Une ou deux minutes plus tard, l’enregistrement est dans votre liste. Écoutez-le, téléchargez le MP3 et utilisez-le où vous voulez." }
+    ],
+    "useCasesTitle": "Ce que l’on fait avec une voix clonée",
+    "useCaseMore": "En savoir plus",
+    "faqTitle": "Questions et réponses",
+    "faq": [
+      { "question": "Comment fonctionne le clonage de voix ?", "answer": "Un modèle vocal écoute votre échantillon et saisit ce qui rend la voix reconnaissable : son timbre, son rythme, sa façon de parler. Il lit ensuite un nouveau texte de cette manière. Le modèle n’est pas entraîné sur votre voix ; l’échantillon ne sert qu’au moment de la synthèse." },
+      { "question": "Quel enregistrement donne le meilleur résultat ?", "answer": "Une seule personne, une pièce calme, une distance constante au micro et pas de musique. Parlez comme le résultat doit sonner : un échantillon calme donne une parole calme. Les formats MP3, WAV, M4A, OGG, FLAC et WebM sont acceptés, et 5 à 30 secondes sont utilisées." },
+      { "question": "La voix peut-elle parler une langue que je ne connais pas ?", "answer": "Oui. Choisissez la langue : votre texte sera traduit et lu avec votre voix. Un léger accent peut rester. Faites relire les textes importants par un locuteur natif, car la traduction automatique fait des erreurs." },
+      { "question": "Est-ce gratuit ?", "answer": "Vous pouvez enregistrer une voix et écrire un texte sans compte. Pour entendre le résultat, connectez-vous avec Google : un nouveau compte reçoit 3 000 jetons gratuits. Un jeton correspond à un caractère de texte. Quand il n’y en a plus, vous pouvez acheter un forfait ; il n’y a pas d’abonnement." },
+      { "question": "Quelle différence avec une synthèse vocale ordinaire ?", "answer": "Les services ordinaires lisent avec un choix fixe de voix de comédiens. Ici, la voix est la vôtre, et ceux qui vous connaissent vous reconnaîtront. Des voix prêtes sont aussi disponibles si vous ne voulez pas utiliser la vôtre." },
+      { "question": "Qui peut entendre mon échantillon de voix ?", "answer": "Vous seul. L’échantillon est conservé dans votre compte, n’est pas montré aux autres utilisateurs et ne sert pas à entraîner des modèles. Vous pouvez supprimer une voix ou tout le compte à tout moment, et les fichiers disparaissent avec." },
+      { "question": "Puis-je cloner la voix de quelqu’un d’autre ?", "answer": "Uniquement avec son autorisation. Il est interdit de copier une voix pour tromper les gens ou se faire passer pour quelqu’un d’autre, et ces comptes sont fermés." }
+    ]
+  },
+  "useCases": {
+    "metaTitle": "À quoi sert le clonage de voix : six exemples concrets",
+    "metaDescription": "Livres audio, accueil téléphonique, doublage, assistants, blogs et publicité : où une voix clonée fait gagner du temps et à quoi faire attention.",
+    "title": "Quand une voix clonée est utile",
+    "lead": "Six types de travaux où tout enregistrer à la main prend trop de temps, avec des conseils pour chacun.",
+    "tryIt": "Essayez avec votre voix",
+    "tipsTitle": "Comment obtenir un bon résultat",
+    "otherTitle": "Autres usages",
+    "items": {
+      "audiobooks": {
+        "name": "Livres audio",
+        "summary": "Lisez un échantillon une seule fois et donnez voix à tout le livre. Corriger un paragraphe ne demande plus une journée de studio.",
+        "metaTitle": "Narration de livres audio avec une voix clonée",
+        "metaDescription": "Faites d’un manuscrit un livre audio avec la voix de l’auteur : préparer le texte, garder un ton égal et corriger les erreurs sans réenregistrer.",
+        "title": "Lisez un livre avec votre propre voix",
+        "intro": "Un roman représente dix heures d’audio ou plus, et une heure d’audio demande souvent plusieurs heures d’enregistrement et de montage. Avec une voix clonée, l’auteur reste le narrateur, mais il travaille avec du texte plutôt qu’avec un micro.",
+        "sections": [
+          { "title": "Les corrections ne posent plus de problème", "text": "Un nom a changé au chapitre trois ? Générez de nouveau ce paragraphe et mettez-le à la place de l’ancien. La voix, le volume et le ton restent les mêmes, ce qui est difficile quand on revient au micro un mois plus tard." },
+          { "title": "Un narrateur, plusieurs langues", "text": "La même voix peut lire une édition traduite. Pour un petit éditeur, c’est un moyen de tester un marché étranger avant de payer une production complète." },
+          { "title": "Dialogues", "text": "Créez plusieurs voix : une pour le narrateur, d’autres pour les personnages principaux. Générez les répliques séparément et assemblez-les dans n’importe quel éditeur audio." }
+        ],
+        "tips": ["Enregistrez l’échantillon sur le ton du futur livre, pas sur celui de la conversation.", "Travaillez paragraphe par paragraphe : c’est plus facile à vérifier et à remplacer.", "Écrivez les nombres et les abréviations en toutes lettres quand leur lecture compte."],
+        "scene": [["Chapitre 1", "La maison au bord de la rivière"], ["Chapitre 2", "Une lettre sans nom"], ["Chapitre 3", "Ce que savait le passeur"]]
+      },
+      "customer-support": {
+        "name": "Service client",
+        "summary": "Accueil, menus et annonces d’une seule voix. Les horaires ont changé ? Le nouveau message est prêt en quelques minutes.",
+        "metaTitle": "Messages vocaux pour standard et serveur vocal",
+        "metaDescription": "Enregistrez menus téléphoniques, accueils et annonces d’une voix homogène, modifiez-les en quelques minutes et ajoutez des langues sans comédien.",
+        "title": "Une seule voix pour chaque appel",
+        "intro": "Au fil des années, les messages téléphoniques sont souvent enregistrés par des personnes différentes, et cela s’entend. Avec une voix clonée, le menu, l’accueil et une annonce urgente font entendre une seule et même entreprise.",
+        "sections": [
+          { "title": "Des mises à jour le jour même", "text": "Jours fériés, panne, nouvelle agence : saisissez le texte et chargez le fichier dans votre système téléphonique. Inutile de réserver un comédien pour une seule phrase." },
+          { "title": "Répondre dans la langue du client", "text": "Les mêmes messages peuvent être préparés en 30 langues, et l’appelant entend une voix familière quelle que soit la langue choisie." },
+          { "title": "La voix d’un vrai collaborateur", "text": "Avec son accord écrit, la voix peut être celle d’une personne que les clients connaissent déjà. Convenez à l’avance de son utilisation et de ce qui se passera à son départ." }
+        ],
+        "tips": ["Gardez chaque message sous les vingt secondes.", "Dites l’action d’abord et la touche ensuite : « pour une livraison, tapez un ».", "Prévenez les appelants que la voix est synthétique si la loi de votre pays l’exige."],
+        "scene": [["Accueil", "Bonjour, vous êtes bien à la clinique"], ["Menu", "Pour un rendez-vous, tapez un"], ["Annonce", "Vendredi, nous fermons à quinze heures"]]
+      },
+      "video-and-games": {
+        "name": "Vidéos et jeux",
+        "summary": "Doublez une vidéo ou un personnage sans réunir tout le monde en studio à chaque nouvelle version du scénario.",
+        "metaTitle": "Doublage de vidéos et voix de jeux par IA",
+        "metaDescription": "Doublez films, cours et personnages de jeux dans d’autres langues avec la voix de l’acteur d’origine. Des essais en minutes, un résultat sans studio.",
+        "title": "Des personnages qui gardent leur voix dans chaque langue",
+        "intro": "Le doublage remplace l’acteur, et une partie du personnage disparaît avec lui. Une voix clonée parle une autre langue en restant reconnaissable, et les essais sont prêts pendant que le scénario s’écrit encore.",
+        "sections": [
+          { "title": "Des essais pour le scénario", "text": "Écoutez une scène avant la séance d’enregistrement. Les répliques belles sur le papier mais qui sonnent faux se repèrent à temps, quand les changer ne coûte rien." },
+          { "title": "Localiser avec une petite équipe", "text": "Un jeu indépendant a rarement le budget pour des acteurs dans cinq langues. Clonez les voix de votre distribution avec leur accord et réalisez vous-même chaque version." },
+          { "title": "Beaucoup de courtes répliques", "text": "Gardes, marchands et passants prononcent des centaines de phrases. Générez-les par lots et réservez l’enregistrement en direct aux rôles principaux." }
+        ],
+        "tips": ["Fixez l’usage de la voix dans le contrat avec l’acteur : langues, projets et durée.", "Faites un échantillon à part pour le chuchotement, la colère ou la joie, car la manière vient de l’échantillon.", "Laissez de la marge au montage : une réplique traduite peut être plus longue d’un tiers."],
+        "scene": [["EN", "We should not have come here"], ["ES", "No debimos venir aquí"], ["DE", "Wir hätten nicht herkommen sollen"]]
+      },
+      "assistants": {
+        "name": "Assistants personnels",
+        "summary": "Un rappel dit par une voix familière se remarque plus vite. C’est aussi une aide pour ceux qui perdent leur propre voix.",
+        "metaTitle": "Une voix familière pour assistants et rappels",
+        "metaDescription": "Préparez rappels, consignes et phrases pour un assistant domestique avec une voix familière, ou gardez la vôtre avant qu’une maladie ne l’emporte.",
+        "title": "Une technologie qui a la voix d’un proche",
+        "intro": "La plupart des assistants parlent avec les mêmes quelques voix. On fait plus facilement confiance à des phrases dites par une voix familière, surtout les enfants et les parents âgés.",
+        "sections": [
+          { "title": "Des rappels que l’on écoute", "text": "« Maman, c’est l’heure de tes médicaments » dit par sa fille marche mieux qu’un signal. Préparez une série de phrases et ajoutez-les à une maison connectée ou à un téléphone." },
+          { "title": "Conserver une voix", "text": "Certaines maladies enlèvent peu à peu la parole. Un enregistrement fait à temps permet de continuer à parler avec sa propre voix grâce à un appareil." },
+          { "title": "Apprentissage et consignes", "text": "Les étapes pour utiliser un appareil, les exercices après une blessure ou les mots d’une langue étrangère se suivent mieux quand un professeur connu les lit." }
+        ],
+        "tips": ["Enregistrez plusieurs échantillons à des jours différents : la voix change avec l’humeur et la fatigue.", "Utilisez des phrases courtes, avec une seule idée chacune.", "Demandez l’accord de toutes les personnes dont vous utilisez la voix, vos proches compris."],
+        "scene": [["8:00", "Bonjour, prends tes médicaments"], ["13:30", "C’est l’heure d’étirer ton dos"], ["19:00", "Appelle Anna, c’est son anniversaire"]]
+      },
+      "content-creators": {
+        "name": "Blogs et podcasts",
+        "summary": "Corrigez un lapsus sans réinstaller le micro, donnez voix à un article et publiez dans plus de langues.",
+        "metaTitle": "Clonage de voix pour podcasts, blogs et vidéos",
+        "metaDescription": "Corrigez les lapsus d’un épisode terminé, transformez des articles en audio et publiez des vidéos en plusieurs langues, avec la voix de l’auteur.",
+        "title": "Publiez plus souvent, enregistrez moins",
+        "intro": "Le public suit une personne, et la voix y est pour beaucoup. Un clone prend en charge la routine : corrections, annonces et versions dans d’autres langues.",
+        "sections": [
+          { "title": "Corriger après le montage", "text": "Une mauvaise date dans un épisode terminé ? Générez une phrase et mettez-la en place. Personne n’a à recréer la pièce, le micro et l’humeur de ce jour-là." },
+          { "title": "Des articles à écouter", "text": "Ajoutez une version audio à chaque article. On l’écoute en allant au travail, et le visiteur reste plus longtemps sur la page." },
+          { "title": "Un deuxième public", "text": "Publiez la même vidéo en anglais ou en espagnol avec votre propre voix. Commencez par votre meilleur contenu et voyez comment il est reçu." }
+        ],
+        "tips": ["Prenez l’échantillon dans votre propre épisode : l’ajout s’accordera ainsi au son.", "Lisez le texte à voix haute avant de le générer : les phrases écrites sont souvent trop longues à l’oral.", "Dites au public que vous utilisez une voix synthétique, la plupart des plateformes l’exigent."],
+        "scene": [["02:14", "En 2019, nous avons déménagé à Lisbonne"], ["02:19", "Corrigé : en 2018"], ["02:23", "Et cela a tout changé"]]
+      },
+      "advertising": {
+        "name": "Publicité",
+        "summary": "Dix versions d’un spot au lieu d’une. Testez d’abord la formulation, payez la diffusion ensuite.",
+        "metaTitle": "Voix off publicitaire en plusieurs versions",
+        "metaDescription": "Préparez de nombreuses versions d’un spot avec une seule voix, testez des offres et adaptez une campagne à d’autres pays avant de réserver un studio.",
+        "title": "Testez dix versions avant d’en payer une",
+        "intro": "Les mots d’une offre pèsent souvent plus que l’image, mais devoir réenregistrer arrête la plupart des essais. Avec une voix clonée, une nouvelle version ne coûte que le temps de la taper.",
+        "sections": [
+          { "title": "Comparer des offres", "text": "Changez une seule phrase et gardez le reste : la même voix et le même rythme rendent la comparaison juste. La gagnante peut ensuite être enregistrée en studio." },
+          { "title": "Versions locales", "text": "Les noms de villes, les adresses et les prix de chaque agence s’insèrent dans un même script, et chaque région reçoit son propre spot." },
+          { "title": "Campagnes à l’étranger", "text": "Le fondateur ou le visage de la marque parle aux clients dans leur langue. Faites vérifier la traduction : les blagues et les expressions y survivent rarement." }
+        ],
+        "tips": ["Achetez ou négociez à part les droits de la voix pour la publicité : ce n’est pas la même chose que l’accord pour le clonage.", "Tenez compte de la durée : trente secondes font environ soixante-dix mots.", "Vérifiez les règles publicitaires de votre pays sur les voix synthétiques."],
+        "scene": [["A", "Livraison en une heure"], ["B", "Commandez maintenant, dînez à sept heures"], ["C", "Le dîner est déjà en route"]]
+      }
+    }
+  },
+  "pricingPage": {
+    "metaTitle": "Tarifs du clonage de voix : un seul paiement, sans abonnement",
+    "metaDescription": "Des jetons gratuits pour commencer et des forfaits sans abonnement. Un jeton vaut un caractère, et les jetons n’expirent jamais.",
+    "title": "Payez le texte, pas les mois",
+    "lead": "Un jeton correspond à un caractère de texte. Un forfait s’achète une fois, et les jetons n’expirent pas.",
+    "faq": [
+      { "question": "Combien d’audio cela représente-t-il ?", "answer": "Mille caractères font environ une minute de parole. La durée exacte dépend de la langue et du rythme de la voix." },
+      { "question": "Combien coûte une traduction ?", "answer": "Rien de plus. Vous payez les caractères du texte que vous saisissez, quelle que soit la langue dans laquelle il est lu." },
+      { "question": "Et si un enregistrement échoue ?", "answer": "Les jetons reviennent automatiquement sur votre compte." }
+    ]
+  },
+  "about": {
+    "metaTitle": "À propos du service",
+    "metaDescription": "À qui s’adresse le service de clonage de voix, comment il traite les enregistrements et pourquoi son code est ouvert.",
+    "title": "Un outil simple pour parler avec votre propre voix",
+    "sections": [
+      { "title": "Ce qu’il fait", "text": "Le service copie une voix à partir d’un court enregistrement et lit n’importe quel texte avec elle, dans la langue d’origine ou traduit. Une page, un bouton et aucune formation à suivre avant." },
+      { "title": "Comment il traite votre voix", "text": "La voix est une donnée personnelle, les règles sont donc strictes : seul leur propriétaire voit les échantillons, ils n’entraînent aucun modèle, et supprimer veut dire supprimer. Si un enregistrement doit être fait par un service partenaire, nous demandons d’abord l’autorisation." },
+      { "title": "Code ouvert", "text": "Le code du site et du serveur est ouvert, sous licence AGPL. Chacun peut vérifier comment les données sont traitées, proposer une modification ou faire tourner sa propre copie." },
+      { "title": "Ce que nous n’autorisons pas", "text": "Cloner une voix sans l’autorisation de son propriétaire, la fraude, l’usurpation d’identité et le harcèlement. Ces règles figurent dans les conditions d’utilisation, et les comptes qui les enfreignent sont fermés." }
+    ]
+  },
+  "notFound": {
+    "title": "Cette page n’existe pas",
+    "text": "Elle a peut-être été déplacée, ou l’adresse contient une erreur.",
+    "home": "Aller à la page d’accueil"
+  }
+}

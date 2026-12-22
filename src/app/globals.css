@@ -40,7 +40,7 @@
   --color-accent-soft: var(--accent-soft);
   --color-record: var(--record);
   --color-on-record: var(--on-record);
-  --font-sans: var(--font-onest);
+  --font-sans: var(--font-onest), system-ui, sans-serif;
   --animate-sound-wave: sound-wave 0.9s ease-in-out infinite;
 
   @keyframes sound-wave {
@@ -70,6 +70,13 @@
   h3 {
     letter-spacing: -0.02em;
     text-wrap: balance;
+    overflow-wrap: break-word;
+  }
+
+  /* The letters of these scripts are joined or stacked: spacing tears them apart, close lines overlap. */
+  :is(h1, h2, h3):lang(ar, hi, km, lo, my, th) {
+    letter-spacing: normal;
+    --tw-leading: 1.45;
   }
 
   button:not(:disabled),

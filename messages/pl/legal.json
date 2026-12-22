@@ -1,0 +1,31 @@
+{
+  "privacy": {
+    "metaTitle": "Polityka prywatności",
+    "metaDescription": "Jakie dane przechowuje serwis klonowania głosu, kto je przetwarza, jak długo i jak je usunąć.",
+    "title": "Polityka prywatności",
+    "sections": [
+      { "title": "Co przechowujemy", "text": "Próbki głosu i ich nazwy, wpisane teksty, gotowe nagrania oraz saldo i zakupy tokenów. Jeśli logujesz się przez Google, otrzymujemy też Twoje imię i nazwisko, adres e-mail i identyfikator konta." },
+      { "title": "Po co", "text": "Aby wykonywać zamówione nagrania i Ci je pokazywać. Nie sprzedajemy danych, nie wyświetlamy opartych na nich reklam i nie uczymy modeli na Twoim głosie." },
+      { "title": "Głos jako dane biometryczne", "text": "W niektórych krajach próbka głosu jest uznawana za dane biometryczne. Przetwarzamy ją tylko za Twoją zgodą, udzielaną przy dodawaniu głosu, i tylko na potrzeby syntezy. Zgodę możesz wycofać, usuwając głos." },
+      { "title": "Serwisy partnerskie", "text": "Jeśli zezwolisz na to osobnym polem wyboru, próbka głosu i tekst są wysyłane do zewnętrznego serwisu mowy, który szybciej wykonuje nagranie. Bez tej zgody nie są wysyłane, a nagranie powstaje na serwerach, które kontrolujemy, z których część może być wynajmowana. Płatności obsługuje operator płatności, a my nie widzimy numerów kart." },
+      { "title": "Jak długo przechowujemy dane", "text": "Dane konta przechowujemy, dopóki ich nie usuniesz. Głos zapisany bez logowania jest usuwany po 30 dniach." },
+      { "title": "Statystyki", "text": "Odwiedziny liczymy sami, bez zewnętrznych liczników. Służy do tego losowy identyfikator w przeglądarce, adres strony i nazwa witryny, z której przychodzisz. Nie jest on powiązany z Twoim kontem." },
+      { "title": "Pliki cookie", "text": "Jeden plik cookie utrzymuje zalogowanie i bez niego strona nie działa. Nie ma reklamowych plików cookie." },
+      { "title": "Twoje prawa", "text": "Możesz odsłuchać i pobrać swoje dane, usunąć dowolny głos lub nagranie oraz usunąć całe konto w menu konta. Pliki są usuwane natychmiast." }
+    ]
+  },
+  "terms": {
+    "metaTitle": "Regulamin",
+    "metaDescription": "Zasady serwisu klonowania głosu: czyj głos można klonować, co jest zabronione, prawa do nagrań, tokeny i zwroty.",
+    "title": "Regulamin",
+    "sections": [
+      { "title": "Kto może korzystać z serwisu", "text": "Osoby dorosłe, od 18 lat. Korzystając z serwisu, akceptujesz ten regulamin." },
+      { "title": "Czyj głos można klonować", "text": "Własny albo osoby, która wyraźnie się na to zgodziła. Odpowiadasz za posiadanie tej zgody i musisz móc ją wykazać." },
+      { "title": "Co jest zabronione", "text": "Oszukiwanie ludzi lub podszywanie się pod inną osobę, oszustwa, nękanie, fałszywe wypowiedzi w imieniu prawdziwych osób, omijanie identyfikacji głosowej i wszystko, czego zabrania prawo. Usuwamy takie nagrania, zamykamy konta i odpowiadamy na zgodne z prawem wnioski władz." },
+      { "title": "Prawa do nagrań", "text": "Nagrania należą do Ciebie w zakresie, na jaki pozwala prawo, i możesz ich używać komercyjnie. Odpowiadasz za tekst i za informowanie słuchaczy, że głos jest syntetyczny, tam gdzie jest to wymagane." },
+      { "title": "Tokeny i płatności", "text": "Tokeny są wydawane na znaki Twojego tekstu. Jeśli nagranie się nie uda, wracają automatycznie. Niewykorzystane pakiety można zwrócić w ciągu 14 dni od zakupu." },
+      { "title": "Jakość", "text": "Synteza i tłumaczenie są automatyczne i mogą zawierać błędy. Sprawdzaj nagrania przed publikacją. Serwis jest udostępniany w obecnym stanie, bez gwarancji nieprzerwanego działania." },
+      { "title": "Zmiany", "text": "Możemy zmienić ten regulamin, a nową wersję opublikujemy na tej stronie." }
+    ]
+  }
+}

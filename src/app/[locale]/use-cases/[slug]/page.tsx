@@ -65,7 +65,7 @@ export default async function UseCasePage({ params }: Props) {
         <h2 className="text-2xl font-semibold">{useCases.tipsTitle}</h2>
         <ul className="mt-5 grid gap-3 text-lg">
           {useCase.tips.map((tip) => (
-            <li key={tip} className="border-l-2 border-accent pl-4">
+            <li key={tip} className="border-s-2 border-accent ps-4">
               {tip}
             </li>
           ))}

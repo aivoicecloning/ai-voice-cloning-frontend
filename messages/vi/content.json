@@ -1,0 +1,154 @@
+{
+  "home": {
+    "metaTitle": "Nhân bản giọng nói AI: giọng của bạn bằng 30 ngôn ngữ",
+    "metaDescription": "Thu 10 giây, nhập văn bản và nghe bằng chính giọng đó, bằng ngôn ngữ gốc hoặc 30 ngôn ngữ khác. Có token miễn phí để bắt đầu.",
+    "title": "Giọng của bạn có thể nói bất cứ điều gì",
+    "lead": "Thu vài giây, nhập văn bản và nghe bằng chính giọng của bạn, bằng bất kỳ ngôn ngữ nào trong 30 ngôn ngữ.",
+    "howTitle": "Từ bản thu ngắn đến giọng đọc hoàn chỉnh",
+    "steps": [
+      { "title": "Cung cấp mẫu", "text": "Đọc vài dòng vào micrô hoặc tải lên một bản thu rõ. Mười giây là đủ, ba mươi giây thì tốt hơn." },
+      { "title": "Viết văn bản", "text": "Nhập, dán hoặc mở tệp. Nếu bạn chọn ngôn ngữ khác, văn bản sẽ được dịch trước khi đọc." },
+      { "title": "Nhận âm thanh", "text": "Sau một hai phút, bản ghi sẽ có trong danh sách. Hãy nghe, tải MP3 và dùng ở bất cứ đâu." }
+    ],
+    "useCasesTitle": "Mọi người làm gì với giọng nhân bản",
+    "useCaseMore": "Đọc thêm",
+    "faqTitle": "Hỏi và đáp",
+    "faq": [
+      { "question": "Nhân bản giọng nói hoạt động thế nào?", "answer": "Mô hình giọng nói nghe mẫu của bạn và nắm bắt những gì khiến giọng dễ nhận ra: âm sắc, nhịp điệu và cách nói. Sau đó nó đọc văn bản mới theo cách ấy. Mô hình không được huấn luyện bằng giọng của bạn; mẫu chỉ dùng khi tạo giọng đọc." },
+      { "question": "Bản thu thế nào cho kết quả tốt nhất?", "answer": "Một người, phòng yên tĩnh, khoảng cách đều với micrô và không có nhạc. Hãy nói theo cách bạn muốn nghe ở kết quả: mẫu bình tĩnh cho giọng đọc bình tĩnh. Chấp nhận MP3, WAV, M4A, OGG, FLAC và WebM, dùng từ 5 đến 30 giây." },
+      { "question": "Giọng nói có nói được ngôn ngữ tôi không biết không?", "answer": "Có. Hãy chọn ngôn ngữ, văn bản sẽ được dịch và đọc bằng giọng của bạn. Có thể còn chút giọng địa phương. Hãy nhờ người bản ngữ kiểm tra văn bản quan trọng, vì bản dịch máy có thể sai." },
+      { "question": "Có miễn phí không?", "answer": "Bạn có thể thu giọng và viết văn bản mà không cần tài khoản. Để nghe kết quả, hãy đăng nhập bằng Google: tài khoản mới nhận 3.000 token miễn phí. Một token là một ký tự văn bản. Khi hết, bạn có thể mua gói; không có thuê bao." },
+      { "question": "Khác gì so với công cụ đọc văn bản thông thường?", "answer": "Dịch vụ thông thường đọc bằng một số giọng phát thanh viên cố định. Ở đây giọng là của bạn, và người quen sẽ nhận ra. Nếu không muốn dùng giọng mình, cũng có sẵn các giọng khác." },
+      { "question": "Ai nghe được mẫu giọng của tôi?", "answer": "Chỉ mình bạn. Mẫu được lưu trong tài khoản của bạn, không hiển thị cho người dùng khác và không dùng để huấn luyện mô hình. Bạn có thể xóa giọng nói hoặc cả tài khoản bất cứ lúc nào, các tệp cũng bị xóa theo." },
+      { "question": "Tôi có được nhân bản giọng của người khác không?", "answer": "Chỉ khi người đó cho phép. Cấm sao chép giọng để lừa đảo hoặc mạo danh, và những tài khoản như vậy sẽ bị đóng." }
+    ]
+  },
+  "useCases": {
+    "metaTitle": "Ứng dụng nhân bản giọng nói: sáu ví dụ thực tế",
+    "metaDescription": "Sách nói, tổng đài, lồng tiếng, trợ lý, blog và quảng cáo: giọng nhân bản tiết kiệm thời gian ở đâu và cần lưu ý điều gì.",
+    "title": "Giọng nhân bản giúp ích ở đâu",
+    "lead": "Sáu loại công việc quá mất thời gian nếu tự thu âm tất cả, kèm lời khuyên cho từng loại.",
+    "tryIt": "Thử với giọng của bạn",
+    "tipsTitle": "Cách đạt kết quả tốt",
+    "otherTitle": "Ứng dụng khác",
+    "items": {
+      "audiobooks": {
+        "name": "Sách nói",
+        "summary": "Đọc mẫu một lần rồi lồng giọng cho cả cuốn sách. Sửa một đoạn không còn nghĩa là thêm một ngày trong phòng thu.",
+        "metaTitle": "Đọc sách nói bằng giọng nhân bản",
+        "metaDescription": "Biến bản thảo thành sách nói bằng giọng tác giả: cách chuẩn bị văn bản, giữ giọng điệu đều và sửa lỗi mà không phải thu lại.",
+        "title": "Đọc cả cuốn sách bằng giọng của chính bạn",
+        "intro": "Một cuốn tiểu thuyết là mười giờ âm thanh hoàn chỉnh trở lên, và mỗi giờ thường tốn vài giờ thu và biên tập. Với giọng nhân bản, tác giả vẫn là người kể, nhưng làm việc với văn bản thay vì micrô.",
+        "sections": [
+          { "title": "Chỉnh sửa không còn là vấn đề", "text": "Một cái tên thay đổi ở chương ba? Hãy tạo lại đoạn đó và đặt vào chỗ cũ. Giọng, âm lượng và ngữ điệu vẫn như trước, điều khó đạt được khi quay lại micrô sau một tháng." },
+          { "title": "Một người kể, nhiều ngôn ngữ", "text": "Cùng một giọng có thể đọc bản dịch. Với nhà xuất bản nhỏ, đây là cách thử thị trường nước ngoài trước khi trả tiền sản xuất đầy đủ." },
+          { "title": "Lời thoại", "text": "Hãy tạo vài giọng: một cho người kể và các giọng khác cho nhân vật chính. Tạo từng câu riêng rồi ghép lại trong bất kỳ trình biên tập âm thanh nào." }
+        ],
+        "tips": ["Thu mẫu theo phong cách của cuốn sách, không phải kiểu trò chuyện.", "Làm từng đoạn một: dễ kiểm tra và thay thế hơn.", "Viết số và chữ viết tắt thành chữ khi cách đọc quan trọng."],
+        "scene": [["Chương 1", "Ngôi nhà bên sông"], ["Chương 2", "Lá thư không tên"], ["Chương 3", "Điều người lái đò biết"]]
+      },
+      "customer-support": {
+        "name": "Chăm sóc khách hàng",
+        "summary": "Lời chào, menu và thông báo bằng một giọng. Giờ làm việc thay đổi? Lời nhắn mới sẵn sàng sau vài phút.",
+        "metaTitle": "Lời thoại cho tổng đài và hệ thống IVR",
+        "metaDescription": "Thu menu thoại, lời chào và thông báo bằng một giọng, cập nhật trong vài phút và thêm ngôn ngữ mà không cần phát thanh viên.",
+        "title": "Một giọng cho mọi cuộc gọi",
+        "intro": "Lời thoại tổng đài thường do nhiều người thu qua nhiều năm, và nghe là biết. Với giọng nhân bản, menu, lời chào và thông báo khẩn đều nghe như cùng một công ty.",
+        "sections": [
+          { "title": "Cập nhật trong ngày", "text": "Ngày lễ, sự cố, chi nhánh mới: nhập văn bản và tải tệp lên hệ thống điện thoại. Không cần đặt lịch phát thanh viên chỉ vì một câu." },
+          { "title": "Hỗ trợ bằng ngôn ngữ của khách hàng", "text": "Cùng một lời nhắn có thể chuẩn bị bằng 30 ngôn ngữ, và người gọi nghe thấy giọng quen thuộc dù chọn ngôn ngữ nào." },
+          { "title": "Giọng của nhân viên thật", "text": "Nếu có đồng ý bằng văn bản, đó có thể là giọng của người mà khách hàng đã quen. Hãy thỏa thuận trước nơi sử dụng và cách xử lý khi người đó nghỉ việc." }
+        ],
+        "tips": ["Giữ mỗi lời nhắn dưới hai mươi giây.", "Nói hành động trước, phím bấm sau: “để giao hàng, bấm phím một”.", "Hãy cho người gọi biết giọng là tổng hợp nếu luật nước bạn yêu cầu."],
+        "scene": [["Lời chào", "Xin chào, bạn đang gọi đến phòng khám"], ["Menu", "Để đặt lịch hẹn, bấm phím một"], ["Thông báo", "Thứ Sáu chúng tôi mở cửa đến ba giờ"]]
+      },
+      "video-and-games": {
+        "name": "Video và trò chơi",
+        "summary": "Lồng tiếng video hoặc cho nhân vật cất tiếng nói mà không phải gọi mọi người đến phòng thu mỗi khi kịch bản thay đổi.",
+        "metaTitle": "Lồng tiếng video và giọng nhân vật trò chơi bằng AI",
+        "metaDescription": "Lồng tiếng phim, khóa học và nhân vật trò chơi sang ngôn ngữ khác bằng giọng diễn viên gốc. Bản nháp trong vài phút, không cần phòng thu.",
+        "title": "Nhân vật giữ nguyên giọng trong mọi ngôn ngữ",
+        "intro": "Lồng tiếng thay thế diễn viên, và một phần nhân vật cũng mất theo. Giọng nhân bản nói ngôn ngữ khác mà vẫn nhận ra được, và bản nháp sẵn sàng ngay khi kịch bản còn đang viết.",
+        "sections": [
+          { "title": "Bản nháp cho kịch bản", "text": "Nghe thử một cảnh trước buổi thu. Câu thoại đẹp trên giấy nhưng nghe gượng sẽ lộ ra kịp thời, khi việc sửa chưa tốn gì." },
+          { "title": "Bản địa hóa cho nhóm nhỏ", "text": "Trò chơi độc lập hiếm khi có ngân sách cho diễn viên ở năm ngôn ngữ. Hãy nhân bản giọng dàn diễn viên khi họ đồng ý và tự làm mọi phiên bản." },
+          { "title": "Nhiều câu ngắn", "text": "Lính gác, chủ tiệm và người qua đường nói hàng trăm câu. Hãy tạo hàng loạt, và để dành thu âm trực tiếp cho vai chính." }
+        ],
+        "tips": ["Ghi rõ việc sử dụng giọng trong hợp đồng với diễn viên: ngôn ngữ, dự án và thời hạn.", "Tạo mẫu riêng cho giọng thì thầm, giận dữ hoặc vui mừng, vì cách nói được lấy từ mẫu.", "Chừa khoảng trống khi dựng: câu đã dịch có thể dài hơn một phần ba."],
+        "scene": [["EN", "We should not have come here"], ["ES", "No debimos venir aquí"], ["DE", "Wir hätten nicht herkommen sollen"]]
+      },
+      "assistants": {
+        "name": "Trợ lý cá nhân",
+        "summary": "Lời nhắc bằng giọng quen thuộc dễ được chú ý hơn. Nó cũng giúp những người đang dần mất giọng nói.",
+        "metaTitle": "Giọng quen thuộc cho trợ lý và lời nhắc",
+        "metaDescription": "Chuẩn bị lời nhắc, hướng dẫn và câu nói cho trợ lý gia đình bằng giọng quen thuộc, hoặc lưu lại giọng của bạn trước khi bệnh tật lấy đi.",
+        "title": "Công nghệ có giọng như người thân",
+        "intro": "Hầu hết trợ lý dùng chung vài giọng giống nhau. Câu nói bằng giọng quen dễ được tin hơn, nhất là với trẻ em và người thân lớn tuổi.",
+        "sections": [
+          { "title": "Lời nhắc được chú ý", "text": "“Mẹ ơi, đến giờ uống thuốc rồi” bằng giọng con gái hiệu quả hơn một tiếng bíp. Hãy chuẩn bị vài câu và thêm vào nhà thông minh hoặc điện thoại." },
+          { "title": "Giữ lại giọng nói", "text": "Một số bệnh lấy đi giọng nói từng chút một. Bản thu kịp thời giúp một người tiếp tục nói bằng giọng của mình qua thiết bị." },
+          { "title": "Học tập và hướng dẫn", "text": "Các bước dùng thiết bị, bài tập sau chấn thương hay từ ngoại ngữ sẽ dễ theo hơn khi được đọc bởi người thầy bạn quen." }
+        ],
+        "tips": ["Thu vài mẫu vào những ngày khác nhau: giọng thay đổi theo tâm trạng và sự mệt mỏi.", "Dùng câu ngắn, mỗi câu một ý.", "Hãy xin phép mọi người có giọng được bạn dùng, kể cả người thân."],
+        "scene": [["8:00", "Chào buổi sáng, nhớ uống thuốc nhé"], ["13:30", "Đến giờ duỗi lưng rồi"], ["19:00", "Gọi cho Anna, hôm nay là sinh nhật cô ấy"]]
+      },
+      "content-creators": {
+        "name": "Blog và podcast",
+        "summary": "Sửa chỗ nói nhầm mà không cần dựng lại micrô, lồng giọng cho bài viết và xuất bản bằng nhiều ngôn ngữ hơn.",
+        "metaTitle": "Nhân bản giọng nói cho podcast, blog và video",
+        "metaDescription": "Sửa chỗ nói nhầm trong tập đã xong, biến bài viết thành âm thanh và ra video bằng nhiều ngôn ngữ, tất cả bằng giọng tác giả.",
+        "title": "Xuất bản nhiều hơn, thu âm ít hơn",
+        "intro": "Khán giả theo dõi một con người, và giọng nói là phần lớn trong đó. Bản sao đảm nhận việc lặp lại: sửa lỗi, thông báo và phiên bản bằng ngôn ngữ khác.",
+        "sections": [
+          { "title": "Sửa sau khi dựng", "text": "Sai ngày trong một tập đã xong? Tạo một câu và đặt vào chỗ đó. Không ai phải dựng lại căn phòng, micrô và tâm trạng của ngày hôm ấy." },
+          { "title": "Bài viết để nghe", "text": "Thêm bản âm thanh cho mỗi bài. Người ta nghe trên đường đi làm, và khách ở lại trang lâu hơn." },
+          { "title": "Khán giả thứ hai", "text": "Đăng cùng một video bằng tiếng Anh hoặc tiếng Tây Ban Nha với giọng của chính bạn. Hãy bắt đầu từ nội dung hay nhất và xem phản hồi." }
+        ],
+        "tips": ["Lấy mẫu từ chính một tập của bạn: đoạn chèn sẽ khớp với âm thanh.", "Đọc to văn bản trước khi tạo: câu viết thường quá dài để nói.", "Hãy cho khán giả biết bạn dùng giọng tổng hợp; hầu hết nền tảng yêu cầu điều này."],
+        "scene": [["02:14", "Năm 2019 chúng tôi chuyển đến Lisbon"], ["02:19", "Đã sửa: năm 2018"], ["02:23", "Và điều đó thay đổi mọi thứ"]]
+      },
+      "advertising": {
+        "name": "Quảng cáo",
+        "summary": "Mười phiên bản quảng cáo thay vì một. Thử lời trước, rồi mới trả tiền phát sóng.",
+        "metaTitle": "Lồng tiếng quảng cáo với nhiều phiên bản",
+        "metaDescription": "Chuẩn bị hàng chục phiên bản quảng cáo bằng một giọng, thử các ưu đãi và điều chỉnh chiến dịch cho nước khác trước khi đặt phòng thu.",
+        "title": "Thử mười phiên bản trước khi trả tiền cho một",
+        "intro": "Lời của ưu đãi thường quyết định nhiều hơn hình ảnh, nhưng việc thu lại khiến phần lớn thử nghiệm dừng bước. Với giọng nhân bản, phiên bản mới chỉ là chuyện gõ chữ.",
+        "sections": [
+          { "title": "So sánh ưu đãi", "text": "Đổi một câu và giữ nguyên phần còn lại: cùng giọng, cùng nhịp thì so sánh mới công bằng. Bản thắng có thể thu ở phòng thu sau." },
+          { "title": "Phiên bản địa phương", "text": "Tên thành phố, địa chỉ và giá của từng chi nhánh được đưa vào một kịch bản, và mỗi vùng có quảng cáo riêng." },
+          { "title": "Chiến dịch ở nước ngoài", "text": "Nhà sáng lập hoặc gương mặt thương hiệu nói với khách hàng bằng ngôn ngữ của họ. Hãy nhờ kiểm tra bản dịch: câu đùa và thành ngữ hiếm khi giữ được." }
+        ],
+        "tips": ["Mua hoặc thỏa thuận riêng quyền dùng giọng cho quảng cáo; nó khác với đồng ý nhân bản.", "Tính đến thời lượng: ba mươi giây là khoảng bảy mươi từ.", "Kiểm tra quy định quảng cáo của nước bạn về giọng tổng hợp."],
+        "scene": [["A", "Giao hàng trong một giờ"], ["B", "Đặt bây giờ, ăn lúc bảy giờ"], ["C", "Bữa tối đang trên đường đến"]]
+      }
+    }
+  },
+  "pricingPage": {
+    "metaTitle": "Giá nhân bản giọng nói: trả một lần, không thuê bao",
+    "metaDescription": "Token miễn phí để bắt đầu và các gói không cần thuê bao. Một token là một ký tự, và token không bao giờ hết hạn.",
+    "title": "Trả cho văn bản, không trả theo tháng",
+    "lead": "Một token là một ký tự văn bản. Gói được mua một lần, và token không hết hạn.",
+    "faq": [
+      { "question": "Tương đương bao nhiêu âm thanh?", "answer": "Một nghìn ký tự là khoảng một phút giọng đọc. Độ dài chính xác tùy vào ngôn ngữ và nhịp của giọng." },
+      { "question": "Bản dịch tốn bao nhiêu?", "answer": "Không tính thêm. Bạn trả cho số ký tự của văn bản đã nhập, dù được đọc bằng ngôn ngữ nào." },
+      { "question": "Nếu tạo bản ghi thất bại thì sao?", "answer": "Token tự động trở lại tài khoản của bạn." }
+    ]
+  },
+  "about": {
+    "metaTitle": "Về dịch vụ",
+    "metaDescription": "Dịch vụ nhân bản giọng nói này dành cho ai, xử lý bản thu thế nào và vì sao mã nguồn được mở.",
+    "title": "Công cụ đơn giản để nói bằng giọng của chính bạn",
+    "sections": [
+      { "title": "Dịch vụ làm gì", "text": "Dịch vụ sao chép giọng từ một bản thu ngắn và đọc bất kỳ văn bản nào bằng giọng đó, bằng ngôn ngữ gốc hoặc bản dịch. Chỉ có một trang, một nút và không cần học trước." },
+      { "title": "Chúng tôi đối xử với giọng của bạn thế nào", "text": "Giọng nói là dữ liệu cá nhân, nên quy tắc rất chặt: chỉ chủ nhân thấy mẫu, mẫu không huấn luyện mô hình nào, và xóa nghĩa là xóa thật. Nếu bản ghi phải do dịch vụ đối tác tạo, chúng tôi xin phép trước." },
+      { "title": "Mã nguồn mở", "text": "Mã của trang và máy chủ được mở theo giấy phép AGPL. Ai cũng có thể kiểm tra cách xử lý dữ liệu, đề xuất thay đổi hoặc chạy bản sao của riêng mình." },
+      { "title": "Điều chúng tôi không cho phép", "text": "Nhân bản giọng mà không có sự cho phép của chủ nhân, lừa đảo, mạo danh và quấy rối. Quy tắc được nêu trong điều khoản sử dụng, và tài khoản vi phạm sẽ bị đóng." }
+    ]
+  },
+  "notFound": {
+    "title": "Trang này không tồn tại",
+    "text": "Có thể trang đã được chuyển, hoặc địa chỉ bị sai.",
+    "home": "Về trang chủ"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "privacy": {
+    "metaTitle": "Datenschutzerklärung",
+    "metaDescription": "Welche Daten der Dienst zum Stimmenklonen speichert, wer sie verarbeitet, wie lange sie bleiben und wie man sie löscht.",
+    "title": "Datenschutzerklärung",
+    "sections": [
+      { "title": "Was wir speichern", "text": "Stimmproben und ihre Namen, die eingegebenen Texte, fertige Aufnahmen sowie Guthaben und Käufe von Token. Wenn Sie sich mit Google anmelden, erhalten wir auch Ihren Namen, Ihre E-Mail-Adresse und die Kennung Ihres Kontos." },
+      { "title": "Wozu", "text": "Um die gewünschten Aufnahmen zu erstellen und Ihnen zu zeigen. Wir verkaufen keine Daten, zeigen keine darauf beruhende Werbung und trainieren keine Modelle mit Ihrer Stimme." },
+      { "title": "Stimme als biometrisches Merkmal", "text": "In manchen Ländern gilt eine Stimmprobe als biometrisches Datum. Wir verarbeiten sie nur mit Ihrer Einwilligung, die Sie beim Hinzufügen einer Stimme geben, und nur für die Synthese. Sie können die Einwilligung widerrufen, indem Sie die Stimme löschen." },
+      { "title": "Partnerdienste", "text": "Wenn Sie es mit dem gesonderten Kontrollkästchen erlauben, werden Stimmprobe und Text an einen externen Sprachdienst gesendet, der die Aufnahme schneller erstellt. Ohne diese Erlaubnis werden sie nicht gesendet, und die Aufnahme entsteht auf Servern, die wir kontrollieren und von denen einige gemietet sein können. Zahlungen wickelt ein Zahlungsanbieter ab, Kartennummern sehen wir nicht." },
+      { "title": "Wie lange Daten gespeichert werden", "text": "Daten eines Kontos bleiben gespeichert, bis Sie sie löschen. Eine ohne Anmeldung gespeicherte Stimme wird nach 30 Tagen gelöscht." },
+      { "title": "Statistik", "text": "Wir zählen Besuche selbst, ohne Zähler von Dritten. Dafür dienen eine zufällige Kennung in Ihrem Browser, die Adresse der Seite und der Name der Website, von der Sie kommen. Sie ist nicht mit Ihrem Konto verknüpft." },
+      { "title": "Cookies", "text": "Ein Cookie hält Sie angemeldet, ohne ihn funktioniert die Website nicht. Werbe-Cookies gibt es nicht." },
+      { "title": "Ihre Rechte", "text": "Sie können Ihre Daten anhören und herunterladen, jede Stimme oder Aufnahme löschen und das ganze Konto im Kontomenü löschen. Die Dateien werden sofort gelöscht." }
+    ]
+  },
+  "terms": {
+    "metaTitle": "Nutzungsbedingungen",
+    "metaDescription": "Regeln des Dienstes zum Stimmenklonen: wessen Stimme geklont werden darf, was verboten ist, Rechte an Aufnahmen, Token und Erstattungen.",
+    "title": "Nutzungsbedingungen",
+    "sections": [
+      { "title": "Wer den Dienst nutzen darf", "text": "Erwachsene ab 18 Jahren. Mit der Nutzung des Dienstes akzeptieren Sie diese Bedingungen." },
+      { "title": "Wessen Stimme geklont werden darf", "text": "Ihre eigene oder die einer Person, die eine klare Erlaubnis gegeben hat. Sie sind für diese Erlaubnis verantwortlich und sollten sie nachweisen können." },
+      { "title": "Was verboten ist", "text": "Menschen zu täuschen oder sich als andere Person auszugeben, Betrug, Belästigung, falsche Aussagen im Namen echter Menschen, das Umgehen der Stimmerkennung und alles, was das Gesetz verbietet. Wir löschen solche Aufnahmen, schließen die Konten und beantworten rechtmäßige Anfragen der Behörden." },
+      { "title": "Rechte an Aufnahmen", "text": "Aufnahmen gehören Ihnen, soweit das Gesetz es zulässt, und Sie dürfen sie kommerziell nutzen. Sie sind für den Text verantwortlich und dafür, Hörer auf die synthetische Stimme hinzuweisen, wo dies vorgeschrieben ist." },
+      { "title": "Token und Zahlung", "text": "Token werden für die Zeichen Ihres Textes verbraucht. Schlägt eine Aufnahme fehl, werden sie automatisch erstattet. Nicht genutzte Pakete können innerhalb von 14 Tagen nach dem Kauf erstattet werden." },
+      { "title": "Qualität", "text": "Synthese und Übersetzung erfolgen automatisch und können Fehler enthalten. Prüfen Sie Aufnahmen vor der Veröffentlichung. Der Dienst wird ohne Mängelgewähr und ohne Garantie für einen unterbrechungsfreien Betrieb angeboten." },
+      { "title": "Änderungen", "text": "Wir können diese Bedingungen ändern und veröffentlichen die neue Fassung auf dieser Seite." }
+    ]
+  }
+}

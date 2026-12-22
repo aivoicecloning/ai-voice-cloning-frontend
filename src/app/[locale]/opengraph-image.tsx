@@ -1,7 +1,7 @@
 import { hasLocale } from "next-intl";
 import { ImageResponse } from "next/og";
 import { loadMessages } from "@/i18n/messages";
-import { routing } from "@/i18n/routing";
+import { routing, type Locale } from "@/i18n/routing";
 import { site } from "@/lib/site";
 
 export const size = { width: 1200, height: 630 };
@@ -10,11 +10,15 @@ export const alt = site.name;
 
 export const generateStaticParams = () => routing.locales.map((locale) => ({ locale }));
 
+/** The library that draws the image gets the letters of these scripts wrong, their image is in English. */
+const UNSUPPORTED: readonly Locale[] = ["ar", "el", "he", "hi", "km", "lo", "my", "th"];
+
 const BARS = [90, 170, 260, 140, 330, 220, 380, 180, 300, 120, 240, 160, 80];
 
 export default async function OpenGraphImage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
-  const { home } = await loadMessages(hasLocale(routing.locales, locale) ? locale : routing.defaultLocale);
+  const isSupported = hasLocale(routing.locales, locale) && !UNSUPPORTED.includes(locale);
+  const { home } = await loadMessages(isSupported ? locale : routing.defaultLocale);
 
   return new ImageResponse(
     <div

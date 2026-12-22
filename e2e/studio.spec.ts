@@ -1,4 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
+import { routing } from "../src/i18n/routing";
 
 /** Google and the paid part of the backend are replaced, everything before signing in is real. */
 async function replaceGoogle(page: Page) {
@@ -104,6 +105,7 @@ test("speech cannot be ordered past the website without signing in", async ({ re
 
 test("a text file longer than the limit cannot be sent", async ({ page }) => {
   await page.goto("/ru");
+  await expect(page.getByRole("radio").first()).toBeAttached();
   await page
     .getByLabel("Открыть текстовый файл")
     .setInputFiles({ name: "text.txt", mimeType: "text/plain", buffer: Buffer.from("слово ".repeat(1000)) });
@@ -111,9 +113,10 @@ test("a text file longer than the limit cannot be sent", async ({ page }) => {
   await expect(page.getByRole("button", { name: "Озвучить", exact: true })).toBeDisabled();
 });
 
-for (const address of ["/", "/ru"]) {
-  test(`buttons of ${address} fit their text at any width`, async ({ page }) => {
-    await page.goto(address);
+for (const locale of routing.locales) {
+  test(`buttons in ${locale} fit their text at any width`, async ({ page, isMobile }) => {
+    test.skip(isMobile, "sets its own widths");
+    await page.goto(`/${locale === "en" ? "" : locale}`);
     await expect(page.getByRole("radio").first()).toBeAttached();
     for (const width of [320, 375, 640, 768, 1024, 1100, 1280]) {
       await page.setViewportSize({ width, height: 900 });

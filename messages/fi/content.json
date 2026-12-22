@@ -1,0 +1,154 @@
+{
+  "home": {
+    "metaTitle": "Äänen kloonaus tekoälyllä verkossa: äänesi 30 kielellä",
+    "metaDescription": "Äänitä 10 sekuntia, kirjoita teksti ja kuule se samalla äänellä, alkuperäiskielellä tai 30 muulla kielellä. Alkuun saat ilmaisia tokeneita.",
+    "title": "Äänesi voi sanoa mitä vain",
+    "lead": "Äänitä muutama sekunti, kirjoita teksti ja kuuntele se omalla äänelläsi millä tahansa 30 kielestä.",
+    "howTitle": "Lyhyestä äänityksestä valmiiksi puheeksi",
+    "steps": [
+      { "title": "Anna näyte", "text": "Lue muutama rivi mikrofoniin tai lataa puhdas äänitys. Kymmenen sekuntia riittää, kolmekymmentä on parempi." },
+      { "title": "Kirjoita teksti", "text": "Kirjoita, liitä tai avaa tiedosto. Jos valitset toisen kielen, teksti käännetään ennen lukemista." },
+      { "title": "Ota ääni mukaan", "text": "Minuutin tai kahden kuluttua tallenne on luettelossasi. Kuuntele, lataa MP3 ja käytä sitä missä haluat." }
+    ],
+    "useCasesTitle": "Mitä kloonatulla äänellä tehdään",
+    "useCaseMore": "Lue lisää",
+    "faqTitle": "Kysymyksiä ja vastauksia",
+    "faq": [
+      { "question": "Miten äänen kloonaus toimii?", "answer": "Puhemalli kuuntelee näytteesi ja poimii sen, mistä äänen tunnistaa: sävyn, rytmin ja puhetavan. Sitten se lukee uuden tekstin samalla tavalla. Mallia ei kouluteta äänelläsi; näytettä käytetään vain puhetta luotaessa." },
+      { "question": "Millainen äänitys antaa parhaan tuloksen?", "answer": "Yksi ihminen, hiljainen huone, tasainen etäisyys mikrofoniin eikä musiikkia. Puhu niin kuin tuloksen pitää kuulostaa: rauhallinen näyte tuottaa rauhallista puhetta. MP3, WAV, M4A, OGG, FLAC ja WebM käyvät, ja niistä käytetään 5–30 sekuntia." },
+      { "question": "Voiko ääni puhua kieltä, jota en osaa?", "answer": "Kyllä. Valitse kieli, niin tekstisi käännetään ja luetaan äänelläsi. Lievä korostus voi jäädä. Pyydä äidinkielistä puhujaa tarkistamaan tärkeät tekstit, sillä konekäännös tekee virheitä." },
+      { "question": "Onko se ilmaista?", "answer": "Voit äänittää äänen ja kirjoittaa tekstin ilman tiliä. Kuullaksesi tuloksen kirjaudu Googlella: uusi tili saa 3 000 ilmaista tokenia. Yksi token on yksi merkki. Kun ne loppuvat, voit ostaa paketin; tilausta ei ole." },
+      { "question": "Miten tämä eroaa tavallisesta puhesynteesistä?", "answer": "Tavalliset palvelut lukevat valikoiduilla kuuluttajien äänillä. Täällä ääni on sinun, ja tuttusi tunnistavat sinut. Jos et halua käyttää omaasi, tarjolla on myös valmiita ääniä." },
+      { "question": "Kuka voi kuulla ääninäytteeni?", "answer": "Vain sinä. Näyte säilyy tililläsi, sitä ei näytetä muille käyttäjille eikä käytetä mallien kouluttamiseen. Voit poistaa äänen tai koko tilin milloin tahansa, ja tiedostot poistuvat samalla." },
+      { "question": "Saanko kloonata jonkun toisen äänen?", "answer": "Vain hänen luvallaan. Äänen kopioiminen ihmisten huijaamiseksi tai toisena esiintymiseksi on kielletty, ja sellaiset tilit suljetaan." }
+    ]
+  },
+  "useCases": {
+    "metaTitle": "Mihin äänen kloonausta käytetään: kuusi käytännön esimerkkiä",
+    "metaDescription": "Äänikirjat, puhelinpalvelu, jälkiäänitys, avustajat, blogit ja mainonta: missä kloonattu ääni säästää aikaa ja mihin kannattaa kiinnittää huomiota.",
+    "title": "Missä kloonatusta äänestä on apua",
+    "lead": "Kuusi työtä, joissa kaiken äänittäminen käsin vie liikaa aikaa, ja neuvoja jokaiseen.",
+    "tryIt": "Kokeile omalla äänelläsi",
+    "tipsTitle": "Näin saat hyvän tuloksen",
+    "otherTitle": "Muita käyttökohteita",
+    "items": {
+      "audiobooks": {
+        "name": "Äänikirjat",
+        "summary": "Lue näyte kerran ja anna ääni koko kirjalle. Korjattu kappale ei enää tarkoita uutta päivää studiossa.",
+        "metaTitle": "Äänikirjan lukeminen kloonatulla äänellä",
+        "metaDescription": "Tee käsikirjoituksesta äänikirja kirjailijan omalla äänellä: tekstin valmistelu, tasainen sävy ja virheiden korjaus ilman uutta äänitystä.",
+        "title": "Lue kirja omalla äänelläsi",
+        "intro": "Romaanista syntyy vähintään kymmenen tuntia valmista ääntä, ja yksi tunti vaatii yleensä useita tunteja äänitystä ja editointia. Kloonatulla äänellä kirjailija on yhä lukija, mutta työskentelee tekstin eikä mikrofonin kanssa.",
+        "sections": [
+          { "title": "Muutokset eivät ole enää ongelma", "text": "Vaihtuiko nimi kolmannessa luvussa? Luo kappale uudelleen ja aseta se vanhan tilalle. Ääni, voimakkuus ja sävy pysyvät samoina, mikä on vaikeaa, kun mikrofonin ääreen palataan kuukauden päästä." },
+          { "title": "Yksi lukija, monta kieltä", "text": "Sama ääni voi lukea käännetyn laitoksen. Pienelle kustantajalle se on tapa kokeilla ulkomaista markkinaa ennen kokonaisen tuotannon maksamista." },
+          { "title": "Vuoropuhelut", "text": "Luo useita ääniä: yksi kertojalle ja muita päähenkilöille. Luo repliikit erikseen ja yhdistä ne missä tahansa äänieditorissa." }
+        ],
+        "tips": ["Äänitä näyte tulevan kirjan sävyllä, ei keskustelusävyllä.", "Etene kappaleittain: niitä on helpompi tarkistaa ja vaihtaa.", "Kirjoita luvut ja lyhenteet sanoina, kun lukutavalla on väliä."],
+        "scene": [["Luku 1", "Talo joen rannalla"], ["Luku 2", "Kirje ilman nimeä"], ["Luku 3", "Mitä lautturi tiesi"]]
+      },
+      "customer-support": {
+        "name": "Asiakaspalvelu",
+        "summary": "Tervehdykset, valikot ja tiedotteet yhdellä äänellä. Aukioloajat muuttuivat? Uusi viesti on valmis minuuteissa.",
+        "metaTitle": "Puheviestit puhelinvaihteeseen ja asiakaspalveluun",
+        "metaDescription": "Äänitä puhelinvalikot, tervehdykset ja tiedotteet yhdellä äänellä, päivitä ne minuuteissa ja lisää kieliä ilman kuuluttajaa.",
+        "title": "Yksi ääni jokaiseen puheluun",
+        "intro": "Puhelinviestejä äänittävät vuosien mittaan eri ihmiset, ja sen kuulee. Kloonatulla äänellä valikko, tervehdys ja kiireellinen tiedote kuulostavat yhdeltä yritykseltä.",
+        "sections": [
+          { "title": "Päivitykset samana päivänä", "text": "Juhlapyhät, katkos, uusi toimipiste: kirjoita teksti ja lataa tiedosto puhelinjärjestelmään. Yhden lauseen takia ei tarvitse varata kuuluttajaa." },
+          { "title": "Palvelua asiakkaan kielellä", "text": "Samat viestit voi tehdä 30 kielellä, ja soittaja kuulee tutun äänen, valitsipa hän minkä tahansa niistä." },
+          { "title": "Oikean työntekijän ääni", "text": "Kirjallisella suostumuksella ääni voi olla henkilön, jonka asiakkaat jo tuntevat. Sopikaa etukäteen, missä sitä käytetään ja mitä tapahtuu, kun henkilö lähtee." }
+        ],
+        "tips": ["Pidä jokainen viesti alle kahdessakymmenessä sekunnissa.", "Sano ensin toiminto ja sitten näppäin: ”toimitusta varten paina yksi”.", "Kerro soittajille, että ääni on synteettinen, jos maasi laki sitä vaatii."],
+        "scene": [["Tervehdys", "Hei, olet soittanut klinikalle"], ["Valikko", "Varaa aika painamalla yksi"], ["Tiedote", "Perjantaina olemme auki kolmeen"]]
+      },
+      "video-and-games": {
+        "name": "Videot ja pelit",
+        "summary": "Jälkiäänitä video tai anna hahmolle ääni kokoamatta kaikkia studioon jokaista käsikirjoitusversiota varten.",
+        "metaTitle": "Videoiden jälkiäänitys ja pelien äänet tekoälyllä",
+        "metaDescription": "Jälkiäänitä elokuvat, kurssit ja pelihahmot muille kielille alkuperäisen näyttelijän äänellä. Luonnokset minuuteissa, valmiit repliikit ilman studiota.",
+        "title": "Hahmot, jotka säilyttävät äänensä kaikilla kielillä",
+        "intro": "Jälkiäänitys korvaa näyttelijän, ja osa hahmosta katoaa. Kloonattu ääni puhuu toista kieltä ja on yhä tunnistettava, ja luonnokset ovat valmiina, kun käsikirjoitusta vielä kirjoitetaan.",
+        "sections": [
+          { "title": "Luonnoksia käsikirjoitukseen", "text": "Kuuntele kohtaus ennen äänitystä. Repliikit, jotka näyttivät paperilla hyviltä mutta kuulostavat vääriltä, löytyvät ajoissa, kun muuttaminen ei maksa mitään." },
+          { "title": "Lokalisointi pienelle tiimille", "text": "Itsenäisellä pelillä on harvoin varaa näyttelijöihin viidellä kielellä. Kloonaa näyttelijöidenne äänet heidän suostumuksellaan ja tee jokainen versio itse." },
+          { "title": "Paljon lyhyitä repliikkejä", "text": "Vartijat, kauppiaat ja ohikulkijat sanovat satoja lauseita. Luo ne erissä ja jätä studioäänitys päärooleille." }
+        ],
+        "tips": ["Kirjaa äänen käyttö näyttelijän sopimukseen: kielet, projektit ja kesto.", "Tee oma näyte kuiskaukselle, vihalle tai ilolle, sillä puhetapa otetaan näytteestä.", "Jätä leikkaukseen pelivaraa: käännetty repliikki voi olla kolmanneksen pidempi."],
+        "scene": [["EN", "We should not have come here"], ["ES", "No debimos venir aquí"], ["DE", "Wir hätten nicht herkommen sollen"]]
+      },
+      "assistants": {
+        "name": "Henkilökohtaiset avustajat",
+        "summary": "Tutulla äänellä sanottu muistutus huomataan nopeammin. Se auttaa myös ihmisiä, jotka ovat menettämässä oman äänensä.",
+        "metaTitle": "Tuttu ääni avustajille ja muistutuksille",
+        "metaDescription": "Tee muistutuksia, ohjeita ja lauseita kodin avustajalle tutulla äänellä tai säilytä oma äänesi ennen kuin sairaus vie sen.",
+        "title": "Tekniikkaa, joka kuulostaa läheiseltä",
+        "intro": "Useimmat avustajat puhuvat samoilla muutamalla äänellä. Tutulla äänellä sanottuihin lauseisiin on helpompi luottaa, varsinkin lasten ja iäkkäiden omaisten.",
+        "sections": [
+          { "title": "Muistutuksia, jotka huomataan", "text": "”Äiti, on lääkkeiden aika” tyttären äänellä toimii paremmin kuin merkkiääni. Tee joukko lauseita ja lisää ne älykotiin tai puhelimeen." },
+          { "title": "Äänen säilyttäminen", "text": "Jotkin sairaudet vievät puheen vähitellen. Ajoissa tehdyn äänityksen avulla ihminen voi jatkaa puhumista omalla äänellään laitteen kautta." },
+          { "title": "Oppiminen ja ohjeet", "text": "Laitteen käyttövaiheet, harjoitukset loukkaantumisen jälkeen tai vieraan kielen sanat on helpompi oppia, kun ne lukee tuttu opettaja." }
+        ],
+        "tips": ["Äänitä useita näytteitä eri päivinä: mieliala ja väsymys muuttavat ääntä.", "Käytä lyhyitä lauseita, yksi ajatus kussakin.", "Pyydä suostumus kaikilta, joiden ääntä käytät, myös sukulaisilta."],
+        "scene": [["8:00", "Hyvää huomenta, ota lääkkeesi"], ["13:30", "Aika venytellä selkää"], ["19:00", "Soita Annalle, hänellä on syntymäpäivä"]]
+      },
+      "content-creators": {
+        "name": "Blogit ja podcastit",
+        "summary": "Korjaa lipsahdus virittämättä mikrofonia uudelleen, anna artikkelille ääni ja julkaise useammilla kielillä.",
+        "metaTitle": "Äänen kloonaus podcasteihin, blogeihin ja videoihin",
+        "metaDescription": "Korjaa lipsahdukset valmiista jaksosta, muuta artikkelit ääneksi ja julkaise videoita usealla kielellä, kaikki tekijän omalla äänellä.",
+        "title": "Julkaise useammin, äänitä vähemmän",
+        "intro": "Yleisö seuraa ihmistä, ja ääni on siitä suuri osa. Klooni hoitaa rutiinin: korjaukset, ilmoitukset ja erikieliset versiot.",
+        "sections": [
+          { "title": "Korjaukset leikkauksen jälkeen", "text": "Väärä päivämäärä valmiissa jaksossa? Luo yksi lause ja aseta se paikalleen. Kenenkään ei tarvitse palauttaa sen päivän huonetta, mikrofonia ja tunnelmaa." },
+          { "title": "Kuunneltavat artikkelit", "text": "Lisää jokaiseen julkaisuun ääniversio. Sitä kuunnellaan työmatkalla, ja kävijä viipyy sivulla pidempään." },
+          { "title": "Toinen yleisö", "text": "Julkaise sama video englanniksi tai espanjaksi omalla äänelläsi. Aloita parhaasta materiaalistasi ja katso, miten se otetaan vastaan." }
+        ],
+        "tips": ["Ota näyte omasta jaksostasi: silloin lisäys sopii ääneen.", "Lue teksti ääneen ennen luomista: kirjoitetut lauseet ovat usein liian pitkiä puheeseen.", "Kerro yleisölle, että käytät synteettistä ääntä; useimmat alustat vaativat sitä."],
+        "scene": [["02:14", "Vuonna 2019 muutimme Lissaboniin"], ["02:19", "Korjattu: vuonna 2018"], ["02:23", "Ja se muutti kaiken"]]
+      },
+      "advertising": {
+        "name": "Mainonta",
+        "summary": "Kymmenen versiota mainoksesta yhden sijaan. Testaa ensin sanamuoto, maksa lähetysajasta vasta sitten.",
+        "metaTitle": "Mainosten puheääni useina versioina",
+        "metaDescription": "Tee mainoksesta monta versiota yhdellä äänellä, testaa tarjouksia ja sovita kampanja muihin maihin ennen studion varaamista.",
+        "title": "Testaa kymmenen versiota ennen kuin maksat yhdestä",
+        "intro": "Tarjouksen sanat ratkaisevat usein enemmän kuin kuva, mutta uusi äänitys estää useimmat kokeilut. Kloonatulla äänellä uusi versio maksaa vain kirjoittamisen verran.",
+        "sections": [
+          { "title": "Vertaa tarjouksia", "text": "Muuta yhtä lausetta ja säilytä loput: sama ääni ja rytmi tekevät vertailusta reilun. Voittajan voi sitten äänittää studiossa." },
+          { "title": "Paikalliset versiot", "text": "Jokaisen toimipisteen kaupunki, osoite ja hinnat lisätään samaan käsikirjoitukseen, ja jokainen alue saa oman mainoksensa." },
+          { "title": "Kampanjat ulkomailla", "text": "Perustaja tai brändin kasvot puhuu asiakkaille heidän kielellään. Tarkistuta käännös: vitsit ja sanonnat säilyvät harvoin." }
+        ],
+        "tips": ["Osta tai sovi oikeudet äänen mainoskäyttöön erikseen; se ei ole sama asia kuin lupa kloonaukseen.", "Ota pituus huomioon: kolmekymmentä sekuntia on noin seitsemänkymmentä sanaa.", "Tarkista maasi mainossäännöt synteettisistä äänistä."],
+        "scene": [["A", "Toimitus tunnissa"], ["B", "Tilaa nyt, syö seitsemältä"], ["C", "Illallinen on jo matkalla"]]
+      }
+    }
+  },
+  "pricingPage": {
+    "metaTitle": "Äänen kloonauksen hinnat: maksa kerran, ei tilausta",
+    "metaDescription": "Ilmaisia tokeneita alkuun ja paketteja ilman tilausta. Yksi token on yksi merkki, eivätkä tokenit vanhene koskaan.",
+    "title": "Maksa tekstistä, älä kuukausista",
+    "lead": "Yksi token on yksi merkki. Paketti ostetaan kerran, eivätkä tokenit vanhene.",
+    "faq": [
+      { "question": "Kuinka paljon ääntä se on?", "answer": "Tuhat merkkiä on noin minuutti puhetta. Tarkka pituus riippuu kielestä ja äänen rytmistä." },
+      { "question": "Mitä käännös maksaa?", "answer": "Ei mitään lisää. Maksat kirjoittamasi tekstin merkeistä, luettiinpa se millä kielellä tahansa." },
+      { "question": "Entä jos tallennus epäonnistuu?", "answer": "Tokenit palautuvat tilillesi automaattisesti." }
+    ]
+  },
+  "about": {
+    "metaTitle": "Tietoa palvelusta",
+    "metaDescription": "Kenelle äänenkloonauspalvelu on tarkoitettu, miten se käsittelee äänityksiä ja miksi sen koodi on avointa.",
+    "title": "Yksinkertainen työkalu puheeseen omalla äänelläsi",
+    "sections": [
+      { "title": "Mitä se tekee", "text": "Palvelu kopioi äänen lyhyestä äänityksestä ja lukee sillä minkä tahansa tekstin alkuperäiskielellä tai käännettynä. On yksi sivu, yksi painike eikä kurssia ennen aloitusta." },
+      { "title": "Miten se kohtelee ääntäsi", "text": "Ääni on henkilötieto, joten säännöt ovat tiukat: näytteet näkee vain omistaja, ne eivät kouluta mitään mallia, ja poistaminen on oikeasti poistamista. Jos tallenteen joutuu tekemään kumppanipalvelu, kysymme ensin luvan." },
+      { "title": "Avoin koodi", "text": "Sivuston ja palvelimen koodi on avointa AGPL-lisenssillä. Kuka tahansa voi tarkistaa, miten tietoja käsitellään, ehdottaa muutosta tai ajaa omaa kopiotaan." },
+      { "title": "Mitä emme salli", "text": "Äänen kloonaus ilman omistajan lupaa, petokset, toisena esiintyminen ja häirintä. Säännöt on kuvattu käyttöehdoissa, ja niitä rikkovat tilit suljetaan." }
+    ]
+  },
+  "notFound": {
+    "title": "Tällaista sivua ei ole",
+    "text": "Se on ehkä siirretty, tai osoitteessa on virhe.",
+    "home": "Siirry etusivulle"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "privacy": {
+    "metaTitle": "Kebijakan privasi",
+    "metaDescription": "Data apa yang disimpan layanan kloning suara, siapa yang memprosesnya, berapa lama disimpan, dan cara menghapusnya.",
+    "title": "Kebijakan privasi",
+    "sections": [
+      { "title": "Yang kami simpan", "text": "Sampel suara beserta namanya, teks yang Anda masukkan, rekaman jadi, serta saldo dan pembelian token. Jika Anda masuk dengan Google, kami juga menerima nama, alamat email, dan pengenal akun Anda." },
+      { "title": "Alasannya", "text": "Untuk membuat rekaman yang Anda minta dan menampilkannya kepada Anda. Kami tidak menjual data, tidak menampilkan iklan berdasarkan data itu, dan tidak melatih model dengan suara Anda." },
+      { "title": "Suara sebagai data biometrik", "text": "Di beberapa negara, sampel suara dianggap data biometrik. Kami memprosesnya hanya dengan persetujuan Anda, yang diberikan saat menambah suara, dan hanya untuk membuat ucapan. Anda bisa menarik persetujuan dengan menghapus suara itu." },
+      { "title": "Layanan mitra", "text": "Jika Anda mengizinkannya lewat kotak centang terpisah, sampel suara dan teks dikirim ke layanan ucapan pihak ketiga yang membuat rekaman lebih cepat. Tanpa izin ini keduanya tidak dikirim, dan rekaman dibuat di server yang kami kendalikan, sebagian mungkin disewa. Pembayaran ditangani penyedia pembayaran, dan kami tidak melihat nomor kartu." },
+      { "title": "Berapa lama data disimpan", "text": "Data akun disimpan sampai Anda menghapusnya. Suara yang disimpan tanpa masuk dihapus setelah 30 hari." },
+      { "title": "Statistik", "text": "Kami menghitung kunjungan sendiri, tanpa penghitung pihak ketiga. Untuk itu dipakai pengenal acak di peramban Anda, bersama alamat halaman dan nama situs asal Anda. Pengenal ini tidak dikaitkan dengan akun Anda." },
+      { "title": "Kuki", "text": "Satu kuki menjaga Anda tetap masuk, dan situs tidak berfungsi tanpanya. Tidak ada kuki iklan." },
+      { "title": "Hak Anda", "text": "Anda bisa mendengarkan dan mengunduh data Anda, menghapus suara atau rekaman apa pun, dan menghapus seluruh akun di menu akun. Berkasnya langsung dihapus." }
+    ]
+  },
+  "terms": {
+    "metaTitle": "Ketentuan penggunaan",
+    "metaDescription": "Aturan layanan kloning suara: suara siapa yang boleh dikloning, apa yang dilarang, hak atas rekaman, token, dan pengembalian dana.",
+    "title": "Ketentuan penggunaan",
+    "sections": [
+      { "title": "Siapa yang boleh memakai layanan", "text": "Orang dewasa berusia 18 tahun ke atas. Dengan memakai layanan ini Anda menerima ketentuan ini." },
+      { "title": "Suara siapa yang boleh dikloning", "text": "Suara Anda sendiri, atau suara orang yang telah memberi izin yang jelas. Anda bertanggung jawab memiliki izin itu dan harus bisa membuktikannya." },
+      { "title": "Apa yang dilarang", "text": "Menipu orang atau menyamar sebagai orang lain, penipuan, pelecehan, pernyataan palsu atas nama orang sungguhan, mengelabui identifikasi suara, dan semua yang dilarang hukum. Kami menghapus rekaman seperti itu, menutup akunnya, dan menjawab permintaan sah dari pihak berwenang." },
+      { "title": "Hak atas rekaman", "text": "Rekaman menjadi milik Anda sejauh diizinkan hukum, dan boleh dipakai untuk tujuan komersial. Anda bertanggung jawab atas teksnya dan untuk memberi tahu pendengar bahwa suaranya sintetis jika diwajibkan." },
+      { "title": "Token dan pembayaran", "text": "Token dipakai untuk karakter teks Anda. Jika rekaman gagal, token dikembalikan otomatis. Paket yang belum dipakai bisa dikembalikan dananya dalam 14 hari setelah pembelian." },
+      { "title": "Kualitas", "text": "Pembuatan ucapan dan terjemahan berjalan otomatis dan bisa mengandung kesalahan. Periksa rekaman sebelum menerbitkannya. Layanan disediakan apa adanya, tanpa jaminan berjalan tanpa gangguan." },
+      { "title": "Perubahan", "text": "Kami bisa mengubah ketentuan ini dan akan menerbitkan versi barunya di halaman ini." }
+    ]
+  }
+}

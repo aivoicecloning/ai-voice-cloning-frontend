@@ -67,7 +67,7 @@ function Elapsed() {
 
   // Hidden from screen readers, which would read out every second.
   return (
-    <span aria-hidden className="ml-auto text-lg tabular-nums">
+    <span aria-hidden className="ms-auto text-lg tabular-nums">
       {formatTime(seconds)}
     </span>
   );

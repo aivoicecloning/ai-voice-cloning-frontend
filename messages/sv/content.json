@@ -1,0 +1,154 @@
+{
+  "home": {
+    "metaTitle": "Klona röst med AI online: din röst på 30 språk",
+    "metaDescription": "Spela in 10 sekunder, skriv en text och hör den med samma röst, på originalspråket eller på 30 andra. Gratis tokens att börja med.",
+    "title": "Din röst kan säga vad som helst",
+    "lead": "Spela in några sekunder, skriv en text och hör den med din egen röst på något av 30 språk.",
+    "howTitle": "Från kort inspelning till färdigt tal",
+    "steps": [
+      { "title": "Ge ett prov", "text": "Läs några rader i mikrofonen eller ladda upp en ren inspelning. Tio sekunder räcker, trettio är bättre." },
+      { "title": "Skriv texten", "text": "Skriv, klistra in eller öppna en fil. Väljer du ett annat språk översätts texten innan den läses upp." },
+      { "title": "Ta med dig ljudet", "text": "Efter en minut eller två finns inspelningen i din lista. Lyssna, ladda ner MP3-filen och använd den var du vill." }
+    ],
+    "useCasesTitle": "Vad man gör med en klonad röst",
+    "useCaseMore": "Läs mer",
+    "faqTitle": "Frågor och svar",
+    "faq": [
+      { "question": "Hur fungerar röstkloning?", "answer": "En talmodell lyssnar på ditt prov och fångar det som gör rösten igenkännlig: klang, tempo och sätt att tala. Sedan läser den en ny text på samma sätt. Modellen tränas inte på din röst; provet används bara under själva syntesen." },
+      { "question": "Vilken inspelning ger bäst resultat?", "answer": "En person, ett tyst rum, jämnt avstånd till mikrofonen och ingen musik. Tala så som resultatet ska låta: ett lugnt prov ger lugnt tal. MP3, WAV, M4A, OGG, FLAC och WebM går bra, och 5 till 30 sekunder används." },
+      { "question": "Kan rösten tala ett språk som jag inte kan?", "answer": "Ja. Välj språk, så översätts texten och läses med din röst. En lätt brytning kan finnas kvar. Låt en modersmålstalare granska viktiga texter, för maskinöversättning gör fel." },
+      { "question": "Är det gratis?", "answer": "Du kan spela in en röst och skriva en text utan konto. För att höra resultatet loggar du in med Google: ett nytt konto får 3 000 gratis tokens. En token är ett tecken. När de är slut kan du köpa ett paket; det finns inget abonnemang." },
+      { "question": "Hur skiljer det sig från vanlig talsyntes?", "answer": "Vanliga tjänster läser med en fast uppsättning speakerröster. Här är rösten din egen, och de som känner dig känner igen dig. Vill du inte använda din egen finns det även färdiga röster." },
+      { "question": "Vem kan höra mitt röstprov?", "answer": "Bara du. Provet ligger på ditt konto, visas inte för andra användare och används inte för att träna modeller. Du kan radera en röst eller hela kontot när som helst, och filerna raderas samtidigt." },
+      { "question": "Får jag klona någon annans röst?", "answer": "Bara med personens tillåtelse. Det är förbjudet att kopiera en röst för att lura människor eller utge sig för att vara någon annan, och sådana konton stängs." }
+    ]
+  },
+  "useCases": {
+    "metaTitle": "Vad röstkloning kan användas till: sex praktiska exempel",
+    "metaDescription": "Ljudböcker, telefonsupport, dubbning, assistenter, bloggar och reklam: var en klonad röst sparar tid och vad du bör tänka på i varje fall.",
+    "title": "Där en klonad röst hjälper",
+    "lead": "Sex sorters arbete där det tar för lång tid att spela in allt för hand, med råd för varje.",
+    "tryIt": "Prova med din egen röst",
+    "tipsTitle": "Så får du ett bra resultat",
+    "otherTitle": "Andra användningar",
+    "items": {
+      "audiobooks": {
+        "name": "Ljudböcker",
+        "summary": "Läs ett prov en gång och ge röst åt hela boken. Ett rättat stycke kräver inte längre en dag till i studion.",
+        "metaTitle": "Ljudboksinläsning med en klonad röst",
+        "metaDescription": "Gör ett manus till ljudbok med författarens egen röst: förbered texten, håll tonen jämn och rätta fel utan att spela in på nytt.",
+        "title": "Läs in en bok med din egen röst",
+        "intro": "En roman är tio timmar färdigt ljud eller mer, och en timme ljud kräver oftast flera timmars inspelning och redigering. Med en klonad röst är författaren fortfarande uppläsaren, men arbetar med text i stället för mikrofon.",
+        "sections": [
+          { "title": "Ändringar är inget problem längre", "text": "Bytt ett namn i kapitel tre? Skapa stycket på nytt och lägg det i stället för det gamla. Röst, volym och ton är desamma, vilket är svårt att få till när man återvänder till mikrofonen en månad senare." },
+          { "title": "En uppläsare, flera språk", "text": "Samma röst kan läsa en översatt utgåva. För ett litet förlag är det ett sätt att pröva en utländsk marknad innan man betalar för en hel produktion." },
+          { "title": "Dialoger", "text": "Skapa flera röster: en för berättaren och andra för huvudpersonerna. Skapa replikerna var för sig och foga ihop dem i valfritt ljudprogram." }
+        ],
+        "tips": ["Spela in provet i den ton boken ska ha, inte i samtalston.", "Arbeta stycke för stycke: det är lättare att kontrollera och byta ut.", "Skriv siffror och förkortningar med ord när det är viktigt hur de läses."],
+        "scene": [["Kapitel 1", "Huset vid floden"], ["Kapitel 2", "Ett brev utan namn"], ["Kapitel 3", "Vad färjkarlen visste"]]
+      },
+      "customer-support": {
+        "name": "Kundtjänst",
+        "summary": "Hälsningar, menyer och meddelanden med en röst. Nya öppettider? Det nya meddelandet är klart på några minuter.",
+        "metaTitle": "Röstmeddelanden för växel och telefonsupport",
+        "metaDescription": "Spela in telefonmenyer, hälsningar och meddelanden med en enhetlig röst, uppdatera dem på minuter och lägg till språk utan speaker.",
+        "title": "En röst i varje samtal",
+        "intro": "Telefonmeddelanden spelas ofta in av olika personer genom åren, och det hörs. Med en klonad röst låter menyn, hälsningen och ett brådskande meddelande som ett och samma företag.",
+        "sections": [
+          { "title": "Uppdaterat samma dag", "text": "Helger, ett avbrott, en ny filial: skriv texten och ladda upp filen i telefonsystemet. Ingen speaker behöver bokas för en enda mening." },
+          { "title": "Support på kundens språk", "text": "Samma meddelanden kan göras på 30 språk, och den som ringer hör en välbekant röst vilket språk den än väljer." },
+          { "title": "En riktig medarbetares röst", "text": "Med skriftligt samtycke kan rösten tillhöra någon som kunderna redan känner. Kom överens i förväg om var den används och vad som händer när personen slutar." }
+        ],
+        "tips": ["Håll varje meddelande under tjugo sekunder.", "Säg åtgärden först och knappen sedan: ”för leverans, tryck ett”.", "Tala om för den som ringer att rösten är syntetisk om lagen i ditt land kräver det."],
+        "scene": [["Hälsning", "Hej, du har kommit till kliniken"], ["Meny", "Tryck ett för att boka tid"], ["Meddelande", "På fredag har vi öppet till tre"]]
+      },
+      "video-and-games": {
+        "name": "Video och spel",
+        "summary": "Dubba en video eller ge en figur röst utan att samla alla i studion för varje ny version av manuset.",
+        "metaTitle": "Dubba videor och ge spel röst med AI",
+        "metaDescription": "Dubba filmer, kurser och spelfigurer på andra språk med originalskådespelarens röst. Utkast på minuter, färdiga repliker utan studio.",
+        "title": "Figurer som behåller sin röst på alla språk",
+        "intro": "Dubbning ersätter skådespelaren, och en del av figuren försvinner. En klonad röst talar ett annat språk och går fortfarande att känna igen, och utkasten är klara medan manuset ännu skrivs.",
+        "sections": [
+          { "title": "Utkast till manuset", "text": "Hör en scen före inspelningen. Repliker som såg bra ut på papper men låter fel upptäcks i tid, när det inte kostar något att ändra dem." },
+          { "title": "Lokalisering för ett litet team", "text": "Ett oberoende spel har sällan budget för skådespelare på fem språk. Klona ensemblens röster med deras samtycke och gör varje version själv." },
+          { "title": "Många korta repliker", "text": "Vakter, butiksägare och förbipasserande säger hundratals fraser. Skapa dem i omgångar och spara studioinspelningen till huvudrollerna." }
+        ],
+        "tips": ["Reglera röstens användning i avtalet med skådespelaren: språk, projekt och tid.", "Gör ett eget prov för viskning, ilska eller glädje, eftersom sättet att tala kommer från provet.", "Lämna marginal i klippningen: en översatt replik kan vara en tredjedel längre."],
+        "scene": [["EN", "We should not have come here"], ["ES", "No debimos venir aquí"], ["DE", "Wir hätten nicht herkommen sollen"]]
+      },
+      "assistants": {
+        "name": "Personliga assistenter",
+        "summary": "En påminnelse med en välbekant röst märks snabbare. Det hjälper också den som håller på att förlora sin egen röst.",
+        "metaTitle": "En välbekant röst för assistenter och påminnelser",
+        "metaDescription": "Förbered påminnelser, instruktioner och fraser till en hemassistent med en välbekant röst, eller bevara din egen innan en sjukdom tar den.",
+        "title": "Teknik som låter som någon närstående",
+        "intro": "De flesta assistenter talar med samma få röster. Fraser med en välbekant röst är lättare att lita på, särskilt för barn och äldre släktingar.",
+        "sections": [
+          { "title": "Påminnelser som märks", "text": "”Mamma, det är dags för tabletterna” med dotterns röst fungerar bättre än en signal. Gör en uppsättning fraser och lägg in dem i det smarta hemmet eller telefonen." },
+          { "title": "Att bevara en röst", "text": "Vissa sjukdomar tar talet gradvis. Med en inspelning gjord i tid kan en person fortsätta tala med sin egen röst genom en apparat." },
+          { "title": "Lärande och instruktioner", "text": "Steg för att använda en apparat, övningar efter en skada eller ord på ett främmande språk är lättare att följa när en lärare man känner läser dem." }
+        ],
+        "tips": ["Spela in flera prov på olika dagar: rösten ändras med humör och trötthet.", "Använd korta fraser med en tanke i varje.", "Be om samtycke från alla vars röst du använder, även släktingar."],
+        "scene": [["8:00", "God morgon, ta dina tabletter"], ["13:30", "Dags att sträcka på ryggen"], ["19:00", "Ring Anna, hon fyller år"]]
+      },
+      "content-creators": {
+        "name": "Bloggar och poddar",
+        "summary": "Rätta en felsägning utan att rigga mikrofonen igen, ge röst åt en artikel och publicera på fler språk.",
+        "metaTitle": "Röstkloning för poddar, bloggar och video",
+        "metaDescription": "Rätta felsägningar i ett färdigt avsnitt, gör artiklar till ljud och publicera videor på flera språk, allt med upphovspersonens egen röst.",
+        "title": "Publicera oftare, spela in mindre",
+        "intro": "Publiken följer en person, och rösten är en stor del av det. En klon tar över rutinen: rättelser, tillkännagivanden och versioner på andra språk.",
+        "sections": [
+          { "title": "Rättelser efter klippningen", "text": "Fel datum i ett färdigt avsnitt? Skapa en mening och sätt in den. Ingen behöver återskapa rummet, mikrofonen och stämningen från den dagen." },
+          { "title": "Artiklar att lyssna på", "text": "Lägg till en ljudversion till varje inlägg. Den hörs på väg till jobbet, och besökaren stannar längre på sidan." },
+          { "title": "En andra publik", "text": "Publicera samma video på engelska eller spanska med din egen röst. Börja med ditt bästa material och se hur det tas emot." }
+        ],
+        "tips": ["Ta provet från ditt eget avsnitt: då passar tillägget ihop med ljudet.", "Läs texten högt innan du skapar ljudet: skrivna meningar är ofta för långa för tal.", "Berätta för publiken att du använder en syntetisk röst; de flesta plattformar kräver det."],
+        "scene": [["02:14", "År 2019 flyttade vi till Lissabon"], ["02:19", "Rättat: år 2018"], ["02:23", "Och det förändrade allt"]]
+      },
+      "advertising": {
+        "name": "Reklam",
+        "summary": "Tio versioner av en reklamfilm i stället för en. Testa formuleringen först, betala för sändningen sedan.",
+        "metaTitle": "Speakerröst för reklam i flera versioner",
+        "metaDescription": "Gör många versioner av en reklamfilm med en röst, testa erbjudanden och anpassa kampanjen till andra länder innan du bokar en studio.",
+        "title": "Testa tio versioner innan du betalar för en",
+        "intro": "Orden i ett erbjudande avgör ofta mer än bilden, men nyinspelningar stoppar de flesta experiment. Med en klonad röst kostar en ny version lika lite som att skriva den.",
+        "sections": [
+          { "title": "Jämför erbjudanden", "text": "Ändra en enda fras och behåll resten: samma röst och tempo gör jämförelsen rättvis. Vinnaren kan sedan spelas in i en studio." },
+          { "title": "Lokala versioner", "text": "Ortnamn, adresser och priser för varje filial läggs in i ett och samma manus, och varje region får sin egen reklamfilm." },
+          { "title": "Kampanjer utomlands", "text": "Grundaren eller varumärkets ansikte talar till kunderna på deras språk. Låt någon granska översättningen: skämt och idiom överlever sällan." }
+        ],
+        "tips": ["Köp eller avtala om rättigheterna till rösten i reklam separat; det är inte samma sak som samtycke till kloning.", "Räkna med längden: trettio sekunder är ungefär sjuttio ord.", "Kontrollera reklamreglerna för syntetiska röster i ditt land."],
+        "scene": [["A", "Leverans inom en timme"], ["B", "Beställ nu, ät klockan sju"], ["C", "Middagen är redan på väg"]]
+      }
+    }
+  },
+  "pricingPage": {
+    "metaTitle": "Priser för röstkloning: betala en gång, inget abonnemang",
+    "metaDescription": "Gratis tokens att börja med och paket utan abonnemang. En token är ett tecken, och tokens går aldrig ut.",
+    "title": "Betala för text, inte för månader",
+    "lead": "En token är ett tecken. Ett paket köps en gång, och tokens går inte ut.",
+    "faq": [
+      { "question": "Hur mycket ljud är det?", "answer": "Tusen tecken är ungefär en minuts tal. Den exakta längden beror på språket och röstens tempo." },
+      { "question": "Vad kostar en översättning?", "answer": "Inget extra. Du betalar för tecknen i texten du skriver, oavsett vilket språk den läses på." },
+      { "question": "Vad händer om en inspelning misslyckas?", "answer": "Dina tokens återförs automatiskt till kontot." }
+    ]
+  },
+  "about": {
+    "metaTitle": "Om tjänsten",
+    "metaDescription": "Vem röstkloningstjänsten är till för, hur den hanterar inspelningar och varför koden är öppen.",
+    "title": "Ett enkelt verktyg för tal med din egen röst",
+    "sections": [
+      { "title": "Vad den gör", "text": "Tjänsten kopierar en röst från en kort inspelning och läser valfri text med den, på originalspråket eller översatt. Det finns en sida, en knapp och ingen kurs att gå först." },
+      { "title": "Hur den behandlar din röst", "text": "En röst är en personuppgift, så reglerna är strikta: proven syns bara för ägaren, de tränar ingen modell, och raderat är raderat. Måste en inspelning göras av en partnertjänst frågar vi om lov först." },
+      { "title": "Öppen kod", "text": "Koden för webbplatsen och servern är öppen under licensen AGPL. Vem som helst kan kontrollera hur data hanteras, föreslå en ändring eller köra en egen kopia." },
+      { "title": "Vad vi inte tillåter", "text": "Att klona en röst utan ägarens tillåtelse, bedrägeri, att utge sig för att vara någon annan och trakasserier. Reglerna finns i användarvillkoren, och konton som bryter mot dem stängs." }
+    ]
+  },
+  "notFound": {
+    "title": "Sidan finns inte",
+    "text": "Den kan ha flyttats, eller så är det fel i adressen.",
+    "home": "Till startsidan"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "home": {
+    "metaTitle": "Klonowanie głosu AI online: Twój głos w 30 językach",
+    "metaDescription": "Nagraj 10 sekund, wpisz tekst i posłuchaj go tym samym głosem, w oryginalnym języku lub w 30 innych. Na start darmowe tokeny.",
+    "title": "Twój głos powie wszystko",
+    "lead": "Nagraj kilka sekund, wpisz tekst i posłuchaj go własnym głosem w dowolnym z 30 języków.",
+    "howTitle": "Od krótkiego nagrania do gotowej mowy",
+    "steps": [
+      { "title": "Daj próbkę", "text": "Przeczytaj kilka zdań do mikrofonu lub prześlij czyste nagranie. Dziesięć sekund wystarczy, trzydzieści da lepszy efekt." },
+      { "title": "Napisz tekst", "text": "Wpisz go, wklej lub otwórz plik. Jeśli wybierzesz inny język, tekst zostanie najpierw przetłumaczony, a potem przeczytany." },
+      { "title": "Odbierz nagranie", "text": "Po minucie lub dwóch nagranie będzie na liście. Posłuchaj, pobierz MP3 i użyj go, gdzie chcesz." }
+    ],
+    "useCasesTitle": "Do czego służy sklonowany głos",
+    "useCaseMore": "Czytaj więcej",
+    "faqTitle": "Pytania i odpowiedzi",
+    "faq": [
+      { "question": "Jak działa klonowanie głosu?", "answer": "Model mowy słucha próbki i wychwytuje to, po czym rozpoznaje się głos: barwę, tempo i sposób mówienia. Potem czyta nowy tekst w ten sam sposób. Model nie uczy się na Twoim głosie; próbka jest potrzebna tylko w chwili syntezy." },
+      { "question": "Jakie nagranie da najlepszy efekt?", "answer": "Jedna osoba, cichy pokój, stała odległość od mikrofonu i żadnej muzyki. Mów tak, jak ma brzmieć wynik: spokojna próbka da spokojną mowę. Przyjmujemy MP3, WAV, M4A, OGG, FLAC i WebM, a używamy od 5 do 30 sekund." },
+      { "question": "Czy głos może mówić w języku, którego nie znam?", "answer": "Tak. Wybierz język, a tekst zostanie przetłumaczony i przeczytany Twoim głosem. Może pozostać lekki akcent. Ważne teksty daj do sprawdzenia rodzimemu użytkownikowi języka, bo tłumaczenie maszynowe popełnia błędy." },
+      { "question": "Czy to jest darmowe?", "answer": "Głos możesz nagrać, a tekst napisać bez konta. Aby usłyszeć wynik, zaloguj się przez Google: nowe konto otrzymuje 3000 darmowych tokenów. Jeden token to jeden znak tekstu. Gdy się skończą, możesz kupić pakiet; abonamentu nie ma." },
+      { "question": "Czym to się różni od zwykłej syntezy mowy?", "answer": "Zwykłe serwisy czytają stałym zestawem głosów lektorów. Tutaj głos jest Twój i znajomi go rozpoznają. Jeśli nie chcesz używać własnego, są też głosy gotowe." },
+      { "question": "Kto może usłyszeć próbkę mojego głosu?", "answer": "Tylko Ty. Próbka jest na Twoim koncie, nie jest pokazywana innym i nie służy do uczenia modeli. Głos lub całe konto możesz usunąć w każdej chwili, a pliki znikną razem z nimi." },
+      { "question": "Czy mogę sklonować cudzy głos?", "answer": "Tylko za zgodą tej osoby. Kopiowanie głosu, aby oszukiwać ludzi lub podszywać się pod kogoś, jest zabronione, a takie konta zamykamy." }
+    ]
+  },
+  "useCases": {
+    "metaTitle": "Do czego przydaje się klonowanie głosu: sześć przykładów",
+    "metaDescription": "Audiobooki, infolinia, dubbing, asystenci, blogi i reklama: gdzie sklonowany głos oszczędza czas i na co uważać w każdym przypadku.",
+    "title": "Gdzie pomaga sklonowany głos",
+    "lead": "Sześć rodzajów pracy, w których nagrywanie wszystkiego ręcznie trwa zbyt długo, z poradami do każdego.",
+    "tryIt": "Wypróbuj ze swoim głosem",
+    "tipsTitle": "Jak uzyskać dobry efekt",
+    "otherTitle": "Inne zastosowania",
+    "items": {
+      "audiobooks": {
+        "name": "Audiobooki",
+        "summary": "Przeczytaj próbkę raz i udźwiękow całą książkę. Poprawiony akapit nie oznacza już kolejnego dnia w studiu.",
+        "metaTitle": "Audiobook czytany sklonowanym głosem",
+        "metaDescription": "Zamień rękopis w audiobook głosem autora: jak przygotować tekst, utrzymać równy ton i poprawiać błędy bez ponownego nagrywania.",
+        "title": "Przeczytaj książkę własnym głosem",
+        "intro": "Powieść to dziesięć lub więcej godzin gotowego dźwięku, a godzina dźwięku wymaga zwykle kilku godzin nagrań i montażu. Ze sklonowanym głosem autor nadal jest lektorem, ale pracuje z tekstem zamiast z mikrofonem.",
+        "sections": [
+          { "title": "Poprawki przestają być problemem", "text": "Zmieniło się imię w rozdziale trzecim? Wygeneruj ten akapit ponownie i wstaw w miejsce starego. Głos, głośność i ton pozostaną takie same, co trudno osiągnąć, gdy wraca się do mikrofonu po miesiącu." },
+          { "title": "Jeden lektor, wiele języków", "text": "Ten sam głos może przeczytać wydanie przetłumaczone. Dla małego wydawnictwa to sposób, by sprawdzić rynek zagraniczny przed zapłaceniem za pełną produkcję." },
+          { "title": "Dialogi", "text": "Utwórz kilka głosów: jeden dla narratora, inne dla głównych postaci. Wygeneruj kwestie osobno i połącz je w dowolnym edytorze dźwięku." }
+        ],
+        "tips": ["Nagraj próbkę w tonie przyszłej książki, a nie zwykłej rozmowy.", "Pracuj akapitami: łatwiej je sprawdzać i wymieniać.", "Zapisuj liczby i skróty słowami, gdy ważne jest, jak zostaną przeczytane."],
+        "scene": [["Rozdział 1", "Dom nad rzeką"], ["Rozdział 2", "List bez podpisu"], ["Rozdział 3", "Co wiedział przewoźnik"]]
+      },
+      "customer-support": {
+        "name": "Obsługa klienta",
+        "summary": "Powitania, menu i komunikaty jednym głosem. Zmieniły się godziny otwarcia? Nowa wiadomość jest gotowa w kilka minut.",
+        "metaTitle": "Komunikaty głosowe dla infolinii i IVR",
+        "metaDescription": "Nagrywaj menu telefoniczne, powitania i komunikaty jednym głosem, aktualizuj je w kilka minut i dodawaj języki bez lektora.",
+        "title": "Jeden głos w każdej rozmowie",
+        "intro": "Komunikaty telefoniczne przez lata nagrywają różne osoby i to słychać. Ze sklonowanym głosem menu, powitanie i pilny komunikat brzmią jak jedna firma.",
+        "sections": [
+          { "title": "Zmiany tego samego dnia", "text": "Święta, awaria, nowy oddział: wpisz tekst i wgraj plik do centrali. Nie trzeba zamawiać lektora dla jednego zdania." },
+          { "title": "Obsługa w języku klienta", "text": "Te same komunikaty można przygotować w 30 językach, a dzwoniący w każdym z nich usłyszy znajomy głos." },
+          { "title": "Głos prawdziwego pracownika", "text": "Za pisemną zgodą może to być głos osoby, którą klienci już znają. Ustalcie z góry, gdzie będzie używany i co stanie się po jej odejściu." }
+        ],
+        "tips": ["Niech jeden komunikat trwa krócej niż dwadzieścia sekund.", "Najpierw podaj czynność, potem klawisz: „aby zamówić dostawę, naciśnij jeden”.", "Informuj dzwoniących, że głos jest syntetyczny, jeśli wymaga tego prawo Twojego kraju."],
+        "scene": [["Powitanie", "Dzień dobry, tu przychodnia"], ["Menu", "Aby umówić wizytę, naciśnij jeden"], ["Komunikat", "W piątek pracujemy do piętnastej"]]
+      },
+      "video-and-games": {
+        "name": "Wideo i gry",
+        "summary": "Zdubbinguj film lub daj głos postaci bez zbierania wszystkich w studiu przy każdej wersji scenariusza.",
+        "metaTitle": "Dubbing filmów i głosy do gier z AI",
+        "metaDescription": "Dubbinguj filmy, kursy i postacie z gier w innych językach głosem oryginalnego aktora. Wersje robocze w kilka minut, gotowe kwestie bez studia.",
+        "title": "Postacie, które zachowują głos w każdym języku",
+        "intro": "Dubbing zastępuje aktora, a z nim znika część postaci. Sklonowany głos mówi w innym języku i pozostaje rozpoznawalny, a wersje robocze są gotowe, gdy scenariusz jeszcze powstaje.",
+        "sections": [
+          { "title": "Wersje robocze do scenariusza", "text": "Posłuchaj sceny przed sesją nagraniową. Kwestie, które dobrze wyglądały na papierze, a źle brzmią, wychodzą na jaw na czas, gdy ich zmiana nic nie kosztuje." },
+          { "title": "Lokalizacja dla małego zespołu", "text": "Niezależna gra rzadko ma budżet na aktorów w pięciu językach. Sklonuj głosy obsady za jej zgodą i samodzielnie przygotuj każdą wersję." },
+          { "title": "Dużo krótkich kwestii", "text": "Strażnicy, sklepikarze i przechodnie mówią setki zdań. Generuj je partiami, a nagrania na żywo zostaw głównym rolom." }
+        ],
+        "tips": ["Zapisz w umowie z aktorem, jak będzie używany głos: języki, projekty i okres.", "Przygotuj osobną próbkę szeptu, złości lub radości, bo sposób mówienia pochodzi z próbki.", "Zostaw zapas w montażu: przetłumaczona kwestia może być o jedną trzecią dłuższa."],
+        "scene": [["EN", "We should not have come here"], ["ES", "No debimos venir aquí"], ["DE", "Wir hätten nicht herkommen sollen"]]
+      },
+      "assistants": {
+        "name": "Asystenci osobiści",
+        "summary": "Przypomnienie znajomym głosem szybciej zwraca uwagę. Pomaga też osobom, które tracą własny głos.",
+        "metaTitle": "Znajomy głos dla asystentów i przypomnień",
+        "metaDescription": "Przygotuj przypomnienia, instrukcje i zdania dla asystenta domowego znajomym głosem albo zachowaj własny, zanim odbierze go choroba.",
+        "title": "Technika, która brzmi jak ktoś bliski",
+        "intro": "Większość asystentów mówi tymi samymi kilkoma głosami. Zdaniom wypowiedzianym znajomym głosem łatwiej zaufać, szczególnie dzieciom i starszym krewnym.",
+        "sections": [
+          { "title": "Przypomnienia, których się słucha", "text": "„Mamo, pora na tabletki” powiedziane przez córkę działa lepiej niż sygnał. Przygotuj zestaw zdań i dodaj go do inteligentnego domu lub telefonu." },
+          { "title": "Zachowanie głosu", "text": "Niektóre choroby stopniowo odbierają mowę. Nagranie wykonane na czas pozwala dalej mówić własnym głosem za pomocą urządzenia." },
+          { "title": "Nauka i instrukcje", "text": "Kroki obsługi urządzenia, ćwiczenia po urazie czy słówka w obcym języku łatwiej zrozumieć, gdy czyta je znany nauczyciel." }
+        ],
+        "tips": ["Nagraj kilka próbek w różne dni: głos zmienia się wraz z nastrojem i zmęczeniem.", "Używaj krótkich zdań, po jednej myśli w każdym.", "Poproś o zgodę każdego, czyjego głosu używasz, także krewnych."],
+        "scene": [["8:00", "Dzień dobry, weź tabletki"], ["13:30", "Czas rozciągnąć plecy"], ["19:00", "Zadzwoń do Anny, ma urodziny"]]
+      },
+      "content-creators": {
+        "name": "Blogi i podcasty",
+        "summary": "Popraw przejęzyczenie bez ponownego ustawiania mikrofonu, udźwiękow artykuł i publikuj w większej liczbie języków.",
+        "metaTitle": "Klonowanie głosu do podcastów, blogów i wideo",
+        "metaDescription": "Poprawiaj przejęzyczenia w gotowym odcinku, zamieniaj artykuły w dźwięk i publikuj filmy w wielu językach, wszystko głosem autora.",
+        "title": "Publikuj częściej, nagrywaj mniej",
+        "intro": "Odbiorcy śledzą człowieka, a głos to duża część tej więzi. Klon przejmuje rutynę: poprawki, zapowiedzi i wersje w innych językach.",
+        "sections": [
+          { "title": "Poprawki po montażu", "text": "Zła data w gotowym odcinku? Wygeneruj jedno zdanie i wstaw je na miejsce. Nikt nie musi odtwarzać pokoju, mikrofonu i nastroju tamtego dnia." },
+          { "title": "Artykuły do słuchania", "text": "Dodaj do każdego wpisu wersję audio. Słucha się jej w drodze do pracy, a odwiedzający zostaje na stronie dłużej." },
+          { "title": "Druga publiczność", "text": "Opublikuj to samo wideo po angielsku lub hiszpańsku własnym głosem. Zacznij od najlepszego materiału i zobacz, jak zostanie przyjęty." }
+        ],
+        "tips": ["Weź próbkę z własnego odcinka: wtedy wstawka będzie pasować do dźwięku.", "Przeczytaj tekst na głos przed wygenerowaniem: pisane zdania bywają za długie do mówienia.", "Powiedz odbiorcom, że używasz syntetycznego głosu; wymaga tego większość platform."],
+        "scene": [["02:14", "W 2019 przeprowadziliśmy się do Lizbony"], ["02:19", "Poprawione: w 2018"], ["02:23", "I to zmieniło wszystko"]]
+      },
+      "advertising": {
+        "name": "Reklama",
+        "summary": "Dziesięć wersji spotu zamiast jednej. Najpierw sprawdź tekst, potem płać za emisję.",
+        "metaTitle": "Głos lektorski do reklam w wielu wersjach",
+        "metaDescription": "Przygotuj wiele wersji spotu jednym głosem, sprawdź oferty i dostosuj kampanię do innych krajów, zanim zarezerwujesz studio.",
+        "title": "Sprawdź dziesięć wersji, zanim zapłacisz za jedną",
+        "intro": "Słowa oferty często decydują bardziej niż obraz, ale konieczność ponownego nagrania zatrzymuje większość eksperymentów. Ze sklonowanym głosem nowa wersja kosztuje tyle, co jej wpisanie.",
+        "sections": [
+          { "title": "Porównuj oferty", "text": "Zmień jedno zdanie i zostaw resztę: ten sam głos i tempo sprawiają, że porównanie jest uczciwe. Zwycięzcę można potem nagrać w studiu." },
+          { "title": "Wersje lokalne", "text": "Nazwy miast, adresy i ceny każdego oddziału trafiają do jednego scenariusza, a każdy region dostaje własny spot." },
+          { "title": "Kampanie za granicą", "text": "Założyciel lub twarz marki mówi do klientów w ich języku. Daj tłumaczenie do sprawdzenia: żarty i idiomy rzadko je przetrwają." }
+        ],
+        "tips": ["Prawa do głosu w reklamie kup lub uzgodnij osobno; to nie to samo co zgoda na klonowanie.", "Weź pod uwagę długość: trzydzieści sekund to około siedemdziesięciu słów.", "Sprawdź przepisy reklamowe swojego kraju dotyczące syntetycznych głosów."],
+        "scene": [["A", "Dostawa w godzinę"], ["B", "Zamów teraz, zjedz o siódmej"], ["C", "Kolacja jest już w drodze"]]
+      }
+    }
+  },
+  "pricingPage": {
+    "metaTitle": "Ceny klonowania głosu: płacisz raz, bez abonamentu",
+    "metaDescription": "Darmowe tokeny na start i pakiety bez abonamentu. Jeden token to jeden znak, a tokeny nigdy nie wygasają.",
+    "title": "Płać za tekst, nie za miesiące",
+    "lead": "Jeden token to jeden znak tekstu. Pakiet kupuje się raz, a tokeny nie wygasają.",
+    "faq": [
+      { "question": "Ile to jest nagrania?", "answer": "Tysiąc znaków to mniej więcej minuta mowy. Dokładna długość zależy od języka i tempa głosu." },
+      { "question": "Ile kosztuje tłumaczenie?", "answer": "Nic dodatkowo. Płacisz za znaki wpisanego tekstu, bez względu na język, w jakim zostanie przeczytany." },
+      { "question": "Co, jeśli nagranie się nie uda?", "answer": "Tokeny automatycznie wrócą na Twoje konto." }
+    ]
+  },
+  "about": {
+    "metaTitle": "O serwisie",
+    "metaDescription": "Dla kogo jest serwis klonowania głosu, jak obchodzi się z nagraniami i dlaczego jego kod jest otwarty.",
+    "title": "Proste narzędzie do mówienia własnym głosem",
+    "sections": [
+      { "title": "Co robi", "text": "Serwis kopiuje głos z krótkiego nagrania i czyta nim dowolny tekst, w oryginalnym języku lub w tłumaczeniu. Jest jedna strona, jeden przycisk i żadnego kursu na początek." },
+      { "title": "Jak traktuje Twój głos", "text": "Głos to dane osobowe, więc zasady są surowe: próbki widzi tylko ich właściciel, nie uczą one żadnego modelu, a usunięcie oznacza usunięcie. Jeśli nagranie musi wykonać serwis partnerski, najpierw prosimy o zgodę." },
+      { "title": "Otwarty kod", "text": "Kod strony i serwera jest otwarty na licencji AGPL. Każdy może sprawdzić, co dzieje się z danymi, zaproponować zmianę lub uruchomić własną kopię." },
+      { "title": "Na co nie pozwalamy", "text": "Klonowanie głosu bez zgody właściciela, oszustwa, podszywanie się i nękanie. Zasady te opisuje regulamin, a konta, które je łamią, są zamykane." }
+    ]
+  },
+  "notFound": {
+    "title": "Nie ma takiej strony",
+    "text": "Mogła zostać przeniesiona albo w adresie jest błąd.",
+    "home": "Przejdź do strony głównej"
+  }
+}

@@ -74,7 +74,7 @@ export default function HomePage() {
                   >
                     {t("useCaseMore")}
                     <span className="sr-only">: {name}</span>
-                    <Icon name="arrow" className="size-4" />
+                    <Icon name="arrow" className="size-4 rtl:-scale-x-100" />
                   </Link>
                 </div>
               </article>

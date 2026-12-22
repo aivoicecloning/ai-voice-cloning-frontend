@@ -99,7 +99,7 @@ export function NewVoiceDialog({ languages, onCreated, onClose }: Props) {
         {source === "record" ? (
           <div className="grid gap-4">
             <p className="text-[15px] text-muted">{t("recordHint")}</p>
-            <blockquote className="border-l-2 border-accent pl-4 text-lg leading-relaxed">{t("script")}</blockquote>
+            <blockquote className="border-s-2 border-accent ps-4 text-lg leading-relaxed">{t("script")}</blockquote>
             {recorder.status === "recording" ? (
               <button
                 type="button"
@@ -108,7 +108,7 @@ export function NewVoiceDialog({ languages, onCreated, onClose }: Props) {
               >
                 <span
                   aria-hidden
-                  className="absolute inset-y-0 left-0 bg-current opacity-20 transition-[width] duration-100"
+                  className="absolute inset-y-0 start-0 bg-current opacity-20 transition-[width] duration-100"
                   style={{ width: `${recorder.level * 100}%` }}
                 />
                 {t("stop")}
@@ -155,7 +155,7 @@ export function NewVoiceDialog({ languages, onCreated, onClose }: Props) {
 
         <label className="grid gap-1.5 text-[15px]">
           {t("transcript")}
-          <textarea name="transcript" rows={2} maxLength={1000} className={`${field} py-2`} />
+          <textarea name="transcript" dir="auto" rows={2} maxLength={1000} className={`${field} py-2`} />
           <span className="text-sm text-muted">{t("transcriptHint")}</span>
         </label>
 

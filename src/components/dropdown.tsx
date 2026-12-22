@@ -31,7 +31,7 @@ export function Dropdown({ label, trigger, className = "", children }: Props) {
       <summary aria-label={label} title={label} className={`${iconButton} [&::-webkit-details-marker]:hidden`}>
         {trigger}
       </summary>
-      <div className="absolute right-0 mt-2 w-72 rounded-2xl border border-line bg-surface p-4 shadow-lg">
+      <div className="absolute end-0 mt-2 w-72 rounded-2xl border border-line bg-surface p-4 shadow-lg">
         {children}
       </div>
     </details>

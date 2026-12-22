@@ -1,7 +1,7 @@
 # Voice cloning website
 
 Website of a voice cloning service: pick or record a voice, enter a text, get it spoken. Next.js, React, Tailwind CSS,
-two languages. It needs the backend from the neighbouring repository.
+30 languages. It needs the backend from the neighbouring repository.
 
 ## Run
 
@@ -24,7 +24,7 @@ The site opens at <http://localhost:3000> and sends `/api` to `API_URL`, by defa
 | `src/lib` | API client, SEO helpers, small hooks |
 | `src/i18n`, `messages` | Languages and all texts |
 
-**Add a language:** copy `messages/en` to a new folder, translate it, and list the language in `src/i18n/routing.ts`.
+**Add a language:** copy `messages/en` to a new folder, translate it, and name the language in `src/i18n/routing.ts`.
 Addresses, the sitemap and links between translations are made from that list.
 
 **Add a use case page:** add its address to `src/lib/use-cases.ts` and its texts to `content.json` of every language.

@@ -44,7 +44,7 @@ export function Summary() {
 function Table({ head, rows, empty }: { head: string[]; rows: (string | number)[][]; empty: string }) {
   return (
     <div className={`${card} p-5`}>
-      <table className="w-full text-left tabular-nums [&_:is(td,th):not(:first-child)]:text-right">
+      <table className="w-full text-start tabular-nums [&_:is(td,th):not(:first-child)]:text-end">
         <thead className="text-muted">
           <tr>
             {head.map((title) => (

@@ -15,7 +15,7 @@ export function LocaleSwitch() {
       aria-label={t("language")}
       value={locale}
       onChange={(event) => router.replace(pathname, { locale: event.target.value as Locale, scroll: false })}
-      className="h-10 rounded-xl bg-transparent px-2 text-[15px] text-muted transition-colors hover:text-ink"
+      className="field-sizing-content h-10 max-w-24 rounded-xl bg-transparent px-1 sm:max-w-28 sm:px-2 text-[15px] text-muted transition-colors hover:text-ink"
     >
       {routing.locales.map((value) => (
         <option key={value} value={value} className="bg-surface text-ink">

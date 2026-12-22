@@ -1,0 +1,154 @@
+{
+  "home": {
+    "metaTitle": "Kloning suara AI online: suara Anda dalam 30 bahasa",
+    "metaDescription": "Rekam 10 detik, ketik teks, dan dengarkan dengan suara yang sama, dalam bahasa asli atau 30 bahasa lain. Ada token gratis untuk memulai.",
+    "title": "Suara Anda bisa mengatakan apa saja",
+    "lead": "Rekam beberapa detik, ketik teks, dan dengarkan dengan suara Anda sendiri dalam salah satu dari 30 bahasa.",
+    "howTitle": "Dari rekaman pendek menjadi ucapan jadi",
+    "steps": [
+      { "title": "Beri sampel", "text": "Baca beberapa baris ke mikrofon atau unggah rekaman yang bersih. Sepuluh detik cukup, tiga puluh lebih baik." },
+      { "title": "Tulis teksnya", "text": "Ketik, tempel, atau buka berkas. Jika memilih bahasa lain, teks diterjemahkan dulu sebelum dibacakan." },
+      { "title": "Ambil audionya", "text": "Dalam satu atau dua menit rekaman ada di daftar Anda. Dengarkan, unduh MP3-nya, dan pakai di mana saja." }
+    ],
+    "useCasesTitle": "Apa yang dibuat orang dengan suara hasil kloning",
+    "useCaseMore": "Selengkapnya",
+    "faqTitle": "Tanya jawab",
+    "faq": [
+      { "question": "Bagaimana cara kerja kloning suara?", "answer": "Model ucapan mendengarkan sampel Anda dan menangkap ciri yang membuat suara dikenali: warna suara, tempo, dan gaya bicara. Lalu model membaca teks baru dengan gaya itu. Model tidak dilatih dengan suara Anda; sampel hanya dipakai saat ucapan dibuat." },
+      { "question": "Rekaman seperti apa yang hasilnya paling baik?", "answer": "Satu orang, ruangan tenang, jarak tetap dari mikrofon, dan tanpa musik. Bicaralah seperti hasil yang Anda inginkan: sampel yang tenang menghasilkan ucapan yang tenang. MP3, WAV, M4A, OGG, FLAC, dan WebM bisa dipakai, dan yang digunakan antara 5 dan 30 detik." },
+      { "question": "Bisakah suara itu berbicara dalam bahasa yang tidak saya kuasai?", "answer": "Bisa. Pilih bahasanya, dan teks Anda diterjemahkan lalu dibacakan dengan suara Anda. Sedikit logat mungkin tersisa. Mintalah penutur asli memeriksa teks penting, karena terjemahan mesin bisa salah." },
+      { "question": "Apakah gratis?", "answer": "Anda bisa merekam suara dan menulis teks tanpa akun. Untuk mendengar hasilnya, masuk dengan Google: akun baru mendapat 3.000 token gratis. Satu token adalah satu karakter teks. Jika habis, Anda bisa membeli paket; tidak ada langganan." },
+      { "question": "Apa bedanya dengan pembaca teks biasa?", "answer": "Layanan biasa membaca dengan sejumlah suara penyiar yang tetap. Di sini suaranya milik Anda, dan orang yang mengenal Anda akan mengenalinya. Jika tidak ingin memakai suara sendiri, tersedia juga suara siap pakai." },
+      { "question": "Siapa yang bisa mendengar sampel suara saya?", "answer": "Hanya Anda. Sampel disimpan di akun Anda, tidak ditampilkan ke pengguna lain, dan tidak dipakai untuk melatih model. Anda bisa menghapus suara atau seluruh akun kapan saja, dan berkasnya ikut terhapus." },
+      { "question": "Bolehkah saya mengkloning suara orang lain?", "answer": "Hanya dengan izin orang itu. Menyalin suara untuk menipu orang atau menyamar sebagai orang lain dilarang, dan akun seperti itu ditutup." }
+    ]
+  },
+  "useCases": {
+    "metaTitle": "Kegunaan kloning suara: enam contoh praktis",
+    "metaDescription": "Buku audio, layanan telepon, sulih suara, asisten, blog, dan iklan: di mana suara hasil kloning menghemat waktu dan apa yang perlu diperhatikan.",
+    "title": "Di mana suara hasil kloning membantu",
+    "lead": "Enam jenis pekerjaan yang terlalu lama jika semuanya direkam sendiri, dengan saran untuk masing-masing.",
+    "tryIt": "Coba dengan suara Anda",
+    "tipsTitle": "Cara mendapat hasil yang baik",
+    "otherTitle": "Kegunaan lain",
+    "items": {
+      "audiobooks": {
+        "name": "Buku audio",
+        "summary": "Baca sampel sekali dan beri suara untuk seluruh buku. Memperbaiki satu paragraf tidak lagi berarti sehari lagi di studio.",
+        "metaTitle": "Narasi buku audio dengan suara hasil kloning",
+        "metaDescription": "Ubah naskah menjadi buku audio dengan suara penulisnya: cara menyiapkan teks, menjaga nada, dan memperbaiki kesalahan tanpa merekam ulang.",
+        "title": "Bacakan buku dengan suara Anda sendiri",
+        "intro": "Sebuah novel berarti sepuluh jam audio atau lebih, dan satu jam audio biasanya butuh beberapa jam rekaman dan penyuntingan. Dengan suara hasil kloning, penulis tetap menjadi narator, tetapi bekerja dengan teks, bukan mikrofon.",
+        "sections": [
+          { "title": "Perubahan bukan masalah lagi", "text": "Ada nama yang berubah di bab tiga? Buat ulang paragraf itu dan taruh di tempat yang lama. Suara, volume, dan nadanya tetap sama, hal yang sulit dicapai saat kembali ke mikrofon sebulan kemudian." },
+          { "title": "Satu narator, banyak bahasa", "text": "Suara yang sama bisa membaca edisi terjemahan. Bagi penerbit kecil, ini cara menguji pasar luar negeri sebelum membayar produksi penuh." },
+          { "title": "Dialog", "text": "Buat beberapa suara: satu untuk narator dan lainnya untuk tokoh utama. Buat kalimatnya terpisah lalu gabungkan di penyunting audio mana pun." }
+        ],
+        "tips": ["Rekam sampel dengan gaya buku yang akan dibuat, bukan gaya percakapan.", "Kerjakan buku per paragraf: lebih mudah diperiksa dan diganti.", "Tulis angka dan singkatan dengan kata jika cara membacanya penting."],
+        "scene": [["Bab 1", "Rumah di tepi sungai"], ["Bab 2", "Surat tanpa nama"], ["Bab 3", "Yang diketahui tukang perahu"]]
+      },
+      "customer-support": {
+        "name": "Layanan pelanggan",
+        "summary": "Salam, menu, dan pengumuman dengan satu suara. Jam buka berubah? Pesan baru siap dalam beberapa menit.",
+        "metaTitle": "Pesan suara untuk layanan telepon dan IVR",
+        "metaDescription": "Rekam menu telepon, salam, dan pengumuman dengan satu suara, perbarui dalam hitungan menit, dan tambah bahasa baru tanpa penyiar.",
+        "title": "Satu suara untuk setiap panggilan",
+        "intro": "Pesan telepon sering direkam oleh orang yang berbeda selama bertahun-tahun, dan itu terdengar. Dengan suara hasil kloning, menu, salam, dan pengumuman mendesak terdengar seperti satu perusahaan.",
+        "sections": [
+          { "title": "Pembaruan di hari yang sama", "text": "Hari libur, gangguan, cabang baru: ketik teksnya dan unggah berkas ke sistem telepon Anda. Tidak perlu memesan penyiar untuk satu kalimat." },
+          { "title": "Layanan dalam bahasa pelanggan", "text": "Pesan yang sama bisa disiapkan dalam 30 bahasa, dan penelepon mendengar suara yang akrab apa pun bahasa pilihannya." },
+          { "title": "Suara karyawan sungguhan", "text": "Dengan persetujuan tertulis, suaranya bisa milik seseorang yang sudah dikenal pelanggan. Sepakati sejak awal di mana suara itu dipakai dan apa yang terjadi saat orang itu keluar." }
+        ],
+        "tips": ["Jaga satu pesan di bawah dua puluh detik.", "Sebutkan tindakannya dulu, baru tombolnya: “untuk pengiriman, tekan satu”.", "Beri tahu penelepon bahwa suaranya sintetis jika hukum negara Anda mewajibkannya."],
+        "scene": [["Salam", "Halo, Anda menghubungi klinik"], ["Menu", "Untuk membuat janji, tekan satu"], ["Pengumuman", "Hari Jumat kami buka sampai pukul tiga"]]
+      },
+      "video-and-games": {
+        "name": "Video dan gim",
+        "summary": "Sulih suarakan video atau beri suara pada tokoh tanpa mengumpulkan semua orang di studio untuk setiap versi naskah baru.",
+        "metaTitle": "Sulih suara video dan suara gim dengan AI",
+        "metaDescription": "Sulih suarakan film, kursus, dan tokoh gim ke bahasa lain dengan suara aktor aslinya. Draf dalam hitungan menit, hasil akhir tanpa studio.",
+        "title": "Tokoh yang suaranya tetap sama dalam bahasa apa pun",
+        "intro": "Sulih suara menggantikan aktor, dan sebagian tokohnya ikut hilang. Suara hasil kloning berbicara dalam bahasa lain dan tetap dikenali, dan drafnya siap selagi naskah masih ditulis.",
+        "sections": [
+          { "title": "Draf untuk naskah", "text": "Dengarkan adegan sebelum sesi rekaman. Kalimat yang tampak bagus di kertas tetapi terdengar janggal ditemukan tepat waktu, saat mengubahnya tidak memakan biaya." },
+          { "title": "Pelokalan untuk tim kecil", "text": "Gim independen jarang punya anggaran untuk aktor dalam lima bahasa. Kloning suara pemeran Anda dengan persetujuan mereka dan buat sendiri setiap versinya." },
+          { "title": "Banyak kalimat pendek", "text": "Penjaga, pemilik toko, dan orang lewat mengucapkan ratusan kalimat. Buat secara berkelompok, dan sisakan rekaman langsung untuk peran utama." }
+        ],
+        "tips": ["Tetapkan penggunaan suara dalam kontrak dengan aktor: bahasa, proyek, dan jangka waktu.", "Buat sampel terpisah untuk bisikan, marah, atau gembira, karena gaya bicara diambil dari sampel.", "Sisakan ruang dalam penyuntingan: kalimat terjemahan bisa sepertiga lebih panjang."],
+        "scene": [["EN", "We should not have come here"], ["ES", "No debimos venir aquí"], ["DE", "Wir hätten nicht herkommen sollen"]]
+      },
+      "assistants": {
+        "name": "Asisten pribadi",
+        "summary": "Pengingat dengan suara yang akrab lebih cepat diperhatikan. Ini juga membantu orang yang sedang kehilangan suaranya.",
+        "metaTitle": "Suara yang akrab untuk asisten dan pengingat",
+        "metaDescription": "Siapkan pengingat, petunjuk, dan kalimat untuk asisten rumah dengan suara yang akrab, atau simpan suara Anda sebelum penyakit mengambilnya.",
+        "title": "Teknologi yang terdengar seperti orang dekat",
+        "intro": "Kebanyakan asisten berbicara dengan beberapa suara yang sama. Kalimat dengan suara yang akrab lebih mudah dipercaya, terutama oleh anak-anak dan kerabat lanjut usia.",
+        "sections": [
+          { "title": "Pengingat yang diperhatikan", "text": "“Bu, sudah waktunya minum obat” dengan suara putrinya lebih ampuh daripada bunyi sinyal. Siapkan beberapa kalimat dan tambahkan ke rumah pintar atau telepon." },
+          { "title": "Menjaga suara", "text": "Beberapa penyakit merenggut kemampuan bicara perlahan-lahan. Rekaman yang dibuat tepat waktu membuat seseorang tetap bisa berbicara dengan suaranya sendiri lewat perangkat." },
+          { "title": "Belajar dan petunjuk", "text": "Langkah memakai alat, latihan setelah cedera, atau kata-kata bahasa asing lebih mudah diikuti jika dibacakan guru yang Anda kenal." }
+        ],
+        "tips": ["Rekam beberapa sampel di hari yang berbeda: suara berubah karena suasana hati dan rasa lelah.", "Gunakan kalimat pendek, masing-masing dengan satu gagasan.", "Minta persetujuan semua orang yang suaranya Anda pakai, termasuk kerabat."],
+        "scene": [["8:00", "Selamat pagi, minum obatnya ya"], ["13:30", "Waktunya meregangkan punggung"], ["19:00", "Telepon Anna, hari ini ulang tahunnya"]]
+      },
+      "content-creators": {
+        "name": "Blog dan siniar",
+        "summary": "Perbaiki salah ucap tanpa memasang mikrofon lagi, beri suara pada artikel, dan terbitkan dalam lebih banyak bahasa.",
+        "metaTitle": "Kloning suara untuk siniar, blog, dan video",
+        "metaDescription": "Perbaiki salah ucap di episode jadi, ubah artikel menjadi audio, dan terbitkan video dalam beberapa bahasa, semuanya dengan suara pembuatnya.",
+        "title": "Lebih sering terbit, lebih jarang merekam",
+        "intro": "Pemirsa mengikuti seseorang, dan suara adalah bagian besarnya. Hasil kloning mengambil alih rutinitas: perbaikan, pengumuman, dan versi dalam bahasa lain.",
+        "sections": [
+          { "title": "Perbaikan setelah penyuntingan", "text": "Tanggal salah di episode yang sudah jadi? Buat satu kalimat dan taruh di tempatnya. Tak seorang pun perlu mengulang ruangan, mikrofon, dan suasana hari itu." },
+          { "title": "Artikel yang bisa didengarkan", "text": "Tambahkan versi audio di setiap tulisan. Orang mendengarkannya dalam perjalanan ke kantor, dan pengunjung bertahan lebih lama di halaman." },
+          { "title": "Pemirsa kedua", "text": "Terbitkan video yang sama dalam bahasa Inggris atau Spanyol dengan suara Anda sendiri. Mulailah dari materi terbaik dan lihat sambutannya." }
+        ],
+        "tips": ["Ambil sampel dari episode Anda sendiri: sisipannya akan menyatu dengan bunyinya.", "Baca teks dengan lantang sebelum dibuat: kalimat tulisan sering terlalu panjang untuk diucapkan.", "Beri tahu pemirsa bahwa Anda memakai suara sintetis; sebagian besar platform mewajibkannya."],
+        "scene": [["02:14", "Tahun 2019 kami pindah ke Lisbon"], ["02:19", "Diperbaiki: tahun 2018"], ["02:23", "Dan itu mengubah segalanya"]]
+      },
+      "advertising": {
+        "name": "Iklan",
+        "summary": "Sepuluh versi iklan, bukan satu. Uji dulu kata-katanya, baru bayar waktu tayang.",
+        "metaTitle": "Pengisi suara iklan dalam beberapa versi",
+        "metaDescription": "Siapkan banyak versi iklan dengan satu suara, uji penawaran, dan sesuaikan kampanye untuk negara lain sebelum memesan studio.",
+        "title": "Uji sepuluh versi sebelum membayar satu",
+        "intro": "Kata-kata penawaran sering lebih menentukan daripada gambarnya, tetapi rekaman ulang menghentikan kebanyakan percobaan. Dengan suara hasil kloning, versi baru cukup diketik.",
+        "sections": [
+          { "title": "Bandingkan penawaran", "text": "Ubah satu kalimat dan biarkan sisanya: suara dan tempo yang sama membuat perbandingan adil. Pemenangnya kemudian bisa direkam di studio." },
+          { "title": "Versi lokal", "text": "Nama kota, alamat, dan harga setiap cabang dimasukkan ke satu naskah, dan setiap daerah mendapat iklannya sendiri." },
+          { "title": "Kampanye di luar negeri", "text": "Pendiri atau wajah merek berbicara kepada pelanggan dalam bahasa mereka. Minta terjemahannya diperiksa: lelucon dan ungkapan jarang bertahan." }
+        ],
+        "tips": ["Beli atau sepakati hak suara untuk iklan secara terpisah; ini tidak sama dengan persetujuan kloning.", "Perhitungkan durasinya: tiga puluh detik kira-kira tujuh puluh kata.", "Periksa aturan iklan di negara Anda tentang suara sintetis."],
+        "scene": [["A", "Diantar dalam satu jam"], ["B", "Pesan sekarang, makan pukul tujuh"], ["C", "Makan malam sudah di jalan"]]
+      }
+    }
+  },
+  "pricingPage": {
+    "metaTitle": "Harga kloning suara: bayar sekali, tanpa langganan",
+    "metaDescription": "Token gratis untuk memulai dan paket tanpa langganan. Satu token adalah satu karakter, dan token tidak pernah hangus.",
+    "title": "Bayar teksnya, bukan bulannya",
+    "lead": "Satu token adalah satu karakter teks. Paket dibeli sekali, dan token tidak kedaluwarsa.",
+    "faq": [
+      { "question": "Berapa banyak audionya?", "answer": "Seribu karakter kira-kira satu menit ucapan. Durasi tepatnya bergantung pada bahasa dan tempo suara." },
+      { "question": "Berapa biaya terjemahan?", "answer": "Tidak ada tambahan. Anda membayar karakter teks yang dimasukkan, apa pun bahasa pembacaannya." },
+      { "question": "Bagaimana jika rekaman gagal?", "answer": "Token kembali ke akun Anda secara otomatis." }
+    ]
+  },
+  "about": {
+    "metaTitle": "Tentang layanan",
+    "metaDescription": "Untuk siapa layanan kloning suara ini, bagaimana rekaman ditangani, dan mengapa kodenya terbuka.",
+    "title": "Alat sederhana untuk berbicara dengan suara Anda sendiri",
+    "sections": [
+      { "title": "Apa yang dilakukannya", "text": "Layanan ini menyalin suara dari rekaman pendek dan membaca teks apa pun dengannya, dalam bahasa asli atau terjemahan. Hanya ada satu halaman, satu tombol, dan tanpa kursus terlebih dahulu." },
+      { "title": "Bagaimana suara Anda diperlakukan", "text": "Suara adalah data pribadi, jadi aturannya ketat: sampel hanya terlihat oleh pemiliknya, tidak melatih model apa pun, dan dihapus berarti benar-benar dihapus. Jika rekaman harus dibuat layanan mitra, kami meminta izin dulu." },
+      { "title": "Kode terbuka", "text": "Kode situs dan server terbuka dengan lisensi AGPL. Siapa pun bisa memeriksa cara data ditangani, mengusulkan perubahan, atau menjalankan salinannya sendiri." },
+      { "title": "Yang tidak kami izinkan", "text": "Mengkloning suara tanpa izin pemiliknya, penipuan, penyamaran, dan pelecehan. Aturan ini ada di ketentuan penggunaan, dan akun yang melanggarnya ditutup." }
+    ]
+  },
+  "notFound": {
+    "title": "Halaman ini tidak ada",
+    "text": "Mungkin sudah dipindahkan, atau alamatnya salah.",
+    "home": "Ke beranda"
+  }
+}

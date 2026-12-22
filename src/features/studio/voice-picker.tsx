@@ -20,7 +20,7 @@ type Props = {
 };
 
 const SKELETON_TILES = 7;
-const tile = "relative h-28 rounded-xl border p-3 text-left transition-colors";
+const tile = "relative h-28 rounded-xl border p-3 text-start transition-colors";
 
 export function VoicePicker({ voices, hasFailed, selectedId, onSelect, onAdd, onDelete, onRetry }: Props) {
   const t = useTranslations("studio");
@@ -116,7 +116,7 @@ export function VoicePicker({ voices, hasFailed, selectedId, onSelect, onAdd, on
                   type="button"
                   onClick={() => onDelete(voice)}
                   aria-label={t("deleteVoice", { name: voice.name })}
-                  className={`${iconButton} relative -mr-1 size-8`}
+                  className={`${iconButton} relative -me-1 size-8`}
                 >
                   <Icon name="trash" className="size-4" />
                 </button>

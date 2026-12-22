@@ -1,0 +1,31 @@
+{
+  "privacy": {
+    "metaTitle": "Politique de confidentialité",
+    "metaDescription": "Quelles données le service de clonage de voix conserve, qui les traite, combien de temps elles sont gardées et comment les supprimer.",
+    "title": "Politique de confidentialité",
+    "sections": [
+      { "title": "Ce que nous conservons", "text": "Les échantillons de voix et leurs noms, les textes que vous saisissez, les enregistrements terminés, ainsi que le solde et les achats de jetons. Si vous vous connectez avec Google, nous recevons aussi votre nom, votre adresse e-mail et l’identifiant de votre compte." },
+      { "title": "Pourquoi", "text": "Pour faire les enregistrements que vous demandez et vous les montrer. Nous ne vendons pas de données, n’affichons pas de publicité fondée sur elles et n’entraînons pas de modèles sur votre voix." },
+      { "title": "La voix comme donnée biométrique", "text": "Dans certains pays, un échantillon de voix est considéré comme une donnée biométrique. Nous ne le traitons qu’avec votre consentement, donné lors de l’ajout d’une voix, et uniquement pour la synthèse. Vous pouvez retirer ce consentement en supprimant la voix." },
+      { "title": "Services partenaires", "text": "Si vous l’autorisez avec la case prévue à cet effet, l’échantillon de voix et le texte sont envoyés à un service vocal tiers, qui fait l’enregistrement plus vite. Sans cette autorisation, ils ne sont pas envoyés, et l’enregistrement est fait sur des serveurs que nous contrôlons, dont certains peuvent être loués. Les paiements sont traités par un prestataire de paiement, et nous ne voyons pas les numéros de carte." },
+      { "title": "Durée de conservation", "text": "Les données d’un compte sont conservées jusqu’à ce que vous les supprimiez. Une voix enregistrée sans connexion est supprimée au bout de 30 jours." },
+      { "title": "Statistiques", "text": "Nous comptons les visites nous-mêmes, sans compteur tiers. Nous utilisons pour cela un identifiant aléatoire dans votre navigateur, l’adresse de la page et le nom du site d’où vous venez. Il n’est pas lié à votre compte." },
+      { "title": "Cookies", "text": "Un cookie vous garde connecté, et le site ne fonctionne pas sans lui. Il n’y a pas de cookies publicitaires." },
+      { "title": "Vos droits", "text": "Vous pouvez écouter et télécharger vos données, supprimer toute voix ou tout enregistrement, et supprimer le compte entier dans le menu du compte. Les fichiers sont supprimés immédiatement." }
+    ]
+  },
+  "terms": {
+    "metaTitle": "Conditions d’utilisation",
+    "metaDescription": "Règles du service de clonage de voix : quelle voix peut être clonée, ce qui est interdit, droits sur les enregistrements, jetons et remboursements.",
+    "title": "Conditions d’utilisation",
+    "sections": [
+      { "title": "Qui peut utiliser le service", "text": "Les adultes de 18 ans et plus. En utilisant le service, vous acceptez ces conditions." },
+      { "title": "Quelle voix peut être clonée", "text": "La vôtre, ou celle d’une personne qui a donné une autorisation claire. Vous êtes responsable de cette autorisation et devez pouvoir la prouver." },
+      { "title": "Ce qui est interdit", "text": "Tromper les gens ou se faire passer pour une autre personne, la fraude, le harcèlement, les fausses déclarations au nom de personnes réelles, le contournement de l’identification vocale et tout ce que la loi interdit. Nous supprimons ces enregistrements, fermons les comptes et répondons aux demandes légales des autorités." },
+      { "title": "Droits sur les enregistrements", "text": "Les enregistrements vous appartiennent dans la mesure permise par la loi, et vous pouvez les utiliser commercialement. Vous êtes responsable du texte et devez informer les auditeurs que la voix est synthétique lorsque c’est exigé." },
+      { "title": "Jetons et paiement", "text": "Les jetons sont dépensés pour les caractères de votre texte. Si un enregistrement échoue, ils sont rendus automatiquement. Les forfaits non utilisés peuvent être remboursés dans les 14 jours suivant l’achat." },
+      { "title": "Qualité", "text": "La synthèse et la traduction sont automatiques et peuvent contenir des erreurs. Vérifiez les enregistrements avant de les publier. Le service est fourni tel quel, sans garantie de fonctionnement ininterrompu." },
+      { "title": "Modifications", "text": "Nous pouvons modifier ces conditions et publierons la nouvelle version sur cette page." }
+    ]
+  }
+}

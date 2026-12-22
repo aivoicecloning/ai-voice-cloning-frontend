@@ -1,0 +1,154 @@
+{
+  "home": {
+    "metaTitle": "Stem klonen met AI online: jouw stem in 30 talen",
+    "metaDescription": "Neem 10 seconden op, typ een tekst en hoor die in dezelfde stem, in de oorspronkelijke taal of in 30 andere. Met gratis tokens om te beginnen.",
+    "title": "Jouw stem kan alles zeggen",
+    "lead": "Neem een paar seconden op, typ een tekst en hoor die in je eigen stem, in een van de 30 talen.",
+    "howTitle": "Van korte opname tot kant-en-klare audio",
+    "steps": [
+      { "title": "Geef een voorbeeld", "text": "Lees een paar regels voor in de microfoon of upload een schone opname. Tien seconden is genoeg, dertig is beter." },
+      { "title": "Schrijf de tekst", "text": "Typ, plak of open een bestand. Kies je een andere taal, dan wordt de tekst vertaald voordat die wordt voorgelezen." },
+      { "title": "Neem de audio mee", "text": "Na een of twee minuten staat de opname in je lijst. Luister, download de MP3 en gebruik die waar je wilt." }
+    ],
+    "useCasesTitle": "Wat mensen met een gekloonde stem doen",
+    "useCaseMore": "Meer lezen",
+    "faqTitle": "Vragen en antwoorden",
+    "faq": [
+      { "question": "Hoe werkt stemmen klonen?", "answer": "Een spraakmodel luistert naar je voorbeeld en pikt op waaraan je de stem herkent: klankkleur, tempo en manier van praten. Daarna leest het een nieuwe tekst op die manier voor. Het model wordt niet op je stem getraind; het voorbeeld wordt alleen tijdens de synthese gebruikt." },
+      { "question": "Welke opname geeft het beste resultaat?", "answer": "Eén persoon, een stille kamer, een gelijke afstand tot de microfoon en geen muziek. Praat zoals het resultaat moet klinken: een rustig voorbeeld geeft rustige spraak. MP3, WAV, M4A, OGG, FLAC en WebM zijn mogelijk; er wordt 5 tot 30 seconden gebruikt." },
+      { "question": "Kan de stem een taal spreken die ik niet ken?", "answer": "Ja. Kies de taal en je tekst wordt vertaald en in jouw stem voorgelezen. Er kan een licht accent overblijven. Laat belangrijke teksten nakijken door een moedertaalspreker, want automatische vertaling maakt fouten." },
+      { "question": "Is het gratis?", "answer": "Een stem opnemen en een tekst schrijven kan zonder account. Om het resultaat te horen, log je in met Google: een nieuw account krijgt 3.000 gratis tokens. Eén token is één teken. Zijn ze op, dan kun je een pakket kopen; er is geen abonnement." },
+      { "question": "Wat is het verschil met gewone tekst-naar-spraak?", "answer": "Gewone diensten lezen voor met een vaste set omroepstemmen. Hier is het jouw stem, en wie je kent, herkent je. Wil je je eigen stem niet gebruiken, dan zijn er ook kant-en-klare stemmen." },
+      { "question": "Wie kan mijn stemfragment horen?", "answer": "Alleen jij. Het fragment staat in je account, wordt niet aan andere gebruikers getoond en niet gebruikt om modellen te trainen. Je kunt een stem of het hele account op elk moment verwijderen, en de bestanden gaan mee." },
+      { "question": "Mag ik de stem van iemand anders klonen?", "answer": "Alleen met toestemming van die persoon. Een stem kopiëren om mensen te misleiden of je als een ander voor te doen is verboden, en zulke accounts worden gesloten." }
+    ]
+  },
+  "useCases": {
+    "metaTitle": "Waarvoor je een stem kunt klonen: zes praktische voorbeelden",
+    "metaDescription": "Luisterboeken, telefonische service, nasynchronisatie, assistenten, blogs en reclame: waar een gekloonde stem tijd bespaart en waar je op moet letten.",
+    "title": "Waar een gekloonde stem helpt",
+    "lead": "Zes soorten werk waarbij alles met de hand opnemen te lang duurt, met advies voor elk ervan.",
+    "tryIt": "Probeer het met je eigen stem",
+    "tipsTitle": "Zo krijg je een goed resultaat",
+    "otherTitle": "Andere toepassingen",
+    "items": {
+      "audiobooks": {
+        "name": "Luisterboeken",
+        "summary": "Lees één keer een voorbeeld voor en geef het hele boek een stem. Een verbeterde alinea kost geen extra studiodag meer.",
+        "metaTitle": "Luisterboeken inspreken met een gekloonde stem",
+        "metaDescription": "Maak van een manuscript een luisterboek in de stem van de auteur: tekst voorbereiden, toon gelijk houden en fouten herstellen zonder nieuwe opname.",
+        "title": "Lees een boek voor met je eigen stem",
+        "intro": "Een roman is tien uur of meer aan audio, en één uur audio kost meestal enkele uren opnemen en monteren. Met een gekloonde stem blijft de auteur de verteller, maar werkt die met tekst in plaats van een microfoon.",
+        "sections": [
+          { "title": "Aanpassingen zijn geen probleem meer", "text": "Een naam veranderd in hoofdstuk drie? Maak die alinea opnieuw en zet hem op de plaats van de oude. Stem, volume en toon blijven gelijk, wat lastig is als je een maand later weer achter de microfoon zit." },
+          { "title": "Eén verteller, meerdere talen", "text": "Dezelfde stem kan een vertaalde uitgave voorlezen. Voor een kleine uitgever is dat een manier om een buitenlandse markt te testen voordat een volledige productie wordt betaald." },
+          { "title": "Dialogen", "text": "Maak meerdere stemmen: een voor de verteller en andere voor de hoofdpersonen. Maak de zinnen apart en zet ze in een willekeurige audio-editor achter elkaar." }
+        ],
+        "tips": ["Neem het voorbeeld op in de toon van het toekomstige boek, niet in een gesprekstoon.", "Werk per alinea: die zijn makkelijker te controleren en te vervangen.", "Schrijf getallen en afkortingen voluit als de uitspraak ervan telt."],
+        "scene": [["Hoofdstuk 1", "Het huis aan de rivier"], ["Hoofdstuk 2", "Een brief zonder naam"], ["Hoofdstuk 3", "Wat de veerman wist"]]
+      },
+      "customer-support": {
+        "name": "Klantenservice",
+        "summary": "Begroeting, menu en meldingen in één stem. Andere openingstijden? Het nieuwe bericht is in enkele minuten klaar.",
+        "metaTitle": "Gesproken berichten voor telefooncentrale en keuzemenu",
+        "metaDescription": "Neem keuzemenu’s, begroetingen en meldingen op in één vaste stem, pas ze in minuten aan en voeg talen toe zonder stemacteur.",
+        "title": "Eén stem voor elk gesprek",
+        "intro": "Telefoonberichten worden door de jaren heen vaak door verschillende mensen ingesproken, en dat hoor je. Met een gekloonde stem klinken menu, begroeting en dringende melding als één bedrijf.",
+        "sections": [
+          { "title": "Dezelfde dag bijgewerkt", "text": "Feestdagen, een storing, een nieuwe vestiging: typ de tekst en upload het bestand naar je telefoonsysteem. Voor één zin hoef je geen stemacteur te boeken." },
+          { "title": "Service in de taal van de klant", "text": "Dezelfde berichten kunnen in 30 talen worden gemaakt, en de beller hoort in elke taal een vertrouwde stem." },
+          { "title": "De stem van een echte medewerker", "text": "Met schriftelijke toestemming kan het de stem zijn van iemand die klanten al kennen. Spreek vooraf af waar die wordt gebruikt en wat er gebeurt als die persoon vertrekt." }
+        ],
+        "tips": ["Houd elk bericht korter dan twintig seconden.", "Noem eerst de actie en dan de toets: “voor bezorging, toets één”.", "Vertel bellers dat de stem synthetisch is als de wet in jouw land dat eist."],
+        "scene": [["Begroeting", "Goedendag, u spreekt met de kliniek"], ["Menu", "Voor een afspraak, toets één"], ["Melding", "Vrijdag zijn we open tot drie uur"]]
+      },
+      "video-and-games": {
+        "name": "Video en games",
+        "summary": "Spreek een video na of geef een personage een stem zonder voor elke scriptversie iedereen naar de studio te halen.",
+        "metaTitle": "Video’s nasynchroniseren en games inspreken met AI",
+        "metaDescription": "Spreek films, cursussen en personages in andere talen in met de stem van de oorspronkelijke acteur. Proefversies in minuten, resultaat zonder studio.",
+        "title": "Personages die in elke taal hun stem houden",
+        "intro": "Nasynchronisatie vervangt de acteur, en daarmee verdwijnt een deel van het personage. Een gekloonde stem spreekt een andere taal en blijft herkenbaar, en proefzinnen zijn klaar terwijl er nog aan het script wordt geschreven.",
+        "sections": [
+          { "title": "Proefversies voor het script", "text": "Hoor een scène vóór de opnamesessie. Zinnen die er op papier goed uitzagen en verkeerd klinken, vallen op tijd op, als aanpassen nog niets kost." },
+          { "title": "Lokalisatie voor een klein team", "text": "Een onafhankelijke game heeft zelden geld voor acteurs in vijf talen. Kloon de stemmen van je cast met hun toestemming en spreek elke versie zelf in." },
+          { "title": "Veel korte zinnen", "text": "Bewakers, winkeliers en voorbijgangers zeggen honderden zinnen. Maak ze in series en bewaar de studio-opname voor de hoofdrollen." }
+        ],
+        "tips": ["Leg het gebruik van de stem vast in het contract met de acteur: talen, projecten en looptijd.", "Maak een apart voorbeeld voor fluisteren, boosheid of vreugde, want de manier van praten komt uit het voorbeeld.", "Houd ruimte over in de montage: een vertaalde zin kan een derde langer zijn."],
+        "scene": [["EN", "We should not have come here"], ["ES", "No debimos venir aquí"], ["DE", "Wir hätten nicht herkommen sollen"]]
+      },
+      "assistants": {
+        "name": "Persoonlijke assistenten",
+        "summary": "Een herinnering in een vertrouwde stem valt eerder op. Het helpt ook mensen die hun eigen stem verliezen.",
+        "metaTitle": "Een vertrouwde stem voor assistenten en herinneringen",
+        "metaDescription": "Maak herinneringen, uitleg en zinnen voor een assistent in huis met een vertrouwde stem, of bewaar je eigen stem voordat een ziekte die wegneemt.",
+        "title": "Techniek die klinkt als een dierbare",
+        "intro": "De meeste assistenten praten met dezelfde paar stemmen. Zinnen in een vertrouwde stem vertrouw je sneller, zeker als kind of als ouder familielid.",
+        "sections": [
+          { "title": "Herinneringen die opvallen", "text": "“Mam, het is tijd voor je pillen” van haar dochter werkt beter dan een piepje. Maak een reeks zinnen en voeg ze toe aan een slim huis of telefoon." },
+          { "title": "Een stem bewaren", "text": "Sommige ziektes nemen de spraak langzaam weg. Met een opname die op tijd is gemaakt, kan iemand via een apparaat met de eigen stem blijven praten." },
+          { "title": "Leren en uitleg", "text": "Stappen voor een apparaat, oefeningen na een blessure of woorden in een vreemde taal volg je makkelijker als een bekende docent ze voorleest." }
+        ],
+        "tips": ["Neem op verschillende dagen meerdere voorbeelden op: een stem verandert met stemming en vermoeidheid.", "Gebruik korte zinnen met elk één gedachte.", "Vraag toestemming aan iedereen van wie je de stem gebruikt, ook aan familie."],
+        "scene": [["8:00", "Goedemorgen, neem je pillen"], ["13:30", "Tijd om je rug te strekken"], ["19:00", "Bel Anna, ze is jarig"]]
+      },
+      "content-creators": {
+        "name": "Blogs en podcasts",
+        "summary": "Herstel een verspreking zonder de microfoon weer op te zetten, spreek een artikel in en publiceer in meer talen.",
+        "metaTitle": "Stem klonen voor podcasts, blogs en video’s",
+        "metaDescription": "Herstel versprekingen in een voltooide aflevering, maak audio van artikelen en publiceer video’s in meerdere talen, allemaal in de stem van de maker.",
+        "title": "Vaker publiceren, minder opnemen",
+        "intro": "Het publiek volgt een persoon, en de stem is daar een groot deel van. Een kloon neemt de routine over: correcties, aankondigingen en versies in andere talen.",
+        "sections": [
+          { "title": "Correcties na de montage", "text": "Een verkeerde datum in een voltooide aflevering? Maak één zin en zet die op zijn plaats. Niemand hoeft de kamer, de microfoon en de stemming van die dag terug te halen." },
+          { "title": "Artikelen om naar te luisteren", "text": "Voeg aan elk bericht een audioversie toe. Mensen luisteren onderweg naar hun werk, en bezoekers blijven langer op de pagina." },
+          { "title": "Een tweede publiek", "text": "Publiceer dezelfde video in het Engels of Spaans met je eigen stem. Begin met je beste materiaal en kijk hoe het wordt ontvangen." }
+        ],
+        "tips": ["Neem het voorbeeld uit je eigen aflevering: dan past de toevoeging bij het geluid.", "Lees de tekst hardop voor je audio maakt: geschreven zinnen zijn vaak te lang om uit te spreken.", "Vertel je publiek dat je een synthetische stem gebruikt; de meeste platforms eisen dat."],
+        "scene": [["02:14", "In 2019 verhuisden we naar Lissabon"], ["02:19", "Verbeterd: in 2018"], ["02:23", "En dat veranderde alles"]]
+      },
+      "advertising": {
+        "name": "Reclame",
+        "summary": "Tien versies van een spot in plaats van één. Test eerst de tekst en betaal daarna voor zendtijd.",
+        "metaTitle": "Voice-over voor reclame in meerdere versies",
+        "metaDescription": "Maak veel versies van een spot in één stem, test aanbiedingen en pas een campagne aan andere landen aan voordat je een studio boekt.",
+        "title": "Test tien versies voordat je er één betaalt",
+        "intro": "De woorden van een aanbod wegen vaak zwaarder dan het beeld, maar opnieuw opnemen houdt de meeste experimenten tegen. Met een gekloonde stem kost een nieuwe versie niet meer dan het typen ervan.",
+        "sections": [
+          { "title": "Vergelijk aanbiedingen", "text": "Verander één zin en laat de rest staan: dezelfde stem en hetzelfde tempo maken de vergelijking eerlijk. De winnaar kan daarna in een studio worden opgenomen." },
+          { "title": "Lokale versies", "text": "Plaatsnamen, adressen en prijzen van elke vestiging komen in één script, en elke regio krijgt een eigen spot." },
+          { "title": "Campagnes in het buitenland", "text": "De oprichter of het gezicht van het merk spreekt klanten in hun eigen taal. Laat de vertaling nakijken: grappen en uitdrukkingen overleven het zelden." }
+        ],
+        "tips": ["Koop of regel de rechten op de stem voor reclame apart; dat is iets anders dan toestemming voor het klonen.", "Houd rekening met de lengte: dertig seconden is ongeveer zeventig woorden.", "Bekijk de reclameregels in jouw land voor synthetische stemmen."],
+        "scene": [["A", "Bezorging binnen een uur"], ["B", "Bestel nu, eet om zeven uur"], ["C", "Het eten is al onderweg"]]
+      }
+    }
+  },
+  "pricingPage": {
+    "metaTitle": "Prijzen voor stemmen klonen: eenmalig, geen abonnement",
+    "metaDescription": "Gratis tokens om te beginnen en pakketten zonder abonnement. Eén token is één teken, en tokens verlopen nooit.",
+    "title": "Betaal voor tekst, niet voor maanden",
+    "lead": "Eén token is één teken. Een pakket koop je één keer, en tokens verlopen niet.",
+    "faq": [
+      { "question": "Hoeveel audio is dat?", "answer": "Duizend tekens zijn ongeveer een minuut spraak. De precieze lengte hangt af van de taal en het tempo van de stem." },
+      { "question": "Wat kost een vertaling?", "answer": "Niets extra. Je betaalt voor de tekens van de tekst die je invoert, in welke taal die ook wordt voorgelezen." },
+      { "question": "En als een opname mislukt?", "answer": "De tokens komen automatisch terug op je account." }
+    ]
+  },
+  "about": {
+    "metaTitle": "Over de dienst",
+    "metaDescription": "Voor wie de dienst voor stemmen klonen bedoeld is, hoe die met opnames omgaat en waarom de code open is.",
+    "title": "Een eenvoudig hulpmiddel om met je eigen stem te spreken",
+    "sections": [
+      { "title": "Wat het doet", "text": "De dienst kopieert een stem uit een korte opname en leest er elke tekst mee voor, in de oorspronkelijke taal of vertaald. Er is één pagina, één knop en geen cursus vooraf." },
+      { "title": "Hoe we met je stem omgaan", "text": "Een stem is een persoonsgegeven, dus de regels zijn streng: alleen de eigenaar ziet de fragmenten, ze trainen geen enkel model, en verwijderen is echt verwijderen. Moet een partnerdienst de opname maken, dan vragen we eerst toestemming." },
+      { "title": "Open code", "text": "De code van de site en de server is open onder de AGPL-licentie. Iedereen kan nagaan hoe met gegevens wordt omgegaan, een wijziging voorstellen of een eigen kopie draaien." },
+      { "title": "Wat we niet toestaan", "text": "Een stem klonen zonder toestemming van de eigenaar, fraude, je voordoen als een ander en intimidatie. Deze regels staan in de gebruiksvoorwaarden, en accounts die ze overtreden worden gesloten." }
+    ]
+  },
+  "notFound": {
+    "title": "Deze pagina bestaat niet",
+    "text": "Misschien is die verplaatst, of zit er een fout in het adres.",
+    "home": "Naar de homepage"
+  }
+}

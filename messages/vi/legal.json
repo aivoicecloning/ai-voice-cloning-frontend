@@ -1,0 +1,31 @@
+{
+  "privacy": {
+    "metaTitle": "Chính sách quyền riêng tư",
+    "metaDescription": "Dịch vụ nhân bản giọng nói lưu dữ liệu gì, ai xử lý, lưu trong bao lâu và cách xóa dữ liệu.",
+    "title": "Chính sách quyền riêng tư",
+    "sections": [
+      { "title": "Chúng tôi lưu gì", "text": "Mẫu giọng và tên của chúng, văn bản bạn nhập, bản ghi hoàn thành, số dư và các lần mua token. Nếu bạn đăng nhập bằng Google, chúng tôi còn nhận tên, địa chỉ email và mã định danh tài khoản của bạn." },
+      { "title": "Để làm gì", "text": "Để tạo các bản ghi bạn yêu cầu và hiển thị chúng cho bạn. Chúng tôi không bán dữ liệu, không hiển thị quảng cáo dựa trên dữ liệu và không huấn luyện mô hình bằng giọng của bạn." },
+      { "title": "Giọng nói là dữ liệu sinh trắc học", "text": "Ở một số nước, mẫu giọng được coi là dữ liệu sinh trắc học. Chúng tôi chỉ xử lý khi có sự đồng ý của bạn, được đưa ra khi thêm giọng, và chỉ để tạo giọng đọc. Bạn có thể rút lại sự đồng ý bằng cách xóa giọng đó." },
+      { "title": "Dịch vụ đối tác", "text": "Nếu bạn cho phép bằng một ô đánh dấu riêng, mẫu giọng và văn bản sẽ được gửi đến dịch vụ giọng nói của bên thứ ba, nơi tạo bản ghi nhanh hơn. Không có sự cho phép này, chúng không được gửi đi và bản ghi được tạo trên các máy chủ do chúng tôi kiểm soát, một phần có thể là máy thuê. Thanh toán do nhà cung cấp thanh toán xử lý, và chúng tôi không thấy số thẻ." },
+      { "title": "Lưu trong bao lâu", "text": "Dữ liệu tài khoản được lưu đến khi bạn xóa. Giọng nói lưu khi chưa đăng nhập bị xóa sau 30 ngày." },
+      { "title": "Thống kê", "text": "Chúng tôi tự đếm lượt truy cập, không dùng bộ đếm bên thứ ba. Để làm vậy, chúng tôi dùng một mã ngẫu nhiên trong trình duyệt của bạn, cùng với địa chỉ trang và tên trang web bạn đến từ đó. Mã này không gắn với tài khoản của bạn." },
+      { "title": "Cookie", "text": "Một cookie giữ trạng thái đăng nhập của bạn, và trang không hoạt động nếu thiếu nó. Không có cookie quảng cáo." },
+      { "title": "Quyền của bạn", "text": "Bạn có thể nghe và tải dữ liệu của mình, xóa bất kỳ giọng nói hay bản ghi nào và xóa toàn bộ tài khoản trong menu tài khoản. Các tệp bị xóa ngay lập tức." }
+    ]
+  },
+  "terms": {
+    "metaTitle": "Điều khoản sử dụng",
+    "metaDescription": "Quy tắc của dịch vụ nhân bản giọng nói: được nhân bản giọng của ai, điều gì bị cấm, quyền với bản ghi, token và hoàn tiền.",
+    "title": "Điều khoản sử dụng",
+    "sections": [
+      { "title": "Ai được dùng dịch vụ", "text": "Người trưởng thành từ 18 tuổi trở lên. Khi dùng dịch vụ, bạn chấp nhận các điều khoản này." },
+      { "title": "Được nhân bản giọng của ai", "text": "Giọng của chính bạn, hoặc giọng của người đã cho phép rõ ràng. Bạn chịu trách nhiệm có sự cho phép đó và phải chứng minh được." },
+      { "title": "Điều gì bị cấm", "text": "Lừa dối người khác hoặc mạo danh, lừa đảo, quấy rối, phát ngôn giả thay cho người thật, vượt qua nhận dạng giọng nói và mọi điều pháp luật cấm. Chúng tôi xóa những bản ghi như vậy, đóng tài khoản và trả lời yêu cầu hợp pháp của cơ quan chức năng." },
+      { "title": "Quyền với bản ghi", "text": "Bản ghi thuộc về bạn trong phạm vi pháp luật cho phép, và bạn có thể dùng cho mục đích thương mại. Bạn chịu trách nhiệm về văn bản và về việc cho người nghe biết giọng là tổng hợp khi có yêu cầu." },
+      { "title": "Token và thanh toán", "text": "Token được dùng cho số ký tự văn bản của bạn. Nếu tạo bản ghi thất bại, token được hoàn tự động. Gói chưa dùng có thể được hoàn tiền trong vòng 14 ngày sau khi mua." },
+      { "title": "Chất lượng", "text": "Việc tạo giọng đọc và dịch là tự động và có thể có lỗi. Hãy kiểm tra bản ghi trước khi xuất bản. Dịch vụ được cung cấp nguyên trạng, không bảo đảm hoạt động liên tục." },
+      { "title": "Thay đổi", "text": "Chúng tôi có thể thay đổi các điều khoản này và sẽ đăng phiên bản mới trên trang này." }
+    ]
+  }
+}

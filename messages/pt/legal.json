@@ -1,0 +1,31 @@
+{
+  "privacy": {
+    "metaTitle": "Política de privacidade",
+    "metaDescription": "Quais dados o serviço de clonagem de voz guarda, quem os trata, por quanto tempo ficam guardados e como excluí-los.",
+    "title": "Política de privacidade",
+    "sections": [
+      { "title": "O que guardamos", "text": "Amostras de voz e seus nomes, os textos que você digita, as gravações prontas, e o saldo e as compras de tokens. Se você entra com o Google, também recebemos seu nome, seu e-mail e o identificador da sua conta." },
+      { "title": "Para quê", "text": "Para fazer as gravações que você pede e mostrá-las a você. Não vendemos dados, não exibimos publicidade com base neles e não treinamos modelos com a sua voz." },
+      { "title": "A voz como dado biométrico", "text": "Em alguns países, uma amostra de voz é considerada um dado biométrico. Nós a tratamos somente com o seu consentimento, dado ao adicionar uma voz, e somente para a síntese. Você pode retirar o consentimento excluindo a voz." },
+      { "title": "Serviços parceiros", "text": "Se você permitir na caixa de seleção própria, a amostra de voz e o texto são enviados a um serviço de fala de terceiros, que faz a gravação mais rápido. Sem essa permissão eles não são enviados, e a gravação é feita em servidores que controlamos, alguns dos quais podem ser alugados. Os pagamentos são processados por um provedor de pagamentos, e nós não vemos os números dos cartões." },
+      { "title": "Por quanto tempo os dados são guardados", "text": "Os dados de uma conta são guardados até você excluí-los. Uma voz salva sem entrar na conta é excluída após 30 dias." },
+      { "title": "Estatísticas", "text": "Contamos as visitas nós mesmos, sem contadores de terceiros. Para isso é usado um identificador aleatório no seu navegador, junto com o endereço da página e o nome do site de onde você veio. Ele não é vinculado à sua conta." },
+      { "title": "Cookies", "text": "Um cookie mantém você conectado, e o site não funciona sem ele. Não há cookies de publicidade." },
+      { "title": "Seus direitos", "text": "Você pode ouvir e baixar seus dados, excluir qualquer voz ou gravação e excluir a conta inteira no menu da conta. Os arquivos são excluídos imediatamente." }
+    ]
+  },
+  "terms": {
+    "metaTitle": "Termos de uso",
+    "metaDescription": "Regras do serviço de clonagem de voz: qual voz pode ser clonada, o que é proibido, direitos sobre as gravações, tokens e reembolsos.",
+    "title": "Termos de uso",
+    "sections": [
+      { "title": "Quem pode usar o serviço", "text": "Adultos, a partir de 18 anos. Ao usar o serviço, você aceita estes termos." },
+      { "title": "Qual voz pode ser clonada", "text": "A sua ou a de uma pessoa que deu permissão clara. Você é responsável por ter essa permissão e deve poder comprová-la." },
+      { "title": "O que é proibido", "text": "Enganar pessoas ou se passar por outra, fraude, assédio, declarações falsas em nome de pessoas reais, burlar a identificação por voz e tudo o que a lei proíbe. Excluímos essas gravações, encerramos as contas e respondemos às solicitações legais das autoridades." },
+      { "title": "Direitos sobre as gravações", "text": "As gravações pertencem a você na medida em que a lei permite, e você pode usá-las comercialmente. Você é responsável pelo texto e por informar aos ouvintes que a voz é sintética quando isso for exigido." },
+      { "title": "Tokens e pagamento", "text": "Os tokens são gastos nos caracteres do seu texto. Se uma gravação falhar, eles são devolvidos automaticamente. Pacotes não usados podem ser reembolsados em até 14 dias após a compra." },
+      { "title": "Qualidade", "text": "A síntese e a tradução são automáticas e podem conter erros. Confira as gravações antes de publicá-las. O serviço é oferecido como está, sem garantia de funcionamento ininterrupto." },
+      { "title": "Mudanças", "text": "Podemos alterar estes termos e publicaremos a nova versão nesta página." }
+    ]
+  }
+}

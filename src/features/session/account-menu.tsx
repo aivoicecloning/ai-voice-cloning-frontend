@@ -8,7 +8,7 @@ import { FREE_LIMITS } from "@/lib/site";
 import { GoogleButton } from "./google-button";
 import { useSession } from "./session";
 
-const item = "rounded-lg px-2 py-2 text-left transition-colors hover:bg-accent-soft";
+const item = "rounded-lg px-2 py-2 text-start transition-colors hover:bg-accent-soft";
 
 export function AccountMenu() {
   const t = useTranslations("account");

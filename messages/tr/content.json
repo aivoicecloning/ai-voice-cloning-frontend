@@ -1,0 +1,154 @@
+{
+  "home": {
+    "metaTitle": "Yapay zekâ ile ses klonlama: 30 dilde sizin sesiniz",
+    "metaDescription": "10 saniye konuşun, bir metin yazın ve aynı sesle dinleyin; özgün dilde ya da 30 başka dilde. Başlangıç için ücretsiz token.",
+    "title": "Sesiniz her şeyi söyleyebilir",
+    "lead": "Birkaç saniye kaydedin, bir metin yazın ve onu 30 dilden herhangi birinde kendi sesinizle dinleyin.",
+    "howTitle": "Kısa bir kayıttan hazır konuşmaya",
+    "steps": [
+      { "title": "Örnek verin", "text": "Mikrofona birkaç satır okuyun veya temiz bir kayıt yükleyin. On saniye yeterli, otuz saniye daha iyidir." },
+      { "title": "Metni yazın", "text": "Yazın, yapıştırın veya bir dosya açın. Başka bir dil seçerseniz metin okunmadan önce çevrilir." },
+      { "title": "Sesi alın", "text": "Bir iki dakika içinde kayıt listenizde olur. Dinleyin, MP3 olarak indirin ve istediğiniz yerde kullanın." }
+    ],
+    "useCasesTitle": "Klonlanmış sesle neler yapılıyor",
+    "useCaseMore": "Devamını oku",
+    "faqTitle": "Sorular ve yanıtlar",
+    "faq": [
+      { "question": "Ses klonlama nasıl çalışır?", "answer": "Bir konuşma modeli örneğinizi dinler ve sesi tanınır kılan özellikleri yakalar: tını, tempo ve konuşma biçimi. Ardından yeni bir metni aynı biçimde okur. Model sizin sesinizle eğitilmez; örnek yalnızca sentez sırasında kullanılır." },
+      { "question": "En iyi sonucu hangi kayıt verir?", "answer": "Tek kişi, sessiz bir oda, mikrofona sabit uzaklık ve müzik olmadan. Sonucun nasıl duyulmasını istiyorsanız öyle konuşun: sakin bir örnek sakin bir konuşma verir. MP3, WAV, M4A, OGG, FLAC ve WebM kabul edilir; 5 ile 30 saniye arası kullanılır." },
+      { "question": "Ses, bilmediğim bir dili konuşabilir mi?", "answer": "Evet. Dili seçin; metniniz çevrilir ve sizin sesinizle okunur. Hafif bir aksan kalabilir. Önemli metinleri ana dili o dil olan birine kontrol ettirin, çünkü makine çevirisi hata yapar." },
+      { "question": "Ücretsiz mi?", "answer": "Hesap açmadan ses kaydedebilir ve metin yazabilirsiniz. Sonucu dinlemek için Google ile giriş yapın: yeni hesap 3.000 ücretsiz token alır. Bir token bir karakterdir. Bitince paket satın alabilirsiniz; abonelik yoktur." },
+      { "question": "Sıradan metin okuma hizmetlerinden farkı ne?", "answer": "Sıradan hizmetler sabit bir spiker sesi listesiyle okur. Burada ses sizindir ve sizi tanıyanlar sesinizi tanır. Kendi sesinizi kullanmak istemezseniz hazır sesler de var." },
+      { "question": "Ses örneğimi kim dinleyebilir?", "answer": "Yalnızca siz. Örnek hesabınızda saklanır, diğer kullanıcılara gösterilmez ve model eğitiminde kullanılmaz. Bir sesi veya tüm hesabı istediğiniz zaman silebilirsiniz; dosyalar da birlikte silinir." },
+      { "question": "Başkasının sesini klonlayabilir miyim?", "answer": "Yalnızca o kişinin izniyle. İnsanları aldatmak veya başkası gibi davranmak için ses kopyalamak yasaktır ve böyle hesaplar kapatılır." }
+    ]
+  },
+  "useCases": {
+    "metaTitle": "Ses klonlama ne işe yarar: altı pratik örnek",
+    "metaDescription": "Sesli kitap, telefon desteği, dublaj, asistanlar, bloglar ve reklam: klonlanmış ses nerede zaman kazandırır ve nelere dikkat etmek gerekir.",
+    "title": "Klonlanmış ses nerede işe yarar",
+    "lead": "Her şeyi elle kaydetmenin çok uzun sürdüğü altı iş türü ve her biri için öneriler.",
+    "tryIt": "Kendi sesinizle deneyin",
+    "tipsTitle": "İyi sonuç nasıl alınır",
+    "otherTitle": "Diğer kullanım alanları",
+    "items": {
+      "audiobooks": {
+        "name": "Sesli kitaplar",
+        "summary": "Örneği bir kez okuyun, tüm kitabı seslendirin. Düzeltilen bir paragraf artık stüdyoda bir gün daha demek değil.",
+        "metaTitle": "Klonlanmış sesle sesli kitap anlatımı",
+        "metaDescription": "Bir metni yazarın kendi sesiyle sesli kitaba dönüştürün: metni hazırlama, tonu koruma ve yeniden kaydetmeden hataları düzeltme.",
+        "title": "Bir kitabı kendi sesinizle okuyun",
+        "intro": "Bir roman on saat ya da daha fazla hazır ses demektir ve bir saatlik ses genellikle birkaç saatlik kayıt ve düzenleme ister. Klonlanmış sesle yazar yine anlatıcıdır, ama mikrofonla değil metinle çalışır.",
+        "sections": [
+          { "title": "Düzeltmeler sorun olmaktan çıkar", "text": "Üçüncü bölümde bir isim mi değişti? O paragrafı yeniden oluşturup eskisinin yerine koyun. Ses, seviye ve ton aynı kalır; bir ay sonra mikrofona dönüldüğünde bunu sağlamak zordur." },
+          { "title": "Tek anlatıcı, birçok dil", "text": "Aynı ses çevrilmiş baskıyı da okuyabilir. Küçük bir yayınevi için bu, tam bir yapıma para ödemeden önce yabancı bir pazarı denemenin yoludur." },
+          { "title": "Diyaloglar", "text": "Birkaç ses oluşturun: biri anlatıcı, diğerleri ana karakterler için. Replikleri ayrı ayrı oluşturup herhangi bir ses düzenleyicide birleştirin." }
+        ],
+        "tips": ["Örneği sohbet tonunda değil, gelecekteki kitabın tonunda kaydedin.", "Kitabı paragraf paragraf seslendirin: kontrol etmesi ve değiştirmesi daha kolaydır.", "Nasıl okunduğu önemliyse sayıları ve kısaltmaları yazıyla yazın."],
+        "scene": [["Bölüm 1", "Nehir kıyısındaki ev"], ["Bölüm 2", "İsimsiz bir mektup"], ["Bölüm 3", "Kayıkçının bildikleri"]]
+      },
+      "customer-support": {
+        "name": "Müşteri desteği",
+        "summary": "Karşılama, menü ve duyurular tek bir sesle. Çalışma saatleri mi değişti? Yeni mesaj birkaç dakikada hazır.",
+        "metaTitle": "Telefon desteği ve sesli yanıt sistemi için mesajlar",
+        "metaDescription": "Telefon menülerini, karşılamaları ve duyuruları tek bir sesle kaydedin, dakikalar içinde güncelleyin ve spiker olmadan yeni diller ekleyin.",
+        "title": "Her aramada tek ses",
+        "intro": "Telefon mesajları yıllar içinde farklı kişilerce kaydedilir ve bu duyulur. Klonlanmış sesle menü, karşılama ve acil duyuru tek bir şirket gibi duyulur.",
+        "sections": [
+          { "title": "Aynı gün güncelleme", "text": "Tatiller, bir arıza, yeni bir şube: metni yazın ve dosyayı telefon sisteminize yükleyin. Tek bir cümle için spiker tutmaya gerek yok." },
+          { "title": "Müşterinin dilinde destek", "text": "Aynı mesajlar 30 dilde hazırlanabilir ve arayan kişi hangisini seçerse seçsin tanıdık bir ses duyar." },
+          { "title": "Gerçek bir çalışanın sesi", "text": "Yazılı onayıyla ses, müşterilerin zaten tanıdığı birine ait olabilir. Nerede kullanılacağını ve kişi ayrılınca ne olacağını önceden kararlaştırın." }
+        ],
+        "tips": ["Her mesajı yirmi saniyenin altında tutun.", "Önce işlemi, sonra tuşu söyleyin: “teslimat için biri tuşlayın”.", "Ülkenizin yasaları gerektiriyorsa arayanlara sesin sentetik olduğunu bildirin."],
+        "scene": [["Karşılama", "Merhaba, kliniğimizi aradınız"], ["Menü", "Randevu almak için biri tuşlayın"], ["Duyuru", "Cuma günü saat üçe kadar açığız"]]
+      },
+      "video-and-games": {
+        "name": "Video ve oyunlar",
+        "summary": "Senaryonun her yeni sürümünde herkesi stüdyoda toplamadan bir videoya dublaj yapın veya bir karakteri seslendirin.",
+        "metaTitle": "Yapay zekâ ile video dublajı ve oyun seslendirme",
+        "metaDescription": "Filmleri, kursları ve oyun karakterlerini özgün oyuncunun sesiyle başka dillere aktarın. Dakikalar içinde taslak, stüdyosuz bitmiş replik.",
+        "title": "Her dilde sesini koruyan karakterler",
+        "intro": "Dublaj oyuncunun yerini alır ve karakterin bir parçası onunla kaybolur. Klonlanmış ses başka bir dil konuşur ama tanınır kalır; taslak replikler senaryo yazılırken hazır olur.",
+        "sections": [
+          { "title": "Senaryo için taslaklar", "text": "Bir sahneyi kayıttan önce dinleyin. Kâğıtta iyi görünen ama kulağa yanlış gelen replikler, değiştirmenin bedeli yokken fark edilir." },
+          { "title": "Küçük ekip için yerelleştirme", "text": "Bağımsız bir oyunun beş dilde oyunculara bütçesi nadiren olur. Ekibinizin seslerini onaylarıyla klonlayın ve her sürümü kendiniz seslendirin." },
+          { "title": "Çok sayıda kısa replik", "text": "Muhafızlar, dükkâncılar ve yoldan geçenler yüzlerce cümle söyler. Bunları toplu hâlde oluşturun, canlı kaydı başrollere bırakın." }
+        ],
+        "tips": ["Sesin kullanımını oyuncuyla sözleşmede belirleyin: diller, projeler ve süre.", "Fısıltı, öfke veya sevinç için ayrı örnek hazırlayın; konuşma biçimi örnekten alınır.", "Kurguda pay bırakın: çevrilen bir replik üçte bir daha uzun olabilir."],
+        "scene": [["EN", "We should not have come here"], ["ES", "No debimos venir aquí"], ["DE", "Wir hätten nicht herkommen sollen"]]
+      },
+      "assistants": {
+        "name": "Kişisel asistanlar",
+        "summary": "Tanıdık bir sesle gelen hatırlatma daha çabuk fark edilir. Kendi sesini kaybeden kişilere de yardımcı olur.",
+        "metaTitle": "Asistanlar ve hatırlatmalar için tanıdık bir ses",
+        "metaDescription": "Ev asistanı için hatırlatmaları, yönergeleri ve cümleleri tanıdık bir sesle hazırlayın veya bir hastalık almadan önce kendi sesinizi koruyun.",
+        "title": "Yakınınız gibi konuşan teknoloji",
+        "intro": "Çoğu asistan aynı birkaç sesle konuşur. Tanıdık bir sesle söylenen cümlelere güvenmek daha kolaydır, özellikle çocuklar ve yaşlı yakınlar için.",
+        "sections": [
+          { "title": "Dikkat çeken hatırlatmalar", "text": "Kızının sesiyle “Anne, ilaç vaktin geldi” demek bir uyarı sesinden daha etkilidir. Bir dizi cümle hazırlayıp akıllı eve veya telefona ekleyin." },
+          { "title": "Bir sesi korumak", "text": "Bazı hastalıklar konuşmayı yavaş yavaş alır. Zamanında yapılan bir kayıt, kişinin bir cihaz aracılığıyla kendi sesiyle konuşmayı sürdürmesini sağlar." },
+          { "title": "Öğrenme ve yönergeler", "text": "Bir cihazın kullanım adımları, sakatlık sonrası egzersizler veya yabancı dil sözcükleri, tanıdığınız bir öğretmen okuyunca daha kolay izlenir." }
+        ],
+        "tips": ["Farklı günlerde birkaç örnek kaydedin: ses, ruh hâli ve yorgunlukla değişir.", "Her birinde tek düşünce olan kısa cümleler kullanın.", "Akrabalar dahil sesini kullandığınız herkesten onay alın."],
+        "scene": [["8:00", "Günaydın, ilaçlarını al"], ["13:30", "Sırtını esnetme zamanı"], ["19:00", "Ayşe’yi ara, bugün doğum günü"]]
+      },
+      "content-creators": {
+        "name": "Bloglar ve podcastler",
+        "summary": "Mikrofonu yeniden kurmadan bir dil sürçmesini düzeltin, bir yazıyı seslendirin ve daha çok dilde yayımlayın.",
+        "metaTitle": "Podcast, blog ve videolar için ses klonlama",
+        "metaDescription": "Bitmiş bir bölümdeki hataları düzeltin, yazıları sese dönüştürün ve videoları birçok dilde yayımlayın; hepsi yazarın kendi sesiyle.",
+        "title": "Daha sık yayımlayın, daha az kaydedin",
+        "intro": "Dinleyici bir insanı izler ve ses bunun büyük bir parçasıdır. Klon rutin işleri üstlenir: düzeltmeler, duyurular ve başka dillerdeki sürümler.",
+        "sections": [
+          { "title": "Kurgudan sonra düzeltmeler", "text": "Bitmiş bölümde yanlış bir tarih mi var? Tek bir cümle oluşturup yerine koyun. Kimsenin o günün odasını, mikrofonunu ve havasını yeniden kurması gerekmez." },
+          { "title": "Dinlenebilen yazılar", "text": "Her yazıya bir ses sürümü ekleyin. İşe giderken dinlenir ve ziyaretçi sayfada daha uzun kalır." },
+          { "title": "İkinci bir kitle", "text": "Aynı videoyu İngilizce veya İspanyolca olarak kendi sesinizle yayımlayın. En iyi içeriğinizle başlayın ve nasıl karşılandığını görün." }
+        ],
+        "tips": ["Örneği kendi bölümünüzden alın: eklenen kısım sese uyum sağlar.", "Oluşturmadan önce metni yüksek sesle okuyun: yazılı cümleler konuşma için çoğu zaman fazla uzundur.", "Dinleyicilere sentetik ses kullandığınızı söyleyin; çoğu platform bunu zorunlu tutar."],
+        "scene": [["02:14", "2019’da Lizbon’a taşındık"], ["02:19", "Düzeltildi: 2018’de"], ["02:23", "Ve bu her şeyi değiştirdi"]]
+      },
+      "advertising": {
+        "name": "Reklam",
+        "summary": "Bir reklamın tek sürümü yerine on sürümü. Önce metni deneyin, yayın ücretini sonra ödeyin.",
+        "metaTitle": "Reklamlar için farklı sürümlerde seslendirme",
+        "metaDescription": "Bir reklamın birçok sürümünü tek sesle hazırlayın, teklifleri deneyin ve stüdyo tutmadan önce kampanyayı başka ülkelere uyarlayın.",
+        "title": "Birine para ödemeden önce on sürümü deneyin",
+        "intro": "Bir teklifin sözleri çoğu zaman görüntüden daha belirleyicidir, ama yeniden kayıt çoğu denemeyi durdurur. Klonlanmış sesle yeni sürüm, onu yazmak kadar kolaydır.",
+        "sections": [
+          { "title": "Teklifleri karşılaştırın", "text": "Tek bir cümleyi değiştirip gerisini koruyun: aynı ses ve tempo karşılaştırmayı adil kılar. Kazanan daha sonra stüdyoda kaydedilebilir." },
+          { "title": "Yerel sürümler", "text": "Her şubenin şehir adı, adresi ve fiyatları tek bir metne eklenir ve her bölge kendi reklamını alır." },
+          { "title": "Yurt dışı kampanyaları", "text": "Kurucu veya markanın yüzü müşterilerle onların dilinde konuşur. Çeviriyi kontrol ettirin: şakalar ve deyimler nadiren aynı kalır." }
+        ],
+        "tips": ["Sesin reklamda kullanım haklarını ayrıca satın alın veya kararlaştırın; bu, klonlama onayıyla aynı şey değildir.", "Süreyi hesaba katın: otuz saniye yaklaşık yetmiş sözcüktür.", "Ülkenizin sentetik seslerle ilgili reklam kurallarını kontrol edin."],
+        "scene": [["A", "Bir saatte teslimat"], ["B", "Şimdi sipariş ver, yedide ye"], ["C", "Akşam yemeği çoktan yolda"]]
+      }
+    }
+  },
+  "pricingPage": {
+    "metaTitle": "Ses klonlama fiyatları: bir kez ödeyin, abonelik yok",
+    "metaDescription": "Başlangıç için ücretsiz token ve aboneliksiz paketler. Bir token bir karakterdir ve tokenların süresi dolmaz.",
+    "title": "Aylara değil, metne ödeyin",
+    "lead": "Bir token bir karakterdir. Paket bir kez satın alınır ve tokenların süresi dolmaz.",
+    "faq": [
+      { "question": "Bu ne kadar ses eder?", "answer": "Bin karakter yaklaşık bir dakikalık konuşmadır. Kesin süre dile ve sesin temposuna bağlıdır." },
+      { "question": "Çeviri ne kadar?", "answer": "Ek ücret yok. Hangi dilde okunursa okunsun, girdiğiniz metnin karakterleri için ödersiniz." },
+      { "question": "Bir kayıt başarısız olursa?", "answer": "Tokenlar hesabınıza otomatik olarak döner." }
+    ]
+  },
+  "about": {
+    "metaTitle": "Hizmet hakkında",
+    "metaDescription": "Ses klonlama hizmeti kimler için, kayıtları nasıl ele alıyor ve kodu neden açık.",
+    "title": "Kendi sesinizle konuşma için basit bir araç",
+    "sections": [
+      { "title": "Ne yapar", "text": "Hizmet kısa bir kayıttan sesi kopyalar ve onunla her metni özgün dilde ya da çevirerek okur. Tek sayfa, tek düğme vardır; önce kurs almanız gerekmez." },
+      { "title": "Sesinize nasıl davranır", "text": "Ses kişisel veridir, bu yüzden kurallar sıkıdır: örnekleri yalnızca sahibi görür, hiçbir modeli eğitmezler ve silmek gerçekten silmektir. Bir kaydı iş ortağı bir hizmetin yapması gerekiyorsa önce izin isteriz." },
+      { "title": "Açık kod", "text": "Sitenin ve sunucunun kodu AGPL lisansıyla açıktır. Herkes verilerin nasıl işlendiğini kontrol edebilir, değişiklik önerebilir veya kendi kopyasını çalıştırabilir." },
+      { "title": "Neye izin vermiyoruz", "text": "Sahibinin izni olmadan ses klonlamaya, dolandırıcılığa, başkası gibi davranmaya ve tacize. Bu kurallar kullanım koşullarında yer alır ve onları çiğneyen hesaplar kapatılır." }
+    ]
+  },
+  "notFound": {
+    "title": "Böyle bir sayfa yok",
+    "text": "Taşınmış olabilir veya adreste bir hata var.",
+    "home": "Ana sayfaya git"
+  }
+}

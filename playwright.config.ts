@@ -3,6 +3,7 @@ import { defineConfig, devices } from "@playwright/test";
 /** Needs a built site and a running backend, see README.md. */
 export default defineConfig({
   testDir: "e2e",
+  fullyParallel: true,
   use: {
     baseURL: process.env.SITE_URL ?? "http://localhost:3000",
     channel: "chrome",

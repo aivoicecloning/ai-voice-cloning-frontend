@@ -44,7 +44,7 @@ export function Player({ src }: { src: string }) {
         aria-valuetext={formatTime(time)}
         className="min-w-0 flex-1 accent-accent"
       />
-      <span className="w-10 text-right text-sm text-muted tabular-nums">{formatTime(isPlaying ? time : duration)}</span>
+      <span className="w-10 text-end text-sm text-muted tabular-nums">{formatTime(isPlaying ? time : duration)}</span>
     </div>
   );
 }

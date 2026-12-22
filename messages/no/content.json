@@ -1,0 +1,154 @@
+{
+  "home": {
+    "metaTitle": "Stemmekloning med KI på nett: stemmen din på 30 språk",
+    "metaDescription": "Ta opp 10 sekunder, skriv en tekst og hør den med samme stemme, på originalspråket eller på 30 andre. Gratis tokens å begynne med.",
+    "title": "Stemmen din kan si hva som helst",
+    "lead": "Ta opp noen sekunder, skriv en tekst og hør den med din egen stemme på et av 30 språk.",
+    "howTitle": "Fra kort opptak til ferdig tale",
+    "steps": [
+      { "title": "Gi en prøve", "text": "Les noen linjer i mikrofonen eller last opp et rent opptak. Ti sekunder er nok, tretti er bedre." },
+      { "title": "Skriv teksten", "text": "Skriv, lim inn eller åpne en fil. Velger du et annet språk, blir teksten oversatt før den leses opp." },
+      { "title": "Ta med deg lyden", "text": "Etter et minutt eller to ligger opptaket i listen din. Lytt, last ned MP3-filen og bruk den hvor du vil." }
+    ],
+    "useCasesTitle": "Hva folk bruker en klonet stemme til",
+    "useCaseMore": "Les mer",
+    "faqTitle": "Spørsmål og svar",
+    "faq": [
+      { "question": "Hvordan fungerer stemmekloning?", "answer": "En talemodell lytter til prøven din og fanger opp det som gjør stemmen gjenkjennelig: klang, tempo og måte å snakke på. Så leser den en ny tekst på samme måte. Modellen trenes ikke på stemmen din; prøven brukes bare mens talen lages." },
+      { "question": "Hvilket opptak gir best resultat?", "answer": "Én person, et stille rom, jevn avstand til mikrofonen og ingen musikk. Snakk slik resultatet skal høres ut: en rolig prøve gir rolig tale. MP3, WAV, M4A, OGG, FLAC og WebM godtas, og 5 til 30 sekunder brukes." },
+      { "question": "Kan stemmen snakke et språk jeg ikke kan?", "answer": "Ja. Velg språket, så blir teksten oversatt og lest med stemmen din. En lett aksent kan henge igjen. La en morsmålsbruker sjekke viktige tekster, for maskinoversettelse gjør feil." },
+      { "question": "Er det gratis?", "answer": "Du kan ta opp en stemme og skrive en tekst uten konto. For å høre resultatet logger du inn med Google: en ny konto får 3000 gratis tokens. Én token er ett tegn. Når de er brukt opp, kan du kjøpe en pakke; det finnes ikke noe abonnement." },
+      { "question": "Hvordan skiller det seg fra vanlig opplesning?", "answer": "Vanlige tjenester leser med et fast utvalg av opplesere. Her er stemmen din egen, og de som kjenner deg, kjenner deg igjen. Vil du ikke bruke din egen, finnes det også ferdige stemmer." },
+      { "question": "Hvem kan høre stemmeprøven min?", "answer": "Bare du. Prøven ligger på kontoen din, vises ikke til andre brukere og brukes ikke til å trene modeller. Du kan slette en stemme eller hele kontoen når som helst, og filene slettes samtidig." },
+      { "question": "Kan jeg klone stemmen til noen andre?", "answer": "Bare med tillatelse fra personen. Det er forbudt å kopiere en stemme for å lure folk eller utgi seg for å være en annen, og slike kontoer stenges." }
+    ]
+  },
+  "useCases": {
+    "metaTitle": "Hva stemmekloning kan brukes til: seks praktiske eksempler",
+    "metaDescription": "Lydbøker, telefonstøtte, dubbing, assistenter, blogger og reklame: hvor en klonet stemme sparer tid, og hva du bør passe på i hvert tilfelle.",
+    "title": "Der en klonet stemme hjelper",
+    "lead": "Seks typer arbeid der det tar for lang tid å ta opp alt for hånd, med råd for hver av dem.",
+    "tryIt": "Prøv med din egen stemme",
+    "tipsTitle": "Slik får du et godt resultat",
+    "otherTitle": "Andre bruksområder",
+    "items": {
+      "audiobooks": {
+        "name": "Lydbøker",
+        "summary": "Les en prøve én gang og gi hele boken stemme. Et rettet avsnitt betyr ikke lenger en ny dag i studio.",
+        "metaTitle": "Innlesing av lydbøker med en klonet stemme",
+        "metaDescription": "Gjør et manuskript til lydbok med forfatterens egen stemme: klargjør teksten, hold tonen jevn og rett feil uten å ta opp på nytt.",
+        "title": "Les inn en bok med din egen stemme",
+        "intro": "En roman er ti eller flere timer med ferdig lyd, og én time lyd krever som regel flere timer med opptak og redigering. Med en klonet stemme er forfatteren fortsatt oppleseren, men jobber med tekst i stedet for mikrofon.",
+        "sections": [
+          { "title": "Rettelser er ikke lenger et problem", "text": "Er et navn endret i kapittel tre? Lag avsnittet på nytt og sett det inn i stedet for det gamle. Stemme, volum og tone er de samme, noe som er vanskelig når man går tilbake til mikrofonen en måned senere." },
+          { "title": "Én oppleser, flere språk", "text": "Den samme stemmen kan lese en oversatt utgave. For et lite forlag er det en måte å prøve ut et utenlandsk marked på før man betaler for en full produksjon." },
+          { "title": "Dialoger", "text": "Lag flere stemmer: én for fortelleren og andre for hovedpersonene. Lag replikkene hver for seg og sett dem sammen i et hvilket som helst lydprogram." }
+        ],
+        "tips": ["Ta opp prøven i tonen boken skal ha, ikke i samtaletone.", "Arbeid avsnitt for avsnitt: de er lettere å sjekke og bytte ut.", "Skriv tall og forkortelser med ord når det er viktig hvordan de leses."],
+        "scene": [["Kapittel 1", "Huset ved elva"], ["Kapittel 2", "Et brev uten navn"], ["Kapittel 3", "Det fergemannen visste"]]
+      },
+      "customer-support": {
+        "name": "Kundestøtte",
+        "summary": "Hilsener, menyer og beskjeder med én stemme. Nye åpningstider? Den nye beskjeden er klar på noen minutter.",
+        "metaTitle": "Talebeskjeder for sentralbord og telefonstøtte",
+        "metaDescription": "Ta opp telefonmenyer, hilsener og beskjeder med én fast stemme, oppdater dem på noen minutter og legg til språk uten innleser.",
+        "title": "Én stemme i hver samtale",
+        "intro": "Telefonbeskjeder leses ofte inn av ulike personer gjennom årene, og det høres. Med en klonet stemme høres menyen, hilsenen og en viktig beskjed ut som én bedrift.",
+        "sections": [
+          { "title": "Oppdatert samme dag", "text": "Helligdager, et avbrudd, en ny avdeling: skriv teksten og last filen opp i telefonsystemet. Ingen innleser må bestilles for én setning." },
+          { "title": "Støtte på kundens språk", "text": "De samme beskjedene kan lages på 30 språk, og den som ringer, hører en kjent stemme uansett hvilket som velges." },
+          { "title": "Stemmen til en virkelig ansatt", "text": "Med skriftlig samtykke kan stemmen tilhøre en som kundene allerede kjenner. Avtal på forhånd hvor den skal brukes, og hva som skjer når personen slutter." }
+        ],
+        "tips": ["Hold hver beskjed under tjue sekunder.", "Si handlingen først og tasten etterpå: «for levering, trykk én».", "Fortell den som ringer at stemmen er syntetisk hvis loven i landet ditt krever det."],
+        "scene": [["Hilsen", "Hei, du har kommet til klinikken"], ["Meny", "Trykk én for å bestille time"], ["Beskjed", "På fredag har vi åpent til klokken tre"]]
+      },
+      "video-and-games": {
+        "name": "Video og spill",
+        "summary": "Dubb en video eller gi en figur stemme uten å samle alle i studio for hver nye versjon av manuset.",
+        "metaTitle": "Dubbing av videoer og stemmer til spill med KI",
+        "metaDescription": "Dubb filmer, kurs og spillfigurer på andre språk med stemmen til den opprinnelige skuespilleren. Utkast på minutter, ferdige replikker uten studio.",
+        "title": "Figurer som beholder stemmen på alle språk",
+        "intro": "Dubbing erstatter skuespilleren, og en del av figuren forsvinner. En klonet stemme snakker et annet språk og er fortsatt gjenkjennelig, og utkastene er klare mens manuset ennå skrives.",
+        "sections": [
+          { "title": "Utkast til manuset", "text": "Hør en scene før opptaket. Replikker som så bra ut på papiret og høres feil ut, oppdages i tide, når det ikke koster noe å endre dem." },
+          { "title": "Lokalisering for et lite team", "text": "Et uavhengig spill har sjelden budsjett til skuespillere på fem språk. Klon stemmene til rollebesetningen med deres samtykke og lag hver versjon selv." },
+          { "title": "Mange korte replikker", "text": "Vakter, butikkeiere og forbipasserende sier hundrevis av setninger. Lag dem i grupper, og spar studioopptaket til hovedrollene." }
+        ],
+        "tips": ["Avtal bruken av stemmen i kontrakten med skuespilleren: språk, prosjekter og varighet.", "Lag en egen prøve for hvisking, sinne eller glede, siden måten å snakke på hentes fra prøven.", "La det være litt rom i klippingen: en oversatt replikk kan være en tredjedel lengre."],
+        "scene": [["EN", "We should not have come here"], ["ES", "No debimos venir aquí"], ["DE", "Wir hätten nicht herkommen sollen"]]
+      },
+      "assistants": {
+        "name": "Personlige assistenter",
+        "summary": "En påminnelse med en kjent stemme blir raskere lagt merke til. Den hjelper også dem som holder på å miste sin egen stemme.",
+        "metaTitle": "En kjent stemme for assistenter og påminnelser",
+        "metaDescription": "Lag påminnelser, instruksjoner og setninger til en hjemmeassistent med en kjent stemme, eller ta vare på din egen før en sykdom tar den.",
+        "title": "Teknologi som høres ut som en du er glad i",
+        "intro": "De fleste assistenter snakker med de samme få stemmene. Setninger med en kjent stemme er lettere å stole på, særlig for barn og eldre slektninger.",
+        "sections": [
+          { "title": "Påminnelser som blir hørt", "text": "«Mamma, det er tid for tablettene» med datterens stemme virker bedre enn et pip. Lag et sett med setninger og legg dem inn i smarthuset eller telefonen." },
+          { "title": "Å ta vare på en stemme", "text": "Noen sykdommer tar talen gradvis. Med et opptak laget i tide kan man fortsette å snakke med sin egen stemme gjennom et apparat." },
+          { "title": "Læring og instruksjoner", "text": "Trinn for å bruke et apparat, øvelser etter en skade eller ord på et fremmed språk er lettere å følge når en lærer du kjenner, leser dem." }
+        ],
+        "tips": ["Ta opp flere prøver på ulike dager: stemmen endrer seg med humør og tretthet.", "Bruk korte setninger med én tanke i hver.", "Be om samtykke fra alle som eier en stemme du bruker, også slektninger."],
+        "scene": [["8:00", "God morgen, ta tablettene dine"], ["13:30", "På tide å strekke ryggen"], ["19:00", "Ring Anna, hun har bursdag"]]
+      },
+      "content-creators": {
+        "name": "Blogger og podkaster",
+        "summary": "Rett en forsnakkelse uten å rigge mikrofonen på nytt, gi en artikkel stemme og publiser på flere språk.",
+        "metaTitle": "Stemmekloning for podkaster, blogger og video",
+        "metaDescription": "Rett forsnakkelser i en ferdig episode, gjør artikler om til lyd og publiser videoer på flere språk, alt med skaperens egen stemme.",
+        "title": "Publiser oftere, ta opp mindre",
+        "intro": "Publikum følger et menneske, og stemmen er en stor del av det. En klone tar seg av rutinen: rettelser, kunngjøringer og versjoner på andre språk.",
+        "sections": [
+          { "title": "Rettelser etter klippingen", "text": "Feil dato i en ferdig episode? Lag én setning og sett den inn. Ingen trenger å gjenskape rommet, mikrofonen og stemningen fra den dagen." },
+          { "title": "Artikler til å lytte til", "text": "Legg til en lydversjon i hvert innlegg. Den høres på vei til jobb, og den besøkende blir lenger på siden." },
+          { "title": "Et nytt publikum", "text": "Publiser den samme videoen på engelsk eller spansk med din egen stemme. Begynn med det beste materialet ditt og se hvordan det blir mottatt." }
+        ],
+        "tips": ["Ta prøven fra din egen episode: da passer tillegget til lyden.", "Les teksten høyt før du lager lyden: skrevne setninger er ofte for lange for tale.", "Fortell publikum at du bruker en syntetisk stemme; de fleste plattformer krever det."],
+        "scene": [["02:14", "I 2019 flyttet vi til Lisboa"], ["02:19", "Rettet: i 2018"], ["02:23", "Og det forandret alt"]]
+      },
+      "advertising": {
+        "name": "Reklame",
+        "summary": "Ti versjoner av en reklame i stedet for én. Test ordlyden først, og betal for sendetiden etterpå.",
+        "metaTitle": "Reklamestemme i flere versjoner",
+        "metaDescription": "Lag mange versjoner av en reklame med én stemme, test tilbud og tilpass kampanjen til andre land før du bestiller studio.",
+        "title": "Test ti versjoner før du betaler for én",
+        "intro": "Ordene i et tilbud avgjør ofte mer enn bildet, men nye opptak stopper de fleste eksperimenter. Med en klonet stemme koster en ny versjon ikke mer enn å skrive den.",
+        "sections": [
+          { "title": "Sammenlign tilbud", "text": "Endre én setning og behold resten: samme stemme og tempo gjør sammenligningen rettferdig. Vinneren kan deretter tas opp i studio." },
+          { "title": "Lokale versjoner", "text": "Stedsnavn, adresser og priser for hver avdeling settes inn i ett manus, og hver region får sin egen reklame." },
+          { "title": "Kampanjer i utlandet", "text": "Grunnleggeren eller merkevarens ansikt snakker til kundene på deres språk. Få oversettelsen sjekket: vitser og faste uttrykk overlever sjelden." }
+        ],
+        "tips": ["Kjøp eller avtal rettighetene til stemmen i reklame separat; det er ikke det samme som samtykke til kloning.", "Ta høyde for lengden: tretti sekunder er omtrent sytti ord.", "Sjekk reklamereglene for syntetiske stemmer i landet ditt."],
+        "scene": [["A", "Levering på en time"], ["B", "Bestill nå, spis klokken sju"], ["C", "Middagen er allerede på vei"]]
+      }
+    }
+  },
+  "pricingPage": {
+    "metaTitle": "Priser på stemmekloning: betal én gang, uten abonnement",
+    "metaDescription": "Gratis tokens å begynne med og pakker uten abonnement. Én token er ett tegn, og tokens utløper aldri.",
+    "title": "Betal for tekst, ikke for måneder",
+    "lead": "Én token er ett tegn. En pakke kjøpes én gang, og tokens utløper ikke.",
+    "faq": [
+      { "question": "Hvor mye lyd er det?", "answer": "Tusen tegn er omtrent ett minutt tale. Den nøyaktige lengden avhenger av språket og tempoet i stemmen." },
+      { "question": "Hva koster en oversettelse?", "answer": "Ingenting ekstra. Du betaler for tegnene i teksten du skriver, uansett hvilket språk den leses på." },
+      { "question": "Hva om et opptak mislykkes?", "answer": "Tokens kommer automatisk tilbake til kontoen din." }
+    ]
+  },
+  "about": {
+    "metaTitle": "Om tjenesten",
+    "metaDescription": "Hvem stemmekloningstjenesten er for, hvordan den behandler opptak, og hvorfor koden er åpen.",
+    "title": "Et enkelt verktøy for tale med din egen stemme",
+    "sections": [
+      { "title": "Hva den gjør", "text": "Tjenesten kopierer en stemme fra et kort opptak og leser en hvilken som helst tekst med den, på originalspråket eller oversatt. Det er én side, én knapp og ikke noe kurs å ta først." },
+      { "title": "Hvordan den behandler stemmen din", "text": "En stemme er en personopplysning, så reglene er strenge: prøvene er bare synlige for eieren, de trener ingen modell, og slettet betyr slettet. Må et opptak lages av en partnertjeneste, spør vi om lov først." },
+      { "title": "Åpen kode", "text": "Koden til nettstedet og serveren er åpen under AGPL-lisensen. Alle kan sjekke hvordan data behandles, foreslå en endring eller kjøre sin egen kopi." },
+      { "title": "Hva vi ikke tillater", "text": "Kloning av en stemme uten eierens tillatelse, svindel, å utgi seg for å være en annen, og trakassering. Reglene står i bruksvilkårene, og kontoer som bryter dem, stenges." }
+    ]
+  },
+  "notFound": {
+    "title": "Siden finnes ikke",
+    "text": "Den kan være flyttet, eller det er en feil i adressen.",
+    "home": "Gå til forsiden"
+  }
+}

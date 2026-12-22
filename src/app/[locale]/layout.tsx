@@ -8,7 +8,7 @@ import { JsonLd } from "@/components/json-ld";
 
 import { PageViews } from "@/features/analytics/page-views";
 import { SessionProvider } from "@/features/session/session";
-import { routing } from "@/i18n/routing";
+import { directionOf, routing } from "@/i18n/routing";
 import { absoluteUrl } from "@/lib/seo";
 import { site } from "@/lib/site";
 import { THEME_KEY } from "@/lib/theme";
@@ -41,7 +41,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[locale]">)
   const { account, admin, dialog, errors, nav, newVoice, pricing, signIn, studio } = await getMessages();
 
   return (
-    <html lang={locale} className={onest.variable} suppressHydrationWarning>
+    <html lang={locale} dir={directionOf(locale)} className={onest.variable} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
       </head>

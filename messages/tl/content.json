@@ -1,0 +1,154 @@
+{
+  "home": {
+    "metaTitle": "AI voice cloning online: boses mo sa 30 wika",
+    "metaDescription": "Mag-record ng 10 segundo, mag-type ng teksto, at pakinggan ito sa parehong boses, sa orihinal o sa 30 pang wika. May libreng token sa simula.",
+    "title": "Kayang sabihin ng boses mo ang kahit ano",
+    "lead": "Mag-record ng ilang segundo, mag-type ng teksto, at pakinggan ito sa sarili mong boses sa alinman sa 30 wika.",
+    "howTitle": "Mula maikling recording hanggang tapos na audio",
+    "steps": [
+      { "title": "Magbigay ng sample", "text": "Magbasa ng ilang linya sa mikropono o mag-upload ng malinaw na recording. Sapat na ang sampung segundo, mas mabuti ang tatlumpu." },
+      { "title": "Isulat ang teksto", "text": "I-type, i-paste, o magbukas ng file. Kung pipili ka ng ibang wika, isasalin muna ang teksto bago basahin." },
+      { "title": "Kunin ang audio", "text": "Sa loob ng isa o dalawang minuto, nasa listahan mo na ang recording. Pakinggan, i-download ang MP3, at gamitin kahit saan." }
+    ],
+    "useCasesTitle": "Ano ang ginagawa ng mga tao sa na-clone na boses",
+    "useCaseMore": "Magbasa pa",
+    "faqTitle": "Mga tanong at sagot",
+    "faq": [
+      { "question": "Paano gumagana ang voice cloning?", "answer": "Pinapakinggan ng speech model ang sample mo at kinukuha ang mga nagpapakilala sa boses: tunog, bilis, at paraan ng pagsasalita. Pagkatapos, binabasa nito ang bagong teksto sa ganoong paraan. Hindi sinasanay ang model sa boses mo; ginagamit lang ang sample habang gumagawa ng pagsasalita." },
+      { "question": "Anong recording ang may pinakamagandang resulta?", "answer": "Isang tao, tahimik na silid, pantay na layo sa mikropono, at walang musika. Magsalita sa paraang gusto mong marinig sa resulta: kalmado ang kalalabasan ng kalmadong sample. Puwede ang MP3, WAV, M4A, OGG, FLAC, at WebM, at 5 hanggang 30 segundo ang ginagamit." },
+      { "question": "Kaya bang magsalita ng boses sa wikang hindi ko alam?", "answer": "Oo. Pumili ng wika, at isasalin ang teksto mo at babasahin sa boses mo. Maaaring may kaunting punto. Ipasuri sa katutubong nagsasalita ang mahahalagang teksto, dahil puwedeng magkamali ang machine translation." },
+      { "question": "Libre ba ito?", "answer": "Puwede kang mag-record ng boses at magsulat ng teksto nang walang account. Para marinig ang resulta, mag-sign in gamit ang Google: may 3,000 libreng token ang bagong account. Ang isang token ay isang character ng teksto. Kapag naubos, puwede kang bumili ng package; walang subscription." },
+      { "question": "Ano ang kaibahan nito sa karaniwang text to speech?", "answer": "Nagbabasa ang karaniwang serbisyo gamit ang iilang nakatakdang boses ng tagapagbalita. Dito, sa iyo ang boses, at makikilala ito ng mga kakilala mo. May mga handang boses din kung ayaw mong gamitin ang sa iyo." },
+      { "question": "Sino ang makakarinig ng sample ng boses ko?", "answer": "Ikaw lang. Nasa account mo ang sample, hindi ito ipinapakita sa ibang user, at hindi ginagamit sa pagsasanay ng mga model. Puwede mong burahin ang boses o ang buong account anumang oras, at kasamang mabubura ang mga file." },
+      { "question": "Puwede ko bang i-clone ang boses ng ibang tao?", "answer": "Kung may pahintulot lang ng taong iyon. Bawal kumopya ng boses para manlinlang o magpanggap na ibang tao, at isinasara ang ganoong mga account." }
+    ]
+  },
+  "useCases": {
+    "metaTitle": "Mga gamit ng voice cloning: anim na halimbawa",
+    "metaDescription": "Audiobook, suporta sa telepono, dubbing, assistant, blog, at patalastas: kung saan nakakatipid ng oras ang na-clone na boses at ano ang dapat bantayan.",
+    "title": "Kung saan nakakatulong ang na-clone na boses",
+    "lead": "Anim na uri ng gawain na masyadong matagal kung ikaw mismo ang magre-record ng lahat, may payo para sa bawat isa.",
+    "tryIt": "Subukan sa boses mo",
+    "tipsTitle": "Paano makakuha ng magandang resulta",
+    "otherTitle": "Iba pang gamit",
+    "items": {
+      "audiobooks": {
+        "name": "Mga audiobook",
+        "summary": "Basahin nang isang beses ang sample at bigyan ng boses ang buong aklat. Ang pagtatama ng talata ay hindi na isa pang araw sa studio.",
+        "metaTitle": "Pagsasalaysay ng audiobook gamit ang na-clone na boses",
+        "metaDescription": "Gawing audiobook ang manuskrito sa boses ng may-akda: paano ihanda ang teksto, panatilihin ang tono, at magtama nang hindi nagre-record ulit.",
+        "title": "Isalaysay ang aklat sa sarili mong boses",
+        "intro": "Ang isang nobela ay sampung oras o higit pang tapos na audio, at bawat oras ay karaniwang ilang oras ng recording at pag-edit. Sa na-clone na boses, ang may-akda pa rin ang tagapagsalaysay, pero teksto ang hawak at hindi mikropono.",
+        "sections": [
+          { "title": "Hindi na problema ang mga pagbabago", "text": "May pangalang nagbago sa ikatlong kabanata? Gawin ulit ang talatang iyon at ilagay sa dating puwesto. Pareho pa rin ang boses, lakas, at tono, na mahirap makuha kapag bumalik sa mikropono pagkaraan ng isang buwan." },
+          { "title": "Isang tagapagsalaysay, maraming wika", "text": "Kayang basahin ng parehong boses ang isinaling edisyon. Para sa maliit na publisher, paraan ito para subukan ang merkado sa ibang bansa bago magbayad ng buong produksiyon." },
+          { "title": "Mga diyalogo", "text": "Gumawa ng ilang boses: isa para sa tagapagsalaysay at iba para sa mga pangunahing tauhan. Gawin nang hiwalay ang mga linya at pagsamahin sa kahit anong audio editor." }
+        ],
+        "tips": ["I-record ang sample sa estilo ng aklat, hindi sa paraan ng kuwentuhan.", "Gawin ang aklat kada talata: mas madaling suriin at palitan.", "Isulat sa salita ang mga numero at daglat kapag mahalaga ang pagbasa."],
+        "scene": [["Kabanata 1", "Ang bahay sa tabi ng ilog"], ["Kabanata 2", "Isang liham na walang pangalan"], ["Kabanata 3", "Ang alam ng bangkero"]]
+      },
+      "customer-support": {
+        "name": "Suporta sa kustomer",
+        "summary": "Mga pagbati, menu, at anunsiyo sa iisang boses. Nagbago ang oras ng bukas? Handa ang bagong mensahe sa ilang minuto.",
+        "metaTitle": "Mga mensahe para sa suporta sa telepono at IVR",
+        "metaDescription": "I-record ang mga menu, pagbati, at anunsiyo sa iisang boses, i-update sa ilang minuto, at magdagdag ng wika nang walang tagapagbalita.",
+        "title": "Iisang boses sa bawat tawag",
+        "intro": "Madalas na iba-ibang tao ang nagre-record ng mga mensahe sa telepono sa paglipas ng mga taon, at halata iyon. Sa na-clone na boses, iisang kompanya ang dating ng mga menu, pagbati, at agarang anunsiyo.",
+        "sections": [
+          { "title": "Mga update sa mismong araw", "text": "Mga holiday, aberya, bagong sangay: i-type ang teksto at i-upload ang file sa sistema ng telepono. Hindi kailangang mag-book ng tagapagbalita para sa isang pangungusap." },
+          { "title": "Suporta sa wika ng kustomer", "text": "Puwedeng ihanda ang parehong mensahe sa 30 wika, at pamilyar na boses ang maririnig ng tumatawag anuman ang piliin niya." },
+          { "title": "Boses ng tunay na empleyado", "text": "Kung may nakasulat na pahintulot, puwedeng sa taong kilala na ng mga kustomer ang boses. Magkasundo muna kung saan ito gagamitin at ano ang mangyayari kapag umalis ang taong iyon." }
+        ],
+        "tips": ["Panatilihing mas maikli sa dalawampung segundo ang isang mensahe.", "Sabihin muna ang aksiyon at saka ang numero: “para sa delivery, pindutin ang isa”.", "Sabihin sa mga tumatawag na sintetiko ang boses kung hinihingi ito ng batas sa inyong bansa."],
+        "scene": [["Pagbati", "Hello, tumawag ka sa klinika"], ["Menu", "Para magpa-appointment, pindutin ang isa"], ["Anunsiyo", "Sa Biyernes, bukas kami hanggang alas-tres"]]
+      },
+      "video-and-games": {
+        "name": "Video at laro",
+        "summary": "Mag-dub ng video o bigyan ng boses ang mga tauhan nang hindi tinitipon ang lahat sa studio sa bawat bagong bersiyon ng script.",
+        "metaTitle": "AI dubbing ng video at mga boses sa laro",
+        "metaDescription": "I-dub ang mga pelikula, kurso, at tauhan sa laro sa ibang wika gamit ang boses ng orihinal na aktor. Mga draft sa ilang minuto, walang studio.",
+        "title": "Mga tauhang hindi nagbabago ang boses sa anumang wika",
+        "intro": "Pinapalitan ng dubbing ang aktor, at nawawala ang bahagi ng tauhan. Nagsasalita ng ibang wika ang na-clone na boses at nakikilala pa rin, at handa ang draft habang isinusulat pa ang script.",
+        "sections": [
+          { "title": "Mga draft para sa script", "text": "Pakinggan ang eksena bago ang recording. Maagang nakikita ang linyang maganda sa papel pero hindi natural pakinggan, habang walang gastos ang pagbabago." },
+          { "title": "Lokalisasyon para sa maliliit na team", "text": "Bihirang may badyet ang mga indie na laro para sa mga aktor sa limang wika. I-clone ang boses ng mga aktor ninyo nang may pahintulot nila at gawin mismo ang bawat bersiyon." },
+          { "title": "Maraming maiikling linya", "text": "Daan-daang pangungusap ang sinasabi ng mga guwardiya, tindero, at dumadaan. Gawin ang mga ito nang maramihan, at ilaan ang live na recording sa mga pangunahing papel." }
+        ],
+        "tips": ["Isulat sa kontrata ng aktor ang paggamit ng boses: mga wika, proyekto, at tagal.", "Gumawa ng hiwalay na sample para sa bulong, galit, o tuwa, dahil sa sample kinukuha ang paraan ng pagsasalita.", "Mag-iwan ng palugit sa pag-edit: puwedeng sangkatlong mas mahaba ang isinaling linya."],
+        "scene": [["EN", "We should not have come here"], ["ES", "No debimos venir aquí"], ["DE", "Wir hätten nicht herkommen sollen"]]
+      },
+      "assistants": {
+        "name": "Mga personal na assistant",
+        "summary": "Mas napapansin ang paalala sa pamilyar na boses. Nakakatulong din ito sa mga unti-unting nawawalan ng boses.",
+        "metaTitle": "Pamilyar na boses para sa mga assistant at paalala",
+        "metaDescription": "Maghanda ng mga paalala, tagubilin, at linya para sa home assistant sa pamilyar na boses, o itabi ang boses mo bago ito kunin ng sakit.",
+        "title": "Teknolohiyang parang mahal mo sa buhay ang boses",
+        "intro": "Iilang pare-parehong boses ang gamit ng karamihan ng assistant. Mas pinagkakatiwalaan ang linya sa kilalang boses, lalo na ng mga bata at nakatatandang kamag-anak.",
+        "sections": [
+          { "title": "Mga paalalang napapansin", "text": "Mas mabisa ang “Nay, oras na para sa gamot” sa boses ng anak kaysa sa isang tunog. Maghanda ng ilang linya at idagdag sa smart home o telepono." },
+          { "title": "Pagtatabi ng boses", "text": "May mga sakit na unti-unting kumukuha ng kakayahang magsalita. Sa recording na ginawa nang maaga, patuloy na makakapagsalita ang tao sa sarili niyang boses sa tulong ng device." },
+          { "title": "Pag-aaral at mga tagubilin", "text": "Mas madaling sundan ang mga hakbang sa device, ehersisyo pagkatapos ng pinsala, o mga salita sa ibang wika kapag binabasa ng gurong kilala mo." }
+        ],
+        "tips": ["Mag-record ng ilang sample sa magkakaibang araw: nagbabago ang boses ayon sa damdamin at pagod.", "Gumamit ng maiikling pangungusap, isang ideya bawat isa.", "Humingi ng pahintulot sa lahat ng ginagamitan mo ng boses, pati sa mga kamag-anak."],
+        "scene": [["8:00", "Magandang umaga, inumin mo ang gamot"], ["13:30", "Oras na para mag-unat ng likod"], ["19:00", "Tawagan si Anna, kaarawan niya ngayon"]]
+      },
+      "content-creators": {
+        "name": "Mga blog at podcast",
+        "summary": "Itama ang pagkakamali nang hindi inaayos ulit ang mikropono, bigyan ng boses ang mga artikulo, at maglabas sa mas maraming wika.",
+        "metaTitle": "Voice cloning para sa mga podcast, blog, at video",
+        "metaDescription": "Itama ang mga mali sa tapos na episode, gawing audio ang mga artikulo, at maglabas ng video sa ilang wika, lahat sa boses ng may-akda.",
+        "title": "Mas madalas maglabas, mas kaunting recording",
+        "intro": "Tao ang sinusubaybayan ng madla, at malaking bahagi niyon ang boses. Sinasalo ng kopya ang paulit-ulit na gawain: mga pagtatama, anunsiyo, at bersiyon sa ibang wika.",
+        "sections": [
+          { "title": "Pagtatama pagkatapos ng pag-edit", "text": "Maling petsa sa tapos nang episode? Gumawa ng isang pangungusap at ilagay sa puwesto. Walang kailangang umulit ng silid, mikropono, at damdamin ng araw na iyon." },
+          { "title": "Mga artikulong puwedeng pakinggan", "text": "Magdagdag ng audio sa bawat post. Pinapakinggan ito ng mga tao papunta sa trabaho, at mas matagal na nananatili sa page ang mga bisita." },
+          { "title": "Pangalawang madla", "text": "Ilabas ang parehong video sa Ingles o Espanyol sa sarili mong boses. Magsimula sa pinakamagagandang gawa at tingnan ang tugon." }
+        ],
+        "tips": ["Kumuha ng sample sa sarili mong episode: babagay sa tunog ang isisingit.", "Basahin nang malakas ang teksto bago gumawa: madalas masyadong mahaba para bigkasin ang mga nakasulat na pangungusap.", "Sabihin sa madla na gumagamit ka ng sintetikong boses; hinihingi ito ng karamihan ng platform."],
+        "scene": [["02:14", "Noong 2019, lumipat kami sa Lisbon"], ["02:19", "Itinama: noong 2018"], ["02:23", "At nagbago ang lahat dahil doon"]]
+      },
+      "advertising": {
+        "name": "Patalastas",
+        "summary": "Sampung bersiyon ng patalastas sa halip na isa. Subukan muna ang mga salita, saka magbayad ng airtime.",
+        "metaTitle": "Mga voice-over ng patalastas sa maraming bersiyon",
+        "metaDescription": "Maghanda ng maraming bersiyon ng patalastas sa iisang boses, subukan ang mga alok, at iakma ang kampanya sa ibang bansa bago mag-book ng studio.",
+        "title": "Subukan ang sampung bersiyon bago magbayad ng isa",
+        "intro": "Madalas na mas mahalaga ang mga salita ng alok kaysa sa larawan, pero napipigil ng muling recording ang karamihan ng pagsubok. Sa na-clone na boses, pagta-type lang ang bagong bersiyon.",
+        "sections": [
+          { "title": "Paghambingin ang mga alok", "text": "Baguhin ang isang pangungusap at iwan ang iba: patas ang paghahambing dahil pareho ang boses at bilis. Puwedeng i-record sa studio ang nanalo." },
+          { "title": "Mga lokal na bersiyon", "text": "Inilalagay sa isang script ang lungsod, address, at presyo ng bawat sangay, at may sariling patalastas ang bawat lugar." },
+          { "title": "Mga kampanya sa ibang bansa", "text": "Kinakausap ng tagapagtatag o mukha ng brand ang mga kustomer sa wika nila. Ipasuri ang salin: bihirang makaligtas ang mga biro at idyoma." }
+        ],
+        "tips": ["Bilhin o pagkasunduan nang hiwalay ang karapatan sa boses para sa patalastas; iba ito sa pahintulot na mag-clone.", "Isaalang-alang ang haba: mga pitumpung salita ang tatlumpung segundo.", "Tingnan ang mga patakaran sa patalastas ng inyong bansa tungkol sa sintetikong boses."],
+        "scene": [["A", "Delivery sa loob ng isang oras"], ["B", "Umorder ngayon, kumain nang alas-siyete"], ["C", "Papunta na ang hapunan"]]
+      }
+    }
+  },
+  "pricingPage": {
+    "metaTitle": "Presyo ng voice cloning: isang bayad, walang subscription",
+    "metaDescription": "May libreng token sa simula at mga package na walang subscription. Isang character ang isang token, at hindi nag-e-expire ang mga token.",
+    "title": "Magbayad para sa teksto, hindi para sa buwan",
+    "lead": "Isang character ng teksto ang isang token. Isang beses binibili ang mga package, at hindi nag-e-expire ang mga token.",
+    "faq": [
+      { "question": "Gaano karaming audio iyon?", "answer": "Halos isang minutong pagsasalita ang isang libong character. Depende sa wika at bilis ng boses ang eksaktong haba." },
+      { "question": "Magkano ang pagsasalin?", "answer": "Walang dagdag. Babayaran mo ang mga character ng inilagay na teksto, saanmang wika ito basahin." },
+      { "question": "Paano kung mabigo ang recording?", "answer": "Kusang babalik sa account mo ang mga token." }
+    ]
+  },
+  "about": {
+    "metaTitle": "Tungkol sa serbisyo",
+    "metaDescription": "Para kanino ang serbisyong ito ng voice cloning, paano nito inaasikaso ang mga recording, at bakit bukas ang code nito.",
+    "title": "Isang simpleng tool para magsalita sa sarili mong boses",
+    "sections": [
+      { "title": "Ano ang ginagawa nito", "text": "Kinokopya ng serbisyo ang boses mula sa maikling recording at binabasa rito ang anumang teksto, sa orihinal na wika o sa salin. May isang page, isang button, at walang kursong kailangang tapusin muna." },
+      { "title": "Paano namin tinatrato ang boses mo", "text": "Personal na data ang boses, kaya mahigpit ang mga patakaran: ang may-ari lang ang nakakakita ng sample, hindi ito nagsasanay ng anumang model, at ang binura ay talagang binura. Kung kailangang partner na serbisyo ang gumawa ng recording, humihingi muna kami ng pahintulot." },
+      { "title": "Bukas na code", "text": "Bukas sa ilalim ng lisensiyang AGPL ang code ng site at server. Puwedeng suriin ng sinuman kung paano inaasikaso ang data, magmungkahi ng pagbabago, o magpatakbo ng sariling kopya." },
+      { "title": "Ang hindi namin pinapayagan", "text": "Pag-clone ng boses nang walang pahintulot ng may-ari, panloloko, pagpapanggap, at panliligalig. Nasa mga tuntunin ng paggamit ang mga patakaran, at isinasara ang mga account na lumalabag." }
+    ]
+  },
+  "notFound": {
+    "title": "Walang ganitong page",
+    "text": "Baka inilipat na ito, o may mali sa address.",
+    "home": "Pumunta sa home"
+  }
+}

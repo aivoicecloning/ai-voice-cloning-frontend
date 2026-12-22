@@ -1,0 +1,154 @@
+{
+  "home": {
+    "metaTitle": "Kunakili sauti kwa AI: sauti yako katika lugha 30",
+    "metaDescription": "Rekodi sekunde 10, andika maandishi na uyasikie kwa sauti ileile, katika lugha ya asili au lugha nyingine 30. Kuna tokeni za bure za kuanzia.",
+    "title": "Sauti yako inaweza kusema chochote",
+    "lead": "Rekodi sekunde chache, andika maandishi na uyasikie kwa sauti yako mwenyewe katika yoyote kati ya lugha 30.",
+    "howTitle": "Kutoka rekodi fupi hadi usemi uliokamilika",
+    "steps": [
+      { "title": "Toa sampuli", "text": "Soma mistari michache kwenye maikrofoni au pakia rekodi safi. Sekunde kumi zinatosha, thelathini ni bora zaidi." },
+      { "title": "Andika maandishi", "text": "Andika, bandika au fungua faili. Ukichagua lugha nyingine, maandishi hutafsiriwa kabla ya kusomwa." },
+      { "title": "Chukua sauti", "text": "Baada ya dakika moja au mbili rekodi iko kwenye orodha yako. Isikilize, pakua MP3 na uitumie popote." }
+    ],
+    "useCasesTitle": "Watu wanatengeneza nini kwa sauti iliyonakiliwa",
+    "useCaseMore": "Soma zaidi",
+    "faqTitle": "Maswali na majibu",
+    "faq": [
+      { "question": "Kunakili sauti hufanyaje kazi?", "answer": "Modeli ya usemi husikiliza sampuli yako na kunasa kinachofanya sauti itambulike: rangi ya sauti, kasi na namna ya kuzungumza. Kisha husoma maandishi mapya kwa namna hiyo. Modeli haifunzwi kwa sauti yako; sampuli hutumika tu wakati usemi unatengenezwa." },
+      { "question": "Ni rekodi gani hutoa matokeo bora?", "answer": "Mtu mmoja, chumba tulivu, umbali uleule kutoka kwa maikrofoni na bila muziki. Zungumza kama unavyotaka matokeo yasikike: sampuli tulivu hutoa usemi tulivu. MP3, WAV, M4A, OGG, FLAC na WebM zinakubalika, na kati ya sekunde 5 na 30 hutumika." },
+      { "question": "Je, sauti inaweza kuzungumza lugha nisiyoijua?", "answer": "Ndiyo. Chagua lugha, na maandishi yako yatatafsiriwa na kusomwa kwa sauti yako. Lafudhi kidogo inaweza kubaki. Mwombe mzungumzaji asilia akague maandishi muhimu, kwa sababu tafsiri ya mashine inaweza kukosea." },
+      { "question": "Je, ni bure?", "answer": "Unaweza kurekodi sauti na kuandika maandishi bila akaunti. Ili kusikia matokeo, ingia kwa Google: akaunti mpya hupata tokeni 3,000 za bure. Tokeni moja ni herufi moja ya maandishi. Zikiisha, unaweza kununua kifurushi; hakuna usajili wa kila mwezi." },
+      { "question": "Inatofautianaje na kisoma maandishi cha kawaida?", "answer": "Huduma ya kawaida husoma kwa sauti chache maalum za watangazaji. Hapa sauti ni yako, na watu wanaokujua wataitambua. Pia kuna sauti zilizo tayari ikiwa hutaki kutumia yako." },
+      { "question": "Nani anaweza kusikia sampuli ya sauti yangu?", "answer": "Wewe tu. Sampuli iko kwenye akaunti yako, haionyeshwi kwa watumiaji wengine na haitumiki kufunza modeli. Unaweza kufuta sauti au akaunti nzima wakati wowote, na faili hufutwa pamoja nayo." },
+      { "question": "Naweza kunakili sauti ya mtu mwingine?", "answer": "Kwa ruhusa ya mtu huyo tu. Ni marufuku kunakili sauti ili kudanganya watu au kujifanya mtu mwingine, na akaunti za aina hiyo hufungwa." }
+    ]
+  },
+  "useCases": {
+    "metaTitle": "Matumizi ya kunakili sauti: mifano sita halisi",
+    "metaDescription": "Vitabu vya sauti, huduma kwa simu, kutia sauti video, wasaidizi, blogu na matangazo: wapi sauti iliyonakiliwa huokoa muda na nini cha kuzingatia.",
+    "title": "Wapi sauti iliyonakiliwa husaidia",
+    "lead": "Aina sita za kazi zinazochukua muda mrefu mno ukirekodi kila kitu mwenyewe, pamoja na ushauri kwa kila moja.",
+    "tryIt": "Jaribu kwa sauti yako",
+    "tipsTitle": "Jinsi ya kupata matokeo mazuri",
+    "otherTitle": "Matumizi mengine",
+    "items": {
+      "audiobooks": {
+        "name": "Vitabu vya sauti",
+        "summary": "Soma sampuli mara moja na upe kitabu kizima sauti. Kurekebisha aya hakumaanishi tena siku nyingine studioni.",
+        "metaTitle": "Usimulizi wa vitabu kwa sauti iliyonakiliwa",
+        "metaDescription": "Geuza muswada kuwa kitabu cha sauti kwa sauti ya mwandishi: jinsi ya kuandaa maandishi, kudumisha toni na kusahihisha bila kurekodi tena.",
+        "title": "Simulia kitabu kwa sauti yako mwenyewe",
+        "intro": "Riwaya ni saa kumi au zaidi za sauti iliyokamilika, na kila saa kwa kawaida huchukua saa kadhaa za kurekodi na kuhariri. Kwa sauti iliyonakiliwa, mwandishi hubaki msimulizi, lakini hufanya kazi na maandishi badala ya maikrofoni.",
+        "sections": [
+          { "title": "Marekebisho si tatizo tena", "text": "Jina limebadilika katika sura ya tatu? Tengeneza aya hiyo tena na uiweke mahali pake. Sauti, ukubwa wake na toni hubaki vilevile, jambo gumu kupata unaporudi kwenye maikrofoni baada ya mwezi." },
+          { "title": "Msimulizi mmoja, lugha nyingi", "text": "Sauti ileile inaweza kusoma toleo lililotafsiriwa. Kwa mchapishaji mdogo, ni njia ya kujaribu soko la nje kabla ya kulipia utayarishaji kamili." },
+          { "title": "Mazungumzo", "text": "Tengeneza sauti kadhaa: moja ya msimulizi na nyingine za wahusika wakuu. Tengeneza mistari kando kando kisha uiunganishe kwenye kihariri chochote cha sauti." }
+        ],
+        "tips": ["Rekodi sampuli kwa mtindo wa kitabu, si wa mazungumzo ya kawaida.", "Fanyia kazi kitabu aya kwa aya: ni rahisi kukagua na kubadilisha.", "Andika namba na vifupisho kwa maneno pale usomaji wake unapokuwa muhimu."],
+        "scene": [["Sura ya 1", "Nyumba kando ya mto"], ["Sura ya 2", "Barua isiyo na jina"], ["Sura ya 3", "Alichojua mwenye mashua"]]
+      },
+      "customer-support": {
+        "name": "Huduma kwa wateja",
+        "summary": "Salamu, menyu na matangazo kwa sauti moja. Saa za kazi zimebadilika? Ujumbe mpya uko tayari kwa dakika chache.",
+        "metaTitle": "Ujumbe wa sauti kwa huduma ya simu na IVR",
+        "metaDescription": "Rekodi menyu za simu, salamu na matangazo kwa sauti moja, yasasishe kwa dakika chache na uongeze lugha bila mtangazaji.",
+        "title": "Sauti moja kwa kila simu",
+        "intro": "Ujumbe wa simu mara nyingi hurekodiwa na watu tofauti kwa miaka mingi, na hilo husikika. Kwa sauti iliyonakiliwa, menyu, salamu na matangazo ya dharura husikika kama kampuni moja.",
+        "sections": [
+          { "title": "Masasisho siku hiyohiyo", "text": "Sikukuu, hitilafu, tawi jipya: andika maandishi na upakie faili kwenye mfumo wako wa simu. Huhitaji kumwita mtangazaji kwa sentensi moja." },
+          { "title": "Huduma kwa lugha ya mteja", "text": "Ujumbe uleule unaweza kuandaliwa katika lugha 30, na anayepiga husikia sauti anayoijua, yoyote atakayochagua." },
+          { "title": "Sauti ya mfanyakazi halisi", "text": "Kwa idhini ya maandishi, sauti inaweza kuwa ya mtu ambaye wateja tayari wanamjua. Kubalianeni mapema itatumika wapi na nini kitatokea mtu huyo akiondoka." }
+        ],
+        "tips": ["Ujumbe mmoja usizidi sekunde ishirini.", "Taja kitendo kwanza na kitufe baadaye: “kwa usafirishaji, bonyeza moja”.", "Waambie wanaopiga kwamba sauti ni ya bandia ikiwa sheria ya nchi yako inataka hivyo."],
+        "scene": [["Salamu", "Habari, umepiga simu kliniki"], ["Menyu", "Ili kuweka miadi, bonyeza moja"], ["Tangazo", "Ijumaa tunafunga saa tisa alasiri"]]
+      },
+      "video-and-games": {
+        "name": "Video na michezo",
+        "summary": "Tia sauti kwenye video au wape wahusika sauti bila kuwakusanya wote studioni kwa kila toleo jipya la mswada.",
+        "metaTitle": "Kutia sauti kwenye video na michezo kwa AI",
+        "metaDescription": "Tia sauti filamu, kozi na wahusika wa michezo katika lugha nyingine kwa sauti ya mwigizaji halisi. Rasimu kwa dakika chache, bila studio.",
+        "title": "Wahusika wanaobaki na sauti yao katika lugha yoyote",
+        "intro": "Kutia sauti upya hubadilisha mwigizaji, na sehemu ya mhusika hupotea naye. Sauti iliyonakiliwa huzungumza lugha nyingine na bado hutambulika, na rasimu iko tayari wakati mswada bado unaandikwa.",
+        "sections": [
+          { "title": "Rasimu za mswada", "text": "Sikiliza onyesho kabla ya kurekodi. Mistari inayoonekana vizuri kwenye karatasi lakini haisikiki vizuri hugunduliwa mapema, wakati kuibadilisha hakugharimu chochote." },
+          { "title": "Tafsiri kwa timu ndogo", "text": "Michezo huru mara chache huwa na bajeti ya waigizaji katika lugha tano. Nakili sauti za waigizaji wako kwa idhini yao na utengeneze kila toleo mwenyewe." },
+          { "title": "Mistari mingi mifupi", "text": "Walinzi, wauza duka na wapita njia husema mamia ya sentensi. Zitengeneze kwa mafungu, na uache kurekodi moja kwa moja kwa wahusika wakuu." }
+        ],
+        "tips": ["Andika matumizi ya sauti kwenye mkataba na mwigizaji: lugha, miradi na muda.", "Tengeneza sampuli tofauti za kunong’ona, hasira au furaha, kwa kuwa namna ya kusema hutoka kwenye sampuli.", "Acha nafasi wakati wa kuhariri: mstari uliotafsiriwa unaweza kuwa mrefu zaidi kwa theluthi moja."],
+        "scene": [["EN", "We should not have come here"], ["ES", "No debimos venir aquí"], ["DE", "Wir hätten nicht herkommen sollen"]]
+      },
+      "assistants": {
+        "name": "Wasaidizi binafsi",
+        "summary": "Kikumbusho kwa sauti unayoijua hutambuliwa haraka zaidi. Pia husaidia watu wanaopoteza sauti yao.",
+        "metaTitle": "Sauti unayoijua kwa wasaidizi na vikumbusho",
+        "metaDescription": "Andaa vikumbusho, maelekezo na maneno ya msaidizi wa nyumbani kwa sauti unayoijua, au hifadhi sauti yako kabla ugonjwa haujaichukua.",
+        "title": "Teknolojia inayosikika kama mtu wa karibu",
+        "intro": "Wasaidizi wengi huzungumza kwa sauti chache zilezile. Maneno kwa sauti unayoijua huaminiwa zaidi, hasa na watoto na ndugu wazee.",
+        "sections": [
+          { "title": "Vikumbusho vinavyotambuliwa", "text": "“Mama, ni wakati wa dawa” kwa sauti ya binti hufanya kazi vizuri kuliko mlio. Andaa sentensi chache na uziongeze kwenye nyumba janja au simu." },
+          { "title": "Kuhifadhi sauti", "text": "Baadhi ya magonjwa huchukua uwezo wa kusema kidogo kidogo. Rekodi iliyofanywa mapema humwezesha mtu kuendelea kuzungumza kwa sauti yake mwenyewe kupitia kifaa." },
+          { "title": "Kujifunza na maelekezo", "text": "Hatua za kutumia kifaa, mazoezi baada ya jeraha au maneno ya lugha ya kigeni ni rahisi kufuata yanaposomwa na mwalimu unayemjua." }
+        ],
+        "tips": ["Rekodi sampuli kadhaa siku tofauti: sauti hubadilika kwa hisia na uchovu.", "Tumia sentensi fupi, wazo moja kwa kila sentensi.", "Omba idhini ya kila mtu ambaye unatumia sauti yake, wakiwemo ndugu."],
+        "scene": [["8:00", "Habari za asubuhi, meza dawa yako"], ["13:30", "Ni wakati wa kunyoosha mgongo"], ["19:00", "Mpigie Anna, leo ni siku yake ya kuzaliwa"]]
+      },
+      "content-creators": {
+        "name": "Blogu na podikasti",
+        "summary": "Rekebisha makosa bila kuandaa maikrofoni tena, zipe makala sauti na uchapishe katika lugha zaidi.",
+        "metaTitle": "Kunakili sauti kwa podikasti, blogu na video",
+        "metaDescription": "Rekebisha makosa kwenye kipindi kilichokamilika, geuza makala kuwa sauti na utoe video katika lugha kadhaa, zote kwa sauti ya mwandishi.",
+        "title": "Chapisha mara nyingi zaidi, rekodi kidogo",
+        "intro": "Hadhira humfuata mtu, na sauti ni sehemu kubwa ya hilo. Nakala huchukua kazi za kila siku: marekebisho, matangazo na matoleo ya lugha nyingine.",
+        "sections": [
+          { "title": "Marekebisho baada ya kuhariri", "text": "Tarehe si sahihi kwenye kipindi kilichokamilika? Tengeneza sentensi moja na uiweke mahali pake. Hakuna anayehitaji kurudia chumba, maikrofoni na hali ya siku ile." },
+          { "title": "Makala za kusikiliza", "text": "Ongeza toleo la sauti kwa kila chapisho. Watu husikiliza wakienda kazini, na wageni hukaa kwenye ukurasa muda mrefu zaidi." },
+          { "title": "Hadhira ya pili", "text": "Toa video ileile kwa Kiingereza au Kihispania kwa sauti yako mwenyewe. Anza na kazi zako bora na uangalie mwitikio." }
+        ],
+        "tips": ["Chukua sampuli kutoka kwenye kipindi chako mwenyewe: sehemu utakayoingiza italingana na sauti yake.", "Soma maandishi kwa sauti kabla ya kuyatengeneza: sentensi za maandishi mara nyingi ni ndefu mno kusemwa.", "Waambie wasikilizaji kwamba unatumia sauti ya bandia; majukwaa mengi yanataka hivyo."],
+        "scene": [["02:14", "Mwaka 2019 tulihamia Lisbon"], ["02:19", "Imerekebishwa: mwaka 2018"], ["02:23", "Na hilo lilibadilisha kila kitu"]]
+      },
+      "advertising": {
+        "name": "Matangazo",
+        "summary": "Matoleo kumi ya tangazo badala ya moja. Jaribu maneno kwanza, kisha ulipie muda wa hewani.",
+        "metaTitle": "Sauti za matangazo katika matoleo kadhaa",
+        "metaDescription": "Andaa matoleo mengi ya tangazo kwa sauti moja, jaribu ofa na ubadilishe kampeni kwa nchi nyingine kabla ya kukodi studio.",
+        "title": "Jaribu matoleo kumi kabla ya kulipia moja",
+        "intro": "Maneno ya ofa mara nyingi huamua zaidi kuliko picha, lakini kurekodi upya husimamisha majaribio mengi. Kwa sauti iliyonakiliwa, toleo jipya ni suala la kuandika tu.",
+        "sections": [
+          { "title": "Linganisha ofa", "text": "Badilisha sentensi moja na uache nyingine: sauti ileile na kasi ileile hufanya ulinganisho uwe wa haki. Mshindi anaweza kurekodiwa studioni baadaye." },
+          { "title": "Matoleo ya maeneo", "text": "Mji, anwani na bei za kila tawi huingizwa kwenye mswada mmoja, na kila eneo hupata tangazo lake." },
+          { "title": "Kampeni nje ya nchi", "text": "Mwanzilishi au sura ya chapa huzungumza na wateja kwa lugha yao. Hakikisha tafsiri inakaguliwa: utani na nahau mara chache hubaki na maana." }
+        ],
+        "tips": ["Nunua au kubalianeni haki za sauti kwa matangazo kando; si sawa na idhini ya kunakili.", "Zingatia urefu: sekunde thelathini ni takribani maneno sabini.", "Angalia sheria za matangazo za nchi yako kuhusu sauti za bandia."],
+        "scene": [["A", "Unaletewa ndani ya saa moja"], ["B", "Agiza sasa, ule saa moja jioni"], ["C", "Chakula cha jioni kiko njiani"]]
+      }
+    }
+  },
+  "pricingPage": {
+    "metaTitle": "Bei ya kunakili sauti: lipa mara moja, bila usajili",
+    "metaDescription": "Tokeni za bure za kuanzia na vifurushi bila usajili wa kila mwezi. Tokeni moja ni herufi moja, na tokeni haziishi muda.",
+    "title": "Lipia maandishi, si mwezi",
+    "lead": "Tokeni moja ni herufi moja ya maandishi. Vifurushi hununuliwa mara moja, na tokeni haziishi muda.",
+    "faq": [
+      { "question": "Hiyo ni sauti ya muda gani?", "answer": "Herufi elfu moja ni takribani dakika moja ya usemi. Urefu kamili hutegemea lugha na kasi ya sauti." },
+      { "question": "Tafsiri inagharimu kiasi gani?", "answer": "Hakuna nyongeza. Unalipia herufi za maandishi uliyoweka, yasomwe kwa lugha yoyote." },
+      { "question": "Itakuwaje rekodi ikishindikana?", "answer": "Tokeni hurudi kwenye akaunti yako zenyewe." }
+    ]
+  },
+  "about": {
+    "metaTitle": "Kuhusu huduma",
+    "metaDescription": "Huduma hii ya kunakili sauti ni ya nani, inashughulikiaje rekodi, na kwa nini msimbo wake uko wazi.",
+    "title": "Zana rahisi ya kuzungumza kwa sauti yako mwenyewe",
+    "sections": [
+      { "title": "Inafanya nini", "text": "Huduma hunakili sauti kutoka rekodi fupi na kusoma maandishi yoyote kwa sauti hiyo, katika lugha ya asili au tafsiri. Kuna ukurasa mmoja, kitufe kimoja na hakuna mafunzo ya kupitia kwanza." },
+      { "title": "Jinsi tunavyotunza sauti yako", "text": "Sauti ni data ya kibinafsi, kwa hiyo sheria ni kali: ni mmiliki pekee anayeona sampuli, haifunzi modeli yoyote, na kufutwa ni kufutwa kweli. Ikiwa rekodi lazima itengenezwe na huduma mshirika, tunaomba ruhusa kwanza." },
+      { "title": "Msimbo wazi", "text": "Msimbo wa tovuti na seva uko wazi chini ya leseni ya AGPL. Mtu yeyote anaweza kukagua jinsi data inavyoshughulikiwa, kupendekeza mabadiliko au kuendesha nakala yake mwenyewe." },
+      { "title": "Tusichoruhusu", "text": "Kunakili sauti bila ruhusa ya mmiliki, ulaghai, kujifanya mtu mwingine na unyanyasaji. Sheria zimeelezwa kwenye masharti ya matumizi, na akaunti zinazozivunja hufungwa." }
+    ]
+  },
+  "notFound": {
+    "title": "Ukurasa huu haupo",
+    "text": "Huenda umehamishwa, au anwani si sahihi.",
+    "home": "Nenda mwanzo"
+  }
+}

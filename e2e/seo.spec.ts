@@ -1,25 +1,27 @@
 import { expect, test } from "@playwright/test";
+import { directionOf, routing } from "../src/i18n/routing";
 
 const PATHS = ["", "/pricing", "/use-cases", "/use-cases/audiobooks", "/about", "/privacy", "/terms"];
 
-for (const [locale, prefix] of [
-  ["en", ""],
-  ["ru", "/ru"],
-]) {
-  for (const path of PATHS) {
-    const address = prefix + path;
+/** Every page is checked in these languages, one of them is written from right to left. The rest get the home page. */
+const FULLY_CHECKED = ["en", "ru", "ar"];
+
+for (const locale of routing.locales) {
+  for (const path of FULLY_CHECKED.includes(locale) ? PATHS : [""]) {
+    const address = (locale === "en" ? "" : `/${locale}`) + path;
     test(`${address || "/"} is ready for search engines and fits the screen`, async ({ page }) => {
       const problems: string[] = [];
       page.on("pageerror", (error) => problems.push(error.message));
       await page.goto(address || "/");
 
       await expect(page.locator("html")).toHaveAttribute("lang", locale);
+      await expect(page.locator("html")).toHaveAttribute("dir", directionOf(locale));
       await expect(page.locator("h1")).toHaveCount(1);
       await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", new RegExp(`^https?://[^/]+${address}/?$`));
-      await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(3);
+      await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(routing.locales.length + 1);
       await expect(page.locator('meta[property="og:image"]')).toHaveCount(1);
       const description = await page.locator('meta[name="description"]').getAttribute("content");
-      expect(description!.length).toBeGreaterThan(60);
+      expect(description!.length).toBeGreaterThan(["ja", "ko", "zh"].includes(locale) ? 30 : 60);
       expect(description!.length).toBeLessThan(180);
       for (const json of await page.locator('script[type="application/ld+json"]').allTextContents()) JSON.parse(json);
 
@@ -63,6 +65,6 @@ test("the sitemap lists every page and looks like a tree", async ({ page }) => {
       return branch + new URL(element.textContent!).pathname;
     }),
   );
-  expect(lines).toHaveLength(24);
+  expect(lines).toHaveLength(12 * routing.locales.length);
   expect(lines).toEqual(expect.arrayContaining(["/", "├─ /pricing", "│  ├─ /use-cases/audiobooks", "/ru", "└─ /ru/terms"]));
 });

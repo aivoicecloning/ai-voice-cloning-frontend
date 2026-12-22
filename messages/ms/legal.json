@@ -1,0 +1,31 @@
+{
+  "privacy": {
+    "metaTitle": "Dasar privasi",
+    "metaDescription": "Data yang disimpan oleh perkhidmatan klon suara, siapa memprosesnya, berapa lama ia disimpan dan cara memadamnya.",
+    "title": "Dasar privasi",
+    "sections": [
+      { "title": "Apa yang kami simpan", "text": "Sampel suara dan namanya, teks yang anda masukkan, rakaman siap, serta baki dan pembelian token. Jika anda log masuk dengan Google, kami juga menerima nama, alamat e-mel dan pengecam akaun anda." },
+      { "title": "Sebabnya", "text": "Untuk membuat rakaman yang anda minta dan menunjukkannya kepada anda. Kami tidak menjual data, tidak memaparkan iklan berdasarkannya dan tidak melatih model dengan suara anda." },
+      { "title": "Suara sebagai data biometrik", "text": "Di sesetengah negara, sampel suara dianggap data biometrik. Kami memprosesnya hanya dengan persetujuan anda, yang diberikan semasa menambah suara, dan hanya untuk menjana pertuturan. Anda boleh menarik balik persetujuan dengan memadam suara itu." },
+      { "title": "Perkhidmatan rakan kongsi", "text": "Jika anda membenarkannya melalui kotak pilihan yang berasingan, sampel suara dan teks dihantar kepada perkhidmatan pertuturan pihak ketiga yang membuat rakaman dengan lebih pantas. Tanpa kebenaran ini ia tidak dihantar, dan rakaman dibuat pada pelayan yang kami kawal, yang sebahagiannya mungkin disewa. Bayaran dikendalikan oleh penyedia pembayaran, dan kami tidak melihat nombor kad." },
+      { "title": "Berapa lama data disimpan", "text": "Data akaun disimpan sehingga anda memadamnya. Suara yang disimpan tanpa log masuk dipadam selepas 30 hari." },
+      { "title": "Statistik", "text": "Kami mengira lawatan sendiri, tanpa pembilang pihak ketiga. Untuk itu, pengecam rawak dalam pelayar anda digunakan, bersama alamat halaman dan nama laman asal anda. Ia tidak dikaitkan dengan akaun anda." },
+      { "title": "Kuki", "text": "Satu kuki mengekalkan log masuk anda, dan laman tidak berfungsi tanpanya. Tiada kuki pengiklanan." },
+      { "title": "Hak anda", "text": "Anda boleh mendengar dan memuat turun data anda, memadam apa-apa suara atau rakaman, dan memadam seluruh akaun dalam menu akaun. Fail dipadam serta-merta." }
+    ]
+  },
+  "terms": {
+    "metaTitle": "Terma penggunaan",
+    "metaDescription": "Peraturan perkhidmatan klon suara: suara siapa yang boleh diklon, apa yang dilarang, hak ke atas rakaman, token dan bayaran balik.",
+    "title": "Terma penggunaan",
+    "sections": [
+      { "title": "Siapa boleh menggunakan perkhidmatan", "text": "Orang dewasa berumur 18 tahun ke atas. Dengan menggunakan perkhidmatan ini anda menerima terma ini." },
+      { "title": "Suara siapa yang boleh diklon", "text": "Suara anda sendiri, atau suara orang yang telah memberi kebenaran yang jelas. Anda bertanggungjawab memastikan kebenaran itu ada dan perlu dapat membuktikannya." },
+      { "title": "Apa yang dilarang", "text": "Menipu orang atau menyamar sebagai orang lain, penipuan, gangguan, kenyataan palsu bagi pihak orang sebenar, memintas pengenalan suara dan apa-apa yang dilarang undang-undang. Kami memadam rakaman sedemikian, menutup akaun dan menjawab permintaan sah pihak berkuasa." },
+      { "title": "Hak ke atas rakaman", "text": "Rakaman menjadi milik anda setakat yang dibenarkan undang-undang, dan anda boleh menggunakannya secara komersial. Anda bertanggungjawab atas teks dan untuk memberitahu pendengar bahawa suara itu sintetik jika diwajibkan." },
+      { "title": "Token dan bayaran", "text": "Token digunakan untuk aksara teks anda. Jika rakaman gagal, token dipulangkan secara automatik. Pakej yang belum digunakan boleh dibayar balik dalam tempoh 14 hari selepas pembelian." },
+      { "title": "Kualiti", "text": "Penjanaan pertuturan dan terjemahan adalah automatik dan mungkin mengandungi kesilapan. Semak rakaman sebelum menerbitkannya. Perkhidmatan disediakan seadanya, tanpa jaminan beroperasi tanpa gangguan." },
+      { "title": "Perubahan", "text": "Kami mungkin mengubah terma ini dan akan menerbitkan versi baharu di halaman ini." }
+    ]
+  }
+}
