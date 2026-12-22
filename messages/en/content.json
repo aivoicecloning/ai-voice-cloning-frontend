@@ -1,0 +1,154 @@
+{
+  "home": {
+    "metaTitle": "AI voice cloning online: your voice in 30 languages",
+    "metaDescription": "Record 10 seconds of speech, type a text and get it spoken in the same voice, in the original language or in one of 30 others. Free to try, no sign-up.",
+    "title": "Your voice, saying anything",
+    "lead": "Record a few seconds, type a text and hear it in your own voice, in any of 30 languages.",
+    "howTitle": "From a short recording to finished speech",
+    "steps": [
+      { "title": "Give a sample", "text": "Read a few lines into the microphone or upload a clean recording. Ten seconds are enough, thirty are better." },
+      { "title": "Write the text", "text": "Type it, paste it or open a text file. Pick another language and the text is translated before it is spoken." },
+      { "title": "Take the audio", "text": "In a minute or two the recording is in your list. Listen, download the MP3 and use it wherever you like." }
+    ],
+    "useCasesTitle": "What people make with a cloned voice",
+    "useCaseMore": "Read more",
+    "faqTitle": "Questions and answers",
+    "faq": [
+      { "question": "How does voice cloning work?", "answer": "A speech model listens to your sample and picks up what makes the voice recognisable: its timbre, pace and manner of speaking. Then it reads a new text in that manner. The model is not trained on your voice, the sample is only used at the moment of synthesis." },
+      { "question": "Which recording gives the best result?", "answer": "One person, a quiet room, an even distance from the microphone and no music. Speak the way the result should sound: a calm sample gives calm speech. MP3, WAV, M4A, OGG, FLAC and WebM are accepted, and between 5 and 30 seconds are used." },
+      { "question": "Can the voice speak a language I do not know?", "answer": "Yes. Choose the language, and your text will be translated and spoken in your voice. A slight accent of the original may remain. Have a native speaker check important texts, because machine translation makes mistakes." },
+      { "question": "Is it free?", "answer": "You get free tokens at once, without signing up, and more after you sign in. One token is one character of text. When they run out, you can buy a package; there is no subscription." },
+      { "question": "How is it different from ordinary text to speech?", "answer": "Ordinary services read with a fixed set of announcer voices. Here the voice is yours, so listeners who know you will recognise you. Ready voices are available too if you do not want to use your own." },
+      { "question": "Who can hear my voice sample?", "answer": "Only you. The sample is stored in your account, is not shown to other users and is not used to train models. You can delete a voice or the whole account at any moment, and the files are deleted with it." },
+      { "question": "May I clone someone else’s voice?", "answer": "Only with that person’s permission. Copying a voice to deceive people or to pass oneself off as someone else is forbidden, and such accounts are closed." }
+    ]
+  },
+  "useCases": {
+    "metaTitle": "How to use voice cloning: six practical examples",
+    "metaDescription": "Audiobooks, phone support, dubbing, assistants, blogs and advertising: where a cloned voice saves time and what to watch out for in each case.",
+    "title": "Where a cloned voice helps",
+    "lead": "Six kinds of work where recording everything by hand takes too long, with advice for each.",
+    "tryIt": "Try it with your voice",
+    "tipsTitle": "How to get a good result",
+    "otherTitle": "Other uses",
+    "items": {
+      "audiobooks": {
+        "name": "Audiobooks",
+        "summary": "Read a sample once and voice the whole book. A corrected paragraph no longer means another day in the studio.",
+        "metaTitle": "Audiobook narration with a cloned voice",
+        "metaDescription": "Turn a manuscript into an audiobook in the author’s own voice: how to prepare the text, keep the tone even and fix mistakes without recording again.",
+        "title": "Narrate a book in your own voice",
+        "intro": "A novel is ten or more hours of finished audio, and an hour of audio usually takes several hours of recording and editing. With a cloned voice the author stays the narrator, but works with text instead of a microphone.",
+        "sections": [
+          { "title": "Edits stop being a problem", "text": "Changed a name in chapter three? Generate that paragraph again and put it in place of the old one. The voice, volume and tone remain the same, which is hard to achieve when you return to a microphone a month later." },
+          { "title": "One narrator, several languages", "text": "The same voice can read a translated edition. For a small publisher this is a way to test a foreign market before paying for a full production." },
+          { "title": "Dialogues", "text": "Create several voices: one for the narrator and others for the main characters. Generate the lines separately and put them together in any audio editor." }
+        ],
+        "tips": ["Record the sample in the manner of the future book, not in a conversational tone.", "Voice the book in paragraphs: they are easier to check and replace.", "Write numbers and abbreviations as words when their reading matters."],
+        "scene": [["Chapter 1", "The house by the river"], ["Chapter 2", "A letter without a name"], ["Chapter 3", "What the ferryman knew"]]
+      },
+      "customer-support": {
+        "name": "Customer support",
+        "summary": "Greetings, menus and notices in one voice. Opening hours have changed? The new message is ready in minutes.",
+        "metaTitle": "Voice messages for phone support and IVR",
+        "metaDescription": "Record phone menus, greetings and service notices in one consistent voice, update them in minutes and add new languages without an announcer.",
+        "title": "One voice for every call",
+        "intro": "Phone messages tend to be recorded by different people over the years, and it can be heard. A cloned voice keeps the menu, the greeting and an urgent notice sounding like one company.",
+        "sections": [
+          { "title": "Updates on the same day", "text": "Holidays, an outage, a new branch: type the text and upload the file to your phone system. No need to book an announcer for a single sentence." },
+          { "title": "Support in the customer’s language", "text": "The same messages can be prepared in 30 languages, and the caller hears a familiar voice whichever one they choose." },
+          { "title": "The voice of a real employee", "text": "With their written consent, the voice can belong to someone customers already know. Agree in advance on where it is used and what happens when the person leaves." }
+        ],
+        "tips": ["Keep one message under twenty seconds.", "Say the action first and the key second: “for delivery, press one”.", "Tell callers when they are listening to a synthetic voice if the law of your country requires it."],
+        "scene": [["Greeting", "Hello, you have reached the clinic"], ["Menu", "To book a visit, press one"], ["Notice", "On Friday we are open until three"]]
+      },
+      "video-and-games": {
+        "name": "Video and games",
+        "summary": "Dub a video or voice a character without gathering everyone in a studio for each new version of the script.",
+        "metaTitle": "Dubbing videos and voicing games with AI voices",
+        "metaDescription": "Dub films, courses and game characters in other languages with the original actor’s voice. Draft lines in minutes, finished replicas without a studio.",
+        "title": "Characters that keep their voice in any language",
+        "intro": "Dubbing replaces the actor, and part of the character disappears with them. A cloned voice speaks another language and remains recognisable, and draft lines are ready while the script is still being written.",
+        "sections": [
+          { "title": "Drafts for the script", "text": "Hear a scene before the recording session. Lines that looked good on paper and sound wrong are found in time, when changing them costs nothing." },
+          { "title": "Localisation for a small team", "text": "An independent game rarely has a budget for actors in five languages. Clone the voices of your cast with their consent and voice every version yourself." },
+          { "title": "Many short lines", "text": "Guards, shopkeepers and passers-by speak hundreds of phrases. Generate them in batches, and leave the live recording for the leading roles." }
+        ],
+        "tips": ["Fix the use of the voice in the contract with the actor: languages, projects and term.", "Make a separate sample for whispering, anger or joy, since the manner is taken from the sample.", "Leave a margin in the edit: a translated line may be a third longer."],
+        "scene": [["EN", "We should not have come here"], ["ES", "No debimos venir aquí"], ["DE", "Wir hätten nicht herkommen sollen"]]
+      },
+      "assistants": {
+        "name": "Personal assistants",
+        "summary": "A reminder in a familiar voice is noticed sooner. It also helps people who are losing their own voice.",
+        "metaTitle": "A familiar voice for assistants and reminders",
+        "metaDescription": "Prepare reminders, instructions and phrases for a home assistant in a familiar voice, or keep your own voice before an illness takes it away.",
+        "title": "Technology that sounds like someone close",
+        "intro": "Most assistants speak with the same few voices. A prepared set of phrases in a familiar one is easier to trust, especially for children and older relatives.",
+        "sections": [
+          { "title": "Reminders that get attention", "text": "“Mum, it is time for your pills” said by her daughter works better than a signal. Prepare a set of phrases and add them to a smart home or a phone." },
+          { "title": "Keeping a voice", "text": "Some illnesses take speech away gradually. A recording made in time lets a person go on speaking with their own voice through a device." },
+          { "title": "Learning and instructions", "text": "Steps for using a device, exercises after an injury or words of a foreign language are easier to follow when a teacher you know reads them." }
+        ],
+        "tips": ["Record several samples on different days: a voice changes with mood and tiredness.", "Use short phrases with one thought each.", "Ask for consent from everyone whose voice you use, relatives included."],
+        "scene": [["8:00", "Good morning, take your pills"], ["13:30", "Time to stretch your back"], ["19:00", "Call Anna, it is her birthday"]]
+      },
+      "content-creators": {
+        "name": "Blogs and podcasts",
+        "summary": "Fix a slip without setting up the microphone again, voice an article and publish in more languages.",
+        "metaTitle": "Voice cloning for podcasts, blogs and video",
+        "metaDescription": "Correct slips in a finished episode, turn articles into audio and publish videos in several languages, all in the author’s own voice.",
+        "title": "Publish more often, record less",
+        "intro": "The audience follows a person, and the voice is a large part of that. A clone takes over the routine: corrections, announcements and versions in other languages.",
+        "sections": [
+          { "title": "Corrections after editing", "text": "A wrong date in a finished episode? Generate one sentence and put it in place. Nobody has to restore the room, the microphone and the mood of that day." },
+          { "title": "Articles that can be listened to", "text": "Add an audio version to each post. It is read on the way to work, and the visitor stays on the page longer." },
+          { "title": "A second audience", "text": "Publish the same video in Spanish or Portuguese with your own voice. Start with your best material and see how it is received." }
+        ],
+        "tips": ["Take the sample from your own episode: then the insert will match the sound.", "Read the text aloud before generating: written phrases are often too long for speech.", "Tell the audience that you use a synthetic voice, most platforms require it."],
+        "scene": [["02:14", "In 2019 we moved to Lisbon"], ["02:19", "Corrected: in 2018"], ["02:23", "And that changed everything"]]
+      },
+      "advertising": {
+        "name": "Advertising",
+        "summary": "Ten versions of one commercial instead of one. Test the wording first, then pay for airtime.",
+        "metaTitle": "Voice-over for advertising in several versions",
+        "metaDescription": "Prepare many versions of a commercial in a single voice, test offers and adapt a campaign to other countries before booking a studio.",
+        "title": "Test ten versions before paying for one",
+        "intro": "The wording of an offer often decides more than the picture, yet a re-recording stops most experiments. With a cloned voice a new version costs as much as typing it.",
+        "sections": [
+          { "title": "Compare offers", "text": "Change a single phrase and keep the rest: the same voice and pace make the comparison fair. The winner can then be recorded in a studio." },
+          { "title": "Local versions", "text": "City names, addresses and prices for each branch are inserted into one script, and every region gets its own commercial." },
+          { "title": "Campaigns abroad", "text": "The founder or the face of the brand speaks to customers in their language. Have the translation checked: jokes and idioms rarely survive." }
+        ],
+        "tips": ["Buy or agree the rights to the voice for advertising separately, this is not the same as consent to cloning.", "Allow for the length: thirty seconds are about seventy words.", "Check the advertising rules for synthetic voices in your country."],
+        "scene": [["A", "Delivery in one hour"], ["B", "Order now, eat at seven"], ["C", "Dinner is already on its way"]]
+      }
+    }
+  },
+  "pricingPage": {
+    "metaTitle": "Voice cloning prices: pay once, no subscription",
+    "metaDescription": "Free tokens to begin with and packages without a subscription. One token is one character, and tokens never expire.",
+    "title": "Pay for text, not for months",
+    "lead": "One token is one character of text. A package is bought once, and tokens do not expire.",
+    "faq": [
+      { "question": "How much audio is that?", "answer": "A thousand characters are roughly a minute of speech. The exact length depends on the language and the pace of the voice." },
+      { "question": "What does a translation cost?", "answer": "Nothing extra. You pay for the characters of the text you enter, whatever language it is spoken in." },
+      { "question": "What if a recording fails?", "answer": "The tokens return to your account automatically." }
+    ]
+  },
+  "about": {
+    "metaTitle": "About the service",
+    "metaDescription": "Who the voice cloning service is for, how it handles recordings and why its code is open.",
+    "title": "A simple tool for speech in your own voice",
+    "sections": [
+      { "title": "What it does", "text": "The service copies a voice from a short recording and reads any text with it, in the original language or with a translation. There is one page, one button and no course to take first." },
+      { "title": "How it treats your voice", "text": "A voice is personal data, so the rules are strict: samples are visible only to their owner, they do not train any model, and deletion means deletion. If a recording has to be made by a partner service, we ask for permission first." },
+      { "title": "Open code", "text": "The code of the site and of the server is open under the AGPL licence. Anyone can check how data is handled, suggest a change or run a copy of their own." },
+      { "title": "What we do not allow", "text": "Cloning a voice without the owner’s permission, fraud, impersonation and harassment. These rules are described in the terms of use, and accounts that break them are closed." }
+    ]
+  },
+  "notFound": {
+    "title": "There is no such page",
+    "text": "It may have moved, or the address has a mistake.",
+    "home": "Go to the home page"
+  }
+}

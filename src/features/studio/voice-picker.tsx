@@ -1,0 +1,142 @@
+"use client";
+
+import { useTranslations } from "next-intl";
+import { useRef, useState } from "react";
+import { Icon } from "@/components/icons";
+import { card, iconButton, secondaryButton } from "@/components/styles";
+import { Voiceprint } from "@/components/voiceprint";
+import { api, type Voice } from "@/lib/api";
+import { useLanguageNames } from "@/lib/use-language-names";
+import { playAlone } from "./audio";
+
+type Props = {
+  voices: Voice[] | undefined;
+  hasFailed: boolean;
+  selectedId: string | undefined;
+  onSelect: (id: string) => void;
+  onAdd: () => void;
+  onDelete: (voice: Voice) => void;
+  onRetry: () => void;
+};
+
+const SKELETON_TILES = 7;
+const tile = "relative h-28 rounded-xl border p-3 text-left transition-colors";
+
+export function VoicePicker({ voices, hasFailed, selectedId, onSelect, onAdd, onDelete, onRetry }: Props) {
+  const t = useTranslations("studio");
+  const { nameOf, sort } = useLanguageNames();
+  const [language, setLanguage] = useState("");
+  const [playingId, setPlayingId] = useState<string | null>(null);
+  const audio = useRef<HTMLAudioElement>(null);
+
+  const languages = sort([...new Set(voices?.map((voice) => voice.language))]);
+  const shown = voices?.filter((voice) => !language || voice.language === language);
+
+  function toggleSample(id: string) {
+    const player = audio.current!;
+    if (playingId === id) {
+      player.pause();
+      return;
+    }
+    player.src = api.sampleUrl(id);
+    playAlone(player);
+    setPlayingId(id);
+  }
+
+  return (
+    <section aria-labelledby="voices-title" className={`${card} flex flex-col p-4 sm:p-5`}>
+      <div className="mb-4 flex h-10 items-center justify-between gap-3">
+        <h2 id="voices-title" className="text-lg font-semibold">
+          {t("voices")}
+        </h2>
+        <select
+          aria-label={t("filter")}
+          value={language}
+          onChange={(event) => setLanguage(event.target.value)}
+          className="h-10 max-w-44 rounded-xl border border-line bg-surface px-3 text-[15px]"
+        >
+          <option value="">{t("allLanguages")}</option>
+          {languages.map((code) => (
+            <option key={code} value={code}>
+              {nameOf(code)}
+            </option>
+          ))}
+        </select>
+      </div>
+
+      <div className="-m-1 grid max-h-[23rem] grid-cols-2 content-start gap-3 overflow-y-auto p-1 sm:grid-cols-3 lg:min-h-[23rem]">
+        <button
+          type="button"
+          onClick={onAdd}
+          className={`${tile} flex flex-col justify-between border-transparent bg-accent text-on-accent hover:bg-accent/85`}
+        >
+          <Icon name="microphone" className="size-6" />
+          <span>
+            <span className="block leading-tight font-medium">{t("recordOwn")}</span>
+            <span className="block text-sm opacity-80">{t("recordOwnHint")}</span>
+          </span>
+        </button>
+
+        {shown?.map((voice) => (
+          <div
+            key={voice.id}
+            className={`${tile} border-line hover:border-accent has-checked:border-accent has-checked:bg-accent-soft has-focus-visible:outline-2 has-focus-visible:outline-accent`}
+          >
+            <label className="absolute inset-0 flex flex-col justify-end p-3">
+              <input
+                type="radio"
+                name="voice"
+                checked={voice.id === selectedId}
+                onChange={() => onSelect(voice.id)}
+                className="sr-only"
+              />
+              <span className="truncate font-medium">{voice.name}</span>
+              <span className="truncate text-sm text-muted">
+                {nameOf(voice.language)}
+                {!voice.isPreset && ` · ${t("yourVoice")}`}
+              </span>
+            </label>
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => toggleSample(voice.id)}
+                aria-label={t(playingId === voice.id ? "stopSample" : "playSample", { name: voice.name })}
+                className="relative flex size-9 shrink-0 items-center justify-center rounded-full bg-accent-soft text-accent transition-colors hover:bg-accent hover:text-on-accent"
+              >
+                <Icon name={playingId === voice.id ? "pause" : "play"} className="size-4" />
+              </button>
+              <Voiceprint seed={voice.id} className="pointer-events-none h-6 min-w-0 flex-1 text-accent" />
+              {!voice.isPreset && (
+                <button
+                  type="button"
+                  onClick={() => onDelete(voice)}
+                  aria-label={t("deleteVoice", { name: voice.name })}
+                  className={`${iconButton} relative -mr-1 size-8`}
+                >
+                  <Icon name="trash" className="size-4" />
+                </button>
+              )}
+            </div>
+          </div>
+        ))}
+
+        {!voices &&
+          !hasFailed &&
+          Array.from({ length: SKELETON_TILES }, (_, index) => (
+            <div key={index} className={`${tile} animate-pulse border-line bg-bg`} />
+          ))}
+
+        {hasFailed && !voices && (
+          <div className="col-span-full grid justify-items-start gap-3">
+            <p className="text-muted">{t("loadFailed")}</p>
+            <button type="button" onClick={onRetry} className={secondaryButton}>
+              {t("retry")}
+            </button>
+          </div>
+        )}
+        {shown?.length === 0 && <p className="col-span-full text-muted">{t("noVoices")}</p>}
+      </div>
+      <audio ref={audio} onPause={() => setPlayingId(null)} hidden />
+    </section>
+  );
+}

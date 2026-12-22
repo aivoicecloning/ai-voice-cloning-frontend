@@ -1,0 +1,56 @@
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
+import { site } from "@/lib/site";
+import { USE_CASES } from "@/lib/use-cases";
+import { container } from "./styles";
+
+const PAGES = [
+  { key: "pricing", href: "/pricing" },
+  { key: "about", href: "/about" },
+  { key: "privacy", href: "/privacy" },
+  { key: "terms", href: "/terms" },
+] as const;
+
+export function Footer() {
+  const t = useTranslations("nav");
+  const tCase = useTranslations("useCases.items");
+  const link = "text-muted transition-colors hover:text-ink";
+
+  return (
+    <footer className="mt-24 border-t border-line py-12">
+      <div className={`${container} grid gap-10 text-[15px] sm:grid-cols-[1fr_auto_auto] sm:gap-20`}>
+        <div>
+          <p className="font-semibold">{site.name}</p>
+          {site.email && (
+            <a href={`mailto:${site.email}`} className={`${link} mt-2 block`}>
+              {site.email}
+            </a>
+          )}
+          {site.sourceUrl && (
+            <a href={site.sourceUrl} className={`${link} mt-2 block`}>
+              {t("source")}
+            </a>
+          )}
+        </div>
+        <ul className="grid gap-2">
+          {USE_CASES.map((slug) => (
+            <li key={slug}>
+              <Link href={`/use-cases/${slug}`} className={link}>
+                {tCase(`${slug}.name`)}
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <ul className="grid content-start gap-2">
+          {PAGES.map(({ key, href }) => (
+            <li key={key}>
+              <Link href={href} className={link}>
+                {t(key)}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </footer>
+  );
+}

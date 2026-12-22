@@ -1,0 +1,65 @@
+import type { Metadata, Viewport } from "next";
+import { NextIntlClientProvider } from "next-intl";
+import { getLocale, getMessages, getTranslations } from "next-intl/server";
+import { Onest } from "next/font/google";
+import { Footer } from "@/components/footer";
+import { Header } from "@/components/header";
+import { JsonLd } from "@/components/json-ld";
+
+import { PageViews } from "@/features/analytics/page-views";
+import { SessionProvider } from "@/features/session/session";
+import { routing } from "@/i18n/routing";
+import { absoluteUrl } from "@/lib/seo";
+import { site } from "@/lib/site";
+import { THEME_KEY } from "@/lib/theme";
+import "../globals.css";
+
+const onest = Onest({ subsets: ["latin", "cyrillic"], variable: "--font-onest" });
+
+export const metadata: Metadata = {
+  metadataBase: new URL(site.url),
+  title: { default: site.name, template: `%s | ${site.name}` },
+  icons: "/icon.svg",
+};
+
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#f2f4f0" },
+    { media: "(prefers-color-scheme: dark)", color: "#0f1512" },
+  ],
+};
+
+export const generateStaticParams = () => routing.locales.map((locale) => ({ locale }));
+
+/** Runs before the first paint, otherwise the dark theme would flash white. */
+const THEME_SCRIPT = `document.documentElement.dataset.theme=localStorage.getItem("${THEME_KEY}")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")`;
+
+export default async function RootLayout({ children }: LayoutProps<"/[locale]">) {
+  const locale = await getLocale();
+  const t = await getTranslations("nav");
+  // Only the texts of interactive parts are sent to the browser.
+  const { account, admin, errors, nav, newVoice, pricing, studio } = await getMessages();
+
+  return (
+    <html lang={locale} className={onest.variable} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+      </head>
+      <body className="font-sans antialiased">
+        <JsonLd data={{ "@type": "Organization", name: site.name, url: site.url, logo: `${site.url}/icon.svg` }} />
+        <JsonLd data={{ "@type": "WebSite", name: site.name, url: absoluteUrl(locale, ""), inLanguage: locale }} />
+        <a href="#content" className="sr-only focus:not-sr-only focus:absolute focus:z-30 focus:bg-surface focus:p-3">
+          {t("skip")}
+        </a>
+        <NextIntlClientProvider messages={{ account, admin, errors, nav, newVoice, pricing, studio }}>
+          <SessionProvider>
+            <Header />
+            <main id="content">{children}</main>
+          </SessionProvider>
+          <Footer />
+          <PageViews />
+        </NextIntlClientProvider>
+      </body>
+    </html>
+  );
+}

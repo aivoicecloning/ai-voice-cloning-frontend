@@ -1,7 +1,18 @@
 import type { NextConfig } from "next";
+import createNextIntlPlugin from "next-intl/plugin";
+
+const securityHeaders = [
+  { key: "X-Content-Type-Options", value: "nosniff" },
+  { key: "X-Frame-Options", value: "DENY" },
+  { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+  { key: "Permissions-Policy", value: "microphone=(self), camera=(), geolocation=()" },
+  // Google sign-in opens a popup that has to talk back to this window.
+  { key: "Cross-Origin-Opener-Policy", value: "same-origin-allow-popups" },
+];
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  output: "standalone",
+  poweredByHeader: false,
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
@@ -12,6 +23,11 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  headers: async () => [{ source: "/:path*", headers: securityHeaders }],
+  // In production the reverse proxy sends /api to the backend before it gets here.
+  rewrites: async () => [
+    { source: "/api/:path*", destination: `${process.env.API_URL ?? "http://localhost:5080"}/api/:path*` },
+  ],
 };
 
-export default nextConfig;
+export default createNextIntlPlugin()(nextConfig);

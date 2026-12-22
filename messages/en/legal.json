@@ -1,0 +1,31 @@
+{
+  "privacy": {
+    "metaTitle": "Privacy policy",
+    "metaDescription": "Which data the voice cloning service stores, who processes it, how long it is kept and how to delete it.",
+    "title": "Privacy policy",
+    "sections": [
+      { "title": "What we store", "text": "Voice samples and their names, the texts you enter, finished recordings, and the balance and purchases of tokens. If you sign in with Google, we also receive your name, email address and account identifier." },
+      { "title": "Why", "text": "To make the recordings you ask for and show them to you. We do not sell data, do not show advertising based on it and do not train models on your voice." },
+      { "title": "Voice as biometric data", "text": "In some countries a voice sample is considered biometric data. We process it only with your consent, which you give when adding a voice, and only for synthesis. You can withdraw consent by deleting the voice." },
+      { "title": "Partner services", "text": "Recordings are normally made on servers that we control, some of them rented. If you allow it with the separate checkbox, the sample and the text may be sent to a third-party speech service when our servers are busy. Without this permission they are not sent. Payments are handled by a payment provider, and we do not see card numbers." },
+      { "title": "How long data is kept", "text": "Data of an account is kept until you delete it. Data of a guest account is deleted after 30 days without a visit." },
+      { "title": "Statistics", "text": "We count visits ourselves, without third-party counters. A random identifier in your browser is used for this, together with the page address and the name of the site you came from. It is not linked to your account." },
+      { "title": "Cookies", "text": "One cookie keeps you signed in, and the site does not work without it. There are no advertising cookies." },
+      { "title": "Your rights", "text": "You can listen to and download your data, delete any voice or recording, and delete the whole account in the account menu. The files are deleted at once." }
+    ]
+  },
+  "terms": {
+    "metaTitle": "Terms of use",
+    "metaDescription": "Rules of the voice cloning service: whose voice may be cloned, what is forbidden, rights to recordings, tokens and refunds.",
+    "title": "Terms of use",
+    "sections": [
+      { "title": "Who can use the service", "text": "Adults aged 18 and over. By using the service you accept these terms." },
+      { "title": "Whose voice may be cloned", "text": "Your own, or that of a person who has given clear permission. You are responsible for having that permission and should be able to prove it." },
+      { "title": "What is forbidden", "text": "Deceiving people or passing oneself off as another person, fraud, harassment, false statements on behalf of real people, getting past voice identification, and anything the law forbids. We delete such recordings, close the accounts and answer lawful requests of the authorities." },
+      { "title": "Rights to recordings", "text": "Recordings belong to you to the extent that the law allows, and you may use them commercially. You are responsible for the text and for telling listeners that the voice is synthetic where this is required." },
+      { "title": "Tokens and payment", "text": "Tokens are spent on the characters of your text. If a recording fails, they are returned automatically. Unused packages can be refunded within 14 days of purchase." },
+      { "title": "Quality", "text": "Synthesis and translation are automatic and can contain mistakes. Check recordings before publishing them. The service is provided as is, without a guarantee of uninterrupted operation." },
+      { "title": "Changes", "text": "We may change these terms and will publish the new version on this page." }
+    ]
+  }
+}

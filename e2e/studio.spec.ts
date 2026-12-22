@@ -1,0 +1,41 @@
+import { expect, test } from "@playwright/test";
+
+test("a guest records a voice and gets speech without signing up", async ({ page }) => {
+  await page.goto("/en");
+  await page.getByRole("button", { name: "Add your voice" }).click();
+
+  const dialog = page.getByRole("dialog");
+  await dialog.getByRole("button", { name: "Start recording" }).click();
+  await expect(dialog.getByRole("button", { name: "Stop" })).toContainText("0:06", { timeout: 10_000 });
+  await dialog.getByRole("button", { name: "Stop" }).click();
+  await dialog.getByLabel("Voice name").fill("Test voice");
+  await dialog.getByLabel(/my own voice/).check();
+  await dialog.getByRole("button", { name: "Save the voice" }).click();
+
+  await expect(dialog).toBeHidden();
+  await expect(page.getByRole("radio", { name: /Test voice/ })).toBeChecked();
+
+  await page.getByRole("textbox", { name: "Text" }).fill("Hello from the test");
+  await expect(page.getByText("Costs 19 tokens")).toBeVisible();
+  await page.getByRole("button", { name: "Generate speech" }).click();
+
+  const recording = page.getByRole("listitem").filter({ hasText: "Hello from the test" });
+  await recording.getByRole("button", { name: "Play" }).click({ timeout: 20_000 });
+  await expect(recording.getByRole("button", { name: "Pause" })).toBeVisible();
+  await expect(page.getByText("481 left")).toBeVisible();
+
+  page.on("dialog", (confirmation) => confirmation.accept());
+  await recording.getByRole("button", { name: "Delete" }).click();
+  await expect(recording).toBeHidden();
+  await page.getByRole("button", { name: "Delete the voice Test voice" }).click();
+  await expect(page.getByRole("radio", { name: /Test voice/ })).toBeHidden();
+});
+
+test("a text file longer than the limit cannot be sent", async ({ page }) => {
+  await page.goto("/ru");
+  await page
+    .getByLabel("Открыть текстовый файл")
+    .setInputFiles({ name: "text.txt", mimeType: "text/plain", buffer: Buffer.from("слово ".repeat(100)) });
+  await expect(page.getByText("599 из 300 символов")).toBeVisible();
+  await expect(page.getByRole("button", { name: "Озвучить", exact: true })).toBeDisabled();
+});

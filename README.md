@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Voice cloning website
 
-## Getting Started
+Website of a voice cloning service: pick or record a voice, enter a text, get it spoken. Next.js, React, Tailwind CSS,
+two languages. It needs the backend from the neighbouring repository.
 
-First, run the development server:
+## Run
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+cp .env.example .env.local
+pnpm install
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The site opens at <http://localhost:3000> and sends `/api` to `API_URL`, by default to the backend at
+`http://localhost:5080`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Folder | Contents |
+|---|---|
+| `src/app/[locale]` | Pages; almost everything is static HTML |
+| `src/features` | Interactive parts, one folder per task: studio, session, pricing, analytics, admin |
+| `src/components` | Shared parts of the interface |
+| `src/lib` | API client, SEO helpers, small hooks |
+| `src/i18n`, `messages` | Languages and all texts |
 
-## Learn More
+**Add a language:** copy `messages/en` to a new folder, translate it, and list the language in `src/i18n/routing.ts`.
+Addresses, the sitemap and links between translations are made from that list.
 
-To learn more about Next.js, take a look at the following resources:
+**Add a use case page:** add its address to `src/lib/use-cases.ts` and its texts to `content.json` of every language.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Checks
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+pnpm lint
+pnpm typecheck
+pnpm test
+pnpm build && pnpm test:e2e   # needs Chrome and a running backend
+```
 
-## Deploy on Vercel
+## Settings
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+All of them are read during the build, see [.env.example](.env.example). For Docker they are build arguments.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Licence
+
+[AGPL-3.0](LICENSE)
