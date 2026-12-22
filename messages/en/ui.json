@@ -49,7 +49,7 @@
     "speakIn": "Speak in",
     "originalLanguage": "Language of the text",
     "translateHint": "The text will be translated first",
-    "allowExternal": "Partner services may process this recording if our servers are busy",
+    "allowExternal": "Make it faster: allow sending the voice sample and the text to a partner service",
     "generate": "Generate speech",
     "generating": "Sending…",
     "cost": "Costs {tokens, plural, one {# token} other {# tokens}}",
@@ -142,6 +142,6 @@
     "service_unavailable": "The service is temporarily unavailable. Please try again later.",
     "generation_failed": "The recording could not be made. Please try again later.",
     "voice_unavailable": "This voice has been deleted.",
-    "external_required": "Our own servers are busy. Allow processing by partner services and try again."
+    "external_required": "Our own servers could not make the recording. Allow processing by a partner service and try again."
   }
 }
