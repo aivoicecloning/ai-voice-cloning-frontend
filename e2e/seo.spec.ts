@@ -54,3 +54,15 @@ test("unknown use cases are not indexed", async ({ request }) => {
   // The status depends on whether the page has started to stream, the tag is always there.
   expect(await (await request.get("/use-cases/nothing-here")).text()).toContain('name="robots" content="noindex"');
 });
+
+test("the sitemap lists every page and looks like a tree", async ({ page }) => {
+  await page.goto("/sitemap.xml");
+  const lines = await page.locator("loc").evaluateAll((elements) =>
+    elements.map((element) => {
+      const branch = getComputedStyle(element, "::before").content.replace(/^"|"$|^none$/g, "");
+      return branch + new URL(element.textContent!).pathname;
+    }),
+  );
+  expect(lines).toHaveLength(24);
+  expect(lines).toEqual(expect.arrayContaining(["/", "├─ /pricing", "│  ├─ /use-cases/audiobooks", "/ru", "└─ /ru/terms"]));
+});
