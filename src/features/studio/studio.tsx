@@ -2,7 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import dynamic from "next/dynamic";
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { card, field, primaryButton, secondaryButton } from "@/components/styles";
 import { useTrack } from "@/features/analytics/track";
 import { useSession } from "@/features/session/session";
@@ -32,6 +32,7 @@ export function Studio() {
   const refreshQuietly = useCallback(() => void refresh().catch(() => {}), [refresh]);
   const { recordings, hasMore, showMore, reload: reloadRecordings } = useRecordings(refreshQuietly);
 
+  const recordingsSection = useRef<HTMLElement>(null);
   const [voiceId, setVoiceId] = useState<string>();
   const [text, setText] = useState("");
   const [language, setLanguage] = useState("");
@@ -69,6 +70,8 @@ export function Studio() {
       await api.createRecording({ voiceId: voiceId!, text, language: language || null, allowExternal });
       track("speech_created");
       await Promise.all([reloadRecordings(), refresh()]);
+      // The new recording appears below the edge of most screens.
+      recordingsSection.current?.scrollIntoView({ block: "nearest" });
     });
     setIsSending(false);
   }
@@ -158,7 +161,7 @@ export function Studio() {
         )}
       </div>
 
-      <section aria-labelledby="recordings-title" className="mt-10">
+      <section ref={recordingsSection} aria-labelledby="recordings-title" className="mt-10">
         <h2 id="recordings-title" className="text-lg font-semibold">
           {t("recordings")}
         </h2>
