@@ -1,0 +1,28 @@
+{
+  "projects": {
+    "title": "Projets",
+    "project": "Projet",
+    "create": "Nouveau projet",
+    "name": "Nom du projet",
+    "namePlaceholder": "Par exemple, Podcast",
+    "add": "Créer",
+    "rename": "Renommer",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer le projet",
+    "deleteConfirm": "Supprimer le projet « {name} » avec tous ses textes et enregistrements ?",
+    "texts": "Textes enregistrés",
+    "deleteText": "Supprimer le texte",
+    "edit": "Modifier le texte",
+    "merge": "Fusionner",
+    "voiceAll": "Tout lire à voix haute",
+    "voiceSelected": "Lire la sélection ({count})",
+    "signIn": "Connectez-vous pour ranger textes et enregistrements dans des projets.",
+    "openApp": "Ouvrir l’application",
+    "openAppHint": "Cette page sert à générer rapidement un audio. Les projets et les textes enregistrés sont dans l’application."
+  },
+  "projectErrors": {
+    "project_limit_reached": "Vous avez atteint la limite de projets. Supprimez-en un pour en ajouter un autre.",
+    "text_count_invalid": "Trop de textes à la fois. Sélectionnez-en moins."
+  }
+}

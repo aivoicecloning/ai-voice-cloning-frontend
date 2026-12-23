@@ -1,6 +1,7 @@
 "use client";
 
 import { createContext, use, useCallback, useEffect, useMemo, useState, type ReactNode } from "react";
+import { announceChange } from "@/lib/announce-change";
 import { api, type Session } from "@/lib/api";
 
 type SessionContextValue = {
@@ -36,6 +37,9 @@ export function SessionProvider({ children }: { children: ReactNode }) {
     // The page works without a session, so a failure here is not shown.
     refresh().catch(() => {});
   }, [refresh]);
+
+  const account = session?.email;
+  useEffect(announceChange, [account]);
 
   const value = useMemo(
     () => ({

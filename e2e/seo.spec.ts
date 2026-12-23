@@ -25,8 +25,9 @@ for (const locale of routing.locales) {
       expect(description!.length).toBeLessThan(180);
       for (const json of await page.locator('script[type="application/ld+json"]').allTextContents()) JSON.parse(json);
 
-      const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
-      expect(overflow).toBeLessThanOrEqual(0);
+      // window.innerWidth is of no use here: on a phone it grows together with the content.
+      const width = await page.evaluate(() => document.documentElement.scrollWidth);
+      expect(width).toBeLessThanOrEqual(page.viewportSize()!.width);
       expect(problems).toEqual([]);
     });
   }

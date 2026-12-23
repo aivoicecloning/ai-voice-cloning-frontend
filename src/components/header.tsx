@@ -5,6 +5,7 @@ import { Link } from "@/i18n/navigation";
 import { site } from "@/lib/site";
 import { Dropdown } from "./dropdown";
 import { Icon } from "./icons";
+import { secondaryButton } from "./styles";
 import { LocaleSwitch } from "./locale-switch";
 import { ThemeToggle } from "./theme-toggle";
 
@@ -18,6 +19,7 @@ const LINKS = [
 
 export function Header() {
   const t = useTranslations("nav");
+  const tProjects = useTranslations("projects");
   const links = LINKS.map(({ key, href }) => (
     <Link key={key} href={href} className="rounded-lg px-3 py-2 text-muted transition-colors hover:text-ink">
       {t(key)}
@@ -35,11 +37,17 @@ export function Header() {
         <nav aria-label={t("main")} className="me-2 hidden text-[15px] lg:flex">
           {links}
         </nav>
+        <Link href="/app" className={`${secondaryButton} min-h-10! px-3! text-[15px] whitespace-nowrap max-sm:hidden`}>
+          {tProjects("openApp")}
+        </Link>
         <LocaleSwitch />
         <ThemeToggle />
         <AccountMenu />
         <Dropdown label={t("menu")} trigger={<Icon name="menu" />} className="lg:hidden">
           <nav aria-label={t("menu")} className="flex flex-col">
+            <Link href="/app" className="rounded-lg px-3 py-2 font-medium sm:hidden">
+              {tProjects("openApp")}
+            </Link>
             {links}
           </nav>
         </Dropdown>

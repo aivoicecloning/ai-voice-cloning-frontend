@@ -21,3 +21,14 @@ export function useLoad<T>(load: () => Promise<T>) {
 
   return { ...state, reload };
 }
+
+/** Texts can be sent from other tabs, so the data is loaded again when the person comes back to this one. */
+export function useReloadOnReturn(reload: () => void) {
+  useEffect(() => {
+    const onChange = () => {
+      if (document.visibilityState === "visible") reload();
+    };
+    document.addEventListener("visibilitychange", onChange);
+    return () => document.removeEventListener("visibilitychange", onChange);
+  }, [reload]);
+}

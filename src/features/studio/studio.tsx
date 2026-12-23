@@ -2,20 +2,20 @@
 
 import { useTranslations } from "next-intl";
 import dynamic from "next/dynamic";
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useState, type ReactNode } from "react";
 import { card, field, primaryButton, secondaryButton } from "@/components/styles";
 import { useTrack } from "@/features/analytics/track";
 import { useSession } from "@/features/session/session";
 import { SignInDialog } from "@/features/session/sign-in-dialog";
-import { Link } from "@/i18n/navigation";
-import { api, ApiError, type NewRecording, type Voice } from "@/lib/api";
+import { api, type NewRecording, type Voice } from "@/lib/api";
 import { FREE_LIMITS } from "@/lib/site";
-import { useErrorText } from "@/lib/use-error-text";
 import { useLanguageNames } from "@/lib/use-language-names";
 import { useLoad } from "@/lib/use-load";
 import { CurrentRecording } from "./current-recording";
 import { RecordingItem } from "./recording-item";
+import { SavedTexts } from "./saved-texts";
 import { SoundWave } from "./sound-wave";
+import { StudioError } from "./studio-error";
 import { TextPanel } from "./text-panel";
 import { isActive, useRecordings } from "./use-recordings";
 import { VoicePicker } from "./voice-picker";
@@ -24,14 +24,20 @@ import { VoicePicker } from "./voice-picker";
 type Order = { number: number; request: NewRecording; recordingId?: string };
 
 const isSame = (a: NewRecording, b: NewRecording) =>
-  a.voiceId === b.voiceId && a.text === b.text && a.language === b.language && a.allowExternal === b.allowExternal;
+  a.voiceId === b.voiceId && a.text === b.text && a.language === b.language && a.allowExternal === b.allowExternal &&
+  a.projectId === b.projectId;
 
 const NewVoiceDialog = dynamic(() => import("./new-voice-dialog").then((module) => module.NewVoiceDialog));
 
-export function Studio() {
+type Props = {
+  /** Recordings go to the default project when it is missing, and saved texts are not shown. */
+  projectId?: string;
+  /** Shown next to the title of the recordings. */
+  recordingsNote?: ReactNode;
+};
+
+export function Studio({ projectId, recordingsNote }: Props) {
   const t = useTranslations("studio");
-  const tAccount = useTranslations("account");
-  const errorText = useErrorText();
   const track = useTrack();
   const { nameOf, sort } = useLanguageNames();
   const { session, isSignedIn, refresh } = useSession();
@@ -39,7 +45,10 @@ export function Studio() {
   const voices = useLoad(api.getVoices);
   const languages = useLoad(api.getLanguages);
   const refreshQuietly = useCallback(() => void refresh().catch(() => {}), [refresh]);
-  const { recordings, hasMore, showMore, reload: reloadRecordings } = useRecordings(refreshQuietly);
+  const { recordings, hasMore, showMore, reload: reloadRecordings } = useRecordings(
+    refreshQuietly,
+    projectId,
+  );
 
   const [voiceId, setVoiceId] = useState<string>();
   const [text, setText] = useState("");
@@ -62,7 +71,7 @@ export function Studio() {
 
   const maxLength = session?.maxCharacters ?? FREE_LIMITS.characters;
   const cost = text.trim().length;
-  const request = voiceId ? { voiceId, text, language: language || null, allowExternal } : undefined;
+  const request = voiceId ? { voiceId, text, language: language || null, allowExternal, projectId } : undefined;
   const ordered = recordings.find(({ id }) => id === order?.recordingId);
   // The same text cannot be ordered twice by impatient clicks, but a changed one can join the queue.
   const isGenerating =
@@ -77,6 +86,8 @@ export function Studio() {
       setError(reason);
     }
   }
+
+  const reloadAfterOrder = () => Promise.all([reloadRecordings(), refresh()]);
 
   async function generate(request: NewRecording) {
     if (!isSignedIn) {
@@ -95,7 +106,7 @@ export function Studio() {
         throw reason;
       }
       track("speech_created");
-      await Promise.all([reloadRecordings(), refresh()]);
+      await reloadAfterOrder();
     });
     setIsSending(false);
   }
@@ -186,22 +197,25 @@ export function Studio() {
         {order && (isSending || ordered) && (
           <CurrentRecording key={order.number} recording={ordered} isFast={order.request.allowExternal} />
         )}
-        {error !== undefined && (
-          <p role="alert" className="text-record lg:col-span-3">
-            {errorText(error)}{" "}
-            {error instanceof ApiError && error.code === "insufficient_tokens" && (
-              <Link href="/pricing" className="underline">
-                {tAccount("buy")}
-              </Link>
-            )}
-          </p>
-        )}
+        {error !== undefined && <StudioError error={error} className="lg:col-span-3" />}
       </div>
 
+      {projectId && (
+        <SavedTexts
+          key={projectId}
+          projectId={projectId}
+          settings={{ voiceId, language: language || null, allowExternal }}
+          onVoiced={reloadAfterOrder}
+        />
+      )}
+
       <section aria-labelledby="recordings-title" className="mt-10">
-        <h2 id="recordings-title" className="text-lg font-semibold">
-          {t("recordings")}
-        </h2>
+        <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+          <h2 id="recordings-title" className="text-lg font-semibold">
+            {t("recordings")}
+          </h2>
+          {recordingsNote}
+        </div>
         {recordings.length === 0 ? (
           <p className="mt-2 text-muted">{t("recordingsEmpty")}</p>
         ) : (

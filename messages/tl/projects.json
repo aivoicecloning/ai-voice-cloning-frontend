@@ -1,0 +1,28 @@
+{
+  "projects": {
+    "title": "Mga proyekto",
+    "project": "Proyekto",
+    "create": "Bagong proyekto",
+    "name": "Pangalan ng proyekto",
+    "namePlaceholder": "Halimbawa, Podcast",
+    "add": "Gumawa",
+    "rename": "Palitan ang pangalan",
+    "save": "I-save",
+    "cancel": "Kanselahin",
+    "delete": "Burahin ang proyekto",
+    "deleteConfirm": "Burahin ang proyektong “{name}” kasama ang lahat ng teksto at recording nito?",
+    "texts": "Mga naka-save na teksto",
+    "deleteText": "Burahin ang teksto",
+    "edit": "I-edit ang teksto",
+    "merge": "Pagsamahin",
+    "voiceAll": "Bigkasin lahat",
+    "voiceSelected": "Bigkasin ang mga napili ({count})",
+    "signIn": "Mag-sign in para maitago ang mga teksto at recording sa mga proyekto.",
+    "openApp": "Buksan ang app",
+    "openAppHint": "Para sa mabilis na recording ang pahinang ito. Nasa app ang mga proyekto at naka-save na teksto."
+  },
+  "projectErrors": {
+    "project_limit_reached": "Naabot na ang limitasyon ng mga proyekto. Magbura ng isa para makapagdagdag.",
+    "text_count_invalid": "Masyadong maraming teksto nang sabay-sabay. Bawasan ang napili."
+  }
+}

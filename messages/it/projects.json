@@ -1,0 +1,28 @@
+{
+  "projects": {
+    "title": "Progetti",
+    "project": "Progetto",
+    "create": "Nuovo progetto",
+    "name": "Nome del progetto",
+    "namePlaceholder": "Per esempio, Podcast",
+    "add": "Crea",
+    "rename": "Rinomina",
+    "save": "Salva",
+    "cancel": "Annulla",
+    "delete": "Elimina progetto",
+    "deleteConfirm": "Eliminare il progetto «{name}» con tutti i testi e le registrazioni?",
+    "texts": "Testi salvati",
+    "deleteText": "Elimina il testo",
+    "edit": "Modifica il testo",
+    "merge": "Unisci",
+    "voiceAll": "Trasforma tutti in audio",
+    "voiceSelected": "Trasforma i selezionati ({count})",
+    "signIn": "Accedi per conservare testi e registrazioni nei progetti.",
+    "openApp": "Apri l’app",
+    "openAppHint": "Questa pagina serve per una registrazione veloce. I progetti e i testi salvati sono nell’app."
+  },
+  "projectErrors": {
+    "project_limit_reached": "Hai raggiunto il limite di progetti. Eliminane uno per aggiungerne un altro.",
+    "text_count_invalid": "Troppi testi in una volta. Selezionane di meno."
+  }
+}

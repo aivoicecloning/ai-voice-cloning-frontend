@@ -1,0 +1,28 @@
+{
+  "projects": {
+    "title": "Prosjekter",
+    "project": "Prosjekt",
+    "create": "Nytt prosjekt",
+    "name": "Navn på prosjektet",
+    "namePlaceholder": "For eksempel Podkast",
+    "add": "Opprett",
+    "rename": "Gi nytt navn",
+    "save": "Lagre",
+    "cancel": "Avbryt",
+    "delete": "Slett prosjekt",
+    "deleteConfirm": "Slette prosjektet «{name}» med alle tekster og opptak?",
+    "texts": "Lagrede tekster",
+    "deleteText": "Slett teksten",
+    "edit": "Rediger teksten",
+    "merge": "Slå sammen",
+    "voiceAll": "Les inn alle",
+    "voiceSelected": "Les inn valgte ({count})",
+    "signIn": "Logg inn for å samle tekster og opptak i prosjekter.",
+    "openApp": "Åpne appen",
+    "openAppHint": "Denne siden er for et raskt opptak. Prosjekter og lagrede tekster finner du i appen."
+  },
+  "projectErrors": {
+    "project_limit_reached": "Du har nådd grensen for antall prosjekter. Slett et for å legge til et nytt.",
+    "text_count_invalid": "For mange tekster på én gang. Velg færre."
+  }
+}

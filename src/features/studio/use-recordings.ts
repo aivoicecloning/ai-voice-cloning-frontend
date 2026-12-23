@@ -1,16 +1,17 @@
 import { useCallback, useEffect, useState } from "react";
 import { api, type Recording } from "@/lib/api";
-import { useLoad } from "@/lib/use-load";
+import { useLoad, useReloadOnReturn } from "@/lib/use-load";
 
 const PAGE_SIZE = 10;
 const POLL_MS = 2000;
 
 export const isActive = ({ status }: Recording) => status === "queued" || status === "running";
 
-/** The list of recordings, which follows unfinished ones until they are done. */
-export function useRecordings(onFinished: () => void) {
+/** The list of recordings of a project, which follows unfinished ones until they are done. */
+export function useRecordings(onFinished: () => void, projectId?: string) {
   const [take, setTake] = useState(PAGE_SIZE);
-  const { data, reload } = useLoad(useCallback(() => api.getRecordings(take), [take]));
+  const { data, reload } = useLoad(useCallback(() => api.getRecordings(take, projectId), [take, projectId]));
+  useReloadOnReturn(reload);
   const activeCount = data?.items.filter(isActive).length ?? 0;
 
   useEffect(() => {

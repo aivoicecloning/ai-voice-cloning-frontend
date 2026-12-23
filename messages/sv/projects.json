@@ -1,0 +1,28 @@
+{
+  "projects": {
+    "title": "Projekt",
+    "project": "Projekt",
+    "create": "Nytt projekt",
+    "name": "Projektets namn",
+    "namePlaceholder": "Till exempel Podcast",
+    "add": "Skapa",
+    "rename": "Byt namn",
+    "save": "Spara",
+    "cancel": "Avbryt",
+    "delete": "Radera projekt",
+    "deleteConfirm": "Radera projektet ”{name}” med alla texter och inspelningar?",
+    "texts": "Sparade texter",
+    "deleteText": "Radera texten",
+    "edit": "Redigera texten",
+    "merge": "Slå ihop",
+    "voiceAll": "Läs in alla",
+    "voiceSelected": "Läs in valda ({count})",
+    "signIn": "Logga in för att samla texter och inspelningar i projekt.",
+    "openApp": "Öppna appen",
+    "openAppHint": "Den här sidan är till för en snabb inspelning. Projekt och sparade texter finns i appen."
+  },
+  "projectErrors": {
+    "project_limit_reached": "Du har nått gränsen för antal projekt. Radera ett för att lägga till ett nytt.",
+    "text_count_invalid": "För många texter på en gång. Välj färre."
+  }
+}

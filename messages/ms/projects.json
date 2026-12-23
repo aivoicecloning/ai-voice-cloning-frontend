@@ -1,0 +1,28 @@
+{
+  "projects": {
+    "title": "Projek",
+    "project": "Projek",
+    "create": "Projek baharu",
+    "name": "Nama projek",
+    "namePlaceholder": "Contohnya, Podcast",
+    "add": "Cipta",
+    "rename": "Namakan semula",
+    "save": "Simpan",
+    "cancel": "Batal",
+    "delete": "Padam projek",
+    "deleteConfirm": "Padam projek “{name}” bersama semua teks dan rakamannya?",
+    "texts": "Teks yang disimpan",
+    "deleteText": "Padam teks",
+    "edit": "Edit teks",
+    "merge": "Gabungkan",
+    "voiceAll": "Suarakan semua",
+    "voiceSelected": "Suarakan yang dipilih ({count})",
+    "signIn": "Log masuk untuk menyimpan teks dan rakaman dalam projek.",
+    "openApp": "Buka aplikasi",
+    "openAppHint": "Halaman ini untuk rakaman pantas. Projek dan teks yang disimpan ada dalam aplikasi."
+  },
+  "projectErrors": {
+    "project_limit_reached": "Had bilangan projek telah dicapai. Padam satu untuk menambah yang lain.",
+    "text_count_invalid": "Terlalu banyak teks sekali gus. Pilih lebih sedikit."
+  }
+}

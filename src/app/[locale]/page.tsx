@@ -6,7 +6,7 @@ import { Icon } from "@/components/icons";
 import { JsonLd } from "@/components/json-ld";
 import { container } from "@/components/styles";
 import { UseCaseScene } from "@/components/use-case-scene";
-import { Studio } from "@/features/studio/studio";
+import { QuickStudio } from "@/features/studio/quick-studio";
 import { Link } from "@/i18n/navigation";
 import { absoluteUrl, pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
@@ -39,7 +39,7 @@ export default function HomePage() {
       <div className={`${container} pt-10 sm:pt-14`}>
         <h1 className="text-4xl font-semibold sm:text-6xl">{t("title")}</h1>
         <p className="mt-4 max-w-2xl text-lg text-muted sm:text-xl">{t("lead")}</p>
-        <Studio />
+        <QuickStudio />
       </div>
 
       <section id="how-it-works" className={`${container} pt-28`}>

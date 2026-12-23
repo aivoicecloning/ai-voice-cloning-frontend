@@ -1,0 +1,28 @@
+{
+  "projects": {
+    "title": "Proyectos",
+    "project": "Proyecto",
+    "create": "Proyecto nuevo",
+    "name": "Nombre del proyecto",
+    "namePlaceholder": "Por ejemplo, Pódcast",
+    "add": "Crear",
+    "rename": "Cambiar nombre",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar proyecto",
+    "deleteConfirm": "¿Eliminar el proyecto «{name}» con todos sus textos y grabaciones?",
+    "texts": "Textos guardados",
+    "deleteText": "Eliminar el texto",
+    "edit": "Editar el texto",
+    "merge": "Unir",
+    "voiceAll": "Convertir todos en audio",
+    "voiceSelected": "Convertir seleccionados ({count})",
+    "signIn": "Inicia sesión para guardar textos y grabaciones en proyectos.",
+    "openApp": "Abrir la aplicación",
+    "openAppHint": "Esta página es para una grabación rápida. Los proyectos y los textos guardados están en la aplicación."
+  },
+  "projectErrors": {
+    "project_limit_reached": "Has alcanzado el límite de proyectos. Elimina uno para añadir otro.",
+    "text_count_invalid": "Son demasiados textos a la vez. Selecciona menos."
+  }
+}

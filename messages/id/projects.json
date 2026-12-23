@@ -1,0 +1,28 @@
+{
+  "projects": {
+    "title": "Proyek",
+    "project": "Proyek",
+    "create": "Proyek baru",
+    "name": "Nama proyek",
+    "namePlaceholder": "Misalnya, Podcast",
+    "add": "Buat",
+    "rename": "Ganti nama",
+    "save": "Simpan",
+    "cancel": "Batal",
+    "delete": "Hapus proyek",
+    "deleteConfirm": "Hapus proyek “{name}” beserta semua teks dan rekamannya?",
+    "texts": "Teks tersimpan",
+    "deleteText": "Hapus teks",
+    "edit": "Edit teks",
+    "merge": "Gabungkan",
+    "voiceAll": "Suarakan semua",
+    "voiceSelected": "Suarakan yang dipilih ({count})",
+    "signIn": "Masuk untuk menyimpan teks dan rekaman dalam proyek.",
+    "openApp": "Buka aplikasi",
+    "openAppHint": "Halaman ini untuk membuat rekaman cepat. Proyek dan teks tersimpan ada di aplikasi."
+  },
+  "projectErrors": {
+    "project_limit_reached": "Batas jumlah proyek sudah tercapai. Hapus satu untuk menambah yang lain.",
+    "text_count_invalid": "Terlalu banyak teks sekaligus. Pilih lebih sedikit."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "projects": {
+    "title": "Projekte",
+    "project": "Projekt",
+    "create": "Neues Projekt",
+    "name": "Name des Projekts",
+    "namePlaceholder": "Zum Beispiel: Podcast",
+    "add": "Erstellen",
+    "rename": "Umbenennen",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "delete": "Projekt löschen",
+    "deleteConfirm": "Projekt „{name}“ mit allen Texten und Aufnahmen löschen?",
+    "texts": "Gespeicherte Texte",
+    "deleteText": "Text löschen",
+    "edit": "Text bearbeiten",
+    "merge": "Zusammenführen",
+    "voiceAll": "Alle vertonen",
+    "voiceSelected": "Ausgewählte vertonen ({count})",
+    "signIn": "Melden Sie sich an, um Texte und Aufnahmen in Projekten zu ordnen.",
+    "openApp": "App öffnen",
+    "openAppHint": "Hier vertonen Sie schnell einen Text. Projekte und gespeicherte Texte finden Sie in der App."
+  },
+  "projectErrors": {
+    "project_limit_reached": "Sie haben die Höchstzahl an Projekten erreicht. Löschen Sie eines, um ein neues hinzuzufügen.",
+    "text_count_invalid": "Das sind zu viele Texte auf einmal. Wählen Sie weniger aus."
+  }
+}

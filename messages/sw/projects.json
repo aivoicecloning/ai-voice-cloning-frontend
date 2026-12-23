@@ -1,0 +1,28 @@
+{
+  "projects": {
+    "title": "Miradi",
+    "project": "Mradi",
+    "create": "Mradi mpya",
+    "name": "Jina la mradi",
+    "namePlaceholder": "Kwa mfano, Podikasti",
+    "add": "Unda",
+    "rename": "Badilisha jina",
+    "save": "Hifadhi",
+    "cancel": "Ghairi",
+    "delete": "Futa mradi",
+    "deleteConfirm": "Ufute mradi “{name}” pamoja na maandishi na rekodi zake zote?",
+    "texts": "Maandishi yaliyohifadhiwa",
+    "deleteText": "Futa maandishi",
+    "edit": "Hariri maandishi",
+    "merge": "Unganisha",
+    "voiceAll": "Tamka yote",
+    "voiceSelected": "Tamka yaliyochaguliwa ({count})",
+    "signIn": "Ingia ili kuhifadhi maandishi na rekodi katika miradi.",
+    "openApp": "Fungua programu",
+    "openAppHint": "Ukurasa huu ni wa rekodi ya haraka. Miradi na maandishi yaliyohifadhiwa yako kwenye programu."
+  },
+  "projectErrors": {
+    "project_limit_reached": "Umefikia kikomo cha miradi. Futa mmoja ili kuongeza mwingine.",
+    "text_count_invalid": "Maandishi ni mengi mno kwa mara moja. Chagua machache."
+  }
+}

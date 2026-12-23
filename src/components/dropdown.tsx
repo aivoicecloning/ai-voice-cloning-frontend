@@ -3,17 +3,31 @@
 import { useEffect, useRef, type ReactNode } from "react";
 import { iconButton } from "./styles";
 
-type Props = { label: string; trigger: ReactNode; className?: string; children: ReactNode };
+type Props = {
+  label: string;
+  trigger: ReactNode;
+  className?: string;
+  triggerClassName?: string;
+  panelClassName?: string;
+  children: ReactNode;
+};
 
-/** Closes on a click outside, on a followed link and on Escape. */
-export function Dropdown({ label, trigger, className = "", children }: Props) {
+/** Closes on a click outside, on Escape, on a followed link and on elements marked with data-closes. */
+export function Dropdown({
+  label,
+  trigger,
+  className = "",
+  triggerClassName = iconButton,
+  panelClassName = "end-0 w-72 p-4",
+  children,
+}: Props) {
   const ref = useRef<HTMLDetailsElement>(null);
 
   useEffect(() => {
     const details = ref.current!;
     function onClick({ target }: MouseEvent) {
       const isInside = target instanceof Element && details.contains(target);
-      if (!isInside || target.closest("a")) details.open = false;
+      if (!isInside || target.closest("a, [data-closes]")) details.open = false;
     }
     function onKeyDown({ key }: KeyboardEvent) {
       if (key === "Escape") details.open = false;
@@ -28,10 +42,10 @@ export function Dropdown({ label, trigger, className = "", children }: Props) {
 
   return (
     <details ref={ref} className={`relative ${className}`}>
-      <summary aria-label={label} title={label} className={`${iconButton} [&::-webkit-details-marker]:hidden`}>
+      <summary aria-label={label} title={label} className={`${triggerClassName} [&::-webkit-details-marker]:hidden`}>
         {trigger}
       </summary>
-      <div className="absolute end-0 mt-2 w-72 rounded-2xl border border-line bg-surface p-4 shadow-lg">
+      <div className={`absolute mt-2 rounded-2xl border border-line bg-surface shadow-lg ${panelClassName}`}>
         {children}
       </div>
     </details>

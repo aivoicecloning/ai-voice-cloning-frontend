@@ -1,0 +1,28 @@
+{
+  "projects": {
+    "title": "Projects",
+    "project": "Project",
+    "create": "New project",
+    "name": "Project name",
+    "namePlaceholder": "For example, Podcast",
+    "add": "Create",
+    "rename": "Rename",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete project",
+    "deleteConfirm": "Delete the project “{name}” with all its texts and recordings?",
+    "texts": "Saved texts",
+    "deleteText": "Delete the text",
+    "edit": "Edit the text",
+    "merge": "Merge",
+    "voiceAll": "Voice all",
+    "voiceSelected": "Voice selected ({count})",
+    "signIn": "Sign in to keep texts and recordings in projects.",
+    "openApp": "Open the app",
+    "openAppHint": "This page is for a quick recording. Projects and saved texts are in the app."
+  },
+  "projectErrors": {
+    "project_limit_reached": "You have reached the limit of projects. Delete one to add another.",
+    "text_count_invalid": "Too many texts at once. Select fewer."
+  }
+}

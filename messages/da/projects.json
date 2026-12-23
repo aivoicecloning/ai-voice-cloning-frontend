@@ -1,0 +1,28 @@
+{
+  "projects": {
+    "title": "Projekter",
+    "project": "Projekt",
+    "create": "Nyt projekt",
+    "name": "Projektets navn",
+    "namePlaceholder": "For eksempel Podcast",
+    "add": "Opret",
+    "rename": "Omdøb",
+    "save": "Gem",
+    "cancel": "Annuller",
+    "delete": "Slet projekt",
+    "deleteConfirm": "Slet projektet “{name}” med alle tekster og optagelser?",
+    "texts": "Gemte tekster",
+    "deleteText": "Slet teksten",
+    "edit": "Rediger teksten",
+    "merge": "Flet",
+    "voiceAll": "Indtal alle",
+    "voiceSelected": "Indtal valgte ({count})",
+    "signIn": "Log ind for at samle tekster og optagelser i projekter.",
+    "openApp": "Åbn appen",
+    "openAppHint": "Denne side er til en hurtig optagelse. Projekter og gemte tekster ligger i appen."
+  },
+  "projectErrors": {
+    "project_limit_reached": "Du har nået grænsen for antal projekter. Slet et for at tilføje et nyt.",
+    "text_count_invalid": "Der er for mange tekster på én gang. Vælg færre."
+  }
+}

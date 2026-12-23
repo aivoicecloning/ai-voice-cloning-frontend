@@ -49,7 +49,7 @@ export function VoicePicker({ voices, hasFailed, selectedId, onSelect, onAdd, on
   }
 
   return (
-    <section aria-labelledby="voices-title" className={`${card} flex flex-col p-4 sm:p-5`}>
+    <section aria-labelledby="voices-title" className={`${card} @container flex flex-col p-4 sm:p-5`}>
       <div className="mb-4 flex h-10 items-center justify-between gap-3">
         <h2 id="voices-title" className="text-lg font-semibold">
           {t("voices")}
@@ -69,7 +69,7 @@ export function VoicePicker({ voices, hasFailed, selectedId, onSelect, onAdd, on
         </select>
       </div>
 
-      <div className="-m-1 grid max-h-[23rem] auto-rows-max grid-cols-2 content-start gap-3 overflow-y-auto p-1 sm:grid-cols-3 lg:min-h-[23rem]">
+      <div className="-m-1 grid max-h-[23rem] auto-rows-max grid-cols-2 content-start gap-3 overflow-y-auto p-1 @min-[26rem]:grid-cols-3 lg:min-h-[23rem]">
         <button
           type="button"
           onClick={onAdd}

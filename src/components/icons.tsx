@@ -9,6 +9,9 @@ const PATHS = {
   menu: "M4 7h16M4 12h16M4 17h16",
   user: "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM4 20c1-4 4-5.5 8-5.5s7 1.5 8 5.5",
   theme: "M12 3a9 9 0 1 0 0 18ZM12 3a9 9 0 0 1 0 18",
+  plus: "M12 5v14M5 12h14",
+  edit: "M4 20h4L19 9l-4-4L4 16zM13 7l4 4",
+  chevron: "M6 9.5l6 6 6-6",
   arrow: "M5 12h14M13 6l6 6-6 6",
 };
 

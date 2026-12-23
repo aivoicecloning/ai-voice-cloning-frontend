@@ -1,0 +1,28 @@
+{
+  "projects": {
+    "title": "Dự án",
+    "project": "Dự án",
+    "create": "Dự án mới",
+    "name": "Tên dự án",
+    "namePlaceholder": "Ví dụ: Podcast",
+    "add": "Tạo",
+    "rename": "Đổi tên",
+    "save": "Lưu",
+    "cancel": "Hủy",
+    "delete": "Xóa dự án",
+    "deleteConfirm": "Xóa dự án “{name}” cùng toàn bộ văn bản và bản ghi trong đó?",
+    "texts": "Văn bản đã lưu",
+    "deleteText": "Xóa văn bản",
+    "edit": "Sửa văn bản",
+    "merge": "Gộp",
+    "voiceAll": "Đọc tất cả",
+    "voiceSelected": "Đọc mục đã chọn ({count})",
+    "signIn": "Đăng nhập để lưu văn bản và bản ghi trong các dự án.",
+    "openApp": "Mở ứng dụng",
+    "openAppHint": "Trang này để tạo nhanh một bản ghi. Dự án và văn bản đã lưu nằm trong ứng dụng."
+  },
+  "projectErrors": {
+    "project_limit_reached": "Đã đạt giới hạn số dự án. Hãy xóa một dự án để thêm dự án khác.",
+    "text_count_invalid": "Quá nhiều văn bản cùng lúc. Hãy chọn ít hơn."
+  }
+}

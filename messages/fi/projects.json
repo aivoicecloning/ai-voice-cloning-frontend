@@ -1,0 +1,28 @@
+{
+  "projects": {
+    "title": "Projektit",
+    "project": "Projekti",
+    "create": "Uusi projekti",
+    "name": "Projektin nimi",
+    "namePlaceholder": "Esimerkiksi Podcast",
+    "add": "Luo",
+    "rename": "Nimeä uudelleen",
+    "save": "Tallenna",
+    "cancel": "Peruuta",
+    "delete": "Poista projekti",
+    "deleteConfirm": "Poistetaanko projekti ”{name}” ja kaikki sen tekstit ja tallenteet?",
+    "texts": "Tallennetut tekstit",
+    "deleteText": "Poista teksti",
+    "edit": "Muokkaa tekstiä",
+    "merge": "Yhdistä",
+    "voiceAll": "Lue kaikki ääneen",
+    "voiceSelected": "Lue valitut ääneen ({count})",
+    "signIn": "Kirjaudu sisään, niin voit säilyttää tekstit ja tallenteet projekteissa.",
+    "openApp": "Avaa sovellus",
+    "openAppHint": "Tällä sivulla teet nopean tallenteen. Projektit ja tallennetut tekstit ovat sovelluksessa."
+  },
+  "projectErrors": {
+    "project_limit_reached": "Projektien enimmäismäärä on täynnä. Poista yksi, jotta voit lisätä uuden.",
+    "text_count_invalid": "Liian monta tekstiä kerralla. Valitse vähemmän."
+  }
+}

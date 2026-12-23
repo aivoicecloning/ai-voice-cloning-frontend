@@ -1,0 +1,28 @@
+{
+  "projects": {
+    "title": "Projekty",
+    "project": "Projekt",
+    "create": "Nowy projekt",
+    "name": "Nazwa projektu",
+    "namePlaceholder": "Na przykład: Podcast",
+    "add": "Utwórz",
+    "rename": "Zmień nazwę",
+    "save": "Zapisz",
+    "cancel": "Anuluj",
+    "delete": "Usuń projekt",
+    "deleteConfirm": "Usunąć projekt „{name}” ze wszystkimi tekstami i nagraniami?",
+    "texts": "Zapisane teksty",
+    "deleteText": "Usuń tekst",
+    "edit": "Edytuj tekst",
+    "merge": "Połącz",
+    "voiceAll": "Odczytaj wszystkie",
+    "voiceSelected": "Odczytaj zaznaczone ({count})",
+    "signIn": "Zaloguj się, aby przechowywać teksty i nagrania w projektach.",
+    "openApp": "Otwórz aplikację",
+    "openAppHint": "Ta strona służy do szybkiego nagrania. Projekty i zapisane teksty są w aplikacji."
+  },
+  "projectErrors": {
+    "project_limit_reached": "Osiągnięto limit projektów. Usuń jeden, aby dodać kolejny.",
+    "text_count_invalid": "Zbyt wiele tekstów naraz. Zaznacz mniej."
+  }
+}

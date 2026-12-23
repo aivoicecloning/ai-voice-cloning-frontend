@@ -1,0 +1,28 @@
+{
+  "projects": {
+    "title": "Projecten",
+    "project": "Project",
+    "create": "Nieuw project",
+    "name": "Naam van het project",
+    "namePlaceholder": "Bijvoorbeeld: Podcast",
+    "add": "Maken",
+    "rename": "Naam wijzigen",
+    "save": "Opslaan",
+    "cancel": "Annuleren",
+    "delete": "Project verwijderen",
+    "deleteConfirm": "Het project “{name}” met alle teksten en opnames verwijderen?",
+    "texts": "Opgeslagen teksten",
+    "deleteText": "Tekst verwijderen",
+    "edit": "Tekst bewerken",
+    "merge": "Samenvoegen",
+    "voiceAll": "Alles laten voorlezen",
+    "voiceSelected": "Selectie laten voorlezen ({count})",
+    "signIn": "Log in om teksten en opnames in projecten te bewaren.",
+    "openApp": "App openen",
+    "openAppHint": "Deze pagina is voor een snelle opname. Projecten en opgeslagen teksten staan in de app."
+  },
+  "projectErrors": {
+    "project_limit_reached": "Je hebt het maximale aantal projecten bereikt. Verwijder er een om een nieuw toe te voegen.",
+    "text_count_invalid": "Te veel teksten tegelijk. Selecteer er minder."
+  }
+}
