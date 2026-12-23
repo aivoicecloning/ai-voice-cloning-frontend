@@ -56,10 +56,8 @@
     "fileUnreadable": "Seuls les fichiers texte brut jusqu’à 1 Mo peuvent être ouverts.",
     "counter": "{count, number} sur {max, number} caractères",
     "speakIn": "Parler en",
-    "originalLanguage": "Langue du texte",
+    "originalLanguage": "Langue par défaut",
     "translateHint": "Un texte dans une autre langue sera traduit",
-    "allowExternal": "Plus rapide : j’autorise l’envoi de l’échantillon de voix et du texte à un service partenaire",
-    "allowExternalHint": "Sans cela, cela peut prendre plusieurs minutes.",
     "generate": "Générer l’audio",
     "generating": "Génération…",
     "cost": "Coût : {tokens, plural, one {# jeton} other {# jetons}}",
@@ -69,8 +67,7 @@
     "recordingsEmpty": "Les enregistrements terminés apparaîtront ici.",
     "more": "Afficher plus",
     "progress": { "sending": "Envoi du texte", "queued": "En file d’attente", "running": "La voix lit votre texte", "completed": "Prêt à écouter", "failed": "Non enregistré, jetons rendus" },
-    "progressFast": "Cela prend en général moins d’une minute, un peu plus pour un long texte.",
-    "progressSlow": "Sans le service partenaire, cela peut prendre plusieurs minutes. Vous pouvez fermer la page : l’enregistrement apparaîtra dans la liste ci-dessous.",
+    "progressHint": "Cela peut prendre plusieurs minutes. Vous pouvez fermer la page : l’enregistrement apparaîtra dans la liste ci-dessous.",
     "status": { "queued": "En file d’attente", "running": "Enregistrement", "failed": "Non enregistré, jetons rendus" },
     "fallback": "Fait par un service partenaire, la voix peut légèrement différer",
     "translation": "Traduction",
@@ -155,6 +152,6 @@
     "service_unavailable": "Le service est momentanément indisponible. Réessayez plus tard.",
     "generation_failed": "L’enregistrement n’a pas pu être fait. Réessayez plus tard.",
     "voice_unavailable": "Cette voix a été supprimée.",
-    "external_required": "Nos serveurs n’ont pas pu faire l’enregistrement. Autorisez le traitement par un service partenaire et réessayez."
+    "external_required": "L’enregistrement n’a pas pu être fait. Réessayez plus tard."
   }
 }

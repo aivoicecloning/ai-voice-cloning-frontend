@@ -56,10 +56,8 @@
     "fileUnreadable": "Można otwierać tylko zwykłe pliki tekstowe do 1 MB.",
     "counter": "{count, number} z {max, number} znaków",
     "speakIn": "Język nagrania",
-    "originalLanguage": "Język tekstu",
+    "originalLanguage": "Język domyślny",
     "translateHint": "Tekst w innym języku zostanie przetłumaczony",
-    "allowExternal": "Szybciej: zgadzam się na wysłanie próbki głosu i tekstu do serwisu partnerskiego",
-    "allowExternalHint": "Bez tej zgody może to potrwać kilka minut.",
     "generate": "Generuj mowę",
     "generating": "Generowanie…",
     "cost": "Koszt: {tokens, plural, one {# token} few {# tokeny} many {# tokenów} other {# tokena}}",
@@ -69,8 +67,7 @@
     "recordingsEmpty": "Tutaj pojawią się gotowe nagrania.",
     "more": "Pokaż więcej",
     "progress": { "sending": "Wysyłanie tekstu", "queued": "W kolejce", "running": "Głos czyta Twój tekst", "completed": "Gotowe do odsłuchu", "failed": "Nie nagrano, tokeny zwrócone" },
-    "progressFast": "Zwykle trwa to krócej niż minutę, przy długich tekstach nieco dłużej.",
-    "progressSlow": "Bez serwisu partnerskiego może to potrwać kilka minut. Możesz zamknąć stronę: nagranie pojawi się na liście poniżej.",
+    "progressHint": "Może to potrwać kilka minut. Możesz zamknąć stronę: nagranie pojawi się na liście poniżej.",
     "status": { "queued": "W kolejce", "running": "Nagrywanie", "failed": "Nie nagrano, tokeny zwrócone" },
     "fallback": "Wykonane przez serwis partnerski, głos może się nieco różnić",
     "translation": "Tłumaczenie",
@@ -155,6 +152,6 @@
     "service_unavailable": "Usługa jest chwilowo niedostępna. Spróbuj później.",
     "generation_failed": "Nie udało się wykonać nagrania. Spróbuj później.",
     "voice_unavailable": "Ten głos został usunięty.",
-    "external_required": "Nasze serwery nie mogły wykonać nagrania. Zezwól na przetwarzanie przez serwis partnerski i spróbuj ponownie."
+    "external_required": "Nie udało się wykonać nagrania. Spróbuj później."
   }
 }

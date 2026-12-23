@@ -56,10 +56,8 @@
     "fileUnreadable": "Nur einfache Textdateien bis 1 MB können geöffnet werden.",
     "counter": "{count, number} von {max, number} Zeichen",
     "speakIn": "Sprechen auf",
-    "originalLanguage": "Sprache des Textes",
+    "originalLanguage": "Standardsprache",
     "translateHint": "Ein Text in einer anderen Sprache wird übersetzt",
-    "allowExternal": "Schneller: Stimmprobe und Text dürfen an einen Partnerdienst gesendet werden",
-    "allowExternalHint": "Ohne diese Erlaubnis kann es mehrere Minuten dauern.",
     "generate": "Vertonen",
     "generating": "Wird erzeugt…",
     "cost": "Kostet {tokens, plural, one {# Token} other {# Token}}",
@@ -69,8 +67,7 @@
     "recordingsEmpty": "Fertige Aufnahmen erscheinen hier.",
     "more": "Mehr anzeigen",
     "progress": { "sending": "Text wird gesendet", "queued": "In der Warteschlange", "running": "Die Stimme liest Ihren Text", "completed": "Bereit zum Anhören", "failed": "Nicht aufgenommen, Token erstattet" },
-    "progressFast": "Dauert meist weniger als eine Minute, bei langen Texten etwas länger.",
-    "progressSlow": "Ohne den Partnerdienst kann es mehrere Minuten dauern. Sie können die Seite schließen: Die Aufnahme erscheint in der Liste unten.",
+    "progressHint": "Es kann mehrere Minuten dauern. Sie können die Seite schließen: Die Aufnahme erscheint in der Liste unten.",
     "status": { "queued": "In der Warteschlange", "running": "Wird aufgenommen", "failed": "Nicht aufgenommen, Token erstattet" },
     "fallback": "Von einem Partnerdienst erstellt, die Stimme kann leicht abweichen",
     "translation": "Übersetzung",
@@ -155,6 +152,6 @@
     "service_unavailable": "Der Dienst ist vorübergehend nicht verfügbar. Bitte versuchen Sie es später.",
     "generation_failed": "Die Aufnahme konnte nicht erstellt werden. Bitte versuchen Sie es später.",
     "voice_unavailable": "Diese Stimme wurde gelöscht.",
-    "external_required": "Unsere eigenen Server konnten die Aufnahme nicht erstellen. Erlauben Sie die Verarbeitung durch einen Partnerdienst und versuchen Sie es erneut."
+    "external_required": "Die Aufnahme konnte nicht erstellt werden. Bitte versuchen Sie es später."
   }
 }

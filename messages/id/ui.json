@@ -56,10 +56,8 @@
     "fileUnreadable": "Hanya berkas teks biasa hingga 1 MB yang bisa dibuka.",
     "counter": "{count, number} dari {max, number} karakter",
     "speakIn": "Bahasa ucapan",
-    "originalLanguage": "Bahasa teks",
+    "originalLanguage": "Bahasa bawaan",
     "translateHint": "Teks dalam bahasa lain akan diterjemahkan",
-    "allowExternal": "Lebih cepat: izinkan pengiriman sampel suara dan teks ke layanan mitra",
-    "allowExternalHint": "Tanpa ini, prosesnya bisa beberapa menit.",
     "generate": "Buat ucapan",
     "generating": "Membuat…",
     "cost": "Biaya {tokens, plural, other {# token}}",
@@ -69,8 +67,7 @@
     "recordingsEmpty": "Rekaman yang selesai akan muncul di sini.",
     "more": "Tampilkan lagi",
     "progress": { "sending": "Mengirim teks", "queued": "Menunggu antrean", "running": "Suara sedang membaca teks Anda", "completed": "Siap diputar", "failed": "Tidak terekam, token dikembalikan" },
-    "progressFast": "Biasanya kurang dari satu menit, sedikit lebih lama untuk teks panjang.",
-    "progressSlow": "Tanpa layanan mitra, prosesnya bisa beberapa menit. Anda boleh menutup halaman: rekaman akan muncul di daftar di bawah.",
+    "progressHint": "Prosesnya bisa beberapa menit. Anda boleh menutup halaman: rekaman akan muncul di daftar di bawah.",
     "status": { "queued": "Menunggu antrean", "running": "Merekam", "failed": "Tidak terekam, token dikembalikan" },
     "fallback": "Dibuat oleh layanan mitra, suaranya mungkin sedikit berbeda",
     "translation": "Terjemahan",
@@ -155,6 +152,6 @@
     "service_unavailable": "Layanan sedang tidak tersedia. Coba lagi nanti.",
     "generation_failed": "Rekaman tidak bisa dibuat. Coba lagi nanti.",
     "voice_unavailable": "Suara ini sudah dihapus.",
-    "external_required": "Server kami tidak bisa membuat rekaman. Izinkan pemrosesan oleh layanan mitra dan coba lagi."
+    "external_required": "Rekaman tidak bisa dibuat. Coba lagi nanti."
   }
 }

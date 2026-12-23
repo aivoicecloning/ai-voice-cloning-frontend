@@ -56,10 +56,8 @@
     "fileUnreadable": "Only plain text files up to 1 MB can be opened.",
     "counter": "{count, number} of {max, number} characters",
     "speakIn": "Speak in",
-    "originalLanguage": "Language of the text",
+    "originalLanguage": "Default language",
     "translateHint": "A text in another language will be translated",
-    "allowExternal": "Make it faster: allow sending the voice sample and the text to a partner service",
-    "allowExternalHint": "Without this it may take several minutes.",
     "generate": "Generate speech",
     "generating": "Generating…",
     "cost": "Costs {tokens, plural, one {# token} other {# tokens}}",
@@ -69,8 +67,7 @@
     "recordingsEmpty": "Finished recordings will appear here.",
     "more": "Show more",
     "progress": { "sending": "Sending the text", "queued": "Waiting in line", "running": "The voice is reading your text", "completed": "Ready to play", "failed": "Not recorded, tokens returned" },
-    "progressFast": "Usually takes less than a minute, long texts a little more.",
-    "progressSlow": "Without the partner service this may take several minutes. You can close the page: the recording will appear in the list below.",
+    "progressHint": "This may take several minutes. You can close the page: the recording will appear in the list below.",
     "status": { "queued": "Waiting in line", "running": "Recording", "failed": "Not recorded, tokens returned" },
     "fallback": "Made by a partner service, the voice may differ slightly",
     "translation": "Translation",
@@ -155,6 +152,6 @@
     "service_unavailable": "The service is temporarily unavailable. Please try again later.",
     "generation_failed": "The recording could not be made. Please try again later.",
     "voice_unavailable": "This voice has been deleted.",
-    "external_required": "Our own servers could not make the recording. Allow processing by a partner service and try again."
+    "external_required": "The recording could not be made. Please try again later."
   }
 }

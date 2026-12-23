@@ -36,10 +36,11 @@ export default function HomePage() {
         }}
       />
 
-      <div className={`${container} pt-10 sm:pt-14`}>
-        <h1 className="text-4xl font-semibold sm:text-6xl">{t("title")}</h1>
-        <p className="mt-4 max-w-2xl text-lg text-muted sm:text-xl">{t("lead")}</p>
-        <QuickStudio />
+      <div className={`${container} pt-4`}>
+        <QuickStudio>
+          <h1 className="mt-4 text-center text-4xl font-semibold sm:text-6xl">{t("title")}</h1>
+          <p className="mx-auto mt-4 max-w-2xl text-center text-lg text-balance text-muted sm:text-xl">{t("lead")}</p>
+        </QuickStudio>
       </div>
 
       <section id="how-it-works" className={`${container} pt-28`}>

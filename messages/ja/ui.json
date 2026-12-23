@@ -56,10 +56,8 @@
     "fileUnreadable": "開けるのは 1 MB までのプレーンテキストだけです。",
     "counter": "{count, number} / {max, number} 文字",
     "speakIn": "読み上げる言語",
-    "originalLanguage": "テキストの言語",
+    "originalLanguage": "既定の言語",
     "translateHint": "別の言語のテキストは翻訳されます",
-    "allowExternal": "より速く：声のサンプルとテキストを提携サービスに送ることを許可する",
-    "allowExternalHint": "許可しない場合、数分かかることがあります。",
     "generate": "音声を作成",
     "generating": "作成中…",
     "cost": "{tokens, plural, other {# トークン}}を使用",
@@ -69,8 +67,7 @@
     "recordingsEmpty": "完成した音声はここに表示されます。",
     "more": "もっと見る",
     "progress": { "sending": "テキストを送信しています", "queued": "順番を待っています", "running": "声がテキストを読み上げています", "completed": "再生できます", "failed": "作成できませんでした。トークンは戻りました" },
-    "progressFast": "通常は 1 分以内です。長いテキストは少し時間がかかります。",
-    "progressSlow": "提携サービスを使わない場合、数分かかることがあります。ページを閉じても、音声は下の一覧に表示されます。",
+    "progressHint": "数分かかることがあります。ページを閉じても、音声は下の一覧に表示されます。",
     "status": { "queued": "順番待ち", "running": "作成中", "failed": "作成できませんでした。トークンは戻りました" },
     "fallback": "提携サービスが作成したため、声が少し異なる場合があります",
     "translation": "翻訳",
@@ -155,6 +152,6 @@
     "service_unavailable": "サービスは一時的に利用できません。後でもう一度お試しください。",
     "generation_failed": "音声を作成できませんでした。後でもう一度お試しください。",
     "voice_unavailable": "この声は削除されています。",
-    "external_required": "当サイトのサーバーでは音声を作成できませんでした。提携サービスでの処理を許可して、もう一度お試しください。"
+    "external_required": "音声を作成できませんでした。後でもう一度お試しください。"
   }
 }

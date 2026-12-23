@@ -56,10 +56,8 @@
     "fileUnreadable": "Solo se pueden abrir archivos de texto sin formato de hasta 1 MB.",
     "counter": "{count, number} de {max, number} caracteres",
     "speakIn": "Hablar en",
-    "originalLanguage": "Idioma del texto",
+    "originalLanguage": "Idioma predeterminado",
     "translateHint": "Un texto en otro idioma se traducirá",
-    "allowExternal": "Más rápido: permito enviar la muestra de voz y el texto a un servicio asociado",
-    "allowExternalHint": "Sin esto puede tardar varios minutos.",
     "generate": "Generar audio",
     "generating": "Generando…",
     "cost": "Cuesta {tokens, plural, one {# token} other {# tokens}}",
@@ -69,8 +67,7 @@
     "recordingsEmpty": "Las grabaciones terminadas aparecerán aquí.",
     "more": "Mostrar más",
     "progress": { "sending": "Enviando el texto", "queued": "En cola", "running": "La voz está leyendo tu texto", "completed": "Listo para escuchar", "failed": "No se grabó, tokens devueltos" },
-    "progressFast": "Suele tardar menos de un minuto; los textos largos, un poco más.",
-    "progressSlow": "Sin el servicio asociado puede tardar varios minutos. Puedes cerrar la página: la grabación aparecerá en la lista de abajo.",
+    "progressHint": "Puede tardar varios minutos. Puedes cerrar la página: la grabación aparecerá en la lista de abajo.",
     "status": { "queued": "En cola", "running": "Grabando", "failed": "No se grabó, tokens devueltos" },
     "fallback": "Hecho por un servicio asociado, la voz puede variar un poco",
     "translation": "Traducción",
@@ -155,6 +152,6 @@
     "service_unavailable": "El servicio no está disponible temporalmente. Inténtalo más tarde.",
     "generation_failed": "No se pudo hacer la grabación. Inténtalo más tarde.",
     "voice_unavailable": "Esta voz se ha eliminado.",
-    "external_required": "Nuestros servidores no pudieron hacer la grabación. Permite que la procese un servicio asociado e inténtalo de nuevo."
+    "external_required": "No se pudo hacer la grabación. Inténtalo más tarde."
   }
 }

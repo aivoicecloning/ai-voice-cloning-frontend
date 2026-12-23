@@ -21,20 +21,29 @@ export type NewVoice = {
 
 export type Project = { id: string; name: string; isDefault: boolean };
 
-/** Waits in a project until it is voiced. */
-export type SavedText = { id: string; text: string; createdAt: string };
+export type RecordingStatus = "queued" | "running" | "completed" | "failed";
 
-/** How to voice several saved texts at once. */
-export type VoiceOrder = { textIds: string[]; voiceId: string; language: string | null; allowExternal: boolean };
+/** A text of a project. It can be voiced many times. */
+export type SavedText = {
+  id: string;
+  text: string;
+  createdAt: string;
+  /** The oldest goes first. */
+  recordings: { id: string; voiceName: string; language: string; status: RecordingStatus }[];
+};
+
+/** How to voice several saved texts at once. Those that already have recordings get one more. */
+export type VoiceOrder = { textIds: string[]; voiceId: string; language: string | null };
 
 export type Recording = {
   id: string;
   projectId: string;
+  textId: string;
   voiceName: string;
   text: string;
   translatedText: string | null;
   language: string;
-  status: "queued" | "running" | "completed" | "failed";
+  status: RecordingStatus;
   cost: number;
   usedFallback: boolean;
   errorCode: string | null;
@@ -45,12 +54,15 @@ export type NewRecording = {
   voiceId: string;
   text: string;
   language: string | null;
-  allowExternal: boolean;
   /** The default project when missing. */
   projectId?: string;
+  /** The saved text to voice, which gets the new words. When missing, a text with the same words is found or added. */
+  textId?: string;
 };
 
 export type TokenPackage = { id: string; tokens: number; price: number; currency: string };
+
+type TextKey = Pick<SavedText, "id" | "text">;
 
 type NamedCount = { name: string; count: number };
 
@@ -97,6 +109,9 @@ function toForm(voice: NewVoice): FormData {
   return form;
 }
 
+/** The website does not ask for permission to use partner services, so nothing is sent to them. */
+const OWN_SERVERS = { allowExternal: false };
+
 export const api = {
   getSession: () => request<Session | null>("GET", "session"),
   startSession: () => request<Session>("POST", "session"),
@@ -114,22 +129,23 @@ export const api = {
   createProject: (name: string) => request<Project>("POST", "projects", { name }),
   renameProject: (id: string, name: string) => request<Project>("PUT", `projects/${id}`, { name }),
   deleteProject: (id: string) => request<null>("DELETE", `projects/${id}`),
-  getSavedTexts: (projectId: string) => request<SavedText[]>("GET", `projects/${projectId}/texts`),
+  getSavedTexts: (projectId: string) => request<SavedText[]>("GET", `projects/${projectId}/texts?all=true`),
+  addText: (projectId: string, text: string) => request<TextKey>("POST", `projects/${projectId}/texts`, { text }),
   changeSavedText: (projectId: string, id: string, text: string) =>
-    request<SavedText>("PUT", `projects/${projectId}/texts/${id}`, { text }),
+    request<TextKey>("PUT", `projects/${projectId}/texts/${id}`, { text }),
   deleteSavedText: (projectId: string, id: string) => request<null>("DELETE", `projects/${projectId}/texts/${id}`),
   mergeSavedTexts: (projectId: string, textIds: string[]) =>
-    request<SavedText>("POST", `projects/${projectId}/texts/merge`, { textIds }),
+    request<TextKey>("POST", `projects/${projectId}/texts/merge`, { textIds }),
   voiceSavedTexts: (projectId: string, order: VoiceOrder) =>
-    request<Recording[]>("POST", `projects/${projectId}/texts/voice`, order),
+    request<Recording[]>("POST", `projects/${projectId}/texts/voice`, { ...order, again: true, ...OWN_SERVERS }),
 
-  /** Without a project returns the recordings of the default one. */
-  getRecordings: (take: number, projectId?: string) =>
+  /** Without a text returns the recordings of the whole project, without a project those of the default one. */
+  getRecordings: (take: number, projectId?: string, textId?: string) =>
     request<{ items: Recording[]; total: number }>(
       "GET",
-      `speech?take=${take}${projectId ? `&projectId=${projectId}` : ""}`,
+      `speech?take=${take}${textId ? `&textId=${textId}` : projectId ? `&projectId=${projectId}` : ""}`,
     ),
-  createRecording: (recording: NewRecording) => request<Recording>("POST", "speech", recording),
+  createRecording: (recording: NewRecording) => request<Recording>("POST", "speech", { ...recording, ...OWN_SERVERS }),
   deleteRecording: (id: string) => request<null>("DELETE", `speech/${id}`),
   audioUrl: (id: string) => `/api/speech/${id}/audio`,
 

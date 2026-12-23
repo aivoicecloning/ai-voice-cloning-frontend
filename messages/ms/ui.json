@@ -56,10 +56,8 @@
     "fileUnreadable": "Hanya fail teks biasa sehingga 1 MB boleh dibuka.",
     "counter": "{count, number} daripada {max, number} aksara",
     "speakIn": "Bahasa pertuturan",
-    "originalLanguage": "Bahasa teks",
+    "originalLanguage": "Bahasa lalai",
     "translateHint": "Teks dalam bahasa lain akan diterjemahkan",
-    "allowExternal": "Lebih pantas: benarkan sampel suara dan teks dihantar kepada perkhidmatan rakan kongsi",
-    "allowExternalHint": "Tanpa ini, ia mungkin mengambil beberapa minit.",
     "generate": "Jana pertuturan",
     "generating": "Menjana…",
     "cost": "Kos {tokens, plural, other {# token}}",
@@ -69,8 +67,7 @@
     "recordingsEmpty": "Rakaman yang siap akan muncul di sini.",
     "more": "Tunjukkan lagi",
     "progress": { "sending": "Menghantar teks", "queued": "Menunggu giliran", "running": "Suara sedang membaca teks anda", "completed": "Sedia dimainkan", "failed": "Tidak dirakam, token dipulangkan" },
-    "progressFast": "Biasanya kurang daripada seminit, lama sedikit untuk teks panjang.",
-    "progressSlow": "Tanpa perkhidmatan rakan kongsi, ia mungkin mengambil beberapa minit. Anda boleh menutup halaman: rakaman akan muncul dalam senarai di bawah.",
+    "progressHint": "Ini mungkin mengambil beberapa minit. Anda boleh menutup halaman: rakaman akan muncul dalam senarai di bawah.",
     "status": { "queued": "Menunggu giliran", "running": "Merakam", "failed": "Tidak dirakam, token dipulangkan" },
     "fallback": "Dibuat oleh perkhidmatan rakan kongsi, suara mungkin sedikit berbeza",
     "translation": "Terjemahan",
@@ -155,6 +152,6 @@
     "service_unavailable": "Perkhidmatan tidak tersedia buat sementara waktu. Cuba lagi nanti.",
     "generation_failed": "Rakaman tidak dapat dibuat. Cuba lagi nanti.",
     "voice_unavailable": "Suara ini telah dipadam.",
-    "external_required": "Pelayan kami tidak dapat membuat rakaman. Benarkan pemprosesan oleh perkhidmatan rakan kongsi dan cuba lagi."
+    "external_required": "Rakaman tidak dapat dibuat. Cuba lagi nanti."
   }
 }

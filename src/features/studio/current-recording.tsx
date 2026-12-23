@@ -13,11 +13,10 @@ import { SoundWave } from "./sound-wave";
 type Props = {
   /** Missing while the request is on its way to the server. */
   recording: Recording | undefined;
-  isFast: boolean;
 };
 
 /** Follows the recording that was just ordered, next to the button that ordered it. */
-export function CurrentRecording({ recording, isFast }: Props) {
+export function CurrentRecording({ recording }: Props) {
   const t = useTranslations("studio");
   const errorText = useErrorText();
   const panel = useRef<HTMLDivElement>(null);
@@ -37,7 +36,7 @@ export function CurrentRecording({ recording, isFast }: Props) {
         </p>
         {!isFinished && <Elapsed />}
       </div>
-      {!isFinished && <p className="mt-1 text-[15px] text-muted">{t(isFast ? "progressFast" : "progressSlow")}</p>}
+      {!isFinished && <p className="mt-1 text-[15px] text-muted">{t("progressHint")}</p>}
       {recording?.errorCode && <p className="mt-1 text-[15px] text-muted">{errorText(recording.errorCode)}</p>}
       {recording?.status === "completed" && (
         <div className="mt-3 flex items-center gap-1">

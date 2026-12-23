@@ -1,6 +1,6 @@
-import type { NewRecording } from "@/lib/api";
+import type { NewRecording, Recording } from "@/lib/api";
 
-export type StartedRecording = { id: string; request: NewRecording };
+export type StartedRecording = { recording: Recording; request: NewRecording };
 
 let started: StartedRecording | undefined;
 

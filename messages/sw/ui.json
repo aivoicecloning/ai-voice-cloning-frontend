@@ -56,10 +56,8 @@
     "fileUnreadable": "Ni faili za maandishi ya kawaida za hadi MB 1 tu zinazoweza kufunguliwa.",
     "counter": "Herufi {count, number} kati ya {max, number}",
     "speakIn": "Lugha ya usemi",
-    "originalLanguage": "Lugha ya maandishi",
+    "originalLanguage": "Lugha chaguomsingi",
     "translateHint": "Maandishi ya lugha nyingine yatatafsiriwa",
-    "allowExternal": "Haraka zaidi: ruhusu sampuli ya sauti na maandishi kutumwa kwa huduma mshirika",
-    "allowExternalHint": "Bila hii, inaweza kuchukua dakika kadhaa.",
     "generate": "Tengeneza usemi",
     "generating": "Inatengeneza…",
     "cost": "Gharama: {tokens, plural, one {tokeni #} other {tokeni #}}",
@@ -69,8 +67,7 @@
     "recordingsEmpty": "Rekodi zilizokamilika zitaonekana hapa.",
     "more": "Onyesha zaidi",
     "progress": { "sending": "Inatuma maandishi", "queued": "Inasubiri zamu", "running": "Sauti inasoma maandishi yako", "completed": "Tayari kuchezwa", "failed": "Haikutengenezwa, tokeni zimerudishwa" },
-    "progressFast": "Kwa kawaida chini ya dakika moja, zaidi kidogo kwa maandishi marefu.",
-    "progressSlow": "Bila huduma mshirika inaweza kuchukua dakika kadhaa. Unaweza kufunga ukurasa: rekodi itaonekana kwenye orodha hapa chini.",
+    "progressHint": "Inaweza kuchukua dakika kadhaa. Unaweza kufunga ukurasa: rekodi itaonekana kwenye orodha hapa chini.",
     "status": { "queued": "Inasubiri zamu", "running": "Inatengenezwa", "failed": "Haikutengenezwa, tokeni zimerudishwa" },
     "fallback": "Imetengenezwa na huduma mshirika, sauti inaweza kutofautiana kidogo",
     "translation": "Tafsiri",
@@ -155,6 +152,6 @@
     "service_unavailable": "Huduma haipatikani kwa muda. Jaribu tena baadaye.",
     "generation_failed": "Rekodi haikuweza kutengenezwa. Jaribu tena baadaye.",
     "voice_unavailable": "Sauti hii imefutwa.",
-    "external_required": "Seva zetu hazikuweza kutengeneza rekodi. Ruhusu huduma mshirika ifanye kazi na ujaribu tena."
+    "external_required": "Rekodi haikuweza kutengenezwa. Jaribu tena baadaye."
   }
 }

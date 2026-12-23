@@ -6,23 +6,26 @@ type State<T> = { data?: T; error?: unknown };
 export function useLoad<T>(load: () => Promise<T>) {
   const [state, setState] = useState<State<T>>({});
 
-  const clears = useRef(0);
+  const lastStarted = useRef(0);
+  const lastShown = useRef(0);
 
   const reload = useCallback(() => {
-    const before = clears.current;
+    const number = ++lastStarted.current;
+    /** Answers can come in another order: an old one must not replace a newer one. */
+    const show = (change: (previous: State<T>) => State<T>) => {
+      if (number <= lastShown.current) return;
+      lastShown.current = number;
+      setState(change);
+    };
     return load().then(
-      (data) => {
-        if (clears.current === before) setState({ data });
-      },
-      (error: unknown) => {
-        if (clears.current === before) setState((previous) => ({ ...previous, error }));
-      },
+      (data) => show(() => ({ data })),
+      (error: unknown) => show((previous) => ({ ...previous, error })),
     );
   }, [load]);
 
   /** Also drops the answers that are still on their way. */
   const clear = useCallback(() => {
-    clears.current++;
+    lastShown.current = lastStarted.current;
     setState({});
   }, []);
 

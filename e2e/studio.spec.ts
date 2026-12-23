@@ -36,13 +36,20 @@ async function replaceGoogle(page: Page) {
   await page.route("**/api/projects", (route) =>
     route.fulfill({ json: isSignedIn ? [{ id: "default", name: "Default", isDefault: true }] : [] }),
   );
-  await page.route("**/api/projects/default/texts", (route) => route.fulfill({ json: [] }));
+  await page.route(/\/api\/projects\/default\/texts\?/, (route) =>
+    route.fulfill({
+      json: orders.map(({ text }) => ({
+        id: "text", text, createdAt: new Date().toISOString(),
+        recordings: [{ id: "1", voiceName: "Test voice", language: "en", status: "completed" }],
+      })),
+    }),
+  );
   await page.route(/\/api\/speech(\?|$)/, (route) => {
     if (route.request().method() === "GET")
       return route.fulfill({ json: { items: recordings, total: recordings.length } });
     const order = route.request().postDataJSON();
     const recording = {
-      id: "1", voiceName: "Test voice", text: order.text, translatedText: null, language: "en", status: "completed",
+      id: "1", textId: "text", voiceName: "Test voice", text: order.text, translatedText: null, language: "en", status: "completed",
       cost: order.text.length, usedFallback: false, errorCode: null, createdAt: new Date().toISOString(),
     };
     orders.push(order);
@@ -91,6 +98,7 @@ test("a visitor records a voice, signs in, the recording starts by itself and th
   // The home page stays in the document, but hidden.
   await expect(page.getByRole("status").filter({ hasText: "Ready to play" })).toBeVisible();
   await expect(page.getByRole("textbox", { name: "Text" })).toHaveValue("Hello from the test");
+  await expect(page.getByRole("button", { name: "Hello from the test", exact: true })).toHaveAttribute("aria-current", "true");
   await expect(page.getByText("281 left").filter({ visible: true })).toBeVisible();
   await expect(voice).toBeChecked();
   expect(orders).toHaveLength(1);

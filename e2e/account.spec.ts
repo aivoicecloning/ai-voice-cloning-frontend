@@ -17,8 +17,8 @@ async function replaceAccount(page: Page, account: object, deletionStatus = 204)
   await page.route("**/api/projects", (route) =>
     route.fulfill({ json: session ? [{ id: "default", name: "Default", isDefault: true }] : [] }),
   );
-  await page.route("**/api/projects/default/texts", (route) =>
-    route.fulfill({ json: [{ id: "1", text: "A private text", createdAt: new Date().toISOString() }] }),
+  await page.route(/\/api\/projects\/default\/texts\?/, (route) =>
+    route.fulfill({ json: [{ id: "1", text: "A private text", recordings: [], createdAt: new Date().toISOString() }] }),
   );
   await page.route(/\/api\/speech(\?|$)/, (route) => route.fulfill({ json: { items: [], total: 0 } }));
   return removals;

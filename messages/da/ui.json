@@ -56,10 +56,8 @@
     "fileUnreadable": "Kun almindelige tekstfiler op til 1 MB kan åbnes.",
     "counter": "{count, number} af {max, number} tegn",
     "speakIn": "Tal på",
-    "originalLanguage": "Tekstens sprog",
+    "originalLanguage": "Standardsprog",
     "translateHint": "En tekst på et andet sprog bliver oversat",
-    "allowExternal": "Hurtigere: jeg tillader, at stemmeprøven og teksten sendes til en partnertjeneste",
-    "allowExternalHint": "Uden dette kan det tage flere minutter.",
     "generate": "Lav tale",
     "generating": "Laver tale…",
     "cost": "Koster {tokens, plural, one {# token} other {# tokens}}",
@@ -69,8 +67,7 @@
     "recordingsEmpty": "Færdige optagelser vises her.",
     "more": "Vis flere",
     "progress": { "sending": "Sender teksten", "queued": "Venter i kø", "running": "Stemmen læser din tekst", "completed": "Klar til afspilning", "failed": "Ikke optaget, tokens returneret" },
-    "progressFast": "Tager normalt under et minut, lidt længere for lange tekster.",
-    "progressSlow": "Uden partnertjenesten kan det tage flere minutter. Du kan lukke siden: optagelsen dukker op på listen herunder.",
+    "progressHint": "Det kan tage flere minutter. Du kan lukke siden: optagelsen dukker op på listen herunder.",
     "status": { "queued": "Venter i kø", "running": "Optages", "failed": "Ikke optaget, tokens returneret" },
     "fallback": "Lavet af en partnertjeneste, stemmen kan afvige lidt",
     "translation": "Oversættelse",
@@ -155,6 +152,6 @@
     "service_unavailable": "Tjenesten er midlertidigt utilgængelig. Prøv senere.",
     "generation_failed": "Optagelsen kunne ikke laves. Prøv senere.",
     "voice_unavailable": "Denne stemme er slettet.",
-    "external_required": "Vores egne servere kunne ikke lave optagelsen. Tillad behandling hos en partnertjeneste, og prøv igen."
+    "external_required": "Optagelsen kunne ikke laves. Prøv senere."
   }
 }

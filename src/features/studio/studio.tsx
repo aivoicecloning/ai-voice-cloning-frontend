@@ -8,17 +8,17 @@ import { useTrack } from "@/features/analytics/track";
 import { useSession } from "@/features/session/session";
 import { SignInDialog } from "@/features/session/sign-in-dialog";
 import { useRouter } from "@/i18n/navigation";
-import { api, type NewRecording, type Voice } from "@/lib/api";
+import { api, type NewRecording, type Recording, type SavedText, type Voice, type VoiceOrder } from "@/lib/api";
 import { FREE_LIMITS } from "@/lib/site";
 import { useLanguageNames } from "@/lib/use-language-names";
 import { useLoad } from "@/lib/use-load";
 import { CurrentRecording } from "./current-recording";
 import { RecordingItem } from "./recording-item";
-import { SavedTexts } from "./saved-texts";
 import { SoundWave } from "./sound-wave";
 import { handOver, takeOver, type StartedRecording } from "./started-recording";
 import { StudioError } from "./studio-error";
 import { TextPanel } from "./text-panel";
+import { TokenBadge } from "./token-badge";
 import { isActive, useRecordings } from "./use-recordings";
 import { VoicePicker } from "./voice-picker";
 
@@ -26,20 +26,45 @@ import { VoicePicker } from "./voice-picker";
 type Order = { number: number; request: NewRecording; recordingId?: string };
 
 const isSame = (a: NewRecording, b: NewRecording) =>
-  a.voiceId === b.voiceId && a.text === b.text && a.language === b.language && a.allowExternal === b.allowExternal &&
+  a.voiceId === b.voiceId && a.text === b.text && a.language === b.language &&
   a.projectId === b.projectId;
+
+const mainButton = `${primaryButton} min-h-13 min-w-48 px-8 text-lg aria-busy:cursor-progress aria-busy:opacity-100`;
 
 const NewVoiceDialog = dynamic(() => import("./new-voice-dialog").then((module) => module.NewVoiceDialog));
 
+/** What the web app adds to the studio. */
+export type StudioProject = {
+  id: string;
+  /** The opened text. Missing for a new one: then recordings of the whole project are shown. */
+  textId?: string;
+  chosenRecordingId?: string;
+  /** Texts that are voiced together instead of the opened one. */
+  selected: SavedText[];
+  /** Texts without recordings. */
+  waiting: SavedText[];
+  /** Missing when there is nothing to save. */
+  onSave?: () => void;
+  onRecordingDeleted: () => Promise<unknown>;
+  onOrdered: (recording: Recording) => Promise<unknown>;
+  onVoice: (order: VoiceOrder) => Promise<unknown>;
+};
+
 type Props = {
-  /** Recordings go to the default project when it is missing, and saved texts are not shown. */
-  projectId?: string;
+  /** The title of the page. */
+  children: ReactNode;
+  text: string;
+  onTextChange: (text: string) => void;
+  /** Recordings go to the default project when it is missing. */
+  project?: StudioProject;
   /** Shown next to the title of the recordings. */
   recordingsNote?: ReactNode;
 };
 
-export function Studio({ projectId, recordingsNote }: Props) {
+export function Studio({ children, text, onTextChange, project, recordingsNote }: Props) {
   const t = useTranslations("studio");
+  const tProjects = useTranslations("projects");
+  const projectId = project?.id;
   const track = useTrack();
   const { nameOf, sort } = useLanguageNames();
   const { session, isSignedIn, account, setSignInError, refresh } = useSession();
@@ -53,25 +78,23 @@ export function Studio({ projectId, recordingsNote }: Props) {
     showMore,
     reload: reloadRecordings,
     clear: clearRecordings,
-  } = useRecordings(refreshQuietly, projectId);
+  } = useRecordings(refreshQuietly, projectId, project?.textId);
 
   const router = useRouter();
   const [voiceId, setVoiceId] = useState<string>();
-  const [text, setText] = useState("");
   const [language, setLanguage] = useState("");
-  const [allowExternal, setAllowExternal] = useState(false);
   const [isAddingVoice, setIsAddingVoice] = useState(false);
   const [isSending, setIsSending] = useState(false);
   const [order, setOrder] = useState<Order>();
   const [requestToSignInFor, setRequestToSignInFor] = useState<NewRecording>();
   const [error, setError] = useState<unknown>();
 
-  const continueWith = useEffectEvent(({ id, request }: StartedRecording) => {
+  const continueWith = useEffectEvent(({ recording, request }: StartedRecording) => {
     setVoiceId(request.voiceId);
-    setText(request.text);
+    onTextChange(request.text);
     setLanguage(request.language ?? "");
-    setAllowExternal(request.allowExternal);
-    setOrder({ number: (order?.number ?? 0) + 1, request: { ...request, projectId }, recordingId: id });
+    setOrder({ number: (order?.number ?? 0) + 1, request: { ...request, projectId }, recordingId: recording.id });
+    void project?.onOrdered(recording);
   });
   useEffect(() => {
     const started = takeOver();
@@ -106,8 +129,12 @@ export function Studio({ projectId, recordingsNote }: Props) {
   }, [account, reloadVoices, reloadRecordings]);
 
   const maxLength = session?.maxCharacters ?? FREE_LIMITS.characters;
-  const cost = text.trim().length;
-  const request = voiceId ? { voiceId, text, language: language || null, allowExternal, projectId } : undefined;
+  const selected = project?.selected ?? [];
+  const waiting = project?.waiting ?? [];
+  const cost = selected.length > 0 ? selected.reduce((sum, { text }) => sum + text.length, 0) : text.trim().length;
+  const request = voiceId
+    ? { voiceId, text, language: language || null, projectId, textId: project?.textId }
+    : undefined;
   const ordered = recordings.find(({ id }) => id === order?.recordingId);
   // The same text cannot be ordered twice by impatient clicks, but a changed one can join the queue.
   const isGenerating =
@@ -135,22 +162,37 @@ export function Studio({ projectId, recordingsNote }: Props) {
     setIsSending(true);
     setOrder(next);
     await attempt(async () => {
-      let id: string;
+      let recording: Recording;
       try {
-        ({ id } = await api.createRecording(request));
-        setOrder({ ...next, recordingId: id });
+        recording = await api.createRecording(request);
+        setOrder({ ...next, recordingId: recording.id });
       } catch (reason) {
         setOrder(undefined);
         throw reason;
       }
       track("speech_created");
       if (hasJustSignedIn && !projectId) {
-        handOver({ id, request });
+        handOver({ recording, request });
         refreshQuietly();
         router.push("/app");
         return;
       }
-      await reloadAfterOrder();
+      await Promise.all([reloadAfterOrder(), project?.onOrdered(recording)]);
+    });
+    setIsSending(false);
+  }
+
+  async function voiceTexts(texts: SavedText[]) {
+    setIsSending(true);
+    setOrder(undefined);
+    await attempt(async () => {
+      try {
+        const textIds = texts.map(({ id }) => id);
+        await project!.onVoice({ textIds, voiceId: voiceId!, language: language || null });
+      } finally {
+        // Some of the texts could have been voiced before the failure.
+        await reloadAfterOrder();
+      }
     });
     setIsSending(false);
   }
@@ -174,13 +216,15 @@ export function Studio({ projectId, recordingsNote }: Props) {
     if (!window.confirm(t("deleteRecordingConfirm"))) return;
     void attempt(async () => {
       await api.deleteRecording(id);
-      await reloadRecordings();
+      await Promise.all([reloadRecordings(), project?.onRecordingDeleted()]);
     });
   }
 
   return (
     <>
-      <div className="mt-8 grid gap-4 lg:grid-cols-2">
+      <TokenBadge cost={voiceId ? cost : undefined} />
+      {children}
+      <div className={`grid gap-4 lg:grid-cols-2 ${project ? "mt-4" : "mt-8"}`}>
         <VoicePicker
           voices={voices.data}
           hasFailed={voices.error !== undefined}
@@ -190,7 +234,7 @@ export function Studio({ projectId, recordingsNote }: Props) {
           onDelete={deleteVoice}
           onRetry={reloadVoices}
         />
-        <TextPanel text={text} maxLength={maxLength} onChange={setText} />
+        <TextPanel text={text} maxLength={maxLength} onChange={onTextChange} onSave={project?.onSave} />
       </div>
 
       <div className={`${card} mt-4 grid gap-4 p-4 sm:p-5 lg:grid-cols-[15rem_1fr_auto] lg:items-center lg:gap-6`}>
@@ -209,49 +253,45 @@ export function Studio({ projectId, recordingsNote }: Props) {
             ))}
           </select>
         </label>
-        <div className="grid gap-2 text-[15px]">
-          <p className="tabular-nums" aria-live="polite">
-            {voiceId ? t("cost", { tokens: cost }) : t("chooseVoice")}
-            {session && isSignedIn && <span className="text-muted">, {t("balance", { tokens: session.balance })}</span>}
-            {language && <span className="block text-muted">{t("translateHint")}</span>}
-          </p>
-          <label className="flex gap-2 text-muted">
-            <input
-              type="checkbox"
-              checked={allowExternal}
-              onChange={(event) => setAllowExternal(event.target.checked)}
-              className="mt-1 size-4 shrink-0 accent-accent"
-            />
-            <span>
-              {t("allowExternal")}
-              {!allowExternal && <span className="block text-sm">{t("allowExternalHint")}</span>}
-            </span>
-          </label>
+        <p className="text-[15px] text-muted max-lg:empty:hidden">{language && t("translateHint")}</p>
+        <div className="grid gap-2">
+          {selected.length > 0 ? (
+            <button
+              type="button"
+              onClick={() => voiceTexts(selected)}
+              disabled={!voiceId || isSending}
+              className={mainButton}
+            >
+              {tProjects("voiceSelected", { count: selected.length })}
+            </button>
+          ) : (
+            <button
+              type="button"
+              onClick={() => generate(request!)}
+              disabled={!canGenerate}
+              aria-busy={isGenerating}
+              className={mainButton}
+            >
+              {isGenerating && <SoundWave />}
+              {t(isGenerating ? "generating" : "generate")}
+            </button>
+          )}
+          {selected.length === 0 && waiting.length > 1 && (
+            <button
+              type="button"
+              onClick={() => voiceTexts(waiting)}
+              disabled={!voiceId || isSending}
+              className={secondaryButton}
+            >
+              {tProjects("voiceAll")} ({waiting.length})
+            </button>
+          )}
         </div>
-        <button
-          type="button"
-          onClick={() => generate(request!)}
-          disabled={!canGenerate}
-          aria-busy={isGenerating}
-          className={`${primaryButton} min-h-13 min-w-48 px-8 text-lg aria-busy:cursor-progress aria-busy:opacity-100`}
-        >
-          {isGenerating && <SoundWave />}
-          {t(isGenerating ? "generating" : "generate")}
-        </button>
         {order && (isSending || ordered) && (
-          <CurrentRecording key={order.number} recording={ordered} isFast={order.request.allowExternal} />
+          <CurrentRecording key={order.number} recording={ordered} />
         )}
         {error !== undefined && <StudioError error={error} className="lg:col-span-3" />}
       </div>
-
-      {projectId && (
-        <SavedTexts
-          key={projectId}
-          projectId={projectId}
-          settings={{ voiceId, language: language || null, allowExternal }}
-          onVoiced={reloadAfterOrder}
-        />
-      )}
 
       <section aria-labelledby="recordings-title" className="mt-10">
         <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
@@ -265,7 +305,12 @@ export function Studio({ projectId, recordingsNote }: Props) {
         ) : (
           <ul className="mt-2 divide-y divide-line border-y border-line">
             {recordings.map((recording) => (
-              <RecordingItem key={recording.id} recording={recording} onDelete={deleteRecording} />
+              <RecordingItem
+                key={recording.id}
+                recording={recording}
+                isChosen={recording.id === project?.chosenRecordingId}
+                onDelete={deleteRecording}
+              />
             ))}
           </ul>
         )}
