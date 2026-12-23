@@ -2,7 +2,7 @@
   "projects": {
     "title": "Projekty",
     "project": "Projekt",
-    "create": "Nowy projekt",
+    "create": "Utwórz nowy projekt",
     "name": "Nazwa projektu",
     "namePlaceholder": "Na przykład: Podcast",
     "add": "Utwórz",
@@ -15,6 +15,9 @@
     "nothingFound": "Nic nie znaleziono",
     "selected": "Zaznaczono: {count}",
     "clearSelection": "Wyczyść zaznaczenie",
+    "textName": "Nazwa tekstu",
+    "deleteText": "Usuń tekst",
+    "deleteTextConfirm": "Usunąć tekst „{name}” wraz ze wszystkimi nagraniami?",
     "deleteTexts": "Usuń zaznaczone teksty",
     "deleteTextsConfirm": "Usunąć zaznaczone teksty ({count}) wraz ze wszystkimi nagraniami?",
     "showTexts": "Teksty projektu „{name}”",

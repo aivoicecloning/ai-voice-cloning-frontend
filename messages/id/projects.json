@@ -2,7 +2,7 @@
   "projects": {
     "title": "Proyek",
     "project": "Proyek",
-    "create": "Proyek baru",
+    "create": "Buat proyek baru",
     "name": "Nama proyek",
     "namePlaceholder": "Misalnya, Podcast",
     "add": "Buat",
@@ -15,6 +15,9 @@
     "nothingFound": "Tidak ada yang ditemukan",
     "selected": "Dipilih: {count}",
     "clearSelection": "Hapus pilihan",
+    "textName": "Nama teks",
+    "deleteText": "Hapus teks",
+    "deleteTextConfirm": "Hapus teks “{name}” beserta semua rekamannya?",
     "deleteTexts": "Hapus teks yang dipilih",
     "deleteTextsConfirm": "Hapus teks yang dipilih ({count}) beserta semua rekamannya?",
     "showTexts": "Teks proyek “{name}”",

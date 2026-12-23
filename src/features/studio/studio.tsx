@@ -41,8 +41,6 @@ export type StudioProject = {
   textId?: string;
   /** Which recordings every text has. The list below the editor is loaded again when it changes. */
   contents: string;
-  /** A new object for every click in the panel, so that the second one works too. */
-  chosenRecording?: { id: string };
   /** Texts that are voiced together instead of the opened one. */
   selected: SavedText[];
   /** Missing when there is nothing to save. */
@@ -53,7 +51,7 @@ export type StudioProject = {
 };
 
 type Props = {
-  /** The title of the page. */
+  /** What goes before the studio: the title of the page, in the web app also the panel with the projects. */
   children: ReactNode;
   text: string;
   onTextChange: (text: string) => void;
@@ -63,6 +61,7 @@ type Props = {
   recordingsNote?: ReactNode;
 };
 
+/** In the web app its parts are cells of the grid of the page, in the second column. */
 export function Studio({ children, text, onTextChange, project, recordingsNote }: Props) {
   const t = useTranslations("studio");
   const tProjects = useTranslations("projects");
@@ -85,7 +84,7 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
   const router = useRouter();
   const [voiceId, setVoiceId] = useState<string>();
   const [language, setLanguage] = useState("");
-  const [isAddingVoice, setIsAddingVoice] = useState(false);
+  const [newVoice, setNewVoice] = useState<{ sample?: File }>();
   const [isSending, setIsSending] = useState(false);
   const [order, setOrder] = useState<Order>();
   const [requestToSignInFor, setRequestToSignInFor] = useState<NewRecording>();
@@ -199,7 +198,7 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
   }
 
   function addVoice(voice: Voice) {
-    setIsAddingVoice(false);
+    setNewVoice(undefined);
     setVoiceId(voice.id);
     void reloadVoices();
   }
@@ -224,7 +223,6 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
   const list = (
     <RecordingList
       recordings={recordings}
-      chosen={project?.chosenRecording}
       emptyText={t("recordingsEmpty")}
       onShowMore={hasMore ? showMore : undefined}
       onDelete={deleteRecording}
@@ -233,94 +231,93 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
 
   return (
     <>
-      <TokenBadge cost={voiceId ? cost : undefined} isInHeader={project !== undefined} />
+      <TokenBadge cost={voiceId ? cost : undefined} />
       {children}
-      <div className={`grid gap-4 lg:grid-cols-2 ${project ? "" : "mt-8"}`}>
-        <VoicePicker
-          voices={voices.data}
-          hasFailed={voices.error !== undefined}
-          selectedId={voiceId}
-          onSelect={setVoiceId}
-          onAdd={() => setIsAddingVoice(true)}
-          onDelete={deleteVoice}
-          onRetry={reloadVoices}
-        />
-        <TextPanel
-          text={text}
-          maxLength={maxLength}
-          hasMenu={project !== undefined}
-          onChange={onTextChange}
-          onSave={project?.onSave}
-        />
+      <div className={project ? "min-w-0 lg:col-start-2" : "mt-8"}>
+        <div className="grid grid-cols-[minmax(0,1fr)] gap-4 lg:grid-cols-2">
+          <VoicePicker
+            voices={voices.data}
+            hasFailed={voices.error !== undefined}
+            selectedId={voiceId}
+            onSelect={setVoiceId}
+            onAdd={(sample) => setNewVoice({ sample })}
+            onDelete={deleteVoice}
+            onRetry={reloadVoices}
+          />
+          <TextPanel
+            text={text}
+            maxLength={maxLength}
+            onChange={onTextChange}
+            onSave={project?.onSave}
+          />
+        </div>
+
+        <div className={`${card} mt-4 grid gap-4 p-4 sm:p-5 lg:grid-cols-[15rem_1fr_auto] lg:items-center lg:gap-6`}>
+          <label className="grid gap-1 text-sm text-muted">
+            {t("speakIn")}
+            <select
+              value={language}
+              onChange={(event) => setLanguage(event.target.value)}
+              className={`${field} text-base text-ink`}
+            >
+              <option value="">{t("originalLanguage")}</option>
+              {sort(languages.data ?? []).map((code) => (
+                <option key={code} value={code}>
+                  {nameOf(code)}
+                </option>
+              ))}
+            </select>
+          </label>
+          <p className="text-[15px] text-muted max-lg:empty:hidden">{language && t("translateHint")}</p>
+          {selected.length > 0 ? (
+            <button
+              type="button"
+              onClick={() => voiceTexts(selected)}
+              disabled={!voiceId || isSending}
+              className={mainButton}
+            >
+              {tProjects("voiceSelected", { count: selected.length })}
+            </button>
+          ) : (
+            <button
+              type="button"
+              onClick={() => generate(request!)}
+              disabled={!canGenerate}
+              aria-busy={isGenerating}
+              className={mainButton}
+            >
+              {isGenerating && <SoundWave />}
+              {t(isGenerating ? "generating" : "generate")}
+            </button>
+          )}
+          {order && (isSending || ordered) && (
+            <CurrentRecording key={order.number} recording={ordered} />
+          )}
+          {error !== undefined && <StudioError error={error} className="lg:col-span-3" />}
+        </div>
       </div>
 
-      <div className={`${card} mt-4 grid gap-4 p-4 sm:p-5 lg:grid-cols-[15rem_1fr_auto] lg:items-center lg:gap-6`}>
-        <label className="grid gap-1 text-sm text-muted">
-          {t("speakIn")}
-          <select
-            value={language}
-            onChange={(event) => setLanguage(event.target.value)}
-            className={`${field} text-base text-ink`}
-          >
-            <option value="">{t("originalLanguage")}</option>
-            {sort(languages.data ?? []).map((code) => (
-              <option key={code} value={code}>
-                {nameOf(code)}
-              </option>
-            ))}
-          </select>
-        </label>
-        <p className="text-[15px] text-muted max-lg:empty:hidden">{language && t("translateHint")}</p>
-        {selected.length > 0 ? (
-          <button
-            type="button"
-            onClick={() => voiceTexts(selected)}
-            disabled={!voiceId || isSending}
-            className={mainButton}
-          >
-            {tProjects("voiceSelected", { count: selected.length })}
-          </button>
-        ) : (
-          <button
-            type="button"
-            onClick={() => generate(request!)}
-            disabled={!canGenerate}
-            aria-busy={isGenerating}
-            className={mainButton}
-          >
-            {isGenerating && <SoundWave />}
-            {t(isGenerating ? "generating" : "generate")}
-          </button>
-        )}
-        {order && (isSending || ordered) && (
-          <CurrentRecording key={order.number} recording={ordered} />
-        )}
-        {error !== undefined && <StudioError error={error} className="lg:col-span-3" />}
-      </div>
-
-      <section aria-labelledby="recordings-title" className={project ? "mt-6" : "mt-10"}>
-        {project ? (
-          <RecordingSearch
-            // Another text has another list, so the search starts anew.
-            key={`${project.id} ${project.textId}`}
-            project={project}
-            onFinished={refreshQuietly}
-            onDelete={deleteRecording}
-          >
-            {list}
-          </RecordingSearch>
-        ) : (
-          <>
-            <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
-              <h2 id="recordings-title" className="text-lg font-semibold">
-                {t("recordings")}
-              </h2>
-              {recordingsNote}
-            </div>
-            {list}
-          </>
-        )}
-      </section>
+      {project ? (
+        <RecordingSearch
+          // Another text has another list, so the search starts anew.
+          key={`${project.id} ${project.textId}`}
+          project={project}
+          onFinished={refreshQuietly}
+          onDelete={deleteRecording}
+        >
+          {list}
+        </RecordingSearch>
+      ) : (
+        <section aria-labelledby="recordings-title" className="mt-10">
+          <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+            <h2 id="recordings-title" className="text-lg font-semibold">
+              {t("recordings")}
+            </h2>
+            {recordingsNote}
+          </div>
+          {list}
+        </section>
+      )}
 
       {requestToSignInFor && (
         <SignInDialog
@@ -332,11 +329,12 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
           onClose={() => setRequestToSignInFor(undefined)}
         />
       )}
-      {isAddingVoice && (
+      {newVoice && (
         <NewVoiceDialog
+          sample={newVoice.sample}
           languages={languages.data ?? []}
           onCreated={addVoice}
-          onClose={() => setIsAddingVoice(false)}
+          onClose={() => setNewVoice(undefined)}
         />
       )}
     </>

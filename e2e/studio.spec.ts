@@ -39,7 +39,7 @@ async function replaceGoogle(page: Page) {
   await page.route(/\/api\/projects\/default\/texts\?/, (route) =>
     route.fulfill({
       json: orders.map(({ text }) => ({
-        id: "text", text, createdAt: new Date().toISOString(),
+        id: "text", name: null, text, createdAt: new Date().toISOString(),
         recordings: [{ id: "1", voiceName: "Test voice", language: "en", status: "completed" }],
       })),
     }),
@@ -78,7 +78,7 @@ test("a visitor records a voice, signs in, the recording starts by itself and th
   await expect(voice).toBeChecked();
 
   await page.getByRole("textbox", { name: "Text" }).fill("Hello from the test");
-  await expect(page.getByText("Costs 19 tokens")).toBeVisible();
+  await expect(page.getByRole("banner").getByText("Costs 19 tokens")).toBeVisible();
 
   // Closing the window orders nothing and keeps the text.
   const signIn = page.getByRole("dialog", { name: "Almost ready" });
@@ -110,6 +110,59 @@ test("a visitor records a voice, signs in, the recording starts by itself and th
   await expect(voice).toBeHidden();
 });
 
+/** A tone as a WAV file: 8,000 samples a second, 8 bits each. */
+function tone(seconds: number) {
+  const rate = 8000;
+  const header = Buffer.alloc(44);
+  header.write("RIFF");
+  header.writeUInt32LE(36 + rate * seconds, 4);
+  header.write("WAVEfmt ", 8);
+  header.writeUInt32LE(16, 16);
+  header.writeUInt16LE(1, 20);
+  header.writeUInt16LE(1, 22);
+  header.writeUInt32LE(rate, 24);
+  header.writeUInt32LE(rate, 28);
+  header.writeUInt16LE(1, 32);
+  header.writeUInt16LE(8, 34);
+  header.write("data", 36);
+  header.writeUInt32LE(rate * seconds, 40);
+  const samples = Uint8Array.from({ length: rate * seconds }, (_, index) => 128 + 60 * Math.sin(index / 3));
+  return Buffer.concat([header, samples]);
+}
+
+test("a visitor makes a voice from a file", async ({ page }) => {
+  await page.goto("/");
+  const voices = page.getByRole("region", { name: "Voice", exact: true });
+  await voices.locator("summary").click();
+  const record = voices.getByRole("button", { name: "Record a voice" });
+  await expect(record).toBeVisible();
+  const chooser = page.waitForEvent("filechooser");
+  await voices.getByText("Upload a voice sample").click();
+  await (await chooser).setFiles({ name: "Grandmother.wav", mimeType: "audio/wav", buffer: tone(2) });
+  await expect(record).toBeHidden();
+
+  // The file is already in the window and gives the voice its name.
+  const newVoice = page.getByRole("dialog", { name: "Add a voice" });
+  await expect(newVoice.getByLabel("Voice name")).toHaveValue("Grandmother");
+  await newVoice.getByLabel(/my own voice/).check();
+  await newVoice.getByRole("button", { name: "Save the voice" }).click();
+  await expect(newVoice.getByRole("alert")).toContainText("at least 5 seconds");
+
+  await newVoice
+    .getByLabel("Grandmother.wav")
+    .setInputFiles({ name: "longer.wav", mimeType: "audio/wav", buffer: tone(6) });
+  await expect(newVoice.getByRole("alert")).toBeHidden();
+  await newVoice.getByRole("button", { name: "Save the voice" }).click();
+  await expect(newVoice).toBeHidden();
+  const voice = voices.getByRole("radio", { name: /Grandmother/ });
+  await expect(voice).toBeChecked();
+
+  // The voice is real, so it is removed.
+  page.on("dialog", (confirmation) => confirmation.accept());
+  await voices.getByRole("button", { name: "Delete the voice Grandmother" }).click();
+  await expect(voice).toBeHidden();
+});
+
 test("speech cannot be ordered past the website without signing in", async ({ request }) => {
   await request.post("/api/session");
   const [voice] = await (await request.get("/api/voices")).json();
@@ -124,6 +177,7 @@ test("speech cannot be ordered past the website without signing in", async ({ re
 test("a text file longer than the limit cannot be sent", async ({ page }) => {
   await page.goto("/ru");
   await expect(page.getByRole("radio").first()).toBeAttached();
+  await page.getByRole("region", { name: "Текст", exact: true }).locator("summary").click();
   await page
     .getByLabel("Открыть текстовый файл")
     .setInputFiles({ name: "text.txt", mimeType: "text/plain", buffer: Buffer.from("слово ".repeat(1000)) });
@@ -132,7 +186,7 @@ test("a text file longer than the limit cannot be sent", async ({ page }) => {
 });
 
 for (const locale of routing.locales) {
-  test(`buttons in ${locale} fit their text at any width`, async ({ page, isMobile }) => {
+  test(`buttons in ${locale} fit their text and the page fits the screen at any width`, async ({ page, isMobile }) => {
     test.skip(isMobile, "sets its own widths");
     await page.goto(`/${locale === "en" ? "" : locale}`);
     await expect(page.getByRole("radio").first()).toBeAttached();
@@ -144,6 +198,8 @@ for (const locale of routing.locales) {
           .map((element) => element.textContent),
       );
       expect(clipped, `width ${width}`).toEqual([]);
+      const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+      expect(overflow, `width ${width}`).toBe(0);
     }
   });
 }

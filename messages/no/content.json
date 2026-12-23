@@ -2,8 +2,8 @@
   "home": {
     "metaTitle": "Stemmekloning med KI på nett: stemmen din på 30 språk",
     "metaDescription": "Ta opp 10 sekunder, skriv en tekst og hør den med samme stemme, på originalspråket eller på 30 andre. Gratis tokens å begynne med.",
-    "title": "Stemmen din kan si hva som helst",
-    "lead": "Ta opp noen sekunder, skriv en tekst og hør den med din egen stemme på et av 30 språk.",
+    "title": "Gjør tekst om til tale med hvilken som helst stemme",
+    "lead": "Start med et kort opptak av stemmen din, last opp en stemmeprøve eller velg en av de ferdige stemmene, og skriv så hva den skal si. Tjenesten kan lese teksten opp på et av 30 språk.",
     "howTitle": "Fra kort opptak til ferdig tale",
     "steps": [
       { "title": "Gi en prøve", "text": "Les noen linjer i mikrofonen eller last opp et rent opptak. Ti sekunder er nok, tretti er bedre." },

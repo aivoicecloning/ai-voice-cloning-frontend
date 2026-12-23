@@ -12,6 +12,8 @@
   --accent-soft: #dfeee4;
   --record: #cf3520;
   --on-record: #ffffff;
+  --danger: #d3261b;
+  --on-danger: #ffffff;
 }
 
 :root[data-theme="dark"] {
@@ -40,6 +42,8 @@
   --color-accent-soft: var(--accent-soft);
   --color-record: var(--record);
   --color-on-record: var(--on-record);
+  --color-danger: var(--danger);
+  --color-on-danger: var(--on-danger);
   --font-sans: var(--font-onest), system-ui, sans-serif;
   --animate-sound-wave: sound-wave 0.9s ease-in-out infinite;
 

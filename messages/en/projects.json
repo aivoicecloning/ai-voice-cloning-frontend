@@ -2,7 +2,7 @@
   "projects": {
     "title": "Projects",
     "project": "Project",
-    "create": "New project",
+    "create": "Create new project",
     "name": "Project name",
     "namePlaceholder": "For example, Podcast",
     "add": "Create",
@@ -15,6 +15,9 @@
     "nothingFound": "Nothing found",
     "selected": "Selected: {count}",
     "clearSelection": "Clear selection",
+    "textName": "Text name",
+    "deleteText": "Delete the text",
+    "deleteTextConfirm": "Delete the text “{name}” with all its recordings?",
     "deleteTexts": "Delete selected texts",
     "deleteTextsConfirm": "Delete the selected texts ({count}) with all their recordings?",
     "showTexts": "Texts of the project “{name}”",

@@ -2,7 +2,7 @@
   "projects": {
     "title": "Έργα",
     "project": "Έργο",
-    "create": "Νέο έργο",
+    "create": "Δημιουργία νέου έργου",
     "name": "Όνομα έργου",
     "namePlaceholder": "Για παράδειγμα, Podcast",
     "add": "Δημιουργία",
@@ -15,6 +15,9 @@
     "nothingFound": "Δεν βρέθηκε τίποτα",
     "selected": "Επιλεγμένα: {count}",
     "clearSelection": "Εκκαθάριση επιλογής",
+    "textName": "Όνομα κειμένου",
+    "deleteText": "Διαγραφή κειμένου",
+    "deleteTextConfirm": "Να διαγραφεί το κείμενο «{name}» με όλες τις ηχογραφήσεις του;",
     "deleteTexts": "Διαγραφή επιλεγμένων κειμένων",
     "deleteTextsConfirm": "Να διαγραφούν τα επιλεγμένα κείμενα ({count}) με όλες τις ηχογραφήσεις τους;",
     "showTexts": "Κείμενα του έργου «{name}»",

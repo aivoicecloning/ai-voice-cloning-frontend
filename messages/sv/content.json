@@ -2,8 +2,8 @@
   "home": {
     "metaTitle": "Klona röst med AI online: din röst på 30 språk",
     "metaDescription": "Spela in 10 sekunder, skriv en text och hör den med samma röst, på originalspråket eller på 30 andra. Gratis tokens att börja med.",
-    "title": "Din röst kan säga vad som helst",
-    "lead": "Spela in några sekunder, skriv en text och hör den med din egen röst på något av 30 språk.",
+    "title": "Gör text till tal med vilken röst som helst",
+    "lead": "Börja med en kort inspelning av din röst, ladda upp ett röstprov eller välj en av de färdiga rösterna och skriv sedan vad den ska säga. Tjänsten kan läsa upp texten på något av 30 språk.",
     "howTitle": "Från kort inspelning till färdigt tal",
     "steps": [
       { "title": "Ge ett prov", "text": "Läs några rader i mikrofonen eller ladda upp en ren inspelning. Tio sekunder räcker, trettio är bättre." },

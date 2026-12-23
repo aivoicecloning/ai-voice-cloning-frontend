@@ -2,8 +2,8 @@
   "home": {
     "metaTitle": "Yapay zekâ ile ses klonlama: 30 dilde sizin sesiniz",
     "metaDescription": "10 saniye konuşun, bir metin yazın ve aynı sesle dinleyin; özgün dilde ya da 30 başka dilde. Başlangıç için ücretsiz token.",
-    "title": "Sesiniz her şeyi söyleyebilir",
-    "lead": "Birkaç saniye kaydedin, bir metin yazın ve onu 30 dilden herhangi birinde kendi sesinizle dinleyin.",
+    "title": "Metni istediğiniz sesle konuşmaya dönüştürün",
+    "lead": "Sesinizin kısa bir kaydıyla başlayın, bir ses örneği yükleyin veya hazır seslerden birini seçin, ardından ne söylemesini istediğinizi yazın. Hizmet, metni 30 dilden herhangi birinde sesli okuyabilir.",
     "howTitle": "Kısa bir kayıttan hazır konuşmaya",
     "steps": [
       { "title": "Örnek verin", "text": "Mikrofona birkaç satır okuyun veya temiz bir kayıt yükleyin. On saniye yeterli, otuz saniye daha iyidir." },

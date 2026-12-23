@@ -2,7 +2,7 @@
   "projects": {
     "title": "プロジェクト",
     "project": "プロジェクト",
-    "create": "新しいプロジェクト",
+    "create": "新しいプロジェクトを作成",
     "name": "プロジェクト名",
     "namePlaceholder": "例：ポッドキャスト",
     "add": "作成",
@@ -15,6 +15,9 @@
     "nothingFound": "見つかりませんでした",
     "selected": "選択中: {count}",
     "clearSelection": "選択を解除",
+    "textName": "テキスト名",
+    "deleteText": "テキストを削除",
+    "deleteTextConfirm": "テキスト「{name}」をすべての録音とともに削除しますか？",
     "deleteTexts": "選択したテキストを削除",
     "deleteTextsConfirm": "選択したテキスト ({count}) をすべての録音とともに削除しますか？",
     "showTexts": "プロジェクト「{name}」のテキスト",

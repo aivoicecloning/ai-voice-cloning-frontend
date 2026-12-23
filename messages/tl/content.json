@@ -2,8 +2,8 @@
   "home": {
     "metaTitle": "AI voice cloning online: boses mo sa 30 wika",
     "metaDescription": "Mag-record ng 10 segundo, mag-type ng teksto, at pakinggan ito sa parehong boses, sa orihinal o sa 30 pang wika. May libreng token sa simula.",
-    "title": "Kayang sabihin ng boses mo ang kahit ano",
-    "lead": "Mag-record ng ilang segundo, mag-type ng teksto, at pakinggan ito sa sarili mong boses sa alinman sa 30 wika.",
+    "title": "Gawing pananalita ang teksto sa anumang boses",
+    "lead": "Magsimula sa maikling recording ng boses mo, mag-upload ng sample ng boses, o pumili ng isa sa mga handang boses, saka i-type ang gusto mong sabihin nito. Kayang basahin ito ng serbisyo sa alinman sa 30 wika.",
     "howTitle": "Mula maikling recording hanggang tapos na audio",
     "steps": [
       { "title": "Magbigay ng sample", "text": "Magbasa ng ilang linya sa mikropono o mag-upload ng malinaw na recording. Sapat na ang sampung segundo, mas mabuti ang tatlumpu." },

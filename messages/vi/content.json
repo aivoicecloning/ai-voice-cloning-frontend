@@ -2,8 +2,8 @@
   "home": {
     "metaTitle": "Nhân bản giọng nói AI: giọng của bạn bằng 30 ngôn ngữ",
     "metaDescription": "Thu 10 giây, nhập văn bản và nghe bằng chính giọng đó, bằng ngôn ngữ gốc hoặc 30 ngôn ngữ khác. Có token miễn phí để bắt đầu.",
-    "title": "Giọng của bạn có thể nói bất cứ điều gì",
-    "lead": "Thu vài giây, nhập văn bản và nghe bằng chính giọng của bạn, bằng bất kỳ ngôn ngữ nào trong 30 ngôn ngữ.",
+    "title": "Biến văn bản thành lời nói bằng bất kỳ giọng nào",
+    "lead": "Bắt đầu bằng một bản thu ngắn giọng của bạn, tải lên một mẫu giọng nói hoặc chọn một giọng có sẵn, rồi nhập điều bạn muốn giọng đó nói. Dịch vụ có thể đọc bằng bất kỳ ngôn ngữ nào trong 30 ngôn ngữ.",
     "howTitle": "Từ bản thu ngắn đến giọng đọc hoàn chỉnh",
     "steps": [
       { "title": "Cung cấp mẫu", "text": "Đọc vài dòng vào micrô hoặc tải lên một bản thu rõ. Mười giây là đủ, ba mươi giây thì tốt hơn." },

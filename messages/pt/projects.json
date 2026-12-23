@@ -2,7 +2,7 @@
   "projects": {
     "title": "Projetos",
     "project": "Projeto",
-    "create": "Novo projeto",
+    "create": "Criar novo projeto",
     "name": "Nome do projeto",
     "namePlaceholder": "Por exemplo, Podcast",
     "add": "Criar",
@@ -15,6 +15,9 @@
     "nothingFound": "Nada encontrado",
     "selected": "Selecionados: {count}",
     "clearSelection": "Limpar seleção",
+    "textName": "Nome do texto",
+    "deleteText": "Excluir o texto",
+    "deleteTextConfirm": "Excluir o texto “{name}” com todas as suas gravações?",
     "deleteTexts": "Excluir os textos selecionados",
     "deleteTextsConfirm": "Excluir os textos selecionados ({count}) com todas as gravações?",
     "showTexts": "Textos do projeto “{name}”",

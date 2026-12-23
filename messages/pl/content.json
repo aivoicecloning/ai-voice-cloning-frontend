@@ -2,8 +2,8 @@
   "home": {
     "metaTitle": "Klonowanie głosu AI online: Twój głos w 30 językach",
     "metaDescription": "Nagraj 10 sekund, wpisz tekst i posłuchaj go tym samym głosem, w oryginalnym języku lub w 30 innych. Na start darmowe tokeny.",
-    "title": "Twój głos powie wszystko",
-    "lead": "Nagraj kilka sekund, wpisz tekst i posłuchaj go własnym głosem w dowolnym z 30 języków.",
+    "title": "Zamień tekst na mowę dowolnym głosem",
+    "lead": "Zacznij od krótkiego nagrania swojego głosu, prześlij próbkę głosu lub wybierz jeden z gotowych głosów, a potem wpisz, co ma powiedzieć. Serwis przeczyta tekst w dowolnym z 30 języków.",
     "howTitle": "Od krótkiego nagrania do gotowej mowy",
     "steps": [
       { "title": "Daj próbkę", "text": "Przeczytaj kilka zdań do mikrofonu lub prześlij czyste nagranie. Dziesięć sekund wystarczy, trzydzieści da lepszy efekt." },

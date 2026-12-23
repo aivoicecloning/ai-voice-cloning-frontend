@@ -2,8 +2,8 @@
   "home": {
     "metaTitle": "Äänen kloonaus tekoälyllä verkossa: äänesi 30 kielellä",
     "metaDescription": "Äänitä 10 sekuntia, kirjoita teksti ja kuule se samalla äänellä, alkuperäiskielellä tai 30 muulla kielellä. Alkuun saat ilmaisia tokeneita.",
-    "title": "Äänesi voi sanoa mitä vain",
-    "lead": "Äänitä muutama sekunti, kirjoita teksti ja kuuntele se omalla äänelläsi millä tahansa 30 kielestä.",
+    "title": "Muuta teksti puheeksi millä tahansa äänellä",
+    "lead": "Aloita lyhyellä äänityksellä omasta äänestäsi, lataa ääninäyte tai valitse jokin valmiista äänistä ja kirjoita sitten, mitä sen pitää sanoa. Palvelu lukee tekstin ääneen millä tahansa 30 kielestä.",
     "howTitle": "Lyhyestä äänityksestä valmiiksi puheeksi",
     "steps": [
       { "title": "Anna näyte", "text": "Lue muutama rivi mikrofoniin tai lataa puhdas äänitys. Kymmenen sekuntia riittää, kolmekymmentä on parempi." },

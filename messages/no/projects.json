@@ -2,7 +2,7 @@
   "projects": {
     "title": "Prosjekter",
     "project": "Prosjekt",
-    "create": "Nytt prosjekt",
+    "create": "Opprett nytt prosjekt",
     "name": "Navn på prosjektet",
     "namePlaceholder": "For eksempel Podkast",
     "add": "Opprett",
@@ -15,6 +15,9 @@
     "nothingFound": "Ingenting funnet",
     "selected": "Valgt: {count}",
     "clearSelection": "Fjern markeringen",
+    "textName": "Navn på teksten",
+    "deleteText": "Slett teksten",
+    "deleteTextConfirm": "Slette teksten «{name}» med alle opptakene?",
     "deleteTexts": "Slett valgte tekster",
     "deleteTextsConfirm": "Slette de valgte tekstene ({count}) med alle opptakene?",
     "showTexts": "Tekster i prosjektet «{name}»",

@@ -2,7 +2,7 @@
   "projects": {
     "title": "פרויקטים",
     "project": "פרויקט",
-    "create": "פרויקט חדש",
+    "create": "יצירת פרויקט חדש",
     "name": "שם הפרויקט",
     "namePlaceholder": "לדוגמה: פודקאסט",
     "add": "יצירה",
@@ -15,6 +15,9 @@
     "nothingFound": "לא נמצא דבר",
     "selected": "נבחרו: {count}",
     "clearSelection": "ניקוי הבחירה",
+    "textName": "שם הטקסט",
+    "deleteText": "מחיקת הטקסט",
+    "deleteTextConfirm": "למחוק את הטקסט „{name}” עם כל ההקלטות שלו?",
     "deleteTexts": "מחיקת הטקסטים שנבחרו",
     "deleteTextsConfirm": "למחוק את הטקסטים שנבחרו ({count}) עם כל ההקלטות שלהם?",
     "showTexts": "הטקסטים של הפרויקט „{name}”",

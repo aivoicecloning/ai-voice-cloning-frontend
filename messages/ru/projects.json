@@ -2,7 +2,7 @@
   "projects": {
     "title": "Проекты",
     "project": "Проект",
-    "create": "Новый проект",
+    "create": "Создать новый проект",
     "name": "Название проекта",
     "namePlaceholder": "Например, Подкаст",
     "add": "Создать",
@@ -15,6 +15,9 @@
     "nothingFound": "Ничего не найдено",
     "selected": "Выбрано: {count}",
     "clearSelection": "Снять выделение",
+    "textName": "Название текста",
+    "deleteText": "Удалить текст",
+    "deleteTextConfirm": "Удалить текст «{name}» со всеми его записями?",
     "deleteTexts": "Удалить выбранные тексты",
     "deleteTextsConfirm": "Удалить выбранные тексты ({count}) со всеми записями?",
     "showTexts": "Тексты проекта «{name}»",

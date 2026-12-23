@@ -2,8 +2,8 @@
   "home": {
     "metaTitle": "Stemmekloning med AI online: din stemme på 30 sprog",
     "metaDescription": "Optag 10 sekunder, skriv en tekst, og hør den med samme stemme, på originalsproget eller på 30 andre. Gratis tokens at begynde med.",
-    "title": "Din stemme kan sige hvad som helst",
-    "lead": "Optag nogle få sekunder, skriv en tekst, og hør den med din egen stemme på et af 30 sprog.",
+    "title": "Gør tekst til tale med en hvilken som helst stemme",
+    "lead": "Start med en kort optagelse af din stemme, upload en stemmeprøve, eller vælg en af de færdige stemmer, og skriv derefter, hvad den skal sige. Tjenesten kan læse teksten op på et af 30 sprog.",
     "howTitle": "Fra kort optagelse til færdig tale",
     "steps": [
       { "title": "Giv en prøve", "text": "Læs et par linjer i mikrofonen, eller upload en ren optagelse. Ti sekunder er nok, tredive er bedre." },

@@ -2,7 +2,7 @@
   "projects": {
     "title": "Projekt",
     "project": "Projekt",
-    "create": "Nytt projekt",
+    "create": "Skapa nytt projekt",
     "name": "Projektets namn",
     "namePlaceholder": "Till exempel Podcast",
     "add": "Skapa",
@@ -15,6 +15,9 @@
     "nothingFound": "Inget hittades",
     "selected": "Valda: {count}",
     "clearSelection": "Rensa markeringen",
+    "textName": "Textens namn",
+    "deleteText": "Radera texten",
+    "deleteTextConfirm": "Radera texten ”{name}” med alla dess inspelningar?",
     "deleteTexts": "Radera valda texter",
     "deleteTextsConfirm": "Radera de valda texterna ({count}) med alla inspelningar?",
     "showTexts": "Texter i projektet ”{name}”",

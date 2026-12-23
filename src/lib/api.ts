@@ -26,6 +26,8 @@ export type RecordingStatus = "queued" | "running" | "completed" | "failed";
 /** A text of a project. It can be voiced many times. */
 export type SavedText = {
   id: string;
+  /** Missing until the person names the text. */
+  name: string | null;
   text: string;
   createdAt: string;
   /** The oldest goes first. */
@@ -140,6 +142,8 @@ export const api = {
   addText: (projectId: string, text: string) => request<TextKey>("POST", `projects/${projectId}/texts`, { text }),
   changeSavedText: (projectId: string, id: string, text: string) =>
     request<TextKey>("PUT", `projects/${projectId}/texts/${id}`, { text }),
+  renameSavedText: (projectId: string, id: string, name: string) =>
+    request<TextKey>("PUT", `projects/${projectId}/texts/${id}/name`, { name }),
   deleteSavedText: (projectId: string, id: string) => request<null>("DELETE", `projects/${projectId}/texts/${id}`),
   mergeSavedTexts: (projectId: string, textIds: string[]) =>
     request<TextKey>("POST", `projects/${projectId}/texts/merge`, { textIds }),

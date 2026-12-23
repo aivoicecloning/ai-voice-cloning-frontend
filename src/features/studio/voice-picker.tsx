@@ -2,19 +2,21 @@
 
 import { useLocale, useTranslations } from "next-intl";
 import { useRef, useState } from "react";
+import { CardMenu, CardMenuAction, CardMenuUpload } from "@/components/card-menu";
 import { Icon } from "@/components/icons";
 import { card, iconButton, secondaryButton } from "@/components/styles";
 import { Voiceprint } from "@/components/voiceprint";
 import { api, type Voice } from "@/lib/api";
 import { useLanguageNames } from "@/lib/use-language-names";
-import { playAlone } from "./audio";
+import { playAlone, SAMPLE_TYPES } from "./audio";
 
 type Props = {
   voices: Voice[] | undefined;
   hasFailed: boolean;
   selectedId: string | undefined;
   onSelect: (id: string) => void;
-  onAdd: () => void;
+  /** With a sample that is already chosen, or without one to record it. */
+  onAdd: (sample?: File) => void;
   onDelete: (voice: Voice) => void;
   onRetry: () => void;
 };
@@ -54,30 +56,36 @@ export function VoicePicker({ voices, hasFailed, selectedId, onSelect, onAdd, on
         <h2 id="voices-title" className="text-lg font-semibold">
           {t("voices")}
         </h2>
-        <div className="relative">
-          <select
-            aria-label={t("filter")}
-            value={language}
-            onChange={(event) => setLanguage(event.target.value)}
-            className="h-10 max-w-44 appearance-none rounded-xl border border-line bg-surface ps-4 pe-12 text-[15px] text-ellipsis transition-colors hover:border-accent"
-          >
-            <option value="">{t("allLanguages")}</option>
-            {languages.map((code) => (
-              <option key={code} value={code}>
-                {nameOf(code)}
-              </option>
-            ))}
-          </select>
-          <span className="pointer-events-none absolute inset-y-2 end-0 flex w-9 items-center justify-center border-s border-line">
-            <Icon name="chevron" className="size-4" />
-          </span>
+        <div className="flex gap-1">
+          <div className="relative">
+            <select
+              aria-label={t("filter")}
+              value={language}
+              onChange={(event) => setLanguage(event.target.value)}
+              className="h-10 max-w-44 appearance-none rounded-xl border border-line bg-surface ps-4 pe-12 text-[15px] text-ellipsis transition-colors hover:border-accent"
+            >
+              <option value="">{t("allLanguages")}</option>
+              {languages.map((code) => (
+                <option key={code} value={code}>
+                  {nameOf(code)}
+                </option>
+              ))}
+            </select>
+            <span className="pointer-events-none absolute inset-y-2 end-0 flex w-9 items-center justify-center border-s border-line">
+              <Icon name="chevron" className="size-4" />
+            </span>
+          </div>
+          <CardMenu>
+            <CardMenuUpload label={t("uploadVoice")} accept={SAMPLE_TYPES} onChoose={onAdd} />
+            <CardMenuAction icon="microphone" label={t("recordVoice")} onClick={() => onAdd()} />
+          </CardMenu>
         </div>
       </div>
 
       <div className="-m-1 grid max-h-[23rem] auto-rows-max grid-cols-2 content-start gap-3 overflow-y-auto p-1 @min-[26rem]:grid-cols-3 lg:min-h-[23rem]">
         <button
           type="button"
-          onClick={onAdd}
+          onClick={() => onAdd()}
           className={`${tile} flex flex-col justify-between border-transparent bg-accent px-2.5 text-on-accent hover:bg-accent/85`}
         >
           <Icon name="microphone" className="size-6" />

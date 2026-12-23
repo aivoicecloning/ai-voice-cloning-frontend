@@ -2,7 +2,7 @@
   "projects": {
     "title": "Mga proyekto",
     "project": "Proyekto",
-    "create": "Bagong proyekto",
+    "create": "Gumawa ng bagong proyekto",
     "name": "Pangalan ng proyekto",
     "namePlaceholder": "Halimbawa, Podcast",
     "add": "Gumawa",
@@ -15,6 +15,9 @@
     "nothingFound": "Walang nahanap",
     "selected": "Napili: {count}",
     "clearSelection": "Alisin ang pagpili",
+    "textName": "Pangalan ng teksto",
+    "deleteText": "Burahin ang teksto",
+    "deleteTextConfirm": "Burahin ang tekstong “{name}” kasama ang lahat ng recording nito?",
     "deleteTexts": "Burahin ang mga napiling teksto",
     "deleteTextsConfirm": "Burahin ang mga napiling teksto ({count}) kasama ang lahat ng recording ng mga ito?",
     "showTexts": "Mga teksto ng proyektong “{name}”",

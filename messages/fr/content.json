@@ -2,8 +2,8 @@
   "home": {
     "metaTitle": "Clonage de voix par IA en ligne : votre voix en 30 langues",
     "metaDescription": "Enregistrez 10 secondes, saisissez un texte et écoutez-le avec la même voix, dans la langue d’origine ou dans 30 autres. Jetons gratuits pour commencer.",
-    "title": "Votre voix peut tout dire",
-    "lead": "Enregistrez quelques secondes, saisissez un texte et écoutez-le avec votre propre voix, dans l’une des 30 langues.",
+    "title": "Faites lire vos textes par la voix de votre choix",
+    "lead": "Commencez par un court enregistrement de votre voix, envoyez un échantillon de voix ou choisissez l’une des voix prêtes à l’emploi, puis saisissez ce qu’elle doit dire. Le service peut lire le texte dans l’une des 30 langues.",
     "howTitle": "D’un court enregistrement à l’audio terminé",
     "steps": [
       { "title": "Donnez un échantillon", "text": "Lisez quelques lignes au micro ou envoyez un enregistrement propre. Dix secondes suffisent, trente donnent encore mieux." },

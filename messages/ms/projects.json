@@ -2,7 +2,7 @@
   "projects": {
     "title": "Projek",
     "project": "Projek",
-    "create": "Projek baharu",
+    "create": "Cipta projek baharu",
     "name": "Nama projek",
     "namePlaceholder": "Contohnya, Podcast",
     "add": "Cipta",
@@ -15,6 +15,9 @@
     "nothingFound": "Tiada apa-apa ditemukan",
     "selected": "Dipilih: {count}",
     "clearSelection": "Kosongkan pilihan",
+    "textName": "Nama teks",
+    "deleteText": "Padam teks",
+    "deleteTextConfirm": "Padam teks “{name}” bersama semua rakamannya?",
     "deleteTexts": "Padam teks yang dipilih",
     "deleteTextsConfirm": "Padam teks yang dipilih ({count}) bersama semua rakamannya?",
     "showTexts": "Teks projek “{name}”",

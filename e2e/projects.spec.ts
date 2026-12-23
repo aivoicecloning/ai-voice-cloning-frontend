@@ -9,6 +9,7 @@ async function replaceAccount(page: Page) {
   const projects: Project[] = [{ id: "default", name: "Default", isDefault: true }];
   const texts = ["First", "Second", "Third", "Fourth"].map((text) => ({
     id: text,
+    name: null as string | null,
     text,
     createdAt: new Date().toISOString(),
     recordings: [] as Recording[],
@@ -45,7 +46,7 @@ async function replaceAccount(page: Page) {
   await page.route(/\/api\/projects\/default\/texts(\?|$)/, (route) => {
     if (route.request().method() === "GET") return route.fulfill({ json: texts });
     const { text } = route.request().postDataJSON();
-    const added = { id: text, text, createdAt: new Date().toISOString(), recordings: [] };
+    const added = { id: text, name: null, text, createdAt: new Date().toISOString(), recordings: [] };
     texts.push(added);
     return route.fulfill({ json: added });
   });
@@ -74,6 +75,11 @@ async function replaceAccount(page: Page) {
     return route.fulfill({ json: changed });
   });
   const recordingLists: string[] = [];
+  await page.route("**/api/projects/default/texts/*/name", (route) => {
+    const renamed = texts.find(({ id }) => route.request().url().endsWith(`/${id}/name`))!;
+    renamed.name = route.request().postDataJSON().name;
+    return route.fulfill({ json: renamed });
+  });
   await page.route(/\/api\/speech(\?|$)/, (route) => {
     if (route.request().method() === "GET") {
       const { search, searchParams } = new URL(route.request().url());
@@ -107,16 +113,25 @@ test("projects are created, renamed and deleted", async ({ page, isMobile }) => 
   };
   const action = (name: string) =>
     page.getByRole("button", { name: new RegExp(`^${name}`) }).filter({ visible: true });
-  await expect(action("New project")).toHaveCount(isMobile ? 0 : 1);
+  await expect(action("Create new project")).toHaveCount(isMobile ? 0 : 1);
 
   await openMenu();
   await expect(action("Delete project")).toHaveCount(0);
-  await action("New project").click();
+  await action("Create new project").click();
   await page.getByLabel("Project name").fill("Podcast");
   await page.getByRole("button", { name: "Create", exact: true }).click();
   await expect(page.getByRole("heading", { name: "Podcast" })).toBeAttached();
 
-  await openMenu();
+  const podcast = page.getByRole("button", { name: "Podcast", exact: true });
+  /** The buttons of a project appear under the mouse. */
+  const showActions = (name: string) => (isMobile ? openMenu() : page.getByRole("button", { name, exact: true }).hover());
+  if (!isMobile) {
+    await page.getByRole("heading", { name: "Podcast" }).waitFor({ state: "attached" });
+    await page.mouse.move(0, 0);
+    await expect(podcast).toBeVisible();
+    await expect(action("Rename")).not.toBeInViewport();
+  }
+  await showActions("Podcast");
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(page.viewportSize()!.width);
   await action("Rename").click();
   await page.getByLabel("Project name").fill("Lectures");
@@ -125,12 +140,12 @@ test("projects are created, renamed and deleted", async ({ page, isMobile }) => 
 
   await page.reload();
   await expect(page.getByRole("heading", { name: "Lectures" })).toBeAttached();
-  await openMenu();
+  await showActions("Lectures");
   await action("Delete project").click();
   await expect(page.getByRole("heading", { name: "Default" })).toBeAttached();
 });
 
-/** The list of texts with their recordings. */
+/** The list of projects and texts. */
 const panelOf = (page: Page) => page.getByRole("navigation", { name: "Projects" });
 const editorOf = (page: Page) => page.getByRole("textbox", { name: "Text", exact: true });
 
@@ -139,12 +154,15 @@ test("a text shows its recordings, and what was typed is not lost", async ({ pag
   await page.goto("/app");
   const panel = panelOf(page);
   await expect(panel.getByRole("checkbox")).toHaveCount(4);
-  await expect(panel.getByRole("button", { name: "Oliver · English" })).toHaveText("1. Oliver · English");
-  await expect(panel.getByRole("button", { name: "Emma · English" })).toHaveText("2. Emma · English");
+  // Recordings are shown in one place only, below the editor.
+  await expect(panel.getByText("Emma")).toHaveCount(0);
+  const listed = page.getByRole("region", { name: "Your recordings" }).getByRole("listitem");
+  await expect(listed).toHaveCount(3);
 
   await panel.getByRole("button", { name: "First", exact: true }).click();
   await expect(editorOf(page)).toHaveValue("First");
   await expect.poll(() => recordingLists.at(-1)).toContain("textId=First");
+  await expect(listed).toHaveCount(2);
 
   await editorOf(page).fill("First, changed");
   await panel.getByRole("button", { name: "Second", exact: true }).click();
@@ -164,7 +182,7 @@ test("a text shows its recordings, and what was typed is not lost", async ({ pag
   await panel.getByRole("button", { name: "Third", exact: true }).click();
   await page.getByRole("radio").first().check({ force: true });
   await page.getByRole("button", { name: "Generate speech" }).click();
-  await expect(panel.getByRole("button", { name: "Oliver · English" })).toHaveCount(2);
+  await expect(listed).toHaveCount(1);
   expect(speech).toMatchObject([{ text: "Third", textId: "Third" }]);
 });
 
@@ -187,11 +205,6 @@ test("merged texts keep all recordings", async ({ page }) => {
   await expect(merge).toBeHidden();
   await expect(panel.getByRole("checkbox")).toHaveCount(3);
   await expect(editorOf(page)).toHaveValue("First\n\nSecond");
-  await expect(panel.getByRole("button", { name: "· English" })).toHaveText([
-    "1. Oliver · English",
-    "2. Emma · English",
-    "3. James · English",
-  ]);
   await expect(listed).toHaveCount(3);
 
   await panel.getByRole("checkbox", { name: "Fourth" }).check();
@@ -206,19 +219,59 @@ test("merged texts keep all recordings", async ({ page }) => {
   await expect(listed).toHaveCount(0);
 });
 
-test("every click on a recording in the panel shows it in the list", async ({ page }) => {
-  // So low that the list is below the edge of the screen.
-  await page.setViewportSize({ width: page.viewportSize()!.width, height: 500 });
+test("a text is renamed and deleted in its row", async ({ page, isMobile }) => {
+  await replaceAccount(page);
+  const questions: string[] = [];
+  page.on("dialog", (confirmation) => {
+    questions.push(confirmation.message());
+    return confirmation.accept();
+  });
+  await page.goto("/app");
+  const panel = panelOf(page);
+  const row = (name: string) => panel.getByRole("button", { name, exact: true });
+  if (isMobile) await expect(row("Rename: Second")).toBeInViewport();
+  else await expect(row("Rename: Second")).not.toBeInViewport();
+
+
+  await row("Second").hover();
+  await row("Rename: Second").click();
+  await expect(page.getByLabel("Text name")).toHaveValue("Second");
+  await page.getByLabel("Text name").fill("Chapter two");
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  // The words stay the same.
+  await row("Chapter two").click();
+  await expect(editorOf(page)).toHaveValue("Second");
+
+  await row("Chapter two").hover();
+  await row("Delete the text: Chapter two").click();
+  await expect(panel.getByRole("checkbox")).toHaveCount(3);
+  await expect(editorOf(page)).toHaveValue("");
+  expect(questions).toEqual(["Delete the text “Chapter two” with all its recordings?"]);
+});
+
+test("the keyboard reaches the buttons of a row", async ({ page, isMobile }) => {
+  test.skip(isMobile, "There they are always visible.");
   await replaceAccount(page);
   await page.goto("/app");
-  const inPanel = panelOf(page).getByRole("button", { name: "Emma · English" });
-  const listed = page.getByRole("region", { name: "Your recordings" }).getByRole("listitem").filter({ hasText: "Emma" });
-  await inPanel.click();
-  await expect(listed).toBeInViewport();
-  await page.evaluate(() => window.scrollTo({ top: 0, behavior: "instant" }));
-  await expect(listed).not.toBeInViewport();
-  await inPanel.click();
-  await expect(listed).toBeInViewport();
+  await panelOf(page).getByRole("checkbox", { name: "Third" }).focus();
+  await page.keyboard.press("Tab");
+  await page.keyboard.press("Tab");
+  const rename = panelOf(page).getByRole("button", { name: "Rename: Third" });
+  await expect(rename).toBeFocused();
+  await expect(rename).toBeInViewport({ ratio: 0.9 });
+});
+
+test("the panel ends together with the search of recordings", async ({ page, isMobile }) => {
+  test.skip(isMobile, "There is only one column.");
+  await replaceAccount(page);
+  await page.goto("/app");
+  await expect(panelOf(page).getByRole("checkbox")).toHaveCount(4);
+  const bottomOf = async (locator: ReturnType<Page["locator"]>) => {
+    const { y, height } = (await locator.boundingBox())!;
+    return Math.round(y + height);
+  };
+  const search = page.getByRole("searchbox", { name: "Search: Your recordings" });
+  expect(await bottomOf(panelOf(page))).toBe(await bottomOf(search));
 });
 
 test("several texts are voiced at once", async ({ page }) => {
@@ -258,10 +311,10 @@ test("recordings of the whole project are searched", async ({ page }) => {
   await search.fill("nothing like this");
   await expect(page.getByText("Nothing found")).toBeVisible();
 
-  // A recording that is chosen in the panel is shown even when it was not found.
-  await panelOf(page).getByRole("button", { name: "Emma · English" }).click();
+  // Another text has another list.
+  await panelOf(page).getByRole("button", { name: "Second", exact: true }).click();
   await expect(search).toHaveValue("");
-  await expect(listed).toHaveCount(2);
+  await expect(listed).toHaveCount(1);
 });
 
 test("the header of the app has links only on wide screens", async ({ page, isMobile }) => {

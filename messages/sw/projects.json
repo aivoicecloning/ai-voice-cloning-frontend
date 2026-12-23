@@ -2,7 +2,7 @@
   "projects": {
     "title": "Miradi",
     "project": "Mradi",
-    "create": "Mradi mpya",
+    "create": "Unda mradi mpya",
     "name": "Jina la mradi",
     "namePlaceholder": "Kwa mfano, Podikasti",
     "add": "Unda",
@@ -15,6 +15,9 @@
     "nothingFound": "Hakuna kilichopatikana",
     "selected": "Yaliyochaguliwa: {count}",
     "clearSelection": "Ondoa uteuzi",
+    "textName": "Jina la maandishi",
+    "deleteText": "Futa maandishi",
+    "deleteTextConfirm": "Ungependa kufuta maandishi “{name}” pamoja na rekodi zake zote?",
     "deleteTexts": "Futa maandishi yaliyochaguliwa",
     "deleteTextsConfirm": "Ungependa kufuta maandishi yaliyochaguliwa ({count}) pamoja na rekodi zake zote?",
     "showTexts": "Maandishi ya mradi “{name}”",

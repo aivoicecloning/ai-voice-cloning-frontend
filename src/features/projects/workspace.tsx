@@ -6,20 +6,21 @@ import { useState } from "react";
 import { Studio } from "@/features/studio/studio";
 import { announceChange } from "@/lib/announce-change";
 import { api, type Project, type Recording, type SavedText, type VoiceOrder } from "@/lib/api";
-import { NameDialog } from "./name-dialog";
+import { NAME_LENGTH, NameDialog } from "./name-dialog";
 import { ProjectsPanel } from "./projects-panel";
+import { titleOf } from "./title-of";
 import { useTexts } from "./use-texts";
 
 /** The address remembers the project, so that it survives a reload and can be bookmarked. */
 const remember = (projectId: string) => window.history.replaceState(null, "", `?project=${projectId}`);
 
 /** What is in the editor. A new text has no identifier yet. */
-type Draft = { textId?: string; text: string; chosenRecording?: { id: string } };
+type Draft = { textId?: string; text: string };
 
 const NEW_TEXT: Draft = { text: "" };
 
-/** The window that is open: a new project has no project yet. */
-type NameRequest = { project?: Project };
+/** What gets a name in the open window: a new project, a project or a text. */
+type NameRequest = { project?: Project; text?: SavedText };
 
 type Props = { projects: Project[]; onProjectsChange: () => Promise<unknown> };
 
@@ -76,16 +77,12 @@ export function Workspace({ projects, onProjectsChange }: Props) {
   }
 
   /** What was typed is saved before something else takes its place. */
-  const open = (projectId: string, text?: SavedText, recordingId?: string) =>
+  const open = (projectId: string, text?: SavedText) =>
     run(async () => {
-      const chosenRecording = recordingId ? { id: recordingId } : undefined;
-      // Another recording of the opened text: what is in the editor stays.
-      if (text && text.id === draft.textId) {
-        setDraft({ ...draft, chosenRecording });
-        return;
-      }
+      // It is opened already: what is in the editor stays.
+      if (text && text.id === draft.textId) return;
       await saveDraft();
-      setDraft(text ? { textId: text.id, text: text.text, chosenRecording } : NEW_TEXT);
+      setDraft(text ? { textId: text.id, text: text.text } : NEW_TEXT);
       if (projectId === project.id) return;
       setSelectedIds([]);
       setExpansion((all) => ({ ...all, [projectId]: true }));
@@ -124,6 +121,14 @@ export function Workspace({ projects, onProjectsChange }: Props) {
     });
   }
 
+  function deleteText(projectId: string, text: SavedText) {
+    if (!window.confirm(t("deleteTextConfirm", { name: titleOf(text) }))) return;
+    void run(async () => {
+      await api.deleteSavedText(projectId, text.id);
+      if (text.id === draft.textId) setDraft(NEW_TEXT);
+    });
+  }
+
   /** The studio shows the errors of this one. */
   async function voice(order: VoiceOrder) {
     try {
@@ -149,6 +154,11 @@ export function Workspace({ projects, onProjectsChange }: Props) {
   }
 
   async function saveName(name: string) {
+    if (nameRequest?.project && nameRequest.text) {
+      await api.renameSavedText(nameRequest.project.id, nameRequest.text.id, name);
+      await reloadTexts();
+      return;
+    }
     if (nameRequest?.project) {
       await api.renameProject(nameRequest.project.id, name);
       await refreshProjects();
@@ -176,55 +186,57 @@ export function Workspace({ projects, onProjectsChange }: Props) {
 
   return (
     <div className="grid grid-cols-[minmax(0,1fr)] gap-4 lg:grid-cols-[17.5rem_minmax(0,1fr)]">
-      <ProjectsPanel
-        projects={projects}
-        current={project}
-        texts={texts}
-        openedTextId={draft.textId}
-        selected={selected}
-        search={search}
-        error={error ?? loadError}
-        isBusy={isBusy}
-        isExpanded={isExpanded}
-        onSearch={setSearch}
-        onExpand={(id) => setExpansion({ ...expansion, [id]: !isExpanded(id) })}
-        onOpen={open}
-        onToggleText={toggleText}
-        onClearSelection={() => setSelectedIds([])}
-        onMerge={merge}
-        onDeleteSelected={deleteSelected}
-        onCreateProject={() => setNameRequest({})}
-        onRenameProject={(project) => setNameRequest({ project })}
-        onDeleteProject={deleteProject}
-      />
-
-      <div className="min-w-0">
-        <Studio
-          text={draft.text}
-          onTextChange={(text) => setDraft((current) => ({ ...current, text }))}
-          project={{
-            id: project.id,
-            // The opened text may have been deleted in another tab.
-            textId: stored?.id,
-            contents: ownTexts.map(({ id, recordings }) => [id, ...recordings.map(({ id }) => id)].join()).join(";"),
-            chosenRecording: draft.chosenRecording,
-            selected,
-            onSave: isUnsaved && !isBusy ? () => run(saveDraft) : undefined,
-            onRecordingDeleted: reloadTexts,
-            onOrdered: openOrdered,
-            onVoice: voice,
-          }}
-        >
-          {/* The panel already shows the name. */}
-          <h1 className="sr-only">{project.name}</h1>
-        </Studio>
-      </div>
+      <Studio
+        text={draft.text}
+        onTextChange={(text) => setDraft((current) => ({ ...current, text }))}
+        project={{
+          id: project.id,
+          // The opened text may have been deleted in another tab.
+          textId: stored?.id,
+          contents: ownTexts.map(({ id, recordings }) => [id, ...recordings.map(({ id }) => id)].join()).join(";"),
+          selected,
+          onSave: isUnsaved && !isBusy ? () => run(saveDraft) : undefined,
+          onRecordingDeleted: reloadTexts,
+          onOrdered: openOrdered,
+          onVoice: voice,
+        }}
+      >
+        {/* The panel already shows the name. */}
+        <h1 className="sr-only">{project.name}</h1>
+        <ProjectsPanel
+          projects={projects}
+          current={project}
+          texts={texts}
+          openedTextId={draft.textId}
+          selected={selected}
+          search={search}
+          error={error ?? loadError}
+          isBusy={isBusy}
+          isExpanded={isExpanded}
+          onSearch={setSearch}
+          onExpand={(id) => setExpansion({ ...expansion, [id]: !isExpanded(id) })}
+          onOpen={open}
+          onToggleText={toggleText}
+          onRenameText={(projectId, text) =>
+            setNameRequest({ project: projects.find(({ id }) => id === projectId), text })
+          }
+          onDeleteText={deleteText}
+          onClearSelection={() => setSelectedIds([])}
+          onMerge={merge}
+          onDeleteSelected={deleteSelected}
+          onCreateProject={() => setNameRequest({})}
+          onRenameProject={(project) => setNameRequest({ project })}
+          onDeleteProject={deleteProject}
+        />
+      </Studio>
 
       {nameRequest && (
         <NameDialog
           title={t(nameRequest.project ? "rename" : "create")}
+          label={t(nameRequest.text ? "textName" : "name")}
+          placeholder={nameRequest.text ? undefined : t("namePlaceholder")}
           action={t(nameRequest.project ? "save" : "add")}
-          name={nameRequest.project?.name}
+          name={nameRequest.text ? titleOf(nameRequest.text).slice(0, NAME_LENGTH) : nameRequest.project?.name}
           onSave={saveName}
           onClose={() => setNameRequest(undefined)}
         />
