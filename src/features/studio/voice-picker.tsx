@@ -52,17 +52,17 @@ export function VoicePicker({ voices, hasFailed, selectedId, onSelect, onAdd, on
 
   return (
     <section aria-labelledby="voices-title" className={`${card} @container flex flex-col p-4 sm:p-5`}>
-      <div className="mb-4 flex h-10 items-center justify-between gap-3">
+      <div className="mb-4 flex h-10 items-center justify-between gap-2">
         <h2 id="voices-title" className="text-lg font-semibold">
           {t("voices")}
         </h2>
-        <div className="flex gap-1">
-          <div className="relative">
+        <div className="flex min-w-0 gap-1">
+          <div className="relative min-w-0">
             <select
               aria-label={t("filter")}
               value={language}
               onChange={(event) => setLanguage(event.target.value)}
-              className="h-10 max-w-44 appearance-none rounded-xl border border-line bg-surface ps-4 pe-12 text-[15px] text-ellipsis transition-colors hover:border-accent"
+              className="h-10 w-full max-w-52 appearance-none rounded-xl border border-line bg-surface ps-3 pe-10 text-[15px] text-ellipsis transition-colors hover:border-accent"
             >
               <option value="">{t("allLanguages")}</option>
               {languages.map((code) => (
@@ -71,7 +71,7 @@ export function VoicePicker({ voices, hasFailed, selectedId, onSelect, onAdd, on
                 </option>
               ))}
             </select>
-            <span className="pointer-events-none absolute inset-y-2 end-0 flex w-9 items-center justify-center border-s border-line">
+            <span className="pointer-events-none absolute inset-y-2 end-0 flex w-8 items-center justify-center border-s border-line">
               <Icon name="chevron" className="size-4" />
             </span>
           </div>
