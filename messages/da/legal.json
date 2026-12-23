@@ -4,14 +4,14 @@
     "metaDescription": "Hvilke data stemmekloningstjenesten gemmer, hvem der behandler dem, hvor længe de gemmes, og hvordan du sletter dem.",
     "title": "Privatlivspolitik",
     "sections": [
-      { "title": "Hvad vi gemmer", "text": "Stemmeprøver og deres navne, de tekster, du skriver, færdige optagelser samt saldo og køb af tokens. Hvis du logger ind med Google, får vi også dit navn, din e-mailadresse og dit konto-id." },
+      { "title": "Hvad vi gemmer", "text": "Stemmeprøver og deres navne, de tekster, du skriver, færdige optagelser samt saldo og køb af tokens. Hvis du logger ind med Google, får vi også dit navn, din e-mailadresse og dit konto-id. Hvis du logger ind med Telegram, sender Telegram dit navn, dit konto-id, dit brugernavn og dit profilbillede. Af disse oplysninger gemmer vi kun navnet og konto-id’et." },
       { "title": "Hvorfor", "text": "For at lave de optagelser, du beder om, og vise dig dem. Vi sælger ikke data, viser ikke reklamer baseret på dem og træner ikke modeller på din stemme." },
       { "title": "Stemmen som biometriske data", "text": "I nogle lande regnes en stemmeprøve for biometriske data. Vi behandler den kun med dit samtykke, som du giver, når du tilføjer en stemme, og kun til talesyntese. Du kan trække samtykket tilbage ved at slette stemmen." },
       { "title": "Partnertjenester", "text": "Hvis du tillader det med det særskilte afkrydsningsfelt, sendes stemmeprøven og teksten til en ekstern taletjeneste, som laver optagelsen hurtigere. Uden tilladelsen sendes de ikke, og optagelsen laves på servere, vi kontrollerer, hvoraf nogle kan være lejede. Betalinger håndteres af en betalingsudbyder, og vi ser ikke kortnumre." },
       { "title": "Hvor længe data gemmes", "text": "En kontos data gemmes, indtil du sletter dem. En stemme gemt uden login slettes efter 30 dage." },
       { "title": "Statistik", "text": "Vi tæller selv besøg uden tællere fra tredjeparter. Dertil bruges et tilfældigt id i din browser, sidens adresse og navnet på det websted, du kom fra. Det er ikke knyttet til din konto." },
       { "title": "Cookies", "text": "Én cookie holder dig logget ind, og webstedet virker ikke uden den. Der er ingen reklamecookies." },
-      { "title": "Dine rettigheder", "text": "Du kan lytte til og downloade dine data, slette enhver stemme eller optagelse og slette hele kontoen i kontomenuen. Filerne slettes med det samme." }
+      { "title": "Dine rettigheder", "text": "Du kan lytte til og downloade dine data, slette enhver stemme eller optagelse og slette hele kontoen i kontoindstillingerne. Filerne slettes med det samme." }
     ]
   },
   "terms": {

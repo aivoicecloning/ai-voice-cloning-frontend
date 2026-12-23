@@ -18,17 +18,19 @@
   "dialog": { "close": "Chiudi" },
   "signIn": {
     "title": "Ci siamo quasi",
-    "lead": "Accedi con Google e genereremo subito il tuo audio. La voce e il testo restano al loro posto.",
+    "lead": "Accedi e genereremo subito il tuo audio. La voce e il testo restano al loro posto.",
     "tokens": "Un nuovo account riceve {free, number} token gratuiti. Questo testo ne costa {cost, number}."
   },
   "account": {
     "title": "Account",
     "guest": "Accedi per generare audio. Un nuovo account riceve {tokens, number} token gratuiti.",
     "retention": "Le voci salvate senza accedere vengono eliminate dopo 30 giorni.",
+    "telegram": "Accedi con Telegram",
     "signInUnavailable": "L’accesso non è ancora configurato su questo sito.",
     "balance": "{tokens, plural, one {# token} other {# token}}",
     "buy": "Acquista token",
     "analytics": "Statistiche del sito",
+    "settings": "Impostazioni account",
     "signOut": "Esci",
     "delete": "Elimina account e dati",
     "deleteConfirm": "Il tuo account, le voci e le registrazioni verranno eliminati per sempre. I token non usati andranno persi. Continuare?"
@@ -105,7 +107,7 @@
   "pricing": {
     "free": "Gratis",
     "freeName": "Per provare",
-    "freeTokens": "{tokens, number} token dopo l’accesso con Google",
+    "freeTokens": "{tokens, number} token dopo l’accesso",
     "buy": "Acquista",
     "signInFirst": "Accedi per acquistare token",
     "tokens": "{tokens, number} token",
@@ -148,6 +150,7 @@
     "session_required": "La sessione è scaduta. Aggiorna la pagina.",
     "sign_in_required": "Prima accedi.",
     "google_token_invalid": "Accesso con Google non riuscito. Riprova.",
+    "telegram_token_invalid": "Accesso con Telegram non riuscito. Riprova.",
     "service_unavailable": "Il servizio è temporaneamente non disponibile. Riprova più tardi.",
     "generation_failed": "Impossibile creare la registrazione. Riprova più tardi.",
     "voice_unavailable": "Questa voce è stata eliminata.",

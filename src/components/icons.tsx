@@ -12,6 +12,7 @@ const PATHS = {
   plus: "M12 5v14M5 12h14",
   edit: "M4 20h4L19 9l-4-4L4 16zM13 7l4 4",
   chevron: "M6 9.5l6 6 6-6",
+  telegram: "M21 4 3 11l6 2.5L18 19ZM21 4 9 13.5V20l3.5-4",
   arrow: "M5 12h14M13 6l6 6-6 6",
 };
 

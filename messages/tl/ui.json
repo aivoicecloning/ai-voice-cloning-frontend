@@ -18,17 +18,19 @@
   "dialog": { "close": "Isara" },
   "signIn": {
     "title": "Malapit na",
-    "lead": "Mag-sign in gamit ang Google at gagawin na namin agad ang audio. Mananatili ang boses at teksto mo.",
+    "lead": "Mag-sign in at gagawin na namin agad ang audio. Mananatili ang boses at teksto mo.",
     "tokens": "May {free, number} libreng token ang bagong account. Kailangan ng tekstong ito ang {cost, number}."
   },
   "account": {
     "title": "Account",
     "guest": "Mag-sign in para makagawa ng pagsasalita. May {tokens, number} libreng token ang bagong account.",
     "retention": "Ang mga boses na na-save nang hindi naka-sign in ay buburahin pagkatapos ng 30 araw.",
+    "telegram": "Mag-sign in gamit ang Telegram",
     "signInUnavailable": "Hindi pa nakaayos ang pag-sign in sa site na ito.",
     "balance": "{tokens, plural, one {# token} other {# na token}}",
     "buy": "Bumili ng token",
     "analytics": "Estadistika ng site",
+    "settings": "Mga setting ng account",
     "signOut": "Mag-sign out",
     "delete": "Burahin ang account at data",
     "deleteConfirm": "Permanenteng buburahin ang iyong account, mga boses, at mga recording. Mawawala ang mga hindi nagamit na token. Magpatuloy?"
@@ -105,7 +107,7 @@
   "pricing": {
     "free": "Libre",
     "freeName": "Para subukan",
-    "freeTokens": "{tokens, number} token pagkatapos mag-sign in gamit ang Google",
+    "freeTokens": "{tokens, number} token pagkatapos mag-sign in",
     "buy": "Bumili",
     "signInFirst": "Mag-sign in para bumili ng token",
     "tokens": "{tokens, number} token",
@@ -148,6 +150,7 @@
     "session_required": "Tapos na ang session mo. I-reload ang page.",
     "sign_in_required": "Mag-sign in muna.",
     "google_token_invalid": "Hindi gumana ang pag-sign in gamit ang Google. Pakisubukan ulit.",
+    "telegram_token_invalid": "Hindi gumana ang pag-sign in gamit ang Telegram. Pakisubukan ulit.",
     "service_unavailable": "Pansamantalang hindi available ang serbisyo. Subukan ulit mamaya.",
     "generation_failed": "Hindi nagawa ang recording. Subukan ulit mamaya.",
     "voice_unavailable": "Nabura na ang boses na ito.",

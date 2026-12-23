@@ -18,17 +18,19 @@
   "dialog": { "close": "关闭" },
   "signIn": {
     "title": "马上就好",
-    "lead": "用 Google 登录后，我们会立即开始生成音频。你的声音和文本都会保留。",
+    "lead": "登录后，我们会立即开始生成音频。你的声音和文本都会保留。",
     "tokens": "新账户可获得 {free, number} 个免费代币。这段文本需要 {cost, number} 个。"
   },
   "account": {
     "title": "账户",
     "guest": "登录后即可生成语音。新账户可获得 {tokens, number} 个免费代币。",
     "retention": "未登录时保存的声音会在 30 天后删除。",
+    "telegram": "用 Telegram 登录",
     "signInUnavailable": "本网站尚未设置登录功能。",
     "balance": "{tokens, plural, other {# 个代币}}",
     "buy": "购买代币",
     "analytics": "网站统计",
+    "settings": "账户设置",
     "signOut": "退出登录",
     "delete": "删除账户和数据",
     "deleteConfirm": "你的账户、声音和录音将被永久删除，未使用的代币也会作废。要继续吗？"
@@ -105,7 +107,7 @@
   "pricing": {
     "free": "免费",
     "freeName": "先试试看",
-    "freeTokens": "用 Google 登录后获得 {tokens, number} 个代币",
+    "freeTokens": "登录后获得 {tokens, number} 个代币",
     "buy": "购买",
     "signInFirst": "登录后购买代币",
     "tokens": "{tokens, number} 个代币",
@@ -148,6 +150,7 @@
     "session_required": "会话已过期。请刷新页面。",
     "sign_in_required": "请先登录。",
     "google_token_invalid": "Google 登录失败，请重试。",
+    "telegram_token_invalid": "Telegram 登录失败，请重试。",
     "service_unavailable": "服务暂时不可用，请稍后再试。",
     "generation_failed": "录音生成失败，请稍后再试。",
     "voice_unavailable": "这个声音已被删除。",

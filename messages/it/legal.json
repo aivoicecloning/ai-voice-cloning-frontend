@@ -4,14 +4,14 @@
     "metaDescription": "Quali dati conserva il servizio di clonazione della voce, chi li tratta, per quanto tempo restano e come eliminarli.",
     "title": "Informativa sulla privacy",
     "sections": [
-      { "title": "Che cosa conserviamo", "text": "I campioni di voce e i loro nomi, i testi che inserisci, le registrazioni finite, il saldo e gli acquisti di token. Se accedi con Google, riceviamo anche il tuo nome, l’indirizzo email e l’identificativo dell’account." },
+      { "title": "Che cosa conserviamo", "text": "I campioni di voce e i loro nomi, i testi che inserisci, le registrazioni finite, il saldo e gli acquisti di token. Se accedi con Google, riceviamo anche il tuo nome, l’indirizzo email e l’identificativo dell’account. Se accedi con Telegram, Telegram ci trasmette il tuo nome, l’identificativo dell’account, il nome utente e la foto del profilo. Di questi dati conserviamo solo il nome e l’identificativo dell’account." },
       { "title": "Perché", "text": "Per creare le registrazioni che chiedi e mostrartele. Non vendiamo dati, non mostriamo pubblicità basata su di essi e non addestriamo modelli sulla tua voce." },
       { "title": "La voce come dato biometrico", "text": "In alcuni Paesi un campione di voce è considerato un dato biometrico. Lo trattiamo solo con il tuo consenso, che dai quando aggiungi una voce, e solo per la sintesi. Puoi revocare il consenso eliminando la voce." },
       { "title": "Servizi partner", "text": "Se lo consenti con l’apposita casella, il campione di voce e il testo vengono inviati a un servizio vocale di terzi, che crea la registrazione più in fretta. Senza questo permesso non vengono inviati, e la registrazione viene creata su server che controlliamo, alcuni dei quali possono essere a noleggio. I pagamenti sono gestiti da un fornitore di servizi di pagamento, e noi non vediamo i numeri delle carte." },
       { "title": "Per quanto tempo si conservano i dati", "text": "I dati di un account restano finché non li elimini. Una voce salvata senza accedere viene eliminata dopo 30 giorni." },
       { "title": "Statistiche", "text": "Contiamo le visite da soli, senza contatori di terzi. Per farlo usiamo un identificativo casuale nel tuo browser, insieme all’indirizzo della pagina e al nome del sito da cui arrivi. Non è collegato al tuo account." },
       { "title": "Cookie", "text": "Un cookie mantiene l’accesso, e senza di esso il sito non funziona. Non ci sono cookie pubblicitari." },
-      { "title": "I tuoi diritti", "text": "Puoi ascoltare e scaricare i tuoi dati, eliminare qualsiasi voce o registrazione ed eliminare l’intero account nel menu dell’account. I file vengono eliminati subito." }
+      { "title": "I tuoi diritti", "text": "Puoi ascoltare e scaricare i tuoi dati, eliminare qualsiasi voce o registrazione ed eliminare l’intero account nelle impostazioni dell’account. I file vengono eliminati subito." }
     ]
   },
   "terms": {

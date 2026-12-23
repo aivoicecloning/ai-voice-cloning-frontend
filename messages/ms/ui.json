@@ -18,17 +18,19 @@
   "dialog": { "close": "Tutup" },
   "signIn": {
     "title": "Hampir siap",
-    "lead": "Log masuk dengan Google dan kami akan terus menjana audio anda. Suara dan teks anda kekal di tempatnya.",
+    "lead": "Log masuk dan kami akan terus menjana audio anda. Suara dan teks anda kekal di tempatnya.",
     "tokens": "Akaun baharu mendapat {free, number} token percuma. Teks ini memerlukan {cost, number}."
   },
   "account": {
     "title": "Akaun",
     "guest": "Log masuk untuk menjana pertuturan. Akaun baharu mendapat {tokens, number} token percuma.",
     "retention": "Suara yang disimpan tanpa log masuk akan dipadam selepas 30 hari.",
+    "telegram": "Log masuk dengan Telegram",
     "signInUnavailable": "Log masuk belum disediakan di laman ini.",
     "balance": "{tokens, plural, other {# token}}",
     "buy": "Beli token",
     "analytics": "Statistik laman",
+    "settings": "Tetapan akaun",
     "signOut": "Log keluar",
     "delete": "Padam akaun dan data",
     "deleteConfirm": "Akaun, suara dan rakaman anda akan dipadam selama-lamanya. Token yang belum digunakan akan hilang. Teruskan?"
@@ -105,7 +107,7 @@
   "pricing": {
     "free": "Percuma",
     "freeName": "Untuk mencuba",
-    "freeTokens": "{tokens, number} token selepas log masuk dengan Google",
+    "freeTokens": "{tokens, number} token selepas log masuk",
     "buy": "Beli",
     "signInFirst": "Log masuk untuk membeli token",
     "tokens": "{tokens, number} token",
@@ -148,6 +150,7 @@
     "session_required": "Sesi anda telah tamat. Muat semula halaman.",
     "sign_in_required": "Sila log masuk dahulu.",
     "google_token_invalid": "Log masuk dengan Google gagal. Sila cuba lagi.",
+    "telegram_token_invalid": "Log masuk dengan Telegram gagal. Sila cuba lagi.",
     "service_unavailable": "Perkhidmatan tidak tersedia buat sementara waktu. Cuba lagi nanti.",
     "generation_failed": "Rakaman tidak dapat dibuat. Cuba lagi nanti.",
     "voice_unavailable": "Suara ini telah dipadam.",

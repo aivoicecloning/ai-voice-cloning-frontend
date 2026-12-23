@@ -4,14 +4,14 @@
     "metaDescription": "Data apa yang disimpan layanan kloning suara, siapa yang memprosesnya, berapa lama disimpan, dan cara menghapusnya.",
     "title": "Kebijakan privasi",
     "sections": [
-      { "title": "Yang kami simpan", "text": "Sampel suara beserta namanya, teks yang Anda masukkan, rekaman jadi, serta saldo dan pembelian token. Jika Anda masuk dengan Google, kami juga menerima nama, alamat email, dan pengenal akun Anda." },
+      { "title": "Yang kami simpan", "text": "Sampel suara beserta namanya, teks yang Anda masukkan, rekaman jadi, serta saldo dan pembelian token. Jika Anda masuk dengan Google, kami juga menerima nama, alamat email, dan pengenal akun Anda. Jika Anda masuk dengan Telegram, Telegram mengirimkan nama, pengenal akun, nama pengguna, dan foto profil Anda kepada kami. Dari data tersebut, kami hanya menyimpan nama dan pengenal akun Anda." },
       { "title": "Alasannya", "text": "Untuk membuat rekaman yang Anda minta dan menampilkannya kepada Anda. Kami tidak menjual data, tidak menampilkan iklan berdasarkan data itu, dan tidak melatih model dengan suara Anda." },
       { "title": "Suara sebagai data biometrik", "text": "Di beberapa negara, sampel suara dianggap data biometrik. Kami memprosesnya hanya dengan persetujuan Anda, yang diberikan saat menambah suara, dan hanya untuk membuat ucapan. Anda bisa menarik persetujuan dengan menghapus suara itu." },
       { "title": "Layanan mitra", "text": "Jika Anda mengizinkannya lewat kotak centang terpisah, sampel suara dan teks dikirim ke layanan ucapan pihak ketiga yang membuat rekaman lebih cepat. Tanpa izin ini keduanya tidak dikirim, dan rekaman dibuat di server yang kami kendalikan, sebagian mungkin disewa. Pembayaran ditangani penyedia pembayaran, dan kami tidak melihat nomor kartu." },
       { "title": "Berapa lama data disimpan", "text": "Data akun disimpan sampai Anda menghapusnya. Suara yang disimpan tanpa masuk dihapus setelah 30 hari." },
       { "title": "Statistik", "text": "Kami menghitung kunjungan sendiri, tanpa penghitung pihak ketiga. Untuk itu dipakai pengenal acak di peramban Anda, bersama alamat halaman dan nama situs asal Anda. Pengenal ini tidak dikaitkan dengan akun Anda." },
       { "title": "Kuki", "text": "Satu kuki menjaga Anda tetap masuk, dan situs tidak berfungsi tanpanya. Tidak ada kuki iklan." },
-      { "title": "Hak Anda", "text": "Anda bisa mendengarkan dan mengunduh data Anda, menghapus suara atau rekaman apa pun, dan menghapus seluruh akun di menu akun. Berkasnya langsung dihapus." }
+      { "title": "Hak Anda", "text": "Anda bisa mendengarkan dan mengunduh data Anda, menghapus suara atau rekaman apa pun, dan menghapus seluruh akun di pengaturan akun. Berkasnya langsung dihapus." }
     ]
   },
   "terms": {

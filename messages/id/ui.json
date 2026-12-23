@@ -18,17 +18,19 @@
   "dialog": { "close": "Tutup" },
   "signIn": {
     "title": "Hampir selesai",
-    "lead": "Masuk dengan Google dan kami langsung membuat audionya. Suara dan teks Anda tetap tersimpan.",
+    "lead": "Masuk dan kami langsung membuat audionya. Suara dan teks Anda tetap tersimpan.",
     "tokens": "Akun baru mendapat {free, number} token gratis. Teks ini memerlukan {cost, number}."
   },
   "account": {
     "title": "Akun",
     "guest": "Masuk untuk membuat ucapan. Akun baru mendapat {tokens, number} token gratis.",
     "retention": "Suara yang disimpan tanpa masuk akan dihapus setelah 30 hari.",
+    "telegram": "Masuk dengan Telegram",
     "signInUnavailable": "Fitur masuk belum disiapkan di situs ini.",
     "balance": "{tokens, plural, other {# token}}",
     "buy": "Beli token",
     "analytics": "Statistik situs",
+    "settings": "Pengaturan akun",
     "signOut": "Keluar",
     "delete": "Hapus akun dan data",
     "deleteConfirm": "Akun, suara, dan rekaman Anda akan dihapus selamanya. Token yang belum terpakai akan hangus. Lanjutkan?"
@@ -105,7 +107,7 @@
   "pricing": {
     "free": "Gratis",
     "freeName": "Untuk mencoba",
-    "freeTokens": "{tokens, number} token setelah masuk dengan Google",
+    "freeTokens": "{tokens, number} token setelah masuk",
     "buy": "Beli",
     "signInFirst": "Masuk untuk membeli token",
     "tokens": "{tokens, number} token",
@@ -148,6 +150,7 @@
     "session_required": "Sesi Anda sudah berakhir. Muat ulang halaman.",
     "sign_in_required": "Silakan masuk dulu.",
     "google_token_invalid": "Gagal masuk dengan Google. Silakan coba lagi.",
+    "telegram_token_invalid": "Gagal masuk dengan Telegram. Silakan coba lagi.",
     "service_unavailable": "Layanan sedang tidak tersedia. Coba lagi nanti.",
     "generation_failed": "Rekaman tidak bisa dibuat. Coba lagi nanti.",
     "voice_unavailable": "Suara ini sudah dihapus.",

@@ -2,7 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import dynamic from "next/dynamic";
-import { useCallback, useEffect, useState, type ReactNode } from "react";
+import { useCallback, useEffect, useEffectEvent, useRef, useState, type ReactNode } from "react";
 import { card, field, primaryButton, secondaryButton } from "@/components/styles";
 import { useTrack } from "@/features/analytics/track";
 import { useSession } from "@/features/session/session";
@@ -40,15 +40,18 @@ export function Studio({ projectId, recordingsNote }: Props) {
   const t = useTranslations("studio");
   const track = useTrack();
   const { nameOf, sort } = useLanguageNames();
-  const { session, isSignedIn, refresh } = useSession();
+  const { session, isSignedIn, account, setSignInError, refresh } = useSession();
 
   const voices = useLoad(api.getVoices);
   const languages = useLoad(api.getLanguages);
   const refreshQuietly = useCallback(() => void refresh().catch(() => {}), [refresh]);
-  const { recordings, hasMore, showMore, reload: reloadRecordings } = useRecordings(
-    refreshQuietly,
-    projectId,
-  );
+  const {
+    recordings,
+    hasMore,
+    showMore,
+    reload: reloadRecordings,
+    clear: clearRecordings,
+  } = useRecordings(refreshQuietly, projectId);
 
   const [voiceId, setVoiceId] = useState<string>();
   const [text, setText] = useState("");
@@ -61,10 +64,27 @@ export function Studio({ projectId, recordingsNote }: Props) {
   const [error, setError] = useState<unknown>();
 
   // Another account has other voices and recordings.
-  const account = session?.email;
   const { reload: reloadVoices } = voices;
+  const previousAccount = useRef(account);
+
+  /** The next person at this computer must not see or use what belongs to the account. */
+  const forgetAccount = useEffectEvent(() => {
+    const isReadyVoice = (id: string | undefined) => voices.data?.some((voice) => voice.id === id && voice.isPreset);
+    if (!isReadyVoice(voiceId)) setVoiceId(undefined);
+    if (!isReadyVoice(requestToSignInFor?.voiceId)) setRequestToSignInFor(undefined);
+    setOrder(undefined);
+    setError(undefined);
+    voices.clear();
+    clearRecordings();
+  });
+
   useEffect(() => {
-    if (account === undefined) return;
+    const previous = previousAccount.current;
+    if (previous === account) return;
+    previousAccount.current = account;
+    // A guest who signs in keeps everything.
+    const isGuestSigningIn = previous === true && account !== undefined;
+    if (previous !== undefined && !isGuestSigningIn) forgetAccount();
     void reloadVoices();
     void reloadRecordings();
   }, [account, reloadVoices, reloadRecordings]);
@@ -91,6 +111,7 @@ export function Studio({ projectId, recordingsNote }: Props) {
 
   async function generate(request: NewRecording) {
     if (!isSignedIn) {
+      setSignInError(undefined);
       setRequestToSignInFor(request);
       return;
     }

@@ -1,0 +1,35 @@
+import { useEffect, useState } from "react";
+
+const scripts = new Map<string, Promise<boolean>>();
+
+/**
+ * Tells whether the script has loaded. A failed one is requested again by the next caller. next/script does not suit
+ * here: of several components with one script it does not tell all of them when the script is ready.
+ */
+export function loadScript(src: string): Promise<boolean> {
+  const known = scripts.get(src);
+  if (known) return known;
+  const loading = new Promise<boolean>((resolve) => {
+    const element = document.createElement("script");
+    element.src = src;
+    element.onload = () => resolve(true);
+    element.onerror = () => {
+      scripts.delete(src);
+      resolve(false);
+    };
+    document.body.append(element);
+  });
+  scripts.set(src, loading);
+  return loading;
+}
+
+/** Undefined while the script is loading, then whether it has loaded. */
+export function useScript(src: string): boolean | undefined {
+  const [isLoaded, setIsLoaded] = useState<boolean>();
+
+  useEffect(() => {
+    void loadScript(src).then(setIsLoaded);
+  }, [src]);
+
+  return isLoaded;
+}

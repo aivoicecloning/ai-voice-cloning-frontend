@@ -18,17 +18,19 @@
   "dialog": { "close": "Funga" },
   "signIn": {
     "title": "Karibu tumalize",
-    "lead": "Ingia kwa Google nasi tutaanza kutengeneza sauti mara moja. Sauti na maandishi yako yatabaki kama yalivyo.",
+    "lead": "Ingia nasi tutaanza kutengeneza sauti mara moja. Sauti na maandishi yako yatabaki kama yalivyo.",
     "tokens": "Akaunti mpya hupata tokeni {free, number} za bure. Maandishi haya yanahitaji {cost, number}."
   },
   "account": {
     "title": "Akaunti",
     "guest": "Ingia ili kutengeneza usemi. Akaunti mpya hupata tokeni {tokens, number} za bure.",
     "retention": "Sauti zilizohifadhiwa bila kuingia hufutwa baada ya siku 30.",
+    "telegram": "Ingia kwa Telegram",
     "signInUnavailable": "Kuingia bado hakujawekwa kwenye tovuti hii.",
     "balance": "{tokens, plural, one {tokeni #} other {tokeni #}}",
     "buy": "Nunua tokeni",
     "analytics": "Takwimu za tovuti",
+    "settings": "Mipangilio ya akaunti",
     "signOut": "Ondoka",
     "delete": "Futa akaunti na data",
     "deleteConfirm": "Akaunti, sauti na rekodi zako zitafutwa kabisa. Tokeni ambazo hazijatumika zitapotea. Uendelee?"
@@ -105,7 +107,7 @@
   "pricing": {
     "free": "Bure",
     "freeName": "Kwa kujaribu",
-    "freeTokens": "Tokeni {tokens, number} baada ya kuingia kwa Google",
+    "freeTokens": "Tokeni {tokens, number} baada ya kuingia",
     "buy": "Nunua",
     "signInFirst": "Ingia ili kununua tokeni",
     "tokens": "Tokeni {tokens, number}",
@@ -148,6 +150,7 @@
     "session_required": "Kipindi chako kimeisha. Pakia ukurasa upya.",
     "sign_in_required": "Tafadhali ingia kwanza.",
     "google_token_invalid": "Kuingia kwa Google kumeshindikana. Tafadhali jaribu tena.",
+    "telegram_token_invalid": "Kuingia kwa Telegram kumeshindikana. Tafadhali jaribu tena.",
     "service_unavailable": "Huduma haipatikani kwa muda. Jaribu tena baadaye.",
     "generation_failed": "Rekodi haikuweza kutengenezwa. Jaribu tena baadaye.",
     "voice_unavailable": "Sauti hii imefutwa.",

@@ -18,17 +18,19 @@
   "dialog": { "close": "Sluiten" },
   "signIn": {
     "title": "Bijna klaar",
-    "lead": "Log in met Google, dan maken we je audio meteen. Je stem en tekst blijven staan.",
+    "lead": "Log in, dan maken we je audio meteen. Je stem en tekst blijven staan.",
     "tokens": "Een nieuw account krijgt {free, number} gratis tokens. Deze tekst kost er {cost, number}."
   },
   "account": {
     "title": "Account",
     "guest": "Log in om audio te maken. Een nieuw account krijgt {tokens, number} gratis tokens.",
     "retention": "Stemmen die zonder inloggen zijn opgeslagen, worden na 30 dagen verwijderd.",
+    "telegram": "Inloggen met Telegram",
     "signInUnavailable": "Inloggen is op deze site nog niet ingesteld.",
     "balance": "{tokens, plural, one {# token} other {# tokens}}",
     "buy": "Tokens kopen",
     "analytics": "Statistieken van de site",
+    "settings": "Accountinstellingen",
     "signOut": "Uitloggen",
     "delete": "Account en gegevens verwijderen",
     "deleteConfirm": "Je account, stemmen en opnames worden definitief verwijderd. Ongebruikte tokens gaan verloren. Doorgaan?"
@@ -105,7 +107,7 @@
   "pricing": {
     "free": "Gratis",
     "freeName": "Om te proberen",
-    "freeTokens": "{tokens, number} tokens na het inloggen met Google",
+    "freeTokens": "{tokens, number} tokens na het inloggen",
     "buy": "Kopen",
     "signInFirst": "Log in om tokens te kopen",
     "tokens": "{tokens, number} tokens",
@@ -148,6 +150,7 @@
     "session_required": "Je sessie is verlopen. Ververs de pagina.",
     "sign_in_required": "Log eerst in.",
     "google_token_invalid": "Inloggen met Google is mislukt. Probeer het opnieuw.",
+    "telegram_token_invalid": "Inloggen met Telegram is mislukt. Probeer het opnieuw.",
     "service_unavailable": "De dienst is tijdelijk niet beschikbaar. Probeer het later opnieuw.",
     "generation_failed": "De opname kon niet worden gemaakt. Probeer het later opnieuw.",
     "voice_unavailable": "Deze stem is verwijderd.",

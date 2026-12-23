@@ -18,17 +18,19 @@
   "dialog": { "close": "Cerrar" },
   "signIn": {
     "title": "Ya casi está",
-    "lead": "Inicia sesión con Google y generaremos tu audio enseguida. Tu voz y tu texto se conservan.",
+    "lead": "Inicia sesión y generaremos tu audio enseguida. Tu voz y tu texto se conservan.",
     "tokens": "Una cuenta nueva recibe {free, number} tokens gratis. Este texto cuesta {cost, number}."
   },
   "account": {
     "title": "Cuenta",
     "guest": "Inicia sesión para generar audio. Una cuenta nueva recibe {tokens, number} tokens gratis.",
     "retention": "Las voces guardadas sin iniciar sesión se eliminan a los 30 días.",
+    "telegram": "Iniciar sesión con Telegram",
     "signInUnavailable": "El inicio de sesión aún no está configurado en este sitio.",
     "balance": "{tokens, plural, one {# token} other {# tokens}}",
     "buy": "Comprar tokens",
     "analytics": "Estadísticas del sitio",
+    "settings": "Ajustes de la cuenta",
     "signOut": "Cerrar sesión",
     "delete": "Eliminar cuenta y datos",
     "deleteConfirm": "Tu cuenta, tus voces y tus grabaciones se eliminarán para siempre. Los tokens sin usar se perderán. ¿Continuar?"
@@ -105,7 +107,7 @@
   "pricing": {
     "free": "Gratis",
     "freeName": "Para probar",
-    "freeTokens": "{tokens, number} tokens al iniciar sesión con Google",
+    "freeTokens": "{tokens, number} tokens al iniciar sesión",
     "buy": "Comprar",
     "signInFirst": "Inicia sesión para comprar tokens",
     "tokens": "{tokens, number} tokens",
@@ -148,6 +150,7 @@
     "session_required": "Tu sesión ha caducado. Actualiza la página.",
     "sign_in_required": "Primero inicia sesión.",
     "google_token_invalid": "No se pudo iniciar sesión con Google. Inténtalo de nuevo.",
+    "telegram_token_invalid": "No se pudo iniciar sesión con Telegram. Inténtalo de nuevo.",
     "service_unavailable": "El servicio no está disponible temporalmente. Inténtalo más tarde.",
     "generation_failed": "No se pudo hacer la grabación. Inténtalo más tarde.",
     "voice_unavailable": "Esta voz se ha eliminado.",

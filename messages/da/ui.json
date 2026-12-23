@@ -18,17 +18,19 @@
   "dialog": { "close": "Luk" },
   "signIn": {
     "title": "Næsten klar",
-    "lead": "Log ind med Google, så laver vi din lyd med det samme. Stemmen og teksten bliver, hvor de er.",
+    "lead": "Log ind, så laver vi din lyd med det samme. Stemmen og teksten bliver, hvor de er.",
     "tokens": "En ny konto får {free, number} gratis tokens. Denne tekst koster {cost, number}."
   },
   "account": {
     "title": "Konto",
     "guest": "Log ind for at lave tale. En ny konto får {tokens, number} gratis tokens.",
     "retention": "Stemmer, der er gemt uden login, slettes efter 30 dage.",
+    "telegram": "Log ind med Telegram",
     "signInUnavailable": "Login er endnu ikke sat op på dette websted.",
     "balance": "{tokens, plural, one {# token} other {# tokens}}",
     "buy": "Køb tokens",
     "analytics": "Webstedets statistik",
+    "settings": "Kontoindstillinger",
     "signOut": "Log ud",
     "delete": "Slet konto og data",
     "deleteConfirm": "Din konto, dine stemmer og optagelser slettes for altid. Ubrugte tokens går tabt. Fortsæt?"
@@ -105,7 +107,7 @@
   "pricing": {
     "free": "Gratis",
     "freeName": "For at prøve",
-    "freeTokens": "{tokens, number} tokens, når du logger ind med Google",
+    "freeTokens": "{tokens, number} tokens, når du logger ind",
     "buy": "Køb",
     "signInFirst": "Log ind for at købe tokens",
     "tokens": "{tokens, number} tokens",
@@ -148,6 +150,7 @@
     "session_required": "Din session er udløbet. Opdater siden.",
     "sign_in_required": "Log ind først.",
     "google_token_invalid": "Login med Google mislykkedes. Prøv igen.",
+    "telegram_token_invalid": "Login med Telegram mislykkedes. Prøv igen.",
     "service_unavailable": "Tjenesten er midlertidigt utilgængelig. Prøv senere.",
     "generation_failed": "Optagelsen kunne ikke laves. Prøv senere.",
     "voice_unavailable": "Denne stemme er slettet.",

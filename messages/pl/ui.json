@@ -18,17 +18,19 @@
   "dialog": { "close": "Zamknij" },
   "signIn": {
     "title": "Prawie gotowe",
-    "lead": "Zaloguj się przez Google, a od razu wygenerujemy nagranie. Głos i tekst zostaną na miejscu.",
+    "lead": "Zaloguj się, a od razu wygenerujemy nagranie. Głos i tekst zostaną na miejscu.",
     "tokens": "Nowe konto otrzymuje {free, number} darmowych tokenów. Koszt tego tekstu: {cost, number}."
   },
   "account": {
     "title": "Konto",
     "guest": "Zaloguj się, aby generować mowę. Nowe konto otrzymuje {tokens, number} darmowych tokenów.",
     "retention": "Głosy zapisane bez logowania są usuwane po 30 dniach.",
+    "telegram": "Zaloguj się przez Telegram",
     "signInUnavailable": "Logowanie nie jest jeszcze skonfigurowane w tym serwisie.",
     "balance": "{tokens, plural, one {# token} few {# tokeny} many {# tokenów} other {# tokena}}",
     "buy": "Kup tokeny",
     "analytics": "Statystyki serwisu",
+    "settings": "Ustawienia konta",
     "signOut": "Wyloguj się",
     "delete": "Usuń konto i dane",
     "deleteConfirm": "Konto, głosy i nagrania zostaną trwale usunięte. Niewykorzystane tokeny przepadną. Kontynuować?"
@@ -105,7 +107,7 @@
   "pricing": {
     "free": "Za darmo",
     "freeName": "Na próbę",
-    "freeTokens": "{tokens, number} tokenów po zalogowaniu przez Google",
+    "freeTokens": "{tokens, number} tokenów po zalogowaniu",
     "buy": "Kup",
     "signInFirst": "Zaloguj się, aby kupić tokeny",
     "tokens": "{tokens, number} tokenów",
@@ -148,6 +150,7 @@
     "session_required": "Sesja wygasła. Odśwież stronę.",
     "sign_in_required": "Najpierw się zaloguj.",
     "google_token_invalid": "Logowanie przez Google nie powiodło się. Spróbuj ponownie.",
+    "telegram_token_invalid": "Logowanie przez Telegram nie powiodło się. Spróbuj ponownie.",
     "service_unavailable": "Usługa jest chwilowo niedostępna. Spróbuj później.",
     "generation_failed": "Nie udało się wykonać nagrania. Spróbuj później.",
     "voice_unavailable": "Ten głos został usunięty.",

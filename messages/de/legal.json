@@ -4,14 +4,14 @@
     "metaDescription": "Welche Daten der Dienst zum Stimmenklonen speichert, wer sie verarbeitet, wie lange sie bleiben und wie man sie löscht.",
     "title": "Datenschutzerklärung",
     "sections": [
-      { "title": "Was wir speichern", "text": "Stimmproben und ihre Namen, die eingegebenen Texte, fertige Aufnahmen sowie Guthaben und Käufe von Token. Wenn Sie sich mit Google anmelden, erhalten wir auch Ihren Namen, Ihre E-Mail-Adresse und die Kennung Ihres Kontos." },
+      { "title": "Was wir speichern", "text": "Stimmproben und ihre Namen, die eingegebenen Texte, fertige Aufnahmen sowie Guthaben und Käufe von Token. Wenn Sie sich mit Google anmelden, erhalten wir auch Ihren Namen, Ihre E-Mail-Adresse und die Kennung Ihres Kontos. Wenn Sie sich mit Telegram anmelden, übermittelt Telegram Ihren Namen, Ihre Kontokennung, Ihren Benutzernamen und Ihr Profilfoto. Von diesen Daten speichern wir nur den Namen und die Kontokennung." },
       { "title": "Wozu", "text": "Um die gewünschten Aufnahmen zu erstellen und Ihnen zu zeigen. Wir verkaufen keine Daten, zeigen keine darauf beruhende Werbung und trainieren keine Modelle mit Ihrer Stimme." },
       { "title": "Stimme als biometrisches Merkmal", "text": "In manchen Ländern gilt eine Stimmprobe als biometrisches Datum. Wir verarbeiten sie nur mit Ihrer Einwilligung, die Sie beim Hinzufügen einer Stimme geben, und nur für die Synthese. Sie können die Einwilligung widerrufen, indem Sie die Stimme löschen." },
       { "title": "Partnerdienste", "text": "Wenn Sie es mit dem gesonderten Kontrollkästchen erlauben, werden Stimmprobe und Text an einen externen Sprachdienst gesendet, der die Aufnahme schneller erstellt. Ohne diese Erlaubnis werden sie nicht gesendet, und die Aufnahme entsteht auf Servern, die wir kontrollieren und von denen einige gemietet sein können. Zahlungen wickelt ein Zahlungsanbieter ab, Kartennummern sehen wir nicht." },
       { "title": "Wie lange Daten gespeichert werden", "text": "Daten eines Kontos bleiben gespeichert, bis Sie sie löschen. Eine ohne Anmeldung gespeicherte Stimme wird nach 30 Tagen gelöscht." },
       { "title": "Statistik", "text": "Wir zählen Besuche selbst, ohne Zähler von Dritten. Dafür dienen eine zufällige Kennung in Ihrem Browser, die Adresse der Seite und der Name der Website, von der Sie kommen. Sie ist nicht mit Ihrem Konto verknüpft." },
       { "title": "Cookies", "text": "Ein Cookie hält Sie angemeldet, ohne ihn funktioniert die Website nicht. Werbe-Cookies gibt es nicht." },
-      { "title": "Ihre Rechte", "text": "Sie können Ihre Daten anhören und herunterladen, jede Stimme oder Aufnahme löschen und das ganze Konto im Kontomenü löschen. Die Dateien werden sofort gelöscht." }
+      { "title": "Ihre Rechte", "text": "Sie können Ihre Daten anhören und herunterladen, jede Stimme oder Aufnahme löschen und das ganze Konto in den Kontoeinstellungen löschen. Die Dateien werden sofort gelöscht." }
     ]
   },
   "terms": {

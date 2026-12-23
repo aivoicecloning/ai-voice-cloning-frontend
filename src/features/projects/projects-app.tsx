@@ -2,11 +2,11 @@
 
 import { useTranslations } from "next-intl";
 import { useSearchParams } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Icon } from "@/components/icons";
 import { iconButton, secondaryButton } from "@/components/styles";
-import { GoogleButton } from "@/features/session/google-button";
 import { useSession } from "@/features/session/session";
+import { SignInButtons } from "@/features/session/sign-in-buttons";
 import { Studio } from "@/features/studio/studio";
 import { announceChange } from "@/lib/announce-change";
 import { api, type Project } from "@/lib/api";
@@ -24,24 +24,27 @@ type NameRequest = { project?: Project };
 export function ProjectsApp() {
   const t = useTranslations("projects");
   const errorText = useErrorText();
-  const { session } = useSession();
-  const { data: projects, error: loadError, reload } = useLoad(api.getProjects);
+  const { account } = useSession();
+  const { data: projects, error: loadError, reload, clear } = useLoad(api.getProjects);
   const openedId = useSearchParams().get("project");
   const [nameRequest, setNameRequest] = useState<NameRequest>();
   const [error, setError] = useState<unknown>();
   useReloadOnReturn(reload);
 
-  const account = session?.email;
+  const previousAccount = useRef(account);
   useEffect(() => {
+    // The next person at this computer must not see the projects of the previous one.
+    if (previousAccount.current !== undefined && previousAccount.current !== account) clear();
+    previousAccount.current = account;
     void reload();
-  }, [account, reload]);
+  }, [account, reload, clear]);
 
   if (!projects) return loadError ? <p className="text-record">{errorText(loadError)}</p> : null;
   if (projects.length === 0) {
     return (
       <div className="grid justify-items-start gap-5">
         <p className="text-lg text-muted">{t("signIn")}</p>
-        <GoogleButton />
+        <SignInButtons />
       </div>
     );
   }

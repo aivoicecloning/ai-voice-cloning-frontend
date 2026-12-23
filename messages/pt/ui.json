@@ -18,17 +18,19 @@
   "dialog": { "close": "Fechar" },
   "signIn": {
     "title": "Quase pronto",
-    "lead": "Entre com o Google e geraremos o seu áudio na hora. Sua voz e seu texto continuam no lugar.",
+    "lead": "Entre na sua conta e geraremos o seu áudio na hora. Sua voz e seu texto continuam no lugar.",
     "tokens": "Uma conta nova recebe {free, number} tokens grátis. Este texto custa {cost, number}."
   },
   "account": {
     "title": "Conta",
     "guest": "Entre para gerar áudio. Uma conta nova recebe {tokens, number} tokens grátis.",
     "retention": "Vozes salvas sem entrar na conta são excluídas após 30 dias.",
+    "telegram": "Entrar com o Telegram",
     "signInUnavailable": "O login ainda não está configurado neste site.",
     "balance": "{tokens, plural, one {# token} other {# tokens}}",
     "buy": "Comprar tokens",
     "analytics": "Estatísticas do site",
+    "settings": "Configurações da conta",
     "signOut": "Sair",
     "delete": "Excluir conta e dados",
     "deleteConfirm": "Sua conta, suas vozes e suas gravações serão excluídas para sempre. Os tokens não usados serão perdidos. Continuar?"
@@ -105,7 +107,7 @@
   "pricing": {
     "free": "Grátis",
     "freeName": "Para testar",
-    "freeTokens": "{tokens, number} tokens ao entrar com o Google",
+    "freeTokens": "{tokens, number} tokens ao entrar na sua conta",
     "buy": "Comprar",
     "signInFirst": "Entre para comprar tokens",
     "tokens": "{tokens, number} tokens",
@@ -148,6 +150,7 @@
     "session_required": "Sua sessão expirou. Atualize a página.",
     "sign_in_required": "Primeiro entre na sua conta.",
     "google_token_invalid": "Não foi possível entrar com o Google. Tente novamente.",
+    "telegram_token_invalid": "Não foi possível entrar com o Telegram. Tente novamente.",
     "service_unavailable": "O serviço está temporariamente indisponível. Tente mais tarde.",
     "generation_failed": "Não foi possível fazer a gravação. Tente mais tarde.",
     "voice_unavailable": "Esta voz foi excluída.",

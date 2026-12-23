@@ -18,17 +18,19 @@
   "dialog": { "close": "Schließen" },
   "signIn": {
     "title": "Fast geschafft",
-    "lead": "Melden Sie sich mit Google an, dann erzeugen wir Ihre Aufnahme sofort. Stimme und Text bleiben erhalten.",
+    "lead": "Melden Sie sich an, dann erzeugen wir Ihre Aufnahme sofort. Stimme und Text bleiben erhalten.",
     "tokens": "Ein neues Konto erhält {free, number} kostenlose Token. Dieser Text kostet {cost, number}."
   },
   "account": {
     "title": "Konto",
     "guest": "Melden Sie sich an, um Texte vertonen zu lassen. Ein neues Konto erhält {tokens, number} kostenlose Token.",
     "retention": "Ohne Anmeldung gespeicherte Stimmen werden nach 30 Tagen gelöscht.",
+    "telegram": "Mit Telegram anmelden",
     "signInUnavailable": "Die Anmeldung ist auf dieser Website noch nicht eingerichtet.",
     "balance": "{tokens, plural, one {# Token} other {# Token}}",
     "buy": "Token kaufen",
     "analytics": "Website-Statistik",
+    "settings": "Kontoeinstellungen",
     "signOut": "Abmelden",
     "delete": "Konto und Daten löschen",
     "deleteConfirm": "Ihr Konto, Ihre Stimmen und Ihre Aufnahmen werden endgültig gelöscht. Nicht genutzte Token verfallen. Fortfahren?"
@@ -105,7 +107,7 @@
   "pricing": {
     "free": "Kostenlos",
     "freeName": "Zum Ausprobieren",
-    "freeTokens": "{tokens, number} Token nach der Anmeldung mit Google",
+    "freeTokens": "{tokens, number} Token nach der Anmeldung",
     "buy": "Kaufen",
     "signInFirst": "Melden Sie sich an, um Token zu kaufen",
     "tokens": "{tokens, number} Token",
@@ -148,6 +150,7 @@
     "session_required": "Ihre Sitzung ist abgelaufen. Laden Sie die Seite neu.",
     "sign_in_required": "Bitte melden Sie sich zuerst an.",
     "google_token_invalid": "Die Anmeldung mit Google ist fehlgeschlagen. Bitte versuchen Sie es erneut.",
+    "telegram_token_invalid": "Die Anmeldung mit Telegram ist fehlgeschlagen. Bitte versuchen Sie es erneut.",
     "service_unavailable": "Der Dienst ist vorübergehend nicht verfügbar. Bitte versuchen Sie es später.",
     "generation_failed": "Die Aufnahme konnte nicht erstellt werden. Bitte versuchen Sie es später.",
     "voice_unavailable": "Diese Stimme wurde gelöscht.",

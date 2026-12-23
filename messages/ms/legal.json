@@ -4,14 +4,14 @@
     "metaDescription": "Data yang disimpan oleh perkhidmatan klon suara, siapa memprosesnya, berapa lama ia disimpan dan cara memadamnya.",
     "title": "Dasar privasi",
     "sections": [
-      { "title": "Apa yang kami simpan", "text": "Sampel suara dan namanya, teks yang anda masukkan, rakaman siap, serta baki dan pembelian token. Jika anda log masuk dengan Google, kami juga menerima nama, alamat e-mel dan pengecam akaun anda." },
+      { "title": "Apa yang kami simpan", "text": "Sampel suara dan namanya, teks yang anda masukkan, rakaman siap, serta baki dan pembelian token. Jika anda log masuk dengan Google, kami juga menerima nama, alamat e-mel dan pengecam akaun anda. Jika anda log masuk dengan Telegram, Telegram menghantar nama, pengecam akaun, nama pengguna dan foto profil anda kepada kami. Daripada data ini, kami hanya menyimpan nama dan pengecam akaun anda." },
       { "title": "Sebabnya", "text": "Untuk membuat rakaman yang anda minta dan menunjukkannya kepada anda. Kami tidak menjual data, tidak memaparkan iklan berdasarkannya dan tidak melatih model dengan suara anda." },
       { "title": "Suara sebagai data biometrik", "text": "Di sesetengah negara, sampel suara dianggap data biometrik. Kami memprosesnya hanya dengan persetujuan anda, yang diberikan semasa menambah suara, dan hanya untuk menjana pertuturan. Anda boleh menarik balik persetujuan dengan memadam suara itu." },
       { "title": "Perkhidmatan rakan kongsi", "text": "Jika anda membenarkannya melalui kotak pilihan yang berasingan, sampel suara dan teks dihantar kepada perkhidmatan pertuturan pihak ketiga yang membuat rakaman dengan lebih pantas. Tanpa kebenaran ini ia tidak dihantar, dan rakaman dibuat pada pelayan yang kami kawal, yang sebahagiannya mungkin disewa. Bayaran dikendalikan oleh penyedia pembayaran, dan kami tidak melihat nombor kad." },
       { "title": "Berapa lama data disimpan", "text": "Data akaun disimpan sehingga anda memadamnya. Suara yang disimpan tanpa log masuk dipadam selepas 30 hari." },
       { "title": "Statistik", "text": "Kami mengira lawatan sendiri, tanpa pembilang pihak ketiga. Untuk itu, pengecam rawak dalam pelayar anda digunakan, bersama alamat halaman dan nama laman asal anda. Ia tidak dikaitkan dengan akaun anda." },
       { "title": "Kuki", "text": "Satu kuki mengekalkan log masuk anda, dan laman tidak berfungsi tanpanya. Tiada kuki pengiklanan." },
-      { "title": "Hak anda", "text": "Anda boleh mendengar dan memuat turun data anda, memadam apa-apa suara atau rakaman, dan memadam seluruh akaun dalam menu akaun. Fail dipadam serta-merta." }
+      { "title": "Hak anda", "text": "Anda boleh mendengar dan memuat turun data anda, memadam apa-apa suara atau rakaman, dan memadam seluruh akaun dalam tetapan akaun. Fail dipadam serta-merta." }
     ]
   },
   "terms": {

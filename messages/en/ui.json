@@ -18,17 +18,19 @@
   "dialog": { "close": "Close" },
   "signIn": {
     "title": "Almost ready",
-    "lead": "Sign in with Google, and we will generate your speech right away. Your voice and text stay in place.",
+    "lead": "Sign in, and we will generate your speech right away. Your voice and text stay in place.",
     "tokens": "A new account gets {free, number} free tokens. This text costs {cost, number}."
   },
   "account": {
     "title": "Account",
     "guest": "Sign in to generate speech. A new account gets {tokens, number} free tokens.",
     "retention": "Voices saved without signing in are deleted after 30 days.",
+    "telegram": "Sign in with Telegram",
     "signInUnavailable": "Signing in is not set up on this site yet.",
     "balance": "{tokens, plural, one {# token} other {# tokens}}",
     "buy": "Buy tokens",
     "analytics": "Site statistics",
+    "settings": "Account settings",
     "signOut": "Sign out",
     "delete": "Delete account and data",
     "deleteConfirm": "Your account, voices and recordings will be deleted for good. Unused tokens will be lost. Continue?"
@@ -105,7 +107,7 @@
   "pricing": {
     "free": "Free",
     "freeName": "To try",
-    "freeTokens": "{tokens, number} tokens after you sign in with Google",
+    "freeTokens": "{tokens, number} tokens after you sign in",
     "buy": "Buy",
     "signInFirst": "Sign in to buy tokens",
     "tokens": "{tokens, number} tokens",
@@ -148,6 +150,7 @@
     "session_required": "Your session has expired. Refresh the page.",
     "sign_in_required": "Please sign in first.",
     "google_token_invalid": "Google sign-in failed. Please try again.",
+    "telegram_token_invalid": "Telegram sign-in failed. Please try again.",
     "service_unavailable": "The service is temporarily unavailable. Please try again later.",
     "generation_failed": "The recording could not be made. Please try again later.",
     "voice_unavailable": "This voice has been deleted.",

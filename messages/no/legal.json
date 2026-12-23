@@ -4,14 +4,14 @@
     "metaDescription": "Hvilke data stemmekloningstjenesten lagrer, hvem som behandler dem, hvor lenge de beholdes og hvordan du sletter dem.",
     "title": "Personvernerklæring",
     "sections": [
-      { "title": "Hva vi lagrer", "text": "Stemmeprøver og navnene på dem, tekstene du skriver, ferdige opptak samt saldo og kjøp av tokens. Hvis du logger inn med Google, får vi også navnet ditt, e-postadressen og konto-ID-en." },
+      { "title": "Hva vi lagrer", "text": "Stemmeprøver og navnene på dem, tekstene du skriver, ferdige opptak samt saldo og kjøp av tokens. Hvis du logger inn med Google, får vi også navnet ditt, e-postadressen og konto-ID-en. Hvis du logger inn med Telegram, sender Telegram oss navnet ditt, konto-ID-en, brukernavnet og profilbildet ditt. Av disse opplysningene lagrer vi bare navnet og konto-ID-en." },
       { "title": "Hvorfor", "text": "For å lage opptakene du ber om og vise dem til deg. Vi selger ikke data, viser ikke reklame basert på dem og trener ikke modeller på stemmen din." },
       { "title": "Stemmen som biometriske data", "text": "I noen land regnes en stemmeprøve som biometriske data. Vi behandler den bare med ditt samtykke, som du gir når du legger til en stemme, og bare for talesyntese. Du kan trekke samtykket tilbake ved å slette stemmen." },
       { "title": "Partnertjenester", "text": "Hvis du tillater det med den egne avkrysningsboksen, sendes stemmeprøven og teksten til en ekstern taletjeneste som lager opptaket raskere. Uten tillatelsen sendes de ikke, og opptaket lages på servere vi kontrollerer, der noen kan være leid. Betalinger håndteres av en betalingsleverandør, og vi ser ikke kortnumre." },
       { "title": "Hvor lenge data beholdes", "text": "Data på en konto beholdes til du sletter dem. En stemme lagret uten innlogging slettes etter 30 dager." },
       { "title": "Statistikk", "text": "Vi teller besøk selv, uten tellere fra tredjeparter. Til dette brukes en tilfeldig identifikator i nettleseren din, adressen til siden og navnet på nettstedet du kom fra. Den er ikke knyttet til kontoen din." },
       { "title": "Informasjonskapsler", "text": "Én informasjonskapsel holder deg innlogget, og nettstedet fungerer ikke uten den. Det finnes ingen reklamekapsler." },
-      { "title": "Dine rettigheter", "text": "Du kan lytte til og laste ned dataene dine, slette enhver stemme eller ethvert opptak og slette hele kontoen i kontomenyen. Filene slettes med en gang." }
+      { "title": "Dine rettigheter", "text": "Du kan lytte til og laste ned dataene dine, slette enhver stemme eller ethvert opptak og slette hele kontoen i kontoinnstillingene. Filene slettes med en gang." }
     ]
   },
   "terms": {

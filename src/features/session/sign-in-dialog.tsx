@@ -4,8 +4,8 @@ import { useTranslations } from "next-intl";
 import { useEffect, useEffectEvent } from "react";
 import { Dialog } from "@/components/dialog";
 import { FREE_LIMITS } from "@/lib/site";
-import { GoogleButton } from "./google-button";
 import { useSession } from "./session";
+import { SignInButtons } from "./sign-in-buttons";
 
 type Props = { cost: number; onSignedIn: () => void; onClose: () => void };
 
@@ -24,7 +24,7 @@ export function SignInDialog({ cost, onSignedIn, onClose }: Props) {
       <p className="mt-4">{t("lead")}</p>
       <p className="mt-2 mb-6 text-muted">{t("tokens", { free: FREE_LIMITS.signUpTokens, cost })}</p>
       <div className="grid justify-items-center gap-3">
-        <GoogleButton />
+        <SignInButtons />
       </div>
     </Dialog>
   );

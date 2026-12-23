@@ -4,14 +4,14 @@
     "metaDescription": "Quelles données le service de clonage de voix conserve, qui les traite, combien de temps elles sont gardées et comment les supprimer.",
     "title": "Politique de confidentialité",
     "sections": [
-      { "title": "Ce que nous conservons", "text": "Les échantillons de voix et leurs noms, les textes que vous saisissez, les enregistrements terminés, ainsi que le solde et les achats de jetons. Si vous vous connectez avec Google, nous recevons aussi votre nom, votre adresse e-mail et l’identifiant de votre compte." },
+      { "title": "Ce que nous conservons", "text": "Les échantillons de voix et leurs noms, les textes que vous saisissez, les enregistrements terminés, ainsi que le solde et les achats de jetons. Si vous vous connectez avec Google, nous recevons aussi votre nom, votre adresse e-mail et l’identifiant de votre compte. Si vous vous connectez avec Telegram, Telegram nous transmet votre nom, l’identifiant de votre compte, votre nom d’utilisateur et votre photo de profil. Parmi ces données, nous ne conservons que votre nom et l’identifiant de votre compte." },
       { "title": "Pourquoi", "text": "Pour faire les enregistrements que vous demandez et vous les montrer. Nous ne vendons pas de données, n’affichons pas de publicité fondée sur elles et n’entraînons pas de modèles sur votre voix." },
       { "title": "La voix comme donnée biométrique", "text": "Dans certains pays, un échantillon de voix est considéré comme une donnée biométrique. Nous ne le traitons qu’avec votre consentement, donné lors de l’ajout d’une voix, et uniquement pour la synthèse. Vous pouvez retirer ce consentement en supprimant la voix." },
       { "title": "Services partenaires", "text": "Si vous l’autorisez avec la case prévue à cet effet, l’échantillon de voix et le texte sont envoyés à un service vocal tiers, qui fait l’enregistrement plus vite. Sans cette autorisation, ils ne sont pas envoyés, et l’enregistrement est fait sur des serveurs que nous contrôlons, dont certains peuvent être loués. Les paiements sont traités par un prestataire de paiement, et nous ne voyons pas les numéros de carte." },
       { "title": "Durée de conservation", "text": "Les données d’un compte sont conservées jusqu’à ce que vous les supprimiez. Une voix enregistrée sans connexion est supprimée au bout de 30 jours." },
       { "title": "Statistiques", "text": "Nous comptons les visites nous-mêmes, sans compteur tiers. Nous utilisons pour cela un identifiant aléatoire dans votre navigateur, l’adresse de la page et le nom du site d’où vous venez. Il n’est pas lié à votre compte." },
       { "title": "Cookies", "text": "Un cookie vous garde connecté, et le site ne fonctionne pas sans lui. Il n’y a pas de cookies publicitaires." },
-      { "title": "Vos droits", "text": "Vous pouvez écouter et télécharger vos données, supprimer toute voix ou tout enregistrement, et supprimer le compte entier dans le menu du compte. Les fichiers sont supprimés immédiatement." }
+      { "title": "Vos droits", "text": "Vous pouvez écouter et télécharger vos données, supprimer toute voix ou tout enregistrement, et supprimer le compte entier dans les paramètres du compte. Les fichiers sont supprimés immédiatement." }
     ]
   },
   "terms": {

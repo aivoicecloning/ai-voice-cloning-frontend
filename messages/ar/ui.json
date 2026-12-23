@@ -18,17 +18,19 @@
   "dialog": { "close": "إغلاق" },
   "signIn": {
     "title": "أوشكنا على الانتهاء",
-    "lead": "سجّل الدخول عبر Google وسننشئ الصوت فورًا. سيبقى صوتك ونصك في مكانهما.",
+    "lead": "سجّل الدخول وسننشئ الصوت فورًا. سيبقى صوتك ونصك في مكانهما.",
     "tokens": "يحصل الحساب الجديد على {free, number} رمز مجاني. تكلفة هذا النص {cost, number}."
   },
   "account": {
     "title": "الحساب",
     "guest": "سجّل الدخول لتوليد الكلام. يحصل الحساب الجديد على {tokens, number} رمز مجاني.",
     "retention": "تُحذف الأصوات المحفوظة دون تسجيل دخول بعد 30 يومًا.",
+    "telegram": "تسجيل الدخول عبر Telegram",
     "signInUnavailable": "لم يُفعَّل تسجيل الدخول في هذا الموقع بعد.",
     "balance": "{tokens, plural, zero {لا رموز} one {رمز واحد} two {رمزان} few {# رموز} many {# رمزًا} other {# رمز}}",
     "buy": "شراء رموز",
     "analytics": "إحصاءات الموقع",
+    "settings": "إعدادات الحساب",
     "signOut": "تسجيل الخروج",
     "delete": "حذف الحساب والبيانات",
     "deleteConfirm": "سيُحذف حسابك وأصواتك وتسجيلاتك نهائيًا، وستفقد الرموز غير المستخدمة. هل تريد المتابعة؟"
@@ -105,7 +107,7 @@
   "pricing": {
     "free": "مجانًا",
     "freeName": "للتجربة",
-    "freeTokens": "{tokens, number} رمز بعد تسجيل الدخول عبر Google",
+    "freeTokens": "{tokens, number} رمز بعد تسجيل الدخول",
     "buy": "شراء",
     "signInFirst": "سجّل الدخول لشراء الرموز",
     "tokens": "{tokens, number} رمز",
@@ -148,6 +150,7 @@
     "session_required": "انتهت جلستك. حدّث الصفحة.",
     "sign_in_required": "سجّل الدخول أولًا.",
     "google_token_invalid": "فشل تسجيل الدخول عبر Google. حاول مرة أخرى.",
+    "telegram_token_invalid": "فشل تسجيل الدخول عبر Telegram. حاول مرة أخرى.",
     "service_unavailable": "الخدمة غير متاحة مؤقتًا. حاول لاحقًا.",
     "generation_failed": "تعذّر إنشاء التسجيل. حاول لاحقًا.",
     "voice_unavailable": "تم حذف هذا الصوت.",

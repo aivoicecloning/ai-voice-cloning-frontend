@@ -4,14 +4,14 @@
     "metaDescription": "Anong data ang itinatago ng serbisyo ng voice cloning, sino ang nagpoproseso nito, gaano ito katagal itinatago, at paano ito burahin.",
     "title": "Patakaran sa privacy",
     "sections": [
-      { "title": "Ano ang itinatago namin", "text": "Mga sample ng boses at pangalan ng mga ito, mga tekstong inilagay mo, mga natapos na recording, balanse, at mga pagbili ng token. Kung mag-sign in ka gamit ang Google, natatanggap din namin ang pangalan, email address, at identifier ng account mo." },
+      { "title": "Ano ang itinatago namin", "text": "Mga sample ng boses at pangalan ng mga ito, mga tekstong inilagay mo, mga natapos na recording, balanse, at mga pagbili ng token. Kung mag-sign in ka gamit ang Google, natatanggap din namin ang pangalan, email address, at identifier ng account mo. Kung mag-sign in ka gamit ang Telegram, ipinapadala sa amin ng Telegram ang pangalan, identifier ng account, username, at larawan sa profile mo. Sa mga datos na ito, pangalan at identifier ng account lamang ang itinatago namin." },
       { "title": "Para saan", "text": "Para gawin ang mga recording na hinihiling mo at ipakita sa iyo ang mga ito. Hindi kami nagbebenta ng data, hindi nagpapakita ng patalastas batay dito, at hindi nagsasanay ng mga model sa boses mo." },
       { "title": "Ang boses bilang biometric data", "text": "Sa ilang bansa, itinuturing na biometric data ang sample ng boses. Pinoproseso lang namin ito nang may pahintulot mo, na ibinibigay kapag nagdaragdag ng boses, at para lang gumawa ng pagsasalita. Puwede mong bawiin ang pahintulot sa pamamagitan ng pagbura ng boses." },
       { "title": "Mga partner na serbisyo", "text": "Kung papayagan mo ito sa hiwalay na checkbox, ipinapadala ang sample ng boses at ang teksto sa serbisyo ng pagsasalita ng third party na mas mabilis gumawa ng recording. Kung wala ang pahintulot na ito, hindi ipinapadala ang mga ito, at ginagawa ang mga recording sa mga server na kontrolado namin, na maaaring inuupahan ang ilan. Payment provider ang nag-aasikaso ng mga bayad, at hindi namin nakikita ang numero ng card." },
       { "title": "Gaano katagal itinatago ang data", "text": "Itinatago ang data ng account hanggang burahin mo ito. Binubura pagkatapos ng 30 araw ang mga boses na na-save nang hindi naka-sign in." },
       { "title": "Estadistika", "text": "Kami mismo ang nagbibilang ng mga pagbisita, nang walang pambilang ng third party. Gumagamit kami ng random na identifier sa browser mo, kasama ang address ng page at pangalan ng site na pinanggalingan mo. Hindi ito nakaugnay sa account mo." },
       { "title": "Cookies", "text": "Isang cookie ang nagpapanatiling naka-sign in ka, at hindi gagana ang site kung wala ito. Walang cookies para sa patalastas." },
-      { "title": "Mga karapatan mo", "text": "Puwede mong pakinggan at i-download ang data mo, burahin ang anumang boses o recording, at burahin ang buong account sa menu ng account. Agad na binubura ang mga file." }
+      { "title": "Mga karapatan mo", "text": "Puwede mong pakinggan at i-download ang data mo, burahin ang anumang boses o recording, at burahin ang buong account sa mga setting ng account. Agad na binubura ang mga file." }
     ]
   },
   "terms": {

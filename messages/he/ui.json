@@ -18,17 +18,19 @@
   "dialog": { "close": "סגירה" },
   "signIn": {
     "title": "כמעט מוכן",
-    "lead": "היכנסו עם Google וניצור את הדיבור מיד. הקול והטקסט יישארו במקומם.",
+    "lead": "היכנסו לחשבון וניצור את הדיבור מיד. הקול והטקסט יישארו במקומם.",
     "tokens": "חשבון חדש מקבל {free, number} אסימונים בחינם. הטקסט הזה עולה {cost, number}."
   },
   "account": {
     "title": "חשבון",
     "guest": "היכנסו כדי ליצור דיבור. חשבון חדש מקבל {tokens, number} אסימונים בחינם.",
     "retention": "קולות שנשמרו ללא כניסה נמחקים אחרי 30 יום.",
+    "telegram": "כניסה עם Telegram",
     "signInUnavailable": "הכניסה עדיין לא הוגדרה באתר הזה.",
     "balance": "{tokens, plural, one {אסימון אחד} two {שני אסימונים} other {# אסימונים}}",
     "buy": "קניית אסימונים",
     "analytics": "נתוני האתר",
+    "settings": "הגדרות החשבון",
     "signOut": "יציאה",
     "delete": "מחיקת החשבון והנתונים",
     "deleteConfirm": "החשבון, הקולות וההקלטות שלך יימחקו לתמיד. אסימונים שלא נוצלו יאבדו. להמשיך?"
@@ -105,7 +107,7 @@
   "pricing": {
     "free": "חינם",
     "freeName": "לניסיון",
-    "freeTokens": "{tokens, number} אסימונים אחרי כניסה עם Google",
+    "freeTokens": "{tokens, number} אסימונים אחרי הכניסה לחשבון",
     "buy": "קנייה",
     "signInFirst": "היכנסו כדי לקנות אסימונים",
     "tokens": "{tokens, number} אסימונים",
@@ -148,6 +150,7 @@
     "session_required": "תוקף ההתחברות פג. רעננו את הדף.",
     "sign_in_required": "קודם היכנסו לחשבון.",
     "google_token_invalid": "הכניסה עם Google נכשלה. נסו שוב.",
+    "telegram_token_invalid": "הכניסה עם Telegram נכשלה. נסו שוב.",
     "service_unavailable": "השירות אינו זמין כרגע. נסו מאוחר יותר.",
     "generation_failed": "לא הצלחנו ליצור את ההקלטה. נסו מאוחר יותר.",
     "voice_unavailable": "הקול הזה נמחק.",

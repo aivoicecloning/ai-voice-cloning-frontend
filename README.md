@@ -81,6 +81,10 @@ pnpm build && pnpm test:e2e   # needs Chrome and a running backend
 
 All of them are read during the build, see [.env.example](.env.example). For Docker they are build arguments.
 
+Visitors sign in with Google (`NEXT_PUBLIC_GOOGLE_CLIENT_ID`), Telegram (`NEXT_PUBLIC_TELEGRAM_CLIENT_ID`) or either of
+them; a method without an id is not shown. The id for Telegram is the numeric id of a bot, and the address of the site
+must be among its allowed URLs: @BotFather → the bot → Login Widget.
+
 ## Licence
 
 [AGPL-3.0](LICENSE)

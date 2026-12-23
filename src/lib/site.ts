@@ -5,6 +5,7 @@ export const site = {
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "",
   sourceUrl: process.env.NEXT_PUBLIC_SOURCE_URL || "",
   googleClientId: process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID || "",
+  telegramClientId: process.env.NEXT_PUBLIC_TELEGRAM_CLIENT_ID || "",
 };
 
 /** Mirrors the Billing and Speech settings of the backend. */

@@ -18,17 +18,19 @@
   "dialog": { "close": "Đóng" },
   "signIn": {
     "title": "Sắp xong rồi",
-    "lead": "Hãy đăng nhập bằng Google, chúng tôi sẽ tạo âm thanh ngay. Giọng nói và văn bản của bạn vẫn được giữ nguyên.",
+    "lead": "Hãy đăng nhập, chúng tôi sẽ tạo âm thanh ngay. Giọng nói và văn bản của bạn vẫn được giữ nguyên.",
     "tokens": "Tài khoản mới nhận {free, number} token miễn phí. Văn bản này cần {cost, number}."
   },
   "account": {
     "title": "Tài khoản",
     "guest": "Đăng nhập để tạo giọng đọc. Tài khoản mới nhận {tokens, number} token miễn phí.",
     "retention": "Giọng nói lưu khi chưa đăng nhập sẽ bị xóa sau 30 ngày.",
+    "telegram": "Đăng nhập bằng Telegram",
     "signInUnavailable": "Trang này chưa thiết lập đăng nhập.",
     "balance": "{tokens, plural, other {# token}}",
     "buy": "Mua token",
     "analytics": "Thống kê trang",
+    "settings": "Cài đặt tài khoản",
     "signOut": "Đăng xuất",
     "delete": "Xóa tài khoản và dữ liệu",
     "deleteConfirm": "Tài khoản, giọng nói và bản ghi của bạn sẽ bị xóa vĩnh viễn. Token chưa dùng sẽ mất. Tiếp tục?"
@@ -105,7 +107,7 @@
   "pricing": {
     "free": "Miễn phí",
     "freeName": "Để dùng thử",
-    "freeTokens": "{tokens, number} token sau khi đăng nhập bằng Google",
+    "freeTokens": "{tokens, number} token sau khi đăng nhập",
     "buy": "Mua",
     "signInFirst": "Đăng nhập để mua token",
     "tokens": "{tokens, number} token",
@@ -148,6 +150,7 @@
     "session_required": "Phiên của bạn đã hết hạn. Hãy tải lại trang.",
     "sign_in_required": "Vui lòng đăng nhập trước.",
     "google_token_invalid": "Đăng nhập bằng Google không thành công. Vui lòng thử lại.",
+    "telegram_token_invalid": "Đăng nhập bằng Telegram không thành công. Vui lòng thử lại.",
     "service_unavailable": "Dịch vụ tạm thời không hoạt động. Hãy thử lại sau.",
     "generation_failed": "Không tạo được bản ghi. Hãy thử lại sau.",
     "voice_unavailable": "Giọng nói này đã bị xóa.",

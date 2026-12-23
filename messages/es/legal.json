@@ -4,14 +4,14 @@
     "metaDescription": "Qué datos guarda el servicio de clonación de voz, quién los trata, cuánto tiempo se conservan y cómo eliminarlos.",
     "title": "Política de privacidad",
     "sections": [
-      { "title": "Qué guardamos", "text": "Las muestras de voz y sus nombres, los textos que escribes, las grabaciones terminadas, y el saldo y las compras de tokens. Si inicias sesión con Google, también recibimos tu nombre, tu correo electrónico y el identificador de tu cuenta." },
+      { "title": "Qué guardamos", "text": "Las muestras de voz y sus nombres, los textos que escribes, las grabaciones terminadas, y el saldo y las compras de tokens. Si inicias sesión con Google, también recibimos tu nombre, tu correo electrónico y el identificador de tu cuenta. Si inicias sesión con Telegram, Telegram nos envía tu nombre, el identificador de tu cuenta, tu nombre de usuario y tu foto de perfil. De estos datos, solo guardamos tu nombre y el identificador de tu cuenta." },
       { "title": "Para qué", "text": "Para hacer las grabaciones que pides y mostrártelas. No vendemos datos, no mostramos publicidad basada en ellos ni entrenamos modelos con tu voz." },
       { "title": "La voz como dato biométrico", "text": "En algunos países una muestra de voz se considera un dato biométrico. Solo la tratamos con tu consentimiento, que das al añadir una voz, y solo para la síntesis. Puedes retirar el consentimiento eliminando la voz." },
       { "title": "Servicios asociados", "text": "Si lo permites con la casilla correspondiente, la muestra de voz y el texto se envían a un servicio de voz externo, que hace la grabación más rápido. Sin ese permiso no se envían, y la grabación se hace en servidores que controlamos, algunos de los cuales pueden ser alquilados. De los pagos se encarga un proveedor de pagos, y nosotros no vemos los números de tarjeta." },
       { "title": "Cuánto tiempo se conservan los datos", "text": "Los datos de una cuenta se conservan hasta que los eliminas. Una voz guardada sin iniciar sesión se elimina a los 30 días." },
       { "title": "Estadísticas", "text": "Contamos las visitas nosotros mismos, sin contadores de terceros. Para ello se usa un identificador aleatorio en tu navegador, junto con la dirección de la página y el nombre del sitio del que vienes. No está vinculado a tu cuenta." },
       { "title": "Cookies", "text": "Una cookie mantiene tu sesión iniciada, y el sitio no funciona sin ella. No hay cookies publicitarias." },
-      { "title": "Tus derechos", "text": "Puedes escuchar y descargar tus datos, eliminar cualquier voz o grabación, y eliminar toda la cuenta en el menú de la cuenta. Los archivos se eliminan de inmediato." }
+      { "title": "Tus derechos", "text": "Puedes escuchar y descargar tus datos, eliminar cualquier voz o grabación, y eliminar toda la cuenta en los ajustes de la cuenta. Los archivos se eliminan de inmediato." }
     ]
   },
   "terms": {

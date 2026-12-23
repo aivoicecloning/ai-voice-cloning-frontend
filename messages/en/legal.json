@@ -4,14 +4,14 @@
     "metaDescription": "Which data the voice cloning service stores, who processes it, how long it is kept and how to delete it.",
     "title": "Privacy policy",
     "sections": [
-      { "title": "What we store", "text": "Voice samples and their names, the texts you enter, finished recordings, and the balance and purchases of tokens. If you sign in with Google, we also receive your name, email address and account identifier." },
+      { "title": "What we store", "text": "Voice samples and their names, the texts you enter, finished recordings, and the balance and purchases of tokens. If you sign in with Google, we also receive your name, email address and account identifier. If you sign in with Telegram, Telegram sends us your name, account identifier, username and profile photo. Of these, we store only your name and account identifier." },
       { "title": "Why", "text": "To make the recordings you ask for and show them to you. We do not sell data, do not show advertising based on it and do not train models on your voice." },
       { "title": "Voice as biometric data", "text": "In some countries a voice sample is considered biometric data. We process it only with your consent, which you give when adding a voice, and only for synthesis. You can withdraw consent by deleting the voice." },
       { "title": "Partner services", "text": "If you allow it with the separate checkbox, the voice sample and the text are sent to a third-party speech service, which makes the recording faster. Without this permission they are not sent, and the recording is made on servers that we control, some of which may be rented. Payments are handled by a payment provider, and we do not see card numbers." },
       { "title": "How long data is kept", "text": "Data of an account is kept until you delete it. A voice saved without signing in is deleted after 30 days." },
       { "title": "Statistics", "text": "We count visits ourselves, without third-party counters. A random identifier in your browser is used for this, together with the page address and the name of the site you came from. It is not linked to your account." },
       { "title": "Cookies", "text": "One cookie keeps you signed in, and the site does not work without it. There are no advertising cookies." },
-      { "title": "Your rights", "text": "You can listen to and download your data, delete any voice or recording, and delete the whole account in the account menu. The files are deleted at once." }
+      { "title": "Your rights", "text": "You can listen to and download your data, delete any voice or recording, and delete the whole account in the account settings. The files are deleted at once." }
     ]
   },
   "terms": {

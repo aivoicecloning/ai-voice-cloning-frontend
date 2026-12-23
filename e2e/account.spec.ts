@@ -1,0 +1,78 @@
+import { expect, test, type Page } from "@playwright/test";
+
+const person = { isGuest: false, email: "maria@example.com", displayName: "Maria", balance: 3000, maxCharacters: 5000, isAdmin: false };
+const guest = { ...person, isGuest: true, email: null, displayName: null, balance: 0 };
+
+/** The account and its projects are replaced. Signing out and deleting the account end the session. */
+async function replaceAccount(page: Page, account: object, deletionStatus = 204) {
+  let session: object | undefined = account;
+  const removals: string[] = [];
+  await page.route(/\/api\/session(\/account)?$/, (route) => {
+    if (route.request().method() === "GET") return route.fulfill(session ? { json: session } : { status: 204 });
+    if (route.request().url().endsWith("/account") && deletionStatus !== 204) return route.fulfill({ status: deletionStatus });
+    removals.push(new URL(route.request().url()).pathname);
+    session = undefined;
+    return route.fulfill({ status: 204 });
+  });
+  await page.route("**/api/projects", (route) =>
+    route.fulfill({ json: session ? [{ id: "default", name: "Default", isDefault: true }] : [] }),
+  );
+  await page.route("**/api/projects/default/texts", (route) =>
+    route.fulfill({ json: [{ id: "1", text: "A private text", createdAt: new Date().toISOString() }] }),
+  );
+  await page.route(/\/api\/speech(\?|$)/, (route) => route.fulfill({ json: { items: [], total: 0 } }));
+  return removals;
+}
+
+const accountMenu = (page: Page) => page.locator("header details").filter({ has: page.locator("summary[title=Account]") });
+const deleteButton = (page: Page) => page.getByRole("button", { name: "Delete account and data" });
+
+test("the account is deleted in the settings and not in the menu", async ({ page }) => {
+  const removals = await replaceAccount(page, person);
+  await page.goto("/about");
+  await accountMenu(page).locator("summary").click();
+  await expect(accountMenu(page).getByRole("button", { name: "Sign out" })).toBeVisible();
+  await expect(deleteButton(page)).toHaveCount(0);
+
+  await accountMenu(page).getByRole("link", { name: "Account settings" }).click();
+  await expect(page.getByRole("heading", { name: "Account settings" })).toBeVisible();
+  page.once("dialog", (dialog) => dialog.dismiss());
+  await deleteButton(page).click();
+  expect(removals).toEqual([]);
+
+  page.once("dialog", (dialog) => dialog.accept());
+  await deleteButton(page).click();
+  await expect(deleteButton(page)).toHaveCount(0);
+  expect(removals).toEqual(["/api/session/account"]);
+});
+
+test("a failed deletion is reported", async ({ page }) => {
+  await replaceAccount(page, person, 500);
+  await page.goto("/settings");
+  page.once("dialog", (dialog) => dialog.accept());
+  await deleteButton(page).click();
+  await expect(page.getByRole("main").getByRole("alert")).toBeVisible();
+  await expect(deleteButton(page)).toBeEnabled();
+});
+
+test("a guest can delete the data but has nothing to sign out of", async ({ page }) => {
+  await replaceAccount(page, guest);
+  await page.goto("/settings");
+  await expect(deleteButton(page)).toBeVisible();
+  await accountMenu(page).locator("summary").click();
+  await expect(accountMenu(page).getByRole("link", { name: "Account settings" })).toBeVisible();
+  await expect(accountMenu(page).getByRole("button", { name: "Sign out" })).toHaveCount(0);
+});
+
+// Telegram does not give an email address.
+for (const [method, account] of Object.entries({ Google: person, Telegram: { ...person, email: null } })) {
+  test(`signing out of a ${method} account hides its projects`, async ({ page }) => {
+    await replaceAccount(page, account);
+    await page.goto("/app");
+    await expect(page.getByText("A private text")).toBeVisible();
+    await accountMenu(page).locator("summary").click();
+    await accountMenu(page).getByRole("button", { name: "Sign out" }).click();
+    await expect(page.getByText("Sign in to keep texts and recordings in projects.")).toBeVisible();
+    await expect(page.getByText("A private text")).toHaveCount(0);
+  });
+}

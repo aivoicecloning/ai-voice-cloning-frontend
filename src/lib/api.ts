@@ -7,6 +7,8 @@ export type Session = {
   isAdmin: boolean;
 };
 
+export type SignInMethod = "google" | "telegram";
+
 export type Voice = { id: string; name: string; language: string; isPreset: boolean };
 
 export type NewVoice = {
@@ -98,7 +100,7 @@ function toForm(voice: NewVoice): FormData {
 export const api = {
   getSession: () => request<Session | null>("GET", "session"),
   startSession: () => request<Session>("POST", "session"),
-  signInWithGoogle: (idToken: string) => request<Session>("POST", "session/google", { idToken }),
+  signIn: (method: SignInMethod, idToken: string) => request<Session>("POST", `session/${method}`, { idToken }),
   signOut: () => request<null>("DELETE", "session"),
   deleteAccount: () => request<null>("DELETE", "session/account"),
 

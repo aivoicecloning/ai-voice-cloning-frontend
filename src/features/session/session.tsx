@@ -1,19 +1,22 @@
 "use client";
 
-import { createContext, use, useCallback, useEffect, useMemo, useState, type ReactNode } from "react";
+import { createContext, use, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { announceChange } from "@/lib/announce-change";
-import { api, type Session } from "@/lib/api";
+import { api, type Session, type SignInMethod } from "@/lib/api";
 
 type SessionContextValue = {
   /** Null until it is loaded and for visitors who have not done anything yet. */
   session: Session | null;
   isSignedIn: boolean;
+  /** Changes together with the account. Only guests have neither an email nor a name, they get "true". */
+  account: string | boolean | undefined;
   /** Why the last attempt to sign in failed. */
   signInError: unknown;
+  setSignInError: (reason: unknown) => void;
   refresh: () => Promise<void>;
   /** Creates a guest account if there is no account, so that visitors can save a voice before signing in. */
   ensure: () => Promise<void>;
-  signIn: (idToken: string) => Promise<void>;
+  signIn: (method: SignInMethod, idToken: string) => Promise<void>;
   signOut: () => Promise<void>;
   deleteAccount: () => Promise<void>;
 };
@@ -31,29 +34,45 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   const [signInError, setSignInError] = useState<unknown>();
   const hasSession = session !== null;
 
-  const refresh = useCallback(() => api.getSession().then(setSession), []);
+  // An answer that was requested before the account changed describes the previous account.
+  const changes = useRef(0);
+  const changeSession = useCallback((next: Session | null) => {
+    changes.current++;
+    setSession(next);
+  }, []);
+
+  const refresh = useCallback(async () => {
+    const before = changes.current;
+    const loaded = await api.getSession();
+    if (changes.current === before) setSession(loaded);
+  }, []);
 
   useEffect(() => {
     // The page works without a session, so a failure here is not shown.
     refresh().catch(() => {});
   }, [refresh]);
 
-  const account = session?.email;
+  const account = session?.email ?? session?.displayName ?? session?.isGuest;
   useEffect(announceChange, [account]);
 
   const value = useMemo(
     () => ({
       session,
       isSignedIn: session !== null && !session.isGuest,
+      account,
       signInError,
+      setSignInError,
       refresh,
       ensure: async () => {
-        if (!hasSession) setSession(await api.startSession());
+        if (hasSession) return;
+        const before = changes.current;
+        const started = await api.startSession();
+        if (changes.current === before) changeSession(started);
       },
-      signIn: async (idToken: string) => {
+      signIn: async (method: SignInMethod, idToken: string) => {
         setSignInError(undefined);
         try {
-          setSession(await api.signInWithGoogle(idToken));
+          changeSession(await api.signIn(method, idToken));
         } catch (reason) {
           setSignInError(reason);
           throw reason;
@@ -61,14 +80,14 @@ export function SessionProvider({ children }: { children: ReactNode }) {
       },
       signOut: async () => {
         await api.signOut();
-        setSession(null);
+        changeSession(null);
       },
       deleteAccount: async () => {
         await api.deleteAccount();
-        setSession(null);
+        changeSession(null);
       },
     }),
-    [session, signInError, hasSession, refresh],
+    [session, account, signInError, hasSession, refresh, changeSession],
   );
 
   return <SessionContext value={value}>{children}</SessionContext>;

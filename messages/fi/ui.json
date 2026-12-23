@@ -18,17 +18,19 @@
   "dialog": { "close": "Sulje" },
   "signIn": {
     "title": "Melkein valmista",
-    "lead": "Kirjaudu Googlella, niin luomme puheen heti. Äänesi ja tekstisi pysyvät tallessa.",
+    "lead": "Kirjaudu sisään, niin luomme puheen heti. Äänesi ja tekstisi pysyvät tallessa.",
     "tokens": "Uusi tili saa {free, number} ilmaista tokenia. Tämän tekstin hinta on {cost, number}."
   },
   "account": {
     "title": "Tili",
     "guest": "Kirjaudu sisään luodaksesi puhetta. Uusi tili saa {tokens, number} ilmaista tokenia.",
     "retention": "Ilman kirjautumista tallennetut äänet poistetaan 30 päivän kuluttua.",
+    "telegram": "Kirjaudu Telegramilla",
     "signInUnavailable": "Kirjautumista ei ole vielä otettu käyttöön tällä sivustolla.",
     "balance": "{tokens, plural, one {# token} other {# tokenia}}",
     "buy": "Osta tokeneita",
     "analytics": "Sivuston tilastot",
+    "settings": "Tilin asetukset",
     "signOut": "Kirjaudu ulos",
     "delete": "Poista tili ja tiedot",
     "deleteConfirm": "Tilisi, äänesi ja tallenteesi poistetaan lopullisesti. Käyttämättömät tokenit menetetään. Jatketaanko?"
@@ -105,7 +107,7 @@
   "pricing": {
     "free": "Ilmainen",
     "freeName": "Kokeiluun",
-    "freeTokens": "{tokens, number} tokenia, kun kirjaudut Googlella",
+    "freeTokens": "{tokens, number} tokenia, kun kirjaudut sisään",
     "buy": "Osta",
     "signInFirst": "Kirjaudu sisään ostaaksesi tokeneita",
     "tokens": "{tokens, number} tokenia",
@@ -148,6 +150,7 @@
     "session_required": "Istuntosi on vanhentunut. Päivitä sivu.",
     "sign_in_required": "Kirjaudu ensin sisään.",
     "google_token_invalid": "Google-kirjautuminen epäonnistui. Yritä uudelleen.",
+    "telegram_token_invalid": "Telegram-kirjautuminen epäonnistui. Yritä uudelleen.",
     "service_unavailable": "Palvelu on tilapäisesti poissa käytöstä. Yritä myöhemmin.",
     "generation_failed": "Tallennetta ei voitu tehdä. Yritä myöhemmin.",
     "voice_unavailable": "Tämä ääni on poistettu.",

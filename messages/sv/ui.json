@@ -18,17 +18,19 @@
   "dialog": { "close": "Stäng" },
   "signIn": {
     "title": "Nästan klart",
-    "lead": "Logga in med Google så skapar vi ditt ljud direkt. Rösten och texten finns kvar.",
+    "lead": "Logga in så skapar vi ditt ljud direkt. Rösten och texten finns kvar.",
     "tokens": "Ett nytt konto får {free, number} gratis tokens. Den här texten kostar {cost, number}."
   },
   "account": {
     "title": "Konto",
     "guest": "Logga in för att skapa tal. Ett nytt konto får {tokens, number} gratis tokens.",
     "retention": "Röster som sparats utan inloggning raderas efter 30 dagar.",
+    "telegram": "Logga in med Telegram",
     "signInUnavailable": "Inloggning är inte inställd på den här webbplatsen än.",
     "balance": "{tokens, plural, one {# token} other {# tokens}}",
     "buy": "Köp tokens",
     "analytics": "Webbplatsens statistik",
+    "settings": "Kontoinställningar",
     "signOut": "Logga ut",
     "delete": "Radera konto och data",
     "deleteConfirm": "Ditt konto, dina röster och inspelningar raderas för gott. Oanvända tokens går förlorade. Fortsätta?"
@@ -105,7 +107,7 @@
   "pricing": {
     "free": "Gratis",
     "freeName": "För att prova",
-    "freeTokens": "{tokens, number} tokens när du loggar in med Google",
+    "freeTokens": "{tokens, number} tokens när du loggar in",
     "buy": "Köp",
     "signInFirst": "Logga in för att köpa tokens",
     "tokens": "{tokens, number} tokens",
@@ -148,6 +150,7 @@
     "session_required": "Din session har gått ut. Uppdatera sidan.",
     "sign_in_required": "Logga in först.",
     "google_token_invalid": "Inloggningen med Google misslyckades. Försök igen.",
+    "telegram_token_invalid": "Inloggningen med Telegram misslyckades. Försök igen.",
     "service_unavailable": "Tjänsten är tillfälligt otillgänglig. Försök senare.",
     "generation_failed": "Inspelningen kunde inte göras. Försök senare.",
     "voice_unavailable": "Den här rösten har raderats.",

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 
 type State<T> = { data?: T; error?: unknown };
 
@@ -6,20 +6,31 @@ type State<T> = { data?: T; error?: unknown };
 export function useLoad<T>(load: () => Promise<T>) {
   const [state, setState] = useState<State<T>>({});
 
-  const reload = useCallback(
-    () =>
-      load().then(
-        (data) => setState({ data }),
-        (error: unknown) => setState((previous) => ({ ...previous, error })),
-      ),
-    [load],
-  );
+  const clears = useRef(0);
+
+  const reload = useCallback(() => {
+    const before = clears.current;
+    return load().then(
+      (data) => {
+        if (clears.current === before) setState({ data });
+      },
+      (error: unknown) => {
+        if (clears.current === before) setState((previous) => ({ ...previous, error }));
+      },
+    );
+  }, [load]);
+
+  /** Also drops the answers that are still on their way. */
+  const clear = useCallback(() => {
+    clears.current++;
+    setState({});
+  }, []);
 
   useEffect(() => {
     void reload();
   }, [reload]);
 
-  return { ...state, reload };
+  return { ...state, reload, clear };
 }
 
 /** Texts can be sent from other tabs, so the data is loaded again when the person comes back to this one. */

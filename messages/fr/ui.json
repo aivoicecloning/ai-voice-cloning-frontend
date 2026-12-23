@@ -18,17 +18,19 @@
   "dialog": { "close": "Fermer" },
   "signIn": {
     "title": "C’est presque prêt",
-    "lead": "Connectez-vous avec Google et nous générerons votre audio aussitôt. Votre voix et votre texte restent en place.",
+    "lead": "Connectez-vous et nous générerons votre audio aussitôt. Votre voix et votre texte restent en place.",
     "tokens": "Un nouveau compte reçoit {free, number} jetons gratuits. Ce texte en coûte {cost, number}."
   },
   "account": {
     "title": "Compte",
     "guest": "Connectez-vous pour générer de l’audio. Un nouveau compte reçoit {tokens, number} jetons gratuits.",
     "retention": "Les voix enregistrées sans connexion sont supprimées au bout de 30 jours.",
+    "telegram": "Se connecter avec Telegram",
     "signInUnavailable": "La connexion n’est pas encore configurée sur ce site.",
     "balance": "{tokens, plural, one {# jeton} other {# jetons}}",
     "buy": "Acheter des jetons",
     "analytics": "Statistiques du site",
+    "settings": "Paramètres du compte",
     "signOut": "Se déconnecter",
     "delete": "Supprimer le compte et les données",
     "deleteConfirm": "Votre compte, vos voix et vos enregistrements seront supprimés définitivement. Les jetons non utilisés seront perdus. Continuer ?"
@@ -105,7 +107,7 @@
   "pricing": {
     "free": "Gratuit",
     "freeName": "Pour essayer",
-    "freeTokens": "{tokens, number} jetons après connexion avec Google",
+    "freeTokens": "{tokens, number} jetons après connexion",
     "buy": "Acheter",
     "signInFirst": "Connectez-vous pour acheter des jetons",
     "tokens": "{tokens, number} jetons",
@@ -148,6 +150,7 @@
     "session_required": "Votre session a expiré. Actualisez la page.",
     "sign_in_required": "Connectez-vous d’abord.",
     "google_token_invalid": "La connexion avec Google a échoué. Veuillez réessayer.",
+    "telegram_token_invalid": "La connexion avec Telegram a échoué. Veuillez réessayer.",
     "service_unavailable": "Le service est momentanément indisponible. Réessayez plus tard.",
     "generation_failed": "L’enregistrement n’a pas pu être fait. Réessayez plus tard.",
     "voice_unavailable": "Cette voix a été supprimée.",

@@ -18,17 +18,19 @@
   "dialog": { "close": "Kapat" },
   "signIn": {
     "title": "Neredeyse hazır",
-    "lead": "Google ile giriş yapın, sesinizi hemen oluşturalım. Sesiniz ve metniniz yerinde kalır.",
+    "lead": "Giriş yapın, sesinizi hemen oluşturalım. Sesiniz ve metniniz yerinde kalır.",
     "tokens": "Yeni hesap {free, number} ücretsiz token alır. Bu metin {cost, number} token tutuyor."
   },
   "account": {
     "title": "Hesap",
     "guest": "Ses oluşturmak için giriş yapın. Yeni hesap {tokens, number} ücretsiz token alır.",
     "retention": "Giriş yapmadan kaydedilen sesler 30 gün sonra silinir.",
+    "telegram": "Telegram ile giriş yap",
     "signInUnavailable": "Bu sitede giriş henüz ayarlanmadı.",
     "balance": "{tokens, plural, one {# token} other {# token}}",
     "buy": "Token satın al",
     "analytics": "Site istatistikleri",
+    "settings": "Hesap ayarları",
     "signOut": "Çıkış yap",
     "delete": "Hesabı ve verileri sil",
     "deleteConfirm": "Hesabınız, sesleriniz ve kayıtlarınız kalıcı olarak silinecek. Kullanılmayan tokenlar kaybolacak. Devam edilsin mi?"
@@ -105,7 +107,7 @@
   "pricing": {
     "free": "Ücretsiz",
     "freeName": "Denemek için",
-    "freeTokens": "Google ile giriş yapınca {tokens, number} token",
+    "freeTokens": "Giriş yapınca {tokens, number} token",
     "buy": "Satın al",
     "signInFirst": "Token satın almak için giriş yapın",
     "tokens": "{tokens, number} token",
@@ -148,6 +150,7 @@
     "session_required": "Oturumunuzun süresi doldu. Sayfayı yenileyin.",
     "sign_in_required": "Lütfen önce giriş yapın.",
     "google_token_invalid": "Google ile giriş başarısız oldu. Lütfen tekrar deneyin.",
+    "telegram_token_invalid": "Telegram ile giriş başarısız oldu. Lütfen tekrar deneyin.",
     "service_unavailable": "Hizmet geçici olarak kullanılamıyor. Lütfen daha sonra deneyin.",
     "generation_failed": "Kayıt yapılamadı. Lütfen daha sonra deneyin.",
     "voice_unavailable": "Bu ses silindi.",

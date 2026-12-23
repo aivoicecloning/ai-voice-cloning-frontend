@@ -10,7 +10,7 @@ export const isActive = ({ status }: Recording) => status === "queued" || status
 /** The list of recordings of a project, which follows unfinished ones until they are done. */
 export function useRecordings(onFinished: () => void, projectId?: string) {
   const [take, setTake] = useState(PAGE_SIZE);
-  const { data, reload } = useLoad(useCallback(() => api.getRecordings(take, projectId), [take, projectId]));
+  const { data, reload, clear } = useLoad(useCallback(() => api.getRecordings(take, projectId), [take, projectId]));
   useReloadOnReturn(reload);
   const activeCount = data?.items.filter(isActive).length ?? 0;
 
@@ -29,5 +29,6 @@ export function useRecordings(onFinished: () => void, projectId?: string) {
     hasMore: (data?.total ?? 0) > take,
     showMore: () => setTake(take + PAGE_SIZE),
     reload,
+    clear,
   };
 }
