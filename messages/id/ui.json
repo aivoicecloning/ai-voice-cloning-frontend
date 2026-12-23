@@ -116,7 +116,13 @@
     "loadFailed": "Harga gagal dimuat. Muat ulang halaman.",
     "testOrder": "Situs ini berjalan dalam mode uji: pesanan bisa dikonfirmasi tanpa uang.",
     "confirmTest": "Konfirmasi pembayaran uji",
-    "paid": "Selesai, token sudah ada di akun Anda."
+    "paid": "Selesai, token sudah ada di akun Anda.",
+    "bestValue": "Paling hemat",
+    "once": "Bayar sekali. Token tidak kedaluwarsa.",
+    "email": "Email untuk tanda terima",
+    "checking": "Memeriksa pembayaran…",
+    "late": "Pembayaran masih diproses. Token akan muncul sendiri di akun Anda.",
+    "unpaid": "Pembayaran tidak selesai."
   },
   "admin": {
     "title": "Statistik situs",
@@ -151,6 +157,7 @@
     "sign_in_required": "Silakan masuk dulu.",
     "google_token_invalid": "Gagal masuk dengan Google. Silakan coba lagi.",
     "telegram_token_invalid": "Gagal masuk dengan Telegram. Silakan coba lagi.",
+    "email_invalid": "Masukkan alamat email yang benar.",
     "service_unavailable": "Layanan sedang tidak tersedia. Coba lagi nanti.",
     "generation_failed": "Rekaman tidak bisa dibuat. Coba lagi nanti.",
     "voice_unavailable": "Suara ini sudah dihapus.",

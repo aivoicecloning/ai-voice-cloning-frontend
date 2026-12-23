@@ -1,0 +1,151 @@
+"use client";
+
+import { useLocale, useTranslations, type Locale } from "next-intl";
+import { useEffect, useEffectEvent, useState, type FormEvent } from "react";
+import { Dialog } from "@/components/dialog";
+import { card, field, primaryButton } from "@/components/styles";
+import { useTrack } from "@/features/analytics/track";
+import { useSession } from "@/features/session/session";
+import { SignInButtons } from "@/features/session/sign-in-buttons";
+import { getPathname } from "@/i18n/navigation";
+import { api, ApiError } from "@/lib/api";
+import { forgetUnfinished, keepUnfinished } from "@/lib/unfinished";
+import { useErrorText } from "@/lib/use-error-text";
+import { useLoad } from "@/lib/use-load";
+import { findBestValue, PackageCard } from "./package-card";
+
+type Props = { packageId?: string; onClose: () => void };
+
+/** The page the person is on if speech is made there, otherwise the web app. */
+function getReturnPath(locale: Locale) {
+  const { pathname, search } = window.location;
+  const app = getPathname({ href: "/app", locale });
+  if (pathname === getPathname({ href: "/", locale })) return pathname;
+  const project = new URLSearchParams(search).get("project");
+  return pathname === app && project ? `${app}?project=${encodeURIComponent(project)}` : app;
+}
+
+/** A package is chosen, the person signs in if needed, and the page where the card is entered opens by itself. */
+export function Paywall({ packageId, onClose }: Props) {
+  const t = useTranslations("pricing");
+  const tAccount = useTranslations("account");
+  const locale = useLocale();
+  const errorText = useErrorText();
+  const track = useTrack();
+  const { session, isSignedIn, isLoaded, setSignInError, refresh } = useSession();
+  const { data: packages, error: loadError } = useLoad(api.getPackages);
+  const [chosenId, setChosenId] = useState(packageId);
+  const [isSending, setIsSending] = useState(false);
+  const [error, setError] = useState<unknown>();
+
+  // Telegram does not give an email address, and the receipt needs one.
+  const hasEmail = !!session?.email;
+  const isReady = chosenId !== undefined && isSignedIn && hasEmail;
+
+  async function pay(email?: string) {
+    try {
+      const { url } = await api.createOrder({ packageId: chosenId!, returnPath: getReturnPath(locale), email, locale });
+      track("package_ordered");
+      keepUnfinished();
+      window.location.assign(url);
+    } catch (reason) {
+      setError(reason);
+      setIsSending(false);
+      if (!(reason instanceof ApiError && reason.code === "email_invalid")) setChosenId(undefined);
+    }
+  }
+
+  const proceed = useEffectEvent(() => void pay());
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- the state changes only when the order has failed
+    if (isReady) proceed();
+  }, [isReady]);
+
+  const startAnew = useEffectEvent(() => {
+    forgetUnfinished();
+    setChosenId(undefined);
+    setIsSending(false);
+    void refresh().catch(() => {});
+  });
+  useEffect(() => {
+    /** The browser may bring the page back exactly as it was left. */
+    const onShow = ({ persisted }: PageTransitionEvent) => {
+      if (persisted) startAnew();
+    };
+    window.addEventListener("pageshow", onShow);
+    return () => window.removeEventListener("pageshow", onShow);
+  }, []);
+
+  function choose(id: string) {
+    setError(undefined);
+    setSignInError(undefined);
+    setChosenId(id);
+  }
+
+  function submitEmail(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    setIsSending(true);
+    setError(undefined);
+    void pay(String(new FormData(event.currentTarget).get("email")).trim());
+  }
+
+  const alert = error !== undefined && (
+    <p role="alert" className="mt-4 text-record">
+      {errorText(error)}
+    </p>
+  );
+
+  if (chosenId !== undefined && isLoaded && !isSignedIn) {
+    return (
+      <Dialog key="sign-in" title={t("signInFirst")} onClose={onClose} className="w-[min(26rem,calc(100vw-2rem))]">
+        <div className="mt-6 grid justify-items-center gap-3">
+          <SignInButtons />
+        </div>
+      </Dialog>
+    );
+  }
+
+  if (chosenId !== undefined && isSignedIn && !hasEmail) {
+    return (
+      <Dialog key="email" title={tAccount("buy")} onClose={onClose} className="w-[min(26rem,calc(100vw-2rem))]">
+        <form onSubmit={submitEmail} className="mt-5 grid gap-5">
+          <label className="grid gap-1.5 text-[15px]">
+            {t("email")}
+            <input name="email" type="email" autoComplete="email" required maxLength={254} autoFocus dir="ltr" className={field} />
+          </label>
+          <button type="submit" disabled={isSending} className={primaryButton}>
+            {t("buy")}
+          </button>
+        </form>
+        {alert}
+      </Dialog>
+    );
+  }
+
+  const bestValue = packages && findBestValue(packages);
+  return (
+    <Dialog key="packages" title={tAccount("buy")} onClose={onClose} className="w-[min(50rem,calc(100vw-2rem))]">
+      <p className="mt-2 text-muted">{t("once")}</p>
+      {alert}
+      {loadError !== undefined && !packages ? (
+        <p role="alert" className="mt-6 text-record">
+          {t("loadFailed")}
+        </p>
+      ) : (
+        <ul className="mt-7 grid gap-5 sm:grid-cols-3 sm:gap-4">
+          {packages?.map((offer) => (
+            <PackageCard
+              key={offer.id}
+              offer={offer}
+              isBestValue={offer.id === bestValue}
+              isCompact
+              isBusy={offer.id === chosenId}
+              isDisabled={chosenId !== undefined}
+              onBuy={() => choose(offer.id)}
+            />
+          )) ?? [1, 2, 3].map((number) => <li key={number} className={`${card} h-30 animate-pulse sm:h-64`} />)}
+        </ul>
+      )}
+    </Dialog>
+  );
+}

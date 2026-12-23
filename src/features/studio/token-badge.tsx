@@ -4,6 +4,7 @@ import { useTranslations } from "next-intl";
 import { useSyncExternalStore } from "react";
 import { createPortal } from "react-dom";
 import { Icon } from "@/components/icons";
+import { usePaywall } from "@/features/pricing/paywall-provider";
 import { useSession } from "@/features/session/session";
 import { FREE_LIMITS } from "@/lib/site";
 
@@ -36,6 +37,8 @@ export function TokenBadge({ cost }: Props) {
   const slot = useSyncExternalStore(subscribe, findSlot, () => null);
   const t = useTranslations("studio");
   const tPricing = useTranslations("pricing");
+  const tAccount = useTranslations("account");
+  const openPaywall = usePaywall();
   const { session, isSignedIn, isLoaded } = useSession();
   if (!slot || !isLoaded) return null;
 
@@ -49,12 +52,15 @@ export function TokenBadge({ cost }: Props) {
       <span className={`tabular-nums ${isEnough ? "text-muted" : "text-record"}`}>
         {cost === undefined ? t("chooseVoice") : t("cost", { tokens: cost })}
       </span>
-      <span
-        className={`flex items-center gap-1.5 rounded-full py-1.5 ps-2 pe-3 font-semibold tabular-nums ${isEnough ? "bg-accent-soft text-accent" : "bg-record text-on-record"}`}
+      <button
+        type="button"
+        title={tAccount("buy")}
+        onClick={() => openPaywall()}
+        className={`flex items-center gap-1.5 rounded-full py-1.5 ps-2 pe-3 font-semibold tabular-nums transition-colors ${isEnough ? "bg-accent-soft text-accent hover:bg-accent hover:text-on-accent" : "bg-record text-on-record hover:bg-record/85"}`}
       >
         <Icon name="token" className="size-4" />
         {isSignedIn ? t("balance", { tokens }) : tPricing("freeTokens", { tokens })}
-      </span>
+      </button>
     </p>,
     slot,
   );

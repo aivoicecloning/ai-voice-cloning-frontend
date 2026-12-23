@@ -116,7 +116,13 @@
     "loadFailed": "Priserna kunde inte laddas. Uppdatera sidan.",
     "testOrder": "Den här webbplatsen körs i testläge: beställningen kan bekräftas utan pengar.",
     "confirmTest": "Bekräfta testbetalningen",
-    "paid": "Klart, dina tokens finns på kontot."
+    "paid": "Klart, dina tokens finns på kontot.",
+    "bestValue": "Bästa pris",
+    "once": "Betala en gång. Tokens går inte ut.",
+    "email": "E-post för kvittot",
+    "checking": "Kontrollerar betalningen…",
+    "late": "Betalningen behandlas fortfarande. Dina tokens dyker upp på kontot av sig själva.",
+    "unpaid": "Betalningen slutfördes inte."
   },
   "admin": {
     "title": "Webbplatsens statistik",
@@ -151,6 +157,7 @@
     "sign_in_required": "Logga in först.",
     "google_token_invalid": "Inloggningen med Google misslyckades. Försök igen.",
     "telegram_token_invalid": "Inloggningen med Telegram misslyckades. Försök igen.",
+    "email_invalid": "Ange en giltig e-postadress.",
     "service_unavailable": "Tjänsten är tillfälligt otillgänglig. Försök senare.",
     "generation_failed": "Inspelningen kunde inte göras. Försök senare.",
     "voice_unavailable": "Den här rösten har raderats.",

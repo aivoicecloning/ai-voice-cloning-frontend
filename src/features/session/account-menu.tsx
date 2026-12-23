@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { Dropdown } from "@/components/dropdown";
 import { Icon } from "@/components/icons";
+import { usePaywall } from "@/features/pricing/paywall-provider";
 import { Link } from "@/i18n/navigation";
 import { FREE_LIMITS } from "@/lib/site";
 import { useSession } from "./session";
@@ -13,6 +14,7 @@ const item = "rounded-lg px-2 py-2 text-start transition-colors hover:bg-accent-
 export function AccountMenu() {
   const t = useTranslations("account");
   const { session, isSignedIn, isLoaded, signOut } = useSession();
+  const openPaywall = usePaywall();
 
   return (
     <Dropdown label={t("title")} trigger={<Icon name="user" />}>
@@ -35,9 +37,9 @@ export function AccountMenu() {
             {isSignedIn && (
               <p className="px-2 pb-2 text-lg font-semibold tabular-nums">{t("balance", { tokens: session.balance })}</p>
             )}
-            <Link href="/pricing" className={item}>
+            <button type="button" data-closes onClick={() => openPaywall()} className={item}>
               {t("buy")}
-            </Link>
+            </button>
             {session.isAdmin && (
               <Link href="/admin" className={item}>
                 {t("analytics")}

@@ -116,7 +116,13 @@
     "loadFailed": "Prisene kunne ikke lastes. Last siden på nytt.",
     "testOrder": "Nettstedet kjører i testmodus: bestillingen kan bekreftes uten penger.",
     "confirmTest": "Bekreft testbetalingen",
-    "paid": "Ferdig, tokens er på kontoen din."
+    "paid": "Ferdig, tokens er på kontoen din.",
+    "bestValue": "Beste pris",
+    "once": "Betal én gang. Tokens utløper ikke.",
+    "email": "E-post til kvitteringen",
+    "checking": "Sjekker betalingen…",
+    "late": "Betalingen behandles fortsatt. Tokens kommer automatisk inn på kontoen din.",
+    "unpaid": "Betalingen ble ikke fullført."
   },
   "admin": {
     "title": "Statistikk for nettstedet",
@@ -151,6 +157,7 @@
     "sign_in_required": "Logg inn først.",
     "google_token_invalid": "Innlogging med Google mislyktes. Prøv igjen.",
     "telegram_token_invalid": "Innlogging med Telegram mislyktes. Prøv igjen.",
+    "email_invalid": "Skriv inn en gyldig e-postadresse.",
     "service_unavailable": "Tjenesten er midlertidig utilgjengelig. Prøv senere.",
     "generation_failed": "Opptaket kunne ikke lages. Prøv senere.",
     "voice_unavailable": "Denne stemmen er slettet.",

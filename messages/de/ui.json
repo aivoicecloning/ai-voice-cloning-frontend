@@ -116,7 +116,13 @@
     "loadFailed": "Die Preise konnten nicht geladen werden. Bitte laden Sie die Seite neu.",
     "testOrder": "Diese Website läuft im Testmodus: Die Bestellung kann ohne Geld bestätigt werden.",
     "confirmTest": "Testzahlung bestätigen",
-    "paid": "Fertig, die Token sind auf Ihrem Konto."
+    "paid": "Fertig, die Token sind auf Ihrem Konto.",
+    "bestValue": "Bester Preis",
+    "once": "Einmal zahlen. Token verfallen nicht.",
+    "email": "E-Mail für den Beleg",
+    "checking": "Zahlung wird geprüft …",
+    "late": "Die Zahlung wird noch bearbeitet. Die Token erscheinen automatisch auf Ihrem Konto.",
+    "unpaid": "Die Zahlung wurde nicht abgeschlossen."
   },
   "admin": {
     "title": "Website-Statistik",
@@ -151,6 +157,7 @@
     "sign_in_required": "Bitte melden Sie sich zuerst an.",
     "google_token_invalid": "Die Anmeldung mit Google ist fehlgeschlagen. Bitte versuchen Sie es erneut.",
     "telegram_token_invalid": "Die Anmeldung mit Telegram ist fehlgeschlagen. Bitte versuchen Sie es erneut.",
+    "email_invalid": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
     "service_unavailable": "Der Dienst ist vorübergehend nicht verfügbar. Bitte versuchen Sie es später.",
     "generation_failed": "Die Aufnahme konnte nicht erstellt werden. Bitte versuchen Sie es später.",
     "voice_unavailable": "Diese Stimme wurde gelöscht.",

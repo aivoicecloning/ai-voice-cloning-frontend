@@ -116,7 +116,13 @@
     "loadFailed": "No se pudieron cargar los precios. Actualiza la página.",
     "testOrder": "Este sitio funciona en modo de prueba: el pedido se puede confirmar sin dinero.",
     "confirmTest": "Confirmar el pago de prueba",
-    "paid": "Listo, los tokens están en tu cuenta."
+    "paid": "Listo, los tokens están en tu cuenta.",
+    "bestValue": "Mejor precio",
+    "once": "Paga una sola vez. Los tokens no caducan.",
+    "email": "Correo para el recibo",
+    "checking": "Comprobando el pago…",
+    "late": "El pago aún se está procesando. Los tokens aparecerán solos en tu cuenta.",
+    "unpaid": "El pago no se ha completado."
   },
   "admin": {
     "title": "Estadísticas del sitio",
@@ -151,6 +157,7 @@
     "sign_in_required": "Primero inicia sesión.",
     "google_token_invalid": "No se pudo iniciar sesión con Google. Inténtalo de nuevo.",
     "telegram_token_invalid": "No se pudo iniciar sesión con Telegram. Inténtalo de nuevo.",
+    "email_invalid": "Introduce un correo electrónico válido.",
     "service_unavailable": "El servicio no está disponible temporalmente. Inténtalo más tarde.",
     "generation_failed": "No se pudo hacer la grabación. Inténtalo más tarde.",
     "voice_unavailable": "Esta voz se ha eliminado.",

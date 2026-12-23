@@ -116,7 +116,13 @@
     "loadFailed": "价格加载失败。请刷新页面。",
     "testOrder": "网站正在测试模式下运行：无需付款即可确认订单。",
     "confirmTest": "确认测试付款",
-    "paid": "完成，代币已存入你的账户。"
+    "paid": "完成，代币已存入你的账户。",
+    "bestValue": "最划算",
+    "once": "一次付款，代币不会过期。",
+    "email": "接收收据的邮箱",
+    "checking": "正在确认付款…",
+    "late": "付款仍在处理中，代币会自动存入你的账户。",
+    "unpaid": "付款未完成。"
   },
   "admin": {
     "title": "网站统计",
@@ -151,6 +157,7 @@
     "sign_in_required": "请先登录。",
     "google_token_invalid": "Google 登录失败，请重试。",
     "telegram_token_invalid": "Telegram 登录失败，请重试。",
+    "email_invalid": "请输入正确的邮箱地址。",
     "service_unavailable": "服务暂时不可用，请稍后再试。",
     "generation_failed": "录音生成失败，请稍后再试。",
     "voice_unavailable": "这个声音已被删除。",

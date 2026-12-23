@@ -64,6 +64,18 @@ export type NewRecording = {
 
 export type TokenPackage = { id: string; tokens: number; price: number; currency: string };
 
+export type NewOrder = {
+  packageId: string;
+  /** Where the person comes back to after the payment. */
+  returnPath: string;
+  /** Only for accounts without an email address. */
+  email?: string;
+  locale: string;
+};
+
+/** Whether it is paid is decided by the backend. "refused" means that the last attempt has failed. */
+export type Order = { state: "pending" | "paid" | "refused"; tokens: number; isTest: boolean };
+
 export type RecordingFilter = {
   projectId?: string;
   textId?: string;
@@ -163,8 +175,9 @@ export const api = {
   audioUrl: (id: string) => `/api/speech/${id}/audio`,
 
   getPackages: () => request<TokenPackage[]>("GET", "billing/packages"),
-  createOrder: (packageId: string, returnPath: string) =>
-    request<{ orderId: string; url: string }>("POST", "billing/orders", { packageId, returnPath }),
+  /** The address opens the page where the card is entered. */
+  createOrder: (order: NewOrder) => request<{ orderId: string; url: string }>("POST", "billing/orders", order),
+  getOrder: (id: string) => request<Order>("GET", `billing/orders/${id}`),
   confirmTestPayment: (orderId: string) => request<null>("POST", `billing/orders/${orderId}/test-payment`),
 
   getAnalytics: (days: number) => request<AnalyticsSummary>("GET", `analytics/summary?days=${days}`),

@@ -3,6 +3,7 @@
 import { createContext, use, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { announceChange } from "@/lib/announce-change";
 import { api, type Session, type SignInMethod } from "@/lib/api";
+import { forgetUnfinished } from "@/lib/unfinished";
 
 type SessionContextValue = {
   /** Null until it is loaded and for visitors who have not done anything yet. */
@@ -86,10 +87,12 @@ export function SessionProvider({ children }: { children: ReactNode }) {
       },
       signOut: async () => {
         await api.signOut();
+        forgetUnfinished();
         changeSession(null);
       },
       deleteAccount: async () => {
         await api.deleteAccount();
+        forgetUnfinished();
         changeSession(null);
       },
     }),

@@ -6,7 +6,7 @@ import { Suspense } from "react";
 import { Faq } from "@/components/faq";
 import { BreadcrumbJsonLd } from "@/components/json-ld";
 import { card, container, secondaryButton } from "@/components/styles";
-import { Packages, TestPayment } from "@/features/pricing/packages";
+import { Packages } from "@/features/pricing/packages";
 import { Link } from "@/i18n/navigation";
 import { pageMetadata } from "@/lib/seo";
 import { getPackages } from "@/lib/server-api";
@@ -34,9 +34,6 @@ export default function PricingPage() {
       />
       <h1 className="text-4xl font-semibold sm:text-5xl">{pricingPage.title}</h1>
       <p className="mt-4 max-w-2xl text-lg text-muted">{pricingPage.lead}</p>
-      <Suspense>
-        <TestPayment />
-      </Suspense>
       <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         <li className={`${card} flex flex-col p-6`}>
           <h2 className="text-lg font-medium">{t("freeName")}</h2>

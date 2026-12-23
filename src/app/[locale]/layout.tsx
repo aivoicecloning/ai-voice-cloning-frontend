@@ -2,11 +2,14 @@ import type { Metadata, Viewport } from "next";
 import { NextIntlClientProvider } from "next-intl";
 import { getLocale, getMessages, getTranslations } from "next-intl/server";
 import { Onest } from "next/font/google";
+import { Suspense } from "react";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
 import { JsonLd } from "@/components/json-ld";
 
 import { PageViews } from "@/features/analytics/page-views";
+import { PaymentReturn } from "@/features/pricing/payment-return";
+import { PaywallProvider } from "@/features/pricing/paywall-provider";
 import { GoogleOneTap } from "@/features/session/google-one-tap";
 import { SessionProvider } from "@/features/session/session";
 import { directionOf, routing } from "@/i18n/routing";
@@ -54,9 +57,14 @@ export default async function RootLayout({ children }: LayoutProps<"/[locale]">)
         </a>
         <NextIntlClientProvider messages={{ account, admin, dialog, errors, nav, newVoice, pricing, projects, signIn, studio }}>
           <SessionProvider>
-            <GoogleOneTap />
-            <Header />
-            <main id="content">{children}</main>
+            <PaywallProvider>
+              <GoogleOneTap />
+              <Header />
+              <main id="content">{children}</main>
+              <Suspense>
+                <PaymentReturn />
+              </Suspense>
+            </PaywallProvider>
           </SessionProvider>
           <Footer />
           <PageViews />

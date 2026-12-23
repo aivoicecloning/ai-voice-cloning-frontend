@@ -116,7 +116,13 @@
     "loadFailed": "Không tải được bảng giá. Hãy tải lại trang.",
     "testOrder": "Trang đang chạy ở chế độ thử nghiệm: có thể xác nhận đơn mà không mất tiền.",
     "confirmTest": "Xác nhận thanh toán thử",
-    "paid": "Xong, token đã có trong tài khoản của bạn."
+    "paid": "Xong, token đã có trong tài khoản của bạn.",
+    "bestValue": "Lợi nhất",
+    "once": "Trả một lần. Token không hết hạn.",
+    "email": "Email nhận biên lai",
+    "checking": "Đang kiểm tra thanh toán…",
+    "late": "Khoản thanh toán vẫn đang được xử lý. Token sẽ tự xuất hiện trong tài khoản của bạn.",
+    "unpaid": "Thanh toán chưa hoàn tất."
   },
   "admin": {
     "title": "Thống kê trang",
@@ -151,6 +157,7 @@
     "sign_in_required": "Vui lòng đăng nhập trước.",
     "google_token_invalid": "Đăng nhập bằng Google không thành công. Vui lòng thử lại.",
     "telegram_token_invalid": "Đăng nhập bằng Telegram không thành công. Vui lòng thử lại.",
+    "email_invalid": "Hãy nhập đúng địa chỉ email.",
     "service_unavailable": "Dịch vụ tạm thời không hoạt động. Hãy thử lại sau.",
     "generation_failed": "Không tạo được bản ghi. Hãy thử lại sau.",
     "voice_unavailable": "Giọng nói này đã bị xóa.",

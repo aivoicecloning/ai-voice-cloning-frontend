@@ -116,7 +116,13 @@
     "loadFailed": "Hindi ma-load ang mga presyo. I-reload ang page.",
     "testOrder": "Nasa test mode ang site: puwedeng kumpirmahin ang order nang walang pera.",
     "confirmTest": "Kumpirmahin ang test na bayad",
-    "paid": "Tapos na, nasa account mo na ang mga token."
+    "paid": "Tapos na, nasa account mo na ang mga token.",
+    "bestValue": "Pinakasulit",
+    "once": "Isang beses lang magbabayad. Hindi nag-e-expire ang mga token.",
+    "email": "Email para sa resibo",
+    "checking": "Sinusuri ang bayad…",
+    "late": "Pinoproseso pa ang bayad. Kusang lalabas ang mga token sa account mo.",
+    "unpaid": "Hindi natapos ang pagbabayad."
   },
   "admin": {
     "title": "Estadistika ng site",
@@ -151,6 +157,7 @@
     "sign_in_required": "Mag-sign in muna.",
     "google_token_invalid": "Hindi gumana ang pag-sign in gamit ang Google. Pakisubukan ulit.",
     "telegram_token_invalid": "Hindi gumana ang pag-sign in gamit ang Telegram. Pakisubukan ulit.",
+    "email_invalid": "Maglagay ng tamang email address.",
     "service_unavailable": "Pansamantalang hindi available ang serbisyo. Subukan ulit mamaya.",
     "generation_failed": "Hindi nagawa ang recording. Subukan ulit mamaya.",
     "voice_unavailable": "Nabura na ang boses na ito.",

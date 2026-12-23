@@ -116,7 +116,13 @@
     "loadFailed": "De prijzen konden niet worden geladen. Ververs de pagina.",
     "testOrder": "Deze site draait in testmodus: de bestelling kan zonder geld worden bevestigd.",
     "confirmTest": "Testbetaling bevestigen",
-    "paid": "Klaar, de tokens staan op je account."
+    "paid": "Klaar, de tokens staan op je account.",
+    "bestValue": "Voordeligst",
+    "once": "Betaal één keer. Tokens verlopen niet.",
+    "email": "E-mailadres voor de bon",
+    "checking": "Betaling controleren…",
+    "late": "De betaling wordt nog verwerkt. De tokens verschijnen vanzelf op je account.",
+    "unpaid": "De betaling is niet voltooid."
   },
   "admin": {
     "title": "Statistieken van de site",
@@ -151,6 +157,7 @@
     "sign_in_required": "Log eerst in.",
     "google_token_invalid": "Inloggen met Google is mislukt. Probeer het opnieuw.",
     "telegram_token_invalid": "Inloggen met Telegram is mislukt. Probeer het opnieuw.",
+    "email_invalid": "Vul een geldig e-mailadres in.",
     "service_unavailable": "De dienst is tijdelijk niet beschikbaar. Probeer het later opnieuw.",
     "generation_failed": "De opname kon niet worden gemaakt. Probeer het later opnieuw.",
     "voice_unavailable": "Deze stem is verwijderd.",

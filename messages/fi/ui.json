@@ -116,7 +116,13 @@
     "loadFailed": "Hintoja ei voitu ladata. Päivitä sivu.",
     "testOrder": "Sivusto toimii testitilassa: tilauksen voi vahvistaa ilman rahaa.",
     "confirmTest": "Vahvista testimaksu",
-    "paid": "Valmista, tokenit ovat tililläsi."
+    "paid": "Valmista, tokenit ovat tililläsi.",
+    "bestValue": "Edullisin",
+    "once": "Maksa kerran. Tokenit eivät vanhene.",
+    "email": "Sähköposti kuittia varten",
+    "checking": "Tarkistetaan maksua…",
+    "late": "Maksua käsitellään vielä. Tokenit ilmestyvät tilillesi itsestään.",
+    "unpaid": "Maksua ei suoritettu loppuun."
   },
   "admin": {
     "title": "Sivuston tilastot",
@@ -151,6 +157,7 @@
     "sign_in_required": "Kirjaudu ensin sisään.",
     "google_token_invalid": "Google-kirjautuminen epäonnistui. Yritä uudelleen.",
     "telegram_token_invalid": "Telegram-kirjautuminen epäonnistui. Yritä uudelleen.",
+    "email_invalid": "Anna oikea sähköpostiosoite.",
     "service_unavailable": "Palvelu on tilapäisesti poissa käytöstä. Yritä myöhemmin.",
     "generation_failed": "Tallennetta ei voitu tehdä. Yritä myöhemmin.",
     "voice_unavailable": "Tämä ääni on poistettu.",

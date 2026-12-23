@@ -116,7 +116,13 @@
     "loadFailed": "Nie udało się wczytać cen. Odśwież stronę.",
     "testOrder": "Serwis działa w trybie testowym: zamówienie można potwierdzić bez płacenia.",
     "confirmTest": "Potwierdź płatność testową",
-    "paid": "Gotowe, tokeny są na Twoim koncie."
+    "paid": "Gotowe, tokeny są na Twoim koncie.",
+    "bestValue": "Najkorzystniej",
+    "once": "Płacisz raz. Tokeny nie wygasają.",
+    "email": "E-mail do potwierdzenia",
+    "checking": "Sprawdzamy płatność…",
+    "late": "Płatność jest jeszcze przetwarzana. Tokeny same pojawią się na Twoim koncie.",
+    "unpaid": "Płatność nie została dokończona."
   },
   "admin": {
     "title": "Statystyki serwisu",
@@ -151,6 +157,7 @@
     "sign_in_required": "Najpierw się zaloguj.",
     "google_token_invalid": "Logowanie przez Google nie powiodło się. Spróbuj ponownie.",
     "telegram_token_invalid": "Logowanie przez Telegram nie powiodło się. Spróbuj ponownie.",
+    "email_invalid": "Podaj poprawny adres e-mail.",
     "service_unavailable": "Usługa jest chwilowo niedostępna. Spróbuj później.",
     "generation_failed": "Nie udało się wykonać nagrania. Spróbuj później.",
     "voice_unavailable": "Ten głos został usunięty.",

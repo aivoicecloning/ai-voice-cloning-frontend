@@ -116,7 +116,13 @@
     "loadFailed": "Les tarifs n’ont pas pu être chargés. Actualisez la page.",
     "testOrder": "Ce site fonctionne en mode test : la commande peut être confirmée sans argent.",
     "confirmTest": "Confirmer le paiement test",
-    "paid": "C’est fait, les jetons sont sur votre compte."
+    "paid": "C’est fait, les jetons sont sur votre compte.",
+    "bestValue": "Le plus avantageux",
+    "once": "Payez une seule fois. Les jetons n’expirent pas.",
+    "email": "E-mail pour le reçu",
+    "checking": "Vérification du paiement…",
+    "late": "Le paiement est encore en cours de traitement. Les jetons apparaîtront automatiquement sur votre compte.",
+    "unpaid": "Le paiement n’a pas abouti."
   },
   "admin": {
     "title": "Statistiques du site",
@@ -151,6 +157,7 @@
     "sign_in_required": "Connectez-vous d’abord.",
     "google_token_invalid": "La connexion avec Google a échoué. Veuillez réessayer.",
     "telegram_token_invalid": "La connexion avec Telegram a échoué. Veuillez réessayer.",
+    "email_invalid": "Saisissez une adresse e-mail valide.",
     "service_unavailable": "Le service est momentanément indisponible. Réessayez plus tard.",
     "generation_failed": "L’enregistrement n’a pas pu être fait. Réessayez plus tard.",
     "voice_unavailable": "Cette voix a été supprimée.",

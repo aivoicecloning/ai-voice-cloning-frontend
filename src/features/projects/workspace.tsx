@@ -6,6 +6,7 @@ import { useState } from "react";
 import { Studio } from "@/features/studio/studio";
 import { announceChange } from "@/lib/announce-change";
 import { api, type Project, type Recording, type SavedText, type VoiceOrder } from "@/lib/api";
+import { useUnfinished } from "@/lib/unfinished";
 import { NAME_LENGTH, NameDialog } from "./name-dialog";
 import { ProjectsPanel } from "./projects-panel";
 import { titleOf } from "./title-of";
@@ -39,6 +40,11 @@ export function Workspace({ projects, onProjectsChange }: Props) {
   const [nameRequest, setNameRequest] = useState<NameRequest>();
   const [isBusy, setIsBusy] = useState(false);
   const [error, setError] = useState<unknown>();
+
+  useUnfinished("draft", { textId: draft.textId, text: draft.text, selectedIds }, (kept) => {
+    setDraft({ textId: kept.textId, text: kept.text });
+    setSelectedIds(kept.selectedIds);
+  });
 
   const isExpanded = (id: string) => expansion[id] ?? id === project.id;
   const {

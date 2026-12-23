@@ -116,7 +116,13 @@
     "loadFailed": "Fiyatlar yüklenemedi. Lütfen sayfayı yenileyin.",
     "testOrder": "Bu site deneme modunda çalışıyor: sipariş para ödemeden onaylanabilir.",
     "confirmTest": "Deneme ödemesini onayla",
-    "paid": "Tamam, tokenlar hesabınızda."
+    "paid": "Tamam, tokenlar hesabınızda.",
+    "bestValue": "En avantajlı",
+    "once": "Bir kez ödeyin. Tokenların süresi dolmaz.",
+    "email": "Makbuz için e-posta",
+    "checking": "Ödeme kontrol ediliyor…",
+    "late": "Ödeme hâlâ işleniyor. Tokenlar hesabınıza kendiliğinden eklenecek.",
+    "unpaid": "Ödeme tamamlanmadı."
   },
   "admin": {
     "title": "Site istatistikleri",
@@ -151,6 +157,7 @@
     "sign_in_required": "Lütfen önce giriş yapın.",
     "google_token_invalid": "Google ile giriş başarısız oldu. Lütfen tekrar deneyin.",
     "telegram_token_invalid": "Telegram ile giriş başarısız oldu. Lütfen tekrar deneyin.",
+    "email_invalid": "Geçerli bir e-posta adresi girin.",
     "service_unavailable": "Hizmet geçici olarak kullanılamıyor. Lütfen daha sonra deneyin.",
     "generation_failed": "Kayıt yapılamadı. Lütfen daha sonra deneyin.",
     "voice_unavailable": "Bu ses silindi.",

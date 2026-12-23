@@ -116,7 +116,13 @@
     "loadFailed": "Prices did not load. Please refresh the page.",
     "testOrder": "This site runs in test mode: the order can be confirmed without money.",
     "confirmTest": "Confirm the test payment",
-    "paid": "Done, the tokens are on your account."
+    "paid": "Done, the tokens are on your account.",
+    "bestValue": "Best value",
+    "once": "Pay once. Tokens do not expire.",
+    "email": "Email for the receipt",
+    "checking": "Checking the payment…",
+    "late": "The payment is still being processed. The tokens will appear on your account by themselves.",
+    "unpaid": "The payment was not completed."
   },
   "admin": {
     "title": "Site statistics",
@@ -151,6 +157,7 @@
     "sign_in_required": "Please sign in first.",
     "google_token_invalid": "Google sign-in failed. Please try again.",
     "telegram_token_invalid": "Telegram sign-in failed. Please try again.",
+    "email_invalid": "Enter a correct email address.",
     "service_unavailable": "The service is temporarily unavailable. Please try again later.",
     "generation_failed": "The recording could not be made. Please try again later.",
     "voice_unavailable": "This voice has been deleted.",

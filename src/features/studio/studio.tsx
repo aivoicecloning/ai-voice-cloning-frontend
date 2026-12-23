@@ -5,6 +5,7 @@ import dynamic from "next/dynamic";
 import { useCallback, useEffect, useEffectEvent, useRef, useState, type ReactNode } from "react";
 import { card, field, primaryButton } from "@/components/styles";
 import { useTrack } from "@/features/analytics/track";
+import { usePaywall } from "@/features/pricing/paywall-provider";
 import { useSession } from "@/features/session/session";
 import { SignInDialog } from "@/features/session/sign-in-dialog";
 import { useRouter } from "@/i18n/navigation";
@@ -12,12 +13,13 @@ import { api, type NewRecording, type Recording, type SavedText, type Voice, typ
 import { FREE_LIMITS } from "@/lib/site";
 import { useLanguageNames } from "@/lib/use-language-names";
 import { useLoad } from "@/lib/use-load";
+import { useUnfinished } from "@/lib/unfinished";
 import { CurrentRecording } from "./current-recording";
 import { RecordingList } from "./recording-list";
 import { RecordingSearch } from "./recording-search";
 import { SoundWave } from "./sound-wave";
 import { handOver, takeOver, type StartedRecording } from "./started-recording";
-import { StudioError } from "./studio-error";
+import { isOutOfTokens, StudioError } from "./studio-error";
 import { TextPanel } from "./text-panel";
 import { TokenBadge } from "./token-badge";
 import { isActive, useRecordings } from "./use-recordings";
@@ -82,6 +84,7 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
   } = useRecordings(refreshQuietly, { projectId, textId: project?.textId }, project?.contents);
 
   const router = useRouter();
+  const openPaywall = usePaywall();
   const [voiceId, setVoiceId] = useState<string>();
   const [language, setLanguage] = useState("");
   const [newVoice, setNewVoice] = useState<{ sample?: File }>();
@@ -89,6 +92,11 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
   const [order, setOrder] = useState<Order>();
   const [requestToSignInFor, setRequestToSignInFor] = useState<NewRecording>();
   const [error, setError] = useState<unknown>();
+
+  useUnfinished("speech", { voiceId, language }, (kept) => {
+    setVoiceId(kept.voiceId);
+    setLanguage(kept.language);
+  });
 
   const continueWith = useEffectEvent(({ recording, request }: StartedRecording) => {
     setVoiceId(request.voiceId);
@@ -147,6 +155,7 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
       await action();
     } catch (reason) {
       setError(reason);
+      if (isOutOfTokens(reason)) openPaywall();
     }
   }
 

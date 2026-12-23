@@ -3,12 +3,14 @@
 import { useTranslations } from "next-intl";
 import { useState, type ReactNode } from "react";
 import { Link } from "@/i18n/navigation";
+import { useUnfinished } from "@/lib/unfinished";
 import { Studio } from "./studio";
 
 /** The studio of the home page. Everything made here goes to the default project. */
 export function QuickStudio({ children }: { children: ReactNode }) {
   const t = useTranslations("projects");
   const [text, setText] = useState("");
+  useUnfinished("text", text, setText);
   return (
     <Studio
       text={text}
