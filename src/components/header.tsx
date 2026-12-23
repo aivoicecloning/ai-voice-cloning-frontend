@@ -1,4 +1,5 @@
 import { useTranslations } from "next-intl";
+import icon from "@/app/icon.svg";
 import { AccountMenu } from "@/features/session/account-menu";
 import { Link } from "@/i18n/navigation";
 import { site } from "@/lib/site";
@@ -28,7 +29,7 @@ export function Header() {
       <div className="mx-auto flex h-16 max-w-6xl items-center gap-2 px-4 sm:px-6">
         <Link href="/" className="me-auto flex items-center gap-2 text-lg leading-tight font-semibold tracking-tight">
           {/* eslint-disable-next-line @next/next/no-img-element -- a tiny vector file needs no optimisation */}
-          <img src="/icon.svg" alt="" width={28} height={28} />
+          <img src={icon.src} alt="" width={28} height={28} />
           {site.name}
         </Link>
         <nav aria-label={t("main")} className="me-2 hidden text-[15px] lg:flex">

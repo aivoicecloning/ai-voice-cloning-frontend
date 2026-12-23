@@ -13,13 +13,13 @@ import { absoluteUrl } from "@/lib/seo";
 import { site } from "@/lib/site";
 import { THEME_KEY } from "@/lib/theme";
 import "../globals.css";
+import icon from "../icon.svg";
 
 const onest = Onest({ subsets: ["latin", "cyrillic"], variable: "--font-onest" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: site.name, template: `%s | ${site.name}` },
-  icons: "/icon.svg",
 };
 
 export const viewport: Viewport = {
@@ -46,7 +46,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[locale]">)
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
       </head>
       <body className="font-sans antialiased">
-        <JsonLd data={{ "@type": "Organization", name: site.name, url: site.url, logo: `${site.url}/icon.svg` }} />
+        <JsonLd data={{ "@type": "Organization", name: site.name, url: site.url, logo: site.url + icon.src }} />
         <JsonLd data={{ "@type": "WebSite", name: site.name, url: absoluteUrl(locale, ""), inLanguage: locale }} />
         <a href="#content" className="sr-only focus:not-sr-only focus:absolute focus:z-30 focus:bg-surface focus:p-3">
           {t("skip")}

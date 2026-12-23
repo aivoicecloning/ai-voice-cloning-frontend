@@ -68,3 +68,16 @@ test("the sitemap lists every page and looks like a tree", async ({ page }) => {
   expect(lines).toHaveLength(12 * routing.locales.length);
   expect(lines).toEqual(expect.arrayContaining(["/", "├─ /pricing", "│  ├─ /use-cases/audiobooks", "/ru", "└─ /ru/terms"]));
 });
+
+test("every icon of the website exists", async ({ page, request }) => {
+  await page.goto("/");
+  const linked = await page
+    .locator('link[rel="icon"], link[rel="apple-touch-icon"]')
+    .evaluateAll((links) => links.map((link) => (link as HTMLLinkElement).href));
+  expect(linked).toHaveLength(3);
+  const { icons } = (await (await request.get("/manifest.webmanifest")).json()) as { icons: { src: string }[] };
+  for (const address of [...linked, ...icons.map((icon) => icon.src)]) {
+    const response = await request.get(address);
+    expect(response.headers()["content-type"], address).toMatch(/^image\//);
+  }
+});

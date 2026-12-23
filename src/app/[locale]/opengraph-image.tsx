@@ -1,3 +1,5 @@
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 import { hasLocale } from "next-intl";
 import { ImageResponse } from "next/og";
 import { loadMessages } from "@/i18n/messages";
@@ -13,12 +15,12 @@ export const generateStaticParams = () => routing.locales.map((locale) => ({ loc
 /** The library that draws the image gets the letters of these scripts wrong, their image is in English. */
 const UNSUPPORTED: readonly Locale[] = ["ar", "el", "he", "hi", "km", "lo", "my", "th"];
 
-const BARS = [90, 170, 260, 140, 330, 220, 380, 180, 300, 120, 240, 160, 80];
-
 export default async function OpenGraphImage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const isSupported = hasLocale(routing.locales, locale) && !UNSUPPORTED.includes(locale);
   const { home } = await loadMessages(isSupported ? locale : routing.defaultLocale);
+
+  const logo = await readFile(join(process.cwd(), "src/app/icon.svg"), "base64");
 
   return new ImageResponse(
     <div
@@ -37,11 +39,8 @@ export default async function OpenGraphImage({ params }: { params: Promise<{ loc
         <div style={{ fontSize: 32, opacity: 0.8 }}>{site.name}</div>
         <div style={{ fontSize: 76, lineHeight: 1.1, marginTop: 24 }}>{home.title}</div>
       </div>
-      <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
-        {BARS.map((height, index) => (
-          <div key={index} style={{ width: 16, height, borderRadius: 8, background: "#dfeee4" }} />
-        ))}
-      </div>
+      {/* eslint-disable-next-line @next/next/no-img-element -- this is a picture, not a page */}
+      <img src={`data:image/svg+xml;base64,${logo}`} alt="" width={400} height={400} />
     </div>,
     size,
   );
