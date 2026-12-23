@@ -23,6 +23,7 @@
   },
   "account": {
     "title": "Cuenta",
+    "notSignedIn": "No has iniciado sesión",
     "guest": "Inicia sesión para generar audio. Una cuenta nueva recibe {tokens, number} tokens gratis.",
     "retention": "Las voces guardadas sin iniciar sesión se eliminan a los 30 días.",
     "telegram": "Iniciar sesión con Telegram",

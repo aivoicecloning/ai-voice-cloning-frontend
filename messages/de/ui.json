@@ -23,6 +23,7 @@
   },
   "account": {
     "title": "Konto",
+    "notSignedIn": "Sie sind nicht angemeldet",
     "guest": "Melden Sie sich an, um Texte vertonen zu lassen. Ein neues Konto erhält {tokens, number} kostenlose Token.",
     "retention": "Ohne Anmeldung gespeicherte Stimmen werden nach 30 Tagen gelöscht.",
     "telegram": "Mit Telegram anmelden",

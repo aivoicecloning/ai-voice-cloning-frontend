@@ -64,6 +64,26 @@ test("a guest can delete the data but has nothing to sign out of", async ({ page
   await expect(accountMenu(page).getByRole("button", { name: "Sign out" })).toHaveCount(0);
 });
 
+test("the menu does not offer to sign in until it is known who the person is", async ({ page }) => {
+  await replaceAccount(page, person);
+  let answer = () => {};
+  const isAsked = new Promise<void>((resolve) => (answer = resolve));
+  await page.route(/\/api\/session$/, async (route) => {
+    await isAsked;
+    await route.fallback();
+  });
+  await page.goto("/about");
+  await accountMenu(page).locator("summary").click();
+  await expect(accountMenu(page)).toHaveAttribute("open");
+  await expect(page.getByText("You are not signed in")).toHaveCount(0);
+  answer();
+  await expect(accountMenu(page).getByRole("button", { name: "Sign out" })).toBeVisible();
+  await expect(page.getByText("You are not signed in")).toHaveCount(0);
+
+  await accountMenu(page).getByRole("button", { name: "Sign out" }).click();
+  await expect(accountMenu(page).getByText("You are not signed in")).toBeVisible();
+});
+
 // Telegram does not give an email address.
 for (const [method, account] of Object.entries({ Google: person, Telegram: { ...person, email: null } })) {
   test(`signing out of a ${method} account hides its projects`, async ({ page }) => {

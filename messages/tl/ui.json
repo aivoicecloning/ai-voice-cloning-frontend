@@ -23,6 +23,7 @@
   },
   "account": {
     "title": "Account",
+    "notSignedIn": "Hindi ka naka-sign in",
     "guest": "Mag-sign in para makagawa ng pagsasalita. May {tokens, number} libreng token ang bagong account.",
     "retention": "Ang mga boses na na-save nang hindi naka-sign in ay buburahin pagkatapos ng 30 araw.",
     "telegram": "Mag-sign in gamit ang Telegram",

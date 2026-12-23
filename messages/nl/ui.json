@@ -23,6 +23,7 @@
   },
   "account": {
     "title": "Account",
+    "notSignedIn": "Je bent niet ingelogd",
     "guest": "Log in om audio te maken. Een nieuw account krijgt {tokens, number} gratis tokens.",
     "retention": "Stemmen die zonder inloggen zijn opgeslagen, worden na 30 dagen verwijderd.",
     "telegram": "Inloggen met Telegram",

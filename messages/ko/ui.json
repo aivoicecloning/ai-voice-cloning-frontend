@@ -23,6 +23,7 @@
   },
   "account": {
     "title": "계정",
+    "notSignedIn": "로그인하지 않았습니다",
     "guest": "음성을 만들려면 로그인하세요. 새 계정에는 무료 토큰 {tokens, number}개가 제공됩니다.",
     "retention": "로그인하지 않고 저장한 목소리는 30일 후 삭제됩니다.",
     "telegram": "Telegram으로 로그인",

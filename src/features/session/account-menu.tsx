@@ -12,7 +12,7 @@ const item = "rounded-lg px-2 py-2 text-start transition-colors hover:bg-accent-
 
 export function AccountMenu() {
   const t = useTranslations("account");
-  const { session, isSignedIn, signOut } = useSession();
+  const { session, isSignedIn, isLoaded, signOut } = useSession();
 
   return (
     <Dropdown label={t("title")} trigger={<Icon name="user" />}>
@@ -22,13 +22,14 @@ export function AccountMenu() {
             <p className="font-medium">{session.displayName}</p>
             {session.email && <p className="truncate text-sm text-muted">{session.email}</p>}
           </div>
-        ) : (
+        ) : isLoaded ? (
           <>
+            <p className="font-medium">{t("notSignedIn")}</p>
             <p className="text-[15px]">{t("guest", { tokens: FREE_LIMITS.signUpTokens })}</p>
             <SignInButtons />
             <p className="text-sm text-muted">{t("retention")}</p>
           </>
-        )}
+        ) : null}
         {session && (
           <div className="-mx-2 flex flex-col border-t border-line pt-3 text-[15px]">
             {isSignedIn && (

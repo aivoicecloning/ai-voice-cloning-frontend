@@ -11,7 +11,7 @@ import { SignInButtons } from "./sign-in-buttons";
 export function AccountSettings() {
   const t = useTranslations("account");
   const errorText = useErrorText();
-  const { session, isSignedIn, deleteAccount } = useSession();
+  const { session, isSignedIn, isLoaded, deleteAccount } = useSession();
   const [isDeleting, setIsDeleting] = useState(false);
   const [error, setError] = useState<unknown>();
 
@@ -28,6 +28,7 @@ export function AccountSettings() {
     }
   }
 
+  if (!isLoaded) return null;
   return (
     <div className={`${card} mt-8 grid max-w-xl gap-4 p-6`}>
       {session && isSignedIn ? (
@@ -37,6 +38,7 @@ export function AccountSettings() {
         </div>
       ) : (
         <>
+          <p className="text-lg font-medium">{t("notSignedIn")}</p>
           <p>{t("guest", { tokens: FREE_LIMITS.signUpTokens })}</p>
           <SignInButtons />
           <p className="text-sm text-muted">{t("retention")}</p>

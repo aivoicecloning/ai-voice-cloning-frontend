@@ -8,6 +8,8 @@ type SessionContextValue = {
   /** Null until it is loaded and for visitors who have not done anything yet. */
   session: Session | null;
   isSignedIn: boolean;
+  /** False until it is known whether the person has signed in. */
+  isLoaded: boolean;
   /** Changes together with the account. Only guests have neither an email nor a name, they get "true". */
   account: string | boolean | undefined;
   /** Why the last attempt to sign in failed. */
@@ -31,6 +33,7 @@ export function useSession(): SessionContextValue {
 
 export function SessionProvider({ children }: { children: ReactNode }) {
   const [session, setSession] = useState<Session | null>(null);
+  const [isLoaded, setIsLoaded] = useState(false);
   const [signInError, setSignInError] = useState<unknown>();
   const hasSession = session !== null;
 
@@ -49,7 +52,9 @@ export function SessionProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     // The page works without a session, so a failure here is not shown.
-    refresh().catch(() => {});
+    refresh()
+      .catch(() => {})
+      .finally(() => setIsLoaded(true));
   }, [refresh]);
 
   const account = session?.email ?? session?.displayName ?? session?.isGuest;
@@ -59,6 +64,7 @@ export function SessionProvider({ children }: { children: ReactNode }) {
     () => ({
       session,
       isSignedIn: session !== null && !session.isGuest,
+      isLoaded,
       account,
       signInError,
       setSignInError,
@@ -87,7 +93,7 @@ export function SessionProvider({ children }: { children: ReactNode }) {
         changeSession(null);
       },
     }),
-    [session, account, signInError, hasSession, refresh, changeSession],
+    [session, isLoaded, account, signInError, hasSession, refresh, changeSession],
   );
 
   return <SessionContext value={value}>{children}</SessionContext>;

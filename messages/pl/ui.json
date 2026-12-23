@@ -23,6 +23,7 @@
   },
   "account": {
     "title": "Konto",
+    "notSignedIn": "Nie zalogowano się na konto",
     "guest": "Zaloguj się, aby generować mowę. Nowe konto otrzymuje {tokens, number} darmowych tokenów.",
     "retention": "Głosy zapisane bez logowania są usuwane po 30 dniach.",
     "telegram": "Zaloguj się przez Telegram",

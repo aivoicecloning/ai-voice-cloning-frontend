@@ -23,6 +23,7 @@
   },
   "account": {
     "title": "Konto",
+    "notSignedIn": "Du är inte inloggad",
     "guest": "Logga in för att skapa tal. Ett nytt konto får {tokens, number} gratis tokens.",
     "retention": "Röster som sparats utan inloggning raderas efter 30 dagar.",
     "telegram": "Logga in med Telegram",

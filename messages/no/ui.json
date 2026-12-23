@@ -23,6 +23,7 @@
   },
   "account": {
     "title": "Konto",
+    "notSignedIn": "Du er ikke logget inn",
     "guest": "Logg inn for å lage tale. En ny konto får {tokens, number} gratis tokens.",
     "retention": "Stemmer som er lagret uten innlogging, slettes etter 30 dager.",
     "telegram": "Logg inn med Telegram",
