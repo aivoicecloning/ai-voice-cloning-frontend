@@ -7,6 +7,7 @@ import { Header } from "@/components/header";
 import { JsonLd } from "@/components/json-ld";
 
 import { PageViews } from "@/features/analytics/page-views";
+import { GoogleOneTap } from "@/features/session/google-one-tap";
 import { SessionProvider } from "@/features/session/session";
 import { directionOf, routing } from "@/i18n/routing";
 import { absoluteUrl } from "@/lib/seo";
@@ -53,6 +54,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[locale]">)
         </a>
         <NextIntlClientProvider messages={{ account, admin, dialog, errors, nav, newVoice, pricing, projects, signIn, studio }}>
           <SessionProvider>
+            <GoogleOneTap />
             <Header />
             <main id="content">{children}</main>
           </SessionProvider>

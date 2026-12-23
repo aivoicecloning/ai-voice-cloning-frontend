@@ -13,7 +13,7 @@ Next.js, React and Tailwind CSS.
 - **Speak other languages.** The text is translated, then spoken in the cloned voice.
 - **Work without your own sample.** There are ready voices, a woman's and a man's, in every language.
 - **Give you the file.** Listen to the recording and download it as MP3.
-- **Start for free.** A new account gets 3,000 tokens, one token is one character. There is no subscription.
+- **Start for free.** A new account gets 300 tokens, one token is one character. There is no subscription.
 
 ## Where voice cloning helps
 

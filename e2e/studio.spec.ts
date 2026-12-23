@@ -7,7 +7,7 @@ async function replaceGoogle(page: Page) {
   const recordings: object[] = [];
   const orders: { voiceId: string; text: string }[] = [];
   let isSignedIn = false;
-  const session = () => ({ ...account, balance: 3000 - orders.reduce((sum, { text }) => sum + text.length, 0) });
+  const session = () => ({ ...account, balance: 300 - orders.reduce((sum, { text }) => sum + text.length, 0) });
 
   await page.route("https://accounts.google.com/gsi/client", (route) =>
     route.fulfill({
@@ -16,6 +16,8 @@ async function replaceGoogle(page: Page) {
         let callback;
         window.google = { accounts: { id: {
           initialize: (options) => { callback = options.callback; },
+          prompt: () => {},
+          cancel: () => {},
           renderButton: (parent) => {
             const button = document.createElement("button");
             button.type = "button";
@@ -31,6 +33,10 @@ async function replaceGoogle(page: Page) {
     return route.fulfill({ json: session() });
   });
   await page.route("**/api/session", (route) => (isSignedIn ? route.fulfill({ json: session() }) : route.fallback()));
+  await page.route("**/api/projects", (route) =>
+    route.fulfill({ json: isSignedIn ? [{ id: "default", name: "Default", isDefault: true }] : [] }),
+  );
+  await page.route("**/api/projects/default/texts", (route) => route.fulfill({ json: [] }));
   await page.route(/\/api\/speech(\?|$)/, (route) => {
     if (route.request().method() === "GET")
       return route.fulfill({ json: { items: recordings, total: recordings.length } });
@@ -46,7 +52,7 @@ async function replaceGoogle(page: Page) {
   return orders;
 }
 
-test("a visitor records a voice, signs in and the recording starts by itself", async ({ page }) => {
+test("a visitor records a voice, signs in, the recording starts by itself and the web app opens", async ({ page }) => {
   const orders = await replaceGoogle(page);
   await page.goto("/");
   await page.getByRole("button", { name: "Your voice" }).click();
@@ -76,12 +82,16 @@ test("a visitor records a voice, signs in and the recording starts by itself", a
   expect(orders).toHaveLength(0);
 
   await page.getByRole("button", { name: "Generate speech" }).click();
-  await expect(signIn).toContainText("3,000 free tokens");
+  await expect(signIn).toContainText("300 free tokens");
   await signIn.getByRole("button", { name: "Google" }).click();
 
+  // The recording starts, and the person continues in the web app with the same voice and text.
+  await expect(page).toHaveURL(/\/app$/);
   await expect(signIn).toBeHidden();
-  await expect(page.getByText("Ready to play")).toBeVisible();
-  await expect(page.getByText("2,981 left")).toBeVisible();
+  // The home page stays in the document, but hidden.
+  await expect(page.getByRole("status").filter({ hasText: "Ready to play" })).toBeVisible();
+  await expect(page.getByRole("textbox", { name: "Text" })).toHaveValue("Hello from the test");
+  await expect(page.getByText("281 left").filter({ visible: true })).toBeVisible();
   await expect(voice).toBeChecked();
   expect(orders).toHaveLength(1);
   expect(orders[0]).toMatchObject({ voiceId, text: "Hello from the test" });

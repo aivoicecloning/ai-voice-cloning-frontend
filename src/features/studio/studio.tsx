@@ -7,6 +7,7 @@ import { card, field, primaryButton, secondaryButton } from "@/components/styles
 import { useTrack } from "@/features/analytics/track";
 import { useSession } from "@/features/session/session";
 import { SignInDialog } from "@/features/session/sign-in-dialog";
+import { useRouter } from "@/i18n/navigation";
 import { api, type NewRecording, type Voice } from "@/lib/api";
 import { FREE_LIMITS } from "@/lib/site";
 import { useLanguageNames } from "@/lib/use-language-names";
@@ -15,6 +16,7 @@ import { CurrentRecording } from "./current-recording";
 import { RecordingItem } from "./recording-item";
 import { SavedTexts } from "./saved-texts";
 import { SoundWave } from "./sound-wave";
+import { handOver, takeOver, type StartedRecording } from "./started-recording";
 import { StudioError } from "./studio-error";
 import { TextPanel } from "./text-panel";
 import { isActive, useRecordings } from "./use-recordings";
@@ -53,6 +55,7 @@ export function Studio({ projectId, recordingsNote }: Props) {
     clear: clearRecordings,
   } = useRecordings(refreshQuietly, projectId);
 
+  const router = useRouter();
   const [voiceId, setVoiceId] = useState<string>();
   const [text, setText] = useState("");
   const [language, setLanguage] = useState("");
@@ -62,6 +65,19 @@ export function Studio({ projectId, recordingsNote }: Props) {
   const [order, setOrder] = useState<Order>();
   const [requestToSignInFor, setRequestToSignInFor] = useState<NewRecording>();
   const [error, setError] = useState<unknown>();
+
+  const continueWith = useEffectEvent(({ id, request }: StartedRecording) => {
+    setVoiceId(request.voiceId);
+    setText(request.text);
+    setLanguage(request.language ?? "");
+    setAllowExternal(request.allowExternal);
+    setOrder({ number: (order?.number ?? 0) + 1, request: { ...request, projectId }, recordingId: id });
+  });
+  useEffect(() => {
+    const started = takeOver();
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- the order comes from another page, once
+    if (started) continueWith(started);
+  }, []);
 
   // Another account has other voices and recordings.
   const { reload: reloadVoices } = voices;
@@ -109,7 +125,7 @@ export function Studio({ projectId, recordingsNote }: Props) {
 
   const reloadAfterOrder = () => Promise.all([reloadRecordings(), refresh()]);
 
-  async function generate(request: NewRecording) {
+  async function generate(request: NewRecording, hasJustSignedIn = false) {
     if (!isSignedIn) {
       setSignInError(undefined);
       setRequestToSignInFor(request);
@@ -119,14 +135,21 @@ export function Studio({ projectId, recordingsNote }: Props) {
     setIsSending(true);
     setOrder(next);
     await attempt(async () => {
+      let id: string;
       try {
-        const { id } = await api.createRecording(request);
+        ({ id } = await api.createRecording(request));
         setOrder({ ...next, recordingId: id });
       } catch (reason) {
         setOrder(undefined);
         throw reason;
       }
       track("speech_created");
+      if (hasJustSignedIn && !projectId) {
+        handOver({ id, request });
+        refreshQuietly();
+        router.push("/app");
+        return;
+      }
       await reloadAfterOrder();
     });
     setIsSending(false);
@@ -258,7 +281,7 @@ export function Studio({ projectId, recordingsNote }: Props) {
           cost={requestToSignInFor.text.trim().length}
           onSignedIn={() => {
             setRequestToSignInFor(undefined);
-            void generate(requestToSignInFor);
+            void generate(requestToSignInFor, true);
           }}
           onClose={() => setRequestToSignInFor(undefined)}
         />
