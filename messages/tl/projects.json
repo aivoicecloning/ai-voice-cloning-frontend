@@ -19,7 +19,6 @@
     "deleteTextsConfirm": "Burahin ang mga napiling teksto ({count}) kasama ang lahat ng recording ng mga ito?",
     "showTexts": "Mga teksto ng proyektong “{name}”",
     "merge": "Pagsamahin",
-    "voiceAll": "Bigkasin lahat",
     "voiceSelected": "Bigkasin ang mga napili ({count})",
     "signIn": "Mag-sign in para maitago ang mga teksto at recording sa mga proyekto.",
     "openApp": "Buksan ang app",

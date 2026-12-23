@@ -19,7 +19,6 @@
     "deleteTextsConfirm": "Ausgewählte Texte ({count}) mit allen Aufnahmen löschen?",
     "showTexts": "Texte des Projekts „{name}“",
     "merge": "Zusammenführen",
-    "voiceAll": "Alle vertonen",
     "voiceSelected": "Ausgewählte vertonen ({count})",
     "signIn": "Melden Sie sich an, um Texte und Aufnahmen in Projekten zu ordnen.",
     "openApp": "App öffnen",

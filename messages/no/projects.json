@@ -19,7 +19,6 @@
     "deleteTextsConfirm": "Slette de valgte tekstene ({count}) med alle opptakene?",
     "showTexts": "Tekster i prosjektet «{name}»",
     "merge": "Slå sammen",
-    "voiceAll": "Les inn alle",
     "voiceSelected": "Les inn valgte ({count})",
     "signIn": "Logg inn for å samle tekster og opptak i prosjekter.",
     "openApp": "Åpne appen",

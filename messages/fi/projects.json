@@ -19,7 +19,6 @@
     "deleteTextsConfirm": "Poistetaanko valitut tekstit ({count}) ja kaikki niiden tallenteet?",
     "showTexts": "Projektin ”{name}” tekstit",
     "merge": "Yhdistä",
-    "voiceAll": "Lue kaikki ääneen",
     "voiceSelected": "Lue valitut ääneen ({count})",
     "signIn": "Kirjaudu sisään, niin voit säilyttää tekstit ja tallenteet projekteissa.",
     "openApp": "Avaa sovellus",

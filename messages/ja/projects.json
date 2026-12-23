@@ -19,7 +19,6 @@
     "deleteTextsConfirm": "選択したテキスト ({count}) をすべての録音とともに削除しますか？",
     "showTexts": "プロジェクト「{name}」のテキスト",
     "merge": "結合",
-    "voiceAll": "すべて音声にする",
     "voiceSelected": "選択したものを音声にする ({count})",
     "signIn": "テキストと音声をプロジェクトに保存するには、ログインしてください。",
     "openApp": "アプリを開く",

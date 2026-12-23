@@ -19,7 +19,6 @@
     "deleteTextsConfirm": "Eliminare i testi selezionati ({count}) con tutte le registrazioni?",
     "showTexts": "Testi del progetto «{name}»",
     "merge": "Unisci",
-    "voiceAll": "Trasforma tutti in audio",
     "voiceSelected": "Trasforma i selezionati ({count})",
     "signIn": "Accedi per conservare testi e registrazioni nei progetti.",
     "openApp": "Apri l’app",

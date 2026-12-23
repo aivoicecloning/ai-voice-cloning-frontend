@@ -19,7 +19,6 @@
     "deleteTextsConfirm": "Padam teks yang dipilih ({count}) bersama semua rakamannya?",
     "showTexts": "Teks projek “{name}”",
     "merge": "Gabungkan",
-    "voiceAll": "Suarakan semua",
     "voiceSelected": "Suarakan yang dipilih ({count})",
     "signIn": "Log masuk untuk menyimpan teks dan rakaman dalam projek.",
     "openApp": "Buka aplikasi",

@@ -27,7 +27,7 @@ export function ProjectsApp() {
   if (!projects) return error ? <p className="text-record">{errorText(error)}</p> : null;
   if (projects.length === 0) {
     return (
-      <div className="grid justify-items-start gap-5">
+      <div className="grid justify-items-start gap-5 py-6">
         <p className="text-lg text-muted">{t("signIn")}</p>
         <SignInButtons />
       </div>

@@ -54,19 +54,24 @@ export function VoicePicker({ voices, hasFailed, selectedId, onSelect, onAdd, on
         <h2 id="voices-title" className="text-lg font-semibold">
           {t("voices")}
         </h2>
-        <select
-          aria-label={t("filter")}
-          value={language}
-          onChange={(event) => setLanguage(event.target.value)}
-          className="h-10 max-w-44 rounded-xl border border-line bg-surface px-3 text-[15px]"
-        >
-          <option value="">{t("allLanguages")}</option>
-          {languages.map((code) => (
-            <option key={code} value={code}>
-              {nameOf(code)}
-            </option>
-          ))}
-        </select>
+        <div className="relative">
+          <select
+            aria-label={t("filter")}
+            value={language}
+            onChange={(event) => setLanguage(event.target.value)}
+            className="h-10 max-w-44 appearance-none rounded-xl border border-line bg-surface ps-4 pe-12 text-[15px] text-ellipsis transition-colors hover:border-accent"
+          >
+            <option value="">{t("allLanguages")}</option>
+            {languages.map((code) => (
+              <option key={code} value={code}>
+                {nameOf(code)}
+              </option>
+            ))}
+          </select>
+          <span className="pointer-events-none absolute inset-y-2 end-0 flex w-9 items-center justify-center border-s border-line">
+            <Icon name="chevron" className="size-4" />
+          </span>
+        </div>
       </div>
 
       <div className="-m-1 grid max-h-[23rem] auto-rows-max grid-cols-2 content-start gap-3 overflow-y-auto p-1 @min-[26rem]:grid-cols-3 lg:min-h-[23rem]">

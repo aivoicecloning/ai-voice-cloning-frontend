@@ -19,7 +19,6 @@
     "deleteTextsConfirm": "Supprimer les textes sélectionnés ({count}) et tous leurs enregistrements ?",
     "showTexts": "Textes du projet « {name} »",
     "merge": "Fusionner",
-    "voiceAll": "Tout lire à voix haute",
     "voiceSelected": "Lire la sélection ({count})",
     "signIn": "Connectez-vous pour ranger textes et enregistrements dans des projets.",
     "openApp": "Ouvrir l’application",

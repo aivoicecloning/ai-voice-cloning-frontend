@@ -19,7 +19,6 @@
     "deleteTextsConfirm": "Usunąć zaznaczone teksty ({count}) wraz ze wszystkimi nagraniami?",
     "showTexts": "Teksty projektu „{name}”",
     "merge": "Połącz",
-    "voiceAll": "Odczytaj wszystkie",
     "voiceSelected": "Odczytaj zaznaczone ({count})",
     "signIn": "Zaloguj się, aby przechowywać teksty i nagrania w projektach.",
     "openApp": "Otwórz aplikację",

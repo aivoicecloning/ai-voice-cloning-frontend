@@ -76,8 +76,15 @@ async function replaceAccount(page: Page) {
   const recordingLists: string[] = [];
   await page.route(/\/api\/speech(\?|$)/, (route) => {
     if (route.request().method() === "GET") {
-      recordingLists.push(new URL(route.request().url()).search);
-      return route.fulfill({ json: { items: [], total: 0 } });
+      const { search, searchParams } = new URL(route.request().url());
+      recordingLists.push(search);
+      const textId = searchParams.get("textId");
+      const words = searchParams.get("search") ?? "";
+      const items = texts
+        .filter(({ id }) => !textId || id === textId)
+        .flatMap(({ text, recordings }) => recordings.map((recording) => ({ ...recording, text })))
+        .filter(({ text, voiceName }) => `${text} ${voiceName}`.toLowerCase().includes(words.toLowerCase()));
+      return route.fulfill({ json: { items, total: items.length } });
     }
     const order = route.request().postDataJSON();
     speech.push(order);
@@ -146,6 +153,9 @@ test("a text shows its recordings, and what was typed is not lost", async ({ pag
 
   await panel.getByRole("button", { name: "New text" }).click();
   await expect(editorOf(page)).toHaveValue("");
+  const textMenu = page.getByRole("region", { name: "Text", exact: true }).locator("summary");
+  await textMenu.click();
+  await expect(page.getByText("Open a text file")).toBeVisible();
   await expect(page.getByRole("button", { name: "Save", exact: true })).toBeHidden();
   await editorOf(page).fill("Fifth");
   await page.getByRole("button", { name: "Save", exact: true }).click();
@@ -165,6 +175,10 @@ test("merged texts keep all recordings", async ({ page }) => {
   const panel = panelOf(page);
   const merge = panel.getByRole("button", { name: "Merge" });
   await expect(merge).toBeHidden();
+  // The first text stays opened, only its recordings change.
+  const listed = page.getByRole("region", { name: "Your recordings" }).getByRole("listitem");
+  await panel.getByRole("button", { name: "First", exact: true }).click();
+  await expect(listed).toHaveCount(2);
   await panel.getByRole("checkbox", { name: "First" }).check();
   await expect(merge).toBeDisabled();
   await panel.getByRole("checkbox", { name: "Second" }).check();
@@ -178,23 +192,48 @@ test("merged texts keep all recordings", async ({ page }) => {
     "2. Emma · English",
     "3. James · English",
   ]);
+  await expect(listed).toHaveCount(3);
 
   await panel.getByRole("checkbox", { name: "Fourth" }).check();
   await panel.getByRole("button", { name: "Delete selected texts" }).click();
   await expect(panel.getByRole("checkbox")).toHaveCount(2);
+
+  // Without an opened text the list has the recordings of the whole project.
+  await panel.getByRole("button", { name: "New text" }).click();
+  await panel.getByRole("checkbox", { name: "First" }).check();
+  await panel.getByRole("button", { name: "Delete selected texts" }).click();
+  await expect(panel.getByRole("checkbox")).toHaveCount(1);
+  await expect(listed).toHaveCount(0);
+});
+
+test("every click on a recording in the panel shows it in the list", async ({ page }) => {
+  // So low that the list is below the edge of the screen.
+  await page.setViewportSize({ width: page.viewportSize()!.width, height: 500 });
+  await replaceAccount(page);
+  await page.goto("/app");
+  const inPanel = panelOf(page).getByRole("button", { name: "Emma · English" });
+  const listed = page.getByRole("region", { name: "Your recordings" }).getByRole("listitem").filter({ hasText: "Emma" });
+  await inPanel.click();
+  await expect(listed).toBeInViewport();
+  await page.evaluate(() => window.scrollTo({ top: 0, behavior: "instant" }));
+  await expect(listed).not.toBeInViewport();
+  await inPanel.click();
+  await expect(listed).toBeInViewport();
 });
 
 test("several texts are voiced at once", async ({ page }) => {
   const { orders } = await replaceAccount(page);
   await page.goto("/app");
-  // Only the texts that have no recordings yet.
-  const voiceAll = page.getByRole("button", { name: "Voice all (2)" });
-  await expect(voiceAll).toBeDisabled();
+  const panel = panelOf(page);
+  await panel.getByRole("checkbox", { name: "Third" }).check();
+  await panel.getByRole("checkbox", { name: "Fourth" }).check();
+  const voiceSelected = page.getByRole("button", { name: "Voice selected (2)" });
+  await expect(voiceSelected).toBeDisabled();
   await page.getByRole("radio").first().check({ force: true });
-  await voiceAll.click();
-  await expect(voiceAll).toBeHidden();
+  await voiceSelected.click();
+  await expect(voiceSelected).toBeHidden();
 
-  await panelOf(page).getByRole("checkbox", { name: "Second" }).check();
+  await panel.getByRole("checkbox", { name: "Second" }).check();
   await expect(page.getByText("Costs 6 tokens")).toBeVisible();
   await page.getByRole("button", { name: "Voice selected (1)" }).click();
   await expect(page.getByRole("button", { name: "Generate speech" })).toBeVisible();
@@ -202,6 +241,37 @@ test("several texts are voiced at once", async ({ page }) => {
     { textIds: ["Third", "Fourth"], language: null, allowExternal: false, again: true },
     { textIds: ["Second"] },
   ]);
+});
+
+test("recordings of the whole project are searched", async ({ page }) => {
+  const { recordingLists } = await replaceAccount(page);
+  await page.goto("/app");
+  const listed = page.getByRole("region", { name: "Your recordings" }).getByRole("listitem");
+  const search = page.getByRole("searchbox", { name: "Search: Your recordings" });
+  await panelOf(page).getByRole("button", { name: "First", exact: true }).click();
+  await expect(listed).toHaveCount(2);
+
+  await search.fill("james");
+  await expect(listed).toHaveCount(1);
+  await expect(listed).toContainText("Second");
+  expect(recordingLists.at(-1)).toContain("projectId=default&search=james");
+  await search.fill("nothing like this");
+  await expect(page.getByText("Nothing found")).toBeVisible();
+
+  // A recording that is chosen in the panel is shown even when it was not found.
+  await panelOf(page).getByRole("button", { name: "Emma · English" }).click();
+  await expect(search).toHaveValue("");
+  await expect(listed).toHaveCount(2);
+});
+
+test("the header of the app has links only on wide screens", async ({ page, isMobile }) => {
+  await replaceAccount(page);
+  await page.goto("/app");
+  await expect(page.getByText("3,000 left")).toBeVisible();
+  const links = page.getByRole("banner").getByRole("navigation", { name: "Main menu" }).getByRole("link");
+  if (isMobile) await expect(links).toHaveCount(0);
+  else for (const link of await links.all()) await expect(link).toBeInViewport({ ratio: 1 });
+  await expect(page.getByRole("banner").getByRole("link", { name: "Pricing" })).toHaveCount(isMobile ? 0 : 1);
 });
 
 test("projects and texts are searched", async ({ page, isMobile }) => {

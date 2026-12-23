@@ -12,12 +12,12 @@ import { SoundWave } from "./sound-wave";
 
 type Props = {
   recording: Recording;
-  /** The person has chosen this one in the list of texts. */
-  isChosen: boolean;
+  /** The person has chosen this one in the list of texts. Another object means another click. */
+  chosen: object | undefined;
   onDelete: (id: string) => void;
 };
 
-export function RecordingItem({ recording, isChosen, onDelete }: Props) {
+export function RecordingItem({ recording, chosen, onDelete }: Props) {
   const t = useTranslations("studio");
   const errorText = useErrorText();
   const { nameOf } = useLanguageNames();
@@ -27,11 +27,11 @@ export function RecordingItem({ recording, isChosen, onDelete }: Props) {
   const item = useRef<HTMLLIElement>(null);
 
   useEffect(() => {
-    if (isChosen) item.current?.scrollIntoView({ block: "center", behavior: "smooth" });
-  }, [isChosen]);
+    if (chosen) item.current?.scrollIntoView({ block: "center", behavior: "smooth" });
+  }, [chosen]);
 
   return (
-    <li ref={item} aria-current={isChosen || undefined} className="grid gap-3 py-5 sm:grid-cols-[1fr_20rem] sm:gap-8 aria-current:-mx-3 aria-current:rounded-xl aria-current:bg-accent-soft aria-current:px-3">
+    <li ref={item} aria-current={chosen !== undefined || undefined} className="grid gap-3 py-5 sm:grid-cols-[1fr_20rem] sm:gap-8 aria-current:-mx-3 aria-current:rounded-xl aria-current:bg-accent-soft aria-current:px-3">
       <div className="min-w-0">
         <p className="text-sm text-muted">
           {recording.voiceName} · {nameOf(recording.language)}

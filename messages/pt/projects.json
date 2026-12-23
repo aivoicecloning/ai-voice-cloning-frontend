@@ -19,7 +19,6 @@
     "deleteTextsConfirm": "Excluir os textos selecionados ({count}) com todas as gravações?",
     "showTexts": "Textos do projeto “{name}”",
     "merge": "Juntar",
-    "voiceAll": "Transformar todos em áudio",
     "voiceSelected": "Transformar selecionados ({count})",
     "signIn": "Entre para guardar textos e gravações em projetos.",
     "openApp": "Abrir o aplicativo",

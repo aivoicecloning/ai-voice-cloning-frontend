@@ -19,7 +19,6 @@
     "deleteTextsConfirm": "Xóa các văn bản đã chọn ({count}) cùng mọi bản ghi của chúng?",
     "showTexts": "Văn bản của dự án “{name}”",
     "merge": "Gộp",
-    "voiceAll": "Đọc tất cả",
     "voiceSelected": "Đọc mục đã chọn ({count})",
     "signIn": "Đăng nhập để lưu văn bản và bản ghi trong các dự án.",
     "openApp": "Mở ứng dụng",

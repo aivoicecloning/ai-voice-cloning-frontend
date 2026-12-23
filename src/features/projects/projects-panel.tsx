@@ -51,7 +51,7 @@ export function ProjectsPanel(props: Props) {
   return (
     <nav
       aria-label={t("title")}
-      className={`${card} flex max-h-[45dvh] flex-col gap-3 p-3 lg:sticky lg:top-24 lg:mt-14.5 lg:h-[37rem] lg:max-h-[calc(100dvh-7rem)] lg:self-start`}
+      className={`${card} flex max-h-[45dvh] flex-col gap-3 p-3 lg:sticky lg:top-20 lg:h-[calc(100dvh-6rem)] lg:max-h-none lg:self-start`}
     >
       <div className="flex lg:hidden">
         <ProjectMenu

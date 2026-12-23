@@ -62,6 +62,13 @@ export type NewRecording = {
 
 export type TokenPackage = { id: string; tokens: number; price: number; currency: string };
 
+export type RecordingFilter = {
+  projectId?: string;
+  textId?: string;
+  /** Part of the text, of its translation or of the name of the voice. */
+  search?: string;
+};
+
 type TextKey = Pick<SavedText, "id" | "text">;
 
 type NamedCount = { name: string; count: number };
@@ -140,11 +147,13 @@ export const api = {
     request<Recording[]>("POST", `projects/${projectId}/texts/voice`, { ...order, again: true, ...OWN_SERVERS }),
 
   /** Without a text returns the recordings of the whole project, without a project those of the default one. */
-  getRecordings: (take: number, projectId?: string, textId?: string) =>
-    request<{ items: Recording[]; total: number }>(
-      "GET",
-      `speech?take=${take}${textId ? `&textId=${textId}` : projectId ? `&projectId=${projectId}` : ""}`,
-    ),
+  getRecordings: (take: number, { projectId, textId, search }: RecordingFilter) => {
+    const query = new URLSearchParams({ take: String(take) });
+    if (textId) query.set("textId", textId);
+    else if (projectId) query.set("projectId", projectId);
+    if (search) query.set("search", search);
+    return request<{ items: Recording[]; total: number }>("GET", `speech?${query}`);
+  },
   createRecording: (recording: NewRecording) => request<Recording>("POST", "speech", { ...recording, ...OWN_SERVERS }),
   deleteRecording: (id: string) => request<null>("DELETE", `speech/${id}`),
   audioUrl: (id: string) => `/api/speech/${id}/audio`,

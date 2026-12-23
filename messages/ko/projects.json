@@ -19,7 +19,6 @@
     "deleteTextsConfirm": "선택한 텍스트({count})와 모든 녹음을 삭제할까요?",
     "showTexts": "프로젝트 “{name}”의 텍스트",
     "merge": "합치기",
-    "voiceAll": "모두 음성으로 만들기",
     "voiceSelected": "선택한 항목을 음성으로 만들기 ({count})",
     "signIn": "텍스트와 음성을 프로젝트에 보관하려면 로그인하세요.",
     "openApp": "앱 열기",

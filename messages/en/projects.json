@@ -19,7 +19,6 @@
     "deleteTextsConfirm": "Delete the selected texts ({count}) with all their recordings?",
     "showTexts": "Texts of the project “{name}”",
     "merge": "Merge",
-    "voiceAll": "Voice all",
     "voiceSelected": "Voice selected ({count})",
     "signIn": "Sign in to keep texts and recordings in projects.",
     "openApp": "Open the app",

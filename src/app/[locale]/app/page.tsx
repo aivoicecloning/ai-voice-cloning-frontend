@@ -11,7 +11,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default function AppPage() {
   return (
-    <div className={`${container} min-h-[70dvh] py-10`}>
+    <div className={`${container} min-h-[70dvh] py-4`}>
       <Suspense>
         <ProjectsApp />
       </Suspense>

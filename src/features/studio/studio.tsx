@@ -3,7 +3,7 @@
 import { useTranslations } from "next-intl";
 import dynamic from "next/dynamic";
 import { useCallback, useEffect, useEffectEvent, useRef, useState, type ReactNode } from "react";
-import { card, field, primaryButton, secondaryButton } from "@/components/styles";
+import { card, field, primaryButton } from "@/components/styles";
 import { useTrack } from "@/features/analytics/track";
 import { useSession } from "@/features/session/session";
 import { SignInDialog } from "@/features/session/sign-in-dialog";
@@ -13,7 +13,8 @@ import { FREE_LIMITS } from "@/lib/site";
 import { useLanguageNames } from "@/lib/use-language-names";
 import { useLoad } from "@/lib/use-load";
 import { CurrentRecording } from "./current-recording";
-import { RecordingItem } from "./recording-item";
+import { RecordingList } from "./recording-list";
+import { RecordingSearch } from "./recording-search";
 import { SoundWave } from "./sound-wave";
 import { handOver, takeOver, type StartedRecording } from "./started-recording";
 import { StudioError } from "./studio-error";
@@ -38,11 +39,12 @@ export type StudioProject = {
   id: string;
   /** The opened text. Missing for a new one: then recordings of the whole project are shown. */
   textId?: string;
-  chosenRecordingId?: string;
+  /** Which recordings every text has. The list below the editor is loaded again when it changes. */
+  contents: string;
+  /** A new object for every click in the panel, so that the second one works too. */
+  chosenRecording?: { id: string };
   /** Texts that are voiced together instead of the opened one. */
   selected: SavedText[];
-  /** Texts without recordings. */
-  waiting: SavedText[];
   /** Missing when there is nothing to save. */
   onSave?: () => void;
   onRecordingDeleted: () => Promise<unknown>;
@@ -78,7 +80,7 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
     showMore,
     reload: reloadRecordings,
     clear: clearRecordings,
-  } = useRecordings(refreshQuietly, projectId, project?.textId);
+  } = useRecordings(refreshQuietly, { projectId, textId: project?.textId }, project?.contents);
 
   const router = useRouter();
   const [voiceId, setVoiceId] = useState<string>();
@@ -130,7 +132,6 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
 
   const maxLength = session?.maxCharacters ?? FREE_LIMITS.characters;
   const selected = project?.selected ?? [];
-  const waiting = project?.waiting ?? [];
   const cost = selected.length > 0 ? selected.reduce((sum, { text }) => sum + text.length, 0) : text.trim().length;
   const request = voiceId
     ? { voiceId, text, language: language || null, projectId, textId: project?.textId }
@@ -220,11 +221,21 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
     });
   }
 
+  const list = (
+    <RecordingList
+      recordings={recordings}
+      chosen={project?.chosenRecording}
+      emptyText={t("recordingsEmpty")}
+      onShowMore={hasMore ? showMore : undefined}
+      onDelete={deleteRecording}
+    />
+  );
+
   return (
     <>
-      <TokenBadge cost={voiceId ? cost : undefined} />
+      <TokenBadge cost={voiceId ? cost : undefined} isInHeader={project !== undefined} />
       {children}
-      <div className={`grid gap-4 lg:grid-cols-2 ${project ? "mt-4" : "mt-8"}`}>
+      <div className={`grid gap-4 lg:grid-cols-2 ${project ? "" : "mt-8"}`}>
         <VoicePicker
           voices={voices.data}
           hasFailed={voices.error !== undefined}
@@ -234,7 +245,13 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
           onDelete={deleteVoice}
           onRetry={reloadVoices}
         />
-        <TextPanel text={text} maxLength={maxLength} onChange={onTextChange} onSave={project?.onSave} />
+        <TextPanel
+          text={text}
+          maxLength={maxLength}
+          hasMenu={project !== undefined}
+          onChange={onTextChange}
+          onSave={project?.onSave}
+        />
       </div>
 
       <div className={`${card} mt-4 grid gap-4 p-4 sm:p-5 lg:grid-cols-[15rem_1fr_auto] lg:items-center lg:gap-6`}>
@@ -254,70 +271,54 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
           </select>
         </label>
         <p className="text-[15px] text-muted max-lg:empty:hidden">{language && t("translateHint")}</p>
-        <div className="grid gap-2">
-          {selected.length > 0 ? (
-            <button
-              type="button"
-              onClick={() => voiceTexts(selected)}
-              disabled={!voiceId || isSending}
-              className={mainButton}
-            >
-              {tProjects("voiceSelected", { count: selected.length })}
-            </button>
-          ) : (
-            <button
-              type="button"
-              onClick={() => generate(request!)}
-              disabled={!canGenerate}
-              aria-busy={isGenerating}
-              className={mainButton}
-            >
-              {isGenerating && <SoundWave />}
-              {t(isGenerating ? "generating" : "generate")}
-            </button>
-          )}
-          {selected.length === 0 && waiting.length > 1 && (
-            <button
-              type="button"
-              onClick={() => voiceTexts(waiting)}
-              disabled={!voiceId || isSending}
-              className={secondaryButton}
-            >
-              {tProjects("voiceAll")} ({waiting.length})
-            </button>
-          )}
-        </div>
+        {selected.length > 0 ? (
+          <button
+            type="button"
+            onClick={() => voiceTexts(selected)}
+            disabled={!voiceId || isSending}
+            className={mainButton}
+          >
+            {tProjects("voiceSelected", { count: selected.length })}
+          </button>
+        ) : (
+          <button
+            type="button"
+            onClick={() => generate(request!)}
+            disabled={!canGenerate}
+            aria-busy={isGenerating}
+            className={mainButton}
+          >
+            {isGenerating && <SoundWave />}
+            {t(isGenerating ? "generating" : "generate")}
+          </button>
+        )}
         {order && (isSending || ordered) && (
           <CurrentRecording key={order.number} recording={ordered} />
         )}
         {error !== undefined && <StudioError error={error} className="lg:col-span-3" />}
       </div>
 
-      <section aria-labelledby="recordings-title" className="mt-10">
-        <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
-          <h2 id="recordings-title" className="text-lg font-semibold">
-            {t("recordings")}
-          </h2>
-          {recordingsNote}
-        </div>
-        {recordings.length === 0 ? (
-          <p className="mt-2 text-muted">{t("recordingsEmpty")}</p>
+      <section aria-labelledby="recordings-title" className={project ? "mt-6" : "mt-10"}>
+        {project ? (
+          <RecordingSearch
+            // Another text has another list, so the search starts anew.
+            key={`${project.id} ${project.textId}`}
+            project={project}
+            onFinished={refreshQuietly}
+            onDelete={deleteRecording}
+          >
+            {list}
+          </RecordingSearch>
         ) : (
-          <ul className="mt-2 divide-y divide-line border-y border-line">
-            {recordings.map((recording) => (
-              <RecordingItem
-                key={recording.id}
-                recording={recording}
-                isChosen={recording.id === project?.chosenRecordingId}
-                onDelete={deleteRecording}
-              />
-            ))}
-          </ul>
-        )}
-        {hasMore && (
-          <button type="button" onClick={showMore} className={`${secondaryButton} mt-4`}>
-            {t("more")}
-          </button>
+          <>
+            <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+              <h2 id="recordings-title" className="text-lg font-semibold">
+                {t("recordings")}
+              </h2>
+              {recordingsNote}
+            </div>
+            {list}
+          </>
         )}
       </section>
 

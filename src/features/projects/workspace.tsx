@@ -14,7 +14,7 @@ import { useTexts } from "./use-texts";
 const remember = (projectId: string) => window.history.replaceState(null, "", `?project=${projectId}`);
 
 /** What is in the editor. A new text has no identifier yet. */
-type Draft = { textId?: string; text: string; chosenRecordingId?: string };
+type Draft = { textId?: string; text: string; chosenRecording?: { id: string } };
 
 const NEW_TEXT: Draft = { text: "" };
 
@@ -76,15 +76,16 @@ export function Workspace({ projects, onProjectsChange }: Props) {
   }
 
   /** What was typed is saved before something else takes its place. */
-  const open = (projectId: string, text?: SavedText, chosenRecordingId?: string) =>
+  const open = (projectId: string, text?: SavedText, recordingId?: string) =>
     run(async () => {
+      const chosenRecording = recordingId ? { id: recordingId } : undefined;
       // Another recording of the opened text: what is in the editor stays.
       if (text && text.id === draft.textId) {
-        setDraft({ ...draft, chosenRecordingId });
+        setDraft({ ...draft, chosenRecording });
         return;
       }
       await saveDraft();
-      setDraft(text ? { textId: text.id, text: text.text, chosenRecordingId } : NEW_TEXT);
+      setDraft(text ? { textId: text.id, text: text.text, chosenRecording } : NEW_TEXT);
       if (projectId === project.id) return;
       setSelectedIds([]);
       setExpansion((all) => ({ ...all, [projectId]: true }));
@@ -205,9 +206,9 @@ export function Workspace({ projects, onProjectsChange }: Props) {
             id: project.id,
             // The opened text may have been deleted in another tab.
             textId: stored?.id,
-            chosenRecordingId: draft.chosenRecordingId,
+            contents: ownTexts.map(({ id, recordings }) => [id, ...recordings.map(({ id }) => id)].join()).join(";"),
+            chosenRecording: draft.chosenRecording,
             selected,
-            waiting: ownTexts.filter(({ recordings }) => recordings.length === 0),
             onSave: isUnsaved && !isBusy ? () => run(saveDraft) : undefined,
             onRecordingDeleted: reloadTexts,
             onOrdered: openOrdered,

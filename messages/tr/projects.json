@@ -19,7 +19,6 @@
     "deleteTextsConfirm": "Seçilen metinler ({count}) tüm kayıtlarıyla birlikte silinsin mi?",
     "showTexts": "“{name}” projesinin metinleri",
     "merge": "Birleştir",
-    "voiceAll": "Tümünü seslendir",
     "voiceSelected": "Seçilenleri seslendir ({count})",
     "signIn": "Metinleri ve kayıtları projelerde saklamak için giriş yapın.",
     "openApp": "Uygulamayı aç",

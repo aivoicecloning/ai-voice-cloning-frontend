@@ -19,7 +19,6 @@
     "deleteTextsConfirm": "Geselecteerde teksten ({count}) met alle opnamen verwijderen?",
     "showTexts": "Teksten van het project ‘{name}’",
     "merge": "Samenvoegen",
-    "voiceAll": "Alles laten voorlezen",
     "voiceSelected": "Selectie laten voorlezen ({count})",
     "signIn": "Log in om teksten en opnames in projecten te bewaren.",
     "openApp": "App openen",

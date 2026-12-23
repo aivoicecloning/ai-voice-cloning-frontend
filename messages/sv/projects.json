@@ -19,7 +19,6 @@
     "deleteTextsConfirm": "Radera de valda texterna ({count}) med alla inspelningar?",
     "showTexts": "Texter i projektet ”{name}”",
     "merge": "Slå ihop",
-    "voiceAll": "Läs in alla",
     "voiceSelected": "Läs in valda ({count})",
     "signIn": "Logga in för att samla texter och inspelningar i projekt.",
     "openApp": "Öppna appen",
