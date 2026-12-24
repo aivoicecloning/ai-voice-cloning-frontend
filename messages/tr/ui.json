@@ -153,7 +153,18 @@
     "limitNote": "Her ay tam token sayısıyla başlar, kullanılmayanlar devretmez. Abonelik kendiliğinden yenilenir, istediğiniz zaman iptal edebilirsiniz.",
     "promo": "Promosyon kodu",
     "preparing": "Seçilen paket için ödeme hazırlanıyor…",
-    "preparingHint": "Bu genellikle birkaç saniye sürer."
+    "preparingHint": "Bu genellikle birkaç saniye sürer.",
+    "features": {
+      "cloning": "Ses klonlama",
+      "readyVoices": "Hazır sesler",
+      "languages": "Çeviriyle birlikte 30 dil",
+      "mp3": "MP3 olarak indirme",
+      "allFree": "Ücretsiz plandaki her şey",
+      "voices": "Kendi sesleriniz: {count, number}",
+      "projects": "Projeler: {count, number}",
+      "activeJobs": "Aynı anda kayıt: {count, number}",
+      "severalTexts": "Birden fazla metni tek seferde seslendirme"
+    }
   },
   "admin": {
     "title": "Site istatistikleri",
@@ -180,7 +191,8 @@
     "audio_unreadable": "Bu dosya okunamadı. MP3 veya WAV deneyin.",
     "text_empty": "Önce bir metin girin.",
     "text_too_long": "Metin sınırınızı aşıyor.",
-    "too_many_active_jobs": "Birkaç kayıt zaten hazırlanıyor. Birinin bitmesini bekleyin.",
+    "too_many_active_jobs": "Bir kayıt zaten hazırlanıyor. Bitmesini bekleyin.",
+    "paid_plan_required": "Birden fazla metni tek seferde seslendirme ücretli planlarda sunulur.",
     "insufficient_tokens": "Bu metin için yeterli token yok.",
     "job_in_progress": "Kayıt hâlâ hazırlanıyor.",
     "not_found": "Bulunamadı. Silinmiş olabilir.",

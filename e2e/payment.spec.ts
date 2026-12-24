@@ -2,11 +2,11 @@ import { expect, test, type Page } from "@playwright/test";
 
 const person = { isGuest: false, email: "maria@example.com", displayName: "Maria", balance: 10, maxCharacters: 5000, isAdmin: false, subscription: null };
 const packages = [
-  { id: "start-month", tokens: 50_000, months: 1, price: 5.99, currency: "USD", acceptsPromo: false },
-  { id: "start-year", tokens: 50_000, months: 12, price: 50.32, currency: "USD", acceptsPromo: true },
-  { id: "studio-month", tokens: 700_000, months: 1, price: 39.99, currency: "USD", acceptsPromo: true },
-  { id: "studio-year", tokens: 700_000, months: 12, price: 335.92, currency: "USD", acceptsPromo: true },
-  { id: "payg", tokens: 1_000_000, months: 0, price: 69.99, currency: "USD", acceptsPromo: false },
+  { id: "start-month", tokens: 50_000, months: 1, price: 5.99, currency: "USD", acceptsPromo: false, limits: { voices: 10, projects: 20, activeJobs: 2, severalTexts: true } },
+  { id: "start-year", tokens: 50_000, months: 12, price: 50.32, currency: "USD", acceptsPromo: true, limits: { voices: 10, projects: 20, activeJobs: 2, severalTexts: true } },
+  { id: "studio-month", tokens: 700_000, months: 1, price: 39.99, currency: "USD", acceptsPromo: true, limits: { voices: 20, projects: 100, activeJobs: 3, severalTexts: true } },
+  { id: "studio-year", tokens: 700_000, months: 12, price: 335.92, currency: "USD", acceptsPromo: true, limits: { voices: 20, projects: 100, activeJobs: 3, severalTexts: true } },
+  { id: "payg", tokens: 1_000_000, months: 0, price: 69.99, currency: "USD", acceptsPromo: false, limits: { voices: 20, projects: 100, activeJobs: 3, severalTexts: true } },
 ];
 const TEXT = "This text costs more than there is";
 
@@ -456,4 +456,22 @@ test("a subscription is shown in the account and can be canceled", async ({ page
   await page.getByRole("button", { name: "Cancel subscription" }).click();
   await expect(page.getByText("Works until Jan 24, 2027")).toBeVisible();
   await expect(page.getByRole("button", { name: "Cancel subscription" })).toHaveCount(0);
+});
+
+test("the pricing page says what comes with every plan", async ({ page }) => {
+  await replacePayments(page);
+  await page.goto("/pricing");
+  const free = page.locator("main div").filter({ has: page.getByRole("heading", { name: "To try" }) }).last();
+  await expect(free.getByRole("listitem")).toHaveText([
+    "Voice cloning", "Ready voices", "30 languages with translation", "Download as MP3",
+    "Your own voices: 2", "Projects: 3", "Simultaneous recordings: 1",
+  ]);
+  const paid = (voices: number, projects: number, recordings: number) => [
+    "Everything in Free", `Your own voices: ${voices}`, `Projects: ${projects}`, `Simultaneous recordings: ${recordings}`,
+    "Voicing several texts at once",
+  ];
+  const featuresOf = (plan: string) => page.locator(`label:has(input[value=${plan}])`).getByRole("listitem");
+  await expect(featuresOf("start")).toHaveText(paid(10, 20, 2));
+  await expect(featuresOf("studio")).toHaveText(paid(20, 100, 3));
+  await expect(featuresOf("payg")).toHaveText(paid(20, 100, 3));
 });

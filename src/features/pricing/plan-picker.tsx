@@ -4,6 +4,7 @@ import { useTranslations } from "next-intl";
 import { useState } from "react";
 import { field, primaryButton } from "@/components/styles";
 import type { TokenPackage } from "@/lib/api";
+import { Features } from "./features";
 import { findBestValue, findYearDiscount, groupPlans, isSubscription, offerOf, planNameOf, type Choice, type Period } from "./plans";
 import { useOfferTexts } from "./use-offer-texts";
 
@@ -11,13 +12,15 @@ type Props = {
   packages: TokenPackage[];
   /** What was chosen before, if the window is shown again. */
   initial?: Choice;
+  /** The page has room to say what comes with every plan. */
+  hasFeatures?: boolean;
   onBuy: (choice: Choice) => void;
 };
 
 const PERIODS: Period[] = ["month", "year"];
 
 /** Subscriptions and the single purchase side by side, one button for all of them. */
-export function PlanPicker({ packages, initial, onBuy }: Props) {
+export function PlanPicker({ packages, initial, hasFeatures, onBuy }: Props) {
   const t = useTranslations("pricing");
   const tErrors = useTranslations("errors");
   const { numbers, describeName, describeTokens, formatPrice } = useOfferTexts();
@@ -76,7 +79,7 @@ export function PlanPicker({ packages, initial, onBuy }: Props) {
           const offered = offerOf(one, period);
           const { price, currency, months } = offered;
           return (
-            <li key={one.name} className="grid">
+            <li key={one.name} className="grid min-w-0">
               <label className="relative flex cursor-pointer flex-col rounded-2xl border border-line bg-surface p-4 transition-colors hover:border-accent has-checked:border-accent has-checked:bg-accent-soft has-focus-visible:outline-2 has-focus-visible:outline-accent max-sm:grid max-sm:grid-cols-[minmax(min-content,1fr)_auto] max-sm:gap-x-3 sm:p-5">
                 <input
                   type="radio"
@@ -93,12 +96,18 @@ export function PlanPicker({ packages, initial, onBuy }: Props) {
                 )}
                 <span className="text-lg font-medium">{describeName(one.name)}</span>
                 <span className="max-sm:text-end sm:mt-2">
-                  <span className="text-2xl font-semibold tabular-nums sm:text-3xl">
+                  <span className="text-2xl font-semibold tabular-nums max-[359px]:text-xl lg:text-3xl">
                     {formatPrice(price / Math.max(months, 1), currency)}
                   </span>
                   {months > 0 && <span className="inline-block text-sm text-muted">&nbsp;{t("perMonth")}</span>}
                 </span>
                 <span className="max-sm:col-span-full max-sm:text-sm sm:mt-3">{describeTokens(offered)}</span>
+                {/* Prices loaded just before an update of the server do not have it. */}
+                {hasFeatures && offered.limits && (
+                  <span className="mt-4 max-sm:col-span-full">
+                    <Features limits={offered.limits} />
+                  </span>
+                )}
               </label>
             </li>
           );

@@ -153,7 +153,18 @@
     "limitNote": "Nagsisimula ang bawat buwan sa buong bilang ng token, at hindi naililipat ang hindi nagamit. Kusang nagre-renew ang subscription at puwede mo itong kanselahin anumang oras.",
     "promo": "Promo code",
     "preparing": "Inihahanda ang bayad para sa napiling package…",
-    "preparingHint": "Karaniwang ilang segundo lang ito."
+    "preparingHint": "Karaniwang ilang segundo lang ito.",
+    "features": {
+      "cloning": "Voice cloning",
+      "readyVoices": "Mga handa nang boses",
+      "languages": "30 wika na may pagsasalin",
+      "mp3": "I-download bilang MP3",
+      "allFree": "Lahat ng nasa libreng plan",
+      "voices": "Sarili mong mga boses: {count, number}",
+      "projects": "Mga proyekto: {count, number}",
+      "activeJobs": "Sabay-sabay na recording: {count, number}",
+      "severalTexts": "Pagbigkas ng ilang teksto nang sabay"
+    }
   },
   "admin": {
     "title": "Estadistika ng site",
@@ -180,7 +191,8 @@
     "audio_unreadable": "Hindi mabasa ang file na ito. Subukan ang MP3 o WAV.",
     "text_empty": "Maglagay muna ng teksto.",
     "text_too_long": "Lampas sa limitasyon mo ang teksto.",
-    "too_many_active_jobs": "May ilang recording na ginagawa pa. Hintaying matapos ang isa.",
+    "too_many_active_jobs": "May recording na ginagawa pa. Hintaying matapos ito.",
+    "paid_plan_required": "Ang pagbigkas ng ilang teksto nang sabay ay nasa mga bayad na plan.",
     "insufficient_tokens": "Kulang ang mga token para sa tekstong ito.",
     "job_in_progress": "Ginagawa pa ang recording.",
     "not_found": "Hindi nahanap. Baka nabura na ito.",

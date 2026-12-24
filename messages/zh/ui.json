@@ -153,7 +153,18 @@
     "limitNote": "每月都会重新获得全部代币，未用完的不会累积。订阅自动续订，可随时取消。",
     "promo": "优惠码",
     "preparing": "正在为所选套餐准备付款…",
-    "preparingHint": "通常只需几秒钟。"
+    "preparingHint": "通常只需几秒钟。",
+    "features": {
+      "cloning": "声音克隆",
+      "readyVoices": "现成的声音",
+      "languages": "30 种语言，含翻译",
+      "mp3": "下载 MP3",
+      "allFree": "免费版的全部功能",
+      "voices": "自己的声音：{count, number}",
+      "projects": "项目：{count, number}",
+      "activeJobs": "同时生成的录音：{count, number}",
+      "severalTexts": "一次为多个文本生成语音"
+    }
   },
   "admin": {
     "title": "网站统计",
@@ -180,7 +191,8 @@
     "audio_unreadable": "无法读取此文件。请尝试 MP3 或 WAV。",
     "text_empty": "请先输入文本。",
     "text_too_long": "文本超出了你的限制。",
-    "too_many_active_jobs": "已有几段录音正在处理。请等其中一段完成。",
+    "too_many_active_jobs": "已有一段录音正在处理。请等它完成。",
+    "paid_plan_required": "一次为多个文本生成语音需要付费方案。",
     "insufficient_tokens": "代币不足，无法朗读这段文本。",
     "job_in_progress": "录音仍在生成中。",
     "not_found": "未找到，可能已被删除。",

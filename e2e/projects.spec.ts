@@ -648,6 +648,19 @@ test("several texts are voiced at once", async ({ page }) => {
   ]);
 });
 
+test("without a paid plan several texts are not voiced, and the plans are one click away", async ({ page }) => {
+  await replaceAccount(page);
+  await page.route("**/texts/voice", (route) => route.fulfill({ status: 402, json: { code: "paid_plan_required" } }));
+  await page.goto("/app");
+  await panelOf(page).getByRole("checkbox", { name: "Third" }).check();
+  await panelOf(page).getByRole("checkbox", { name: "Fourth" }).check();
+  await page.getByRole("radio").first().check({ force: true });
+  await page.getByRole("button", { name: "Voice selected (2)" }).click();
+  const alert = page.getByRole("alert").filter({ hasText: "Voicing several texts at once is available on paid plans." });
+  await alert.getByRole("button").click();
+  await expect(page.getByRole("dialog")).toBeVisible();
+});
+
 test("recordings are called after their text, also when it gets another name", async ({ page }) => {
   await replaceAccount(page);
   await page.goto("/app");

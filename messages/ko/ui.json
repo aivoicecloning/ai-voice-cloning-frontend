@@ -153,7 +153,18 @@
     "limitNote": "매달 전체 토큰이 새로 제공되며 쓰지 않은 토큰은 이월되지 않습니다. 구독은 자동으로 갱신되고 언제든지 해지할 수 있습니다.",
     "promo": "프로모션 코드",
     "preparing": "선택한 요금제의 결제를 준비하는 중…",
-    "preparingHint": "보통 몇 초 정도 걸립니다."
+    "preparingHint": "보통 몇 초 정도 걸립니다.",
+    "features": {
+      "cloning": "음성 복제",
+      "readyVoices": "기본 제공 목소리",
+      "languages": "30개 언어와 번역",
+      "mp3": "MP3로 다운로드",
+      "allFree": "무료 요금제의 모든 기능",
+      "voices": "내 목소리: {count, number}",
+      "projects": "프로젝트: {count, number}",
+      "activeJobs": "동시에 만드는 음성: {count, number}",
+      "severalTexts": "여러 텍스트를 한 번에 음성으로 만들기"
+    }
   },
   "admin": {
     "title": "사이트 통계",
@@ -180,7 +191,8 @@
     "audio_unreadable": "파일을 읽지 못했습니다. MP3나 WAV로 시도해 보세요.",
     "text_empty": "먼저 텍스트를 입력하세요.",
     "text_too_long": "텍스트가 한도를 넘었습니다.",
-    "too_many_active_jobs": "여러 음성을 처리하고 있습니다. 하나가 끝날 때까지 기다려 주세요.",
+    "too_many_active_jobs": "이미 음성을 처리하고 있습니다. 끝날 때까지 기다려 주세요.",
+    "paid_plan_required": "여러 텍스트를 한 번에 음성으로 만드는 기능은 유료 요금제에서 쓸 수 있습니다.",
     "insufficient_tokens": "이 텍스트에 필요한 토큰이 부족합니다.",
     "job_in_progress": "음성을 아직 만들고 있습니다.",
     "not_found": "찾을 수 없습니다. 삭제됐을 수 있습니다.",

@@ -18,4 +18,11 @@ export const author = {
 };
 
 /** Mirrors the Billing and Speech settings of the backend. */
-export const FREE_LIMITS = { signUpTokens: 300, characters: 5000 };
+export const FREE_LIMITS = {
+  signUpTokens: 300,
+  characters: 5000,
+  voices: 2,
+  projects: 3,
+  activeJobs: 1,
+  severalTexts: false,
+};

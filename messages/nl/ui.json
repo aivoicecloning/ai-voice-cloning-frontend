@@ -153,7 +153,18 @@
     "limitNote": "Elke maand begint met het volledige aantal tokens, ongebruikte gaan niet mee. Het abonnement wordt vanzelf verlengd en je kunt het altijd opzeggen.",
     "promo": "Kortingscode",
     "preparing": "Betaling voor het gekozen pakket voorbereiden…",
-    "preparingHint": "Dit duurt meestal een paar seconden."
+    "preparingHint": "Dit duurt meestal een paar seconden.",
+    "features": {
+      "cloning": "Stem klonen",
+      "readyVoices": "Kant-en-klare stemmen",
+      "languages": "30 talen met vertaling",
+      "mp3": "Downloaden als MP3",
+      "allFree": "Alles van het gratis pakket",
+      "voices": "Eigen stemmen: {count, number}",
+      "projects": "Projecten: {count, number}",
+      "activeJobs": "Opnames tegelijk: {count, number}",
+      "severalTexts": "Meerdere teksten tegelijk laten voorlezen"
+    }
   },
   "admin": {
     "title": "Statistieken van de site",
@@ -180,7 +191,8 @@
     "audio_unreadable": "Dit bestand kon niet worden gelezen. Probeer MP3 of WAV.",
     "text_empty": "Voer eerst een tekst in.",
     "text_too_long": "De tekst is langer dan je limiet.",
-    "too_many_active_jobs": "Er lopen al meerdere opnames. Wacht tot er een klaar is.",
+    "too_many_active_jobs": "Er loopt al een opname. Wacht tot die klaar is.",
+    "paid_plan_required": "Meerdere teksten tegelijk laten voorlezen kan met een betaald pakket.",
     "insufficient_tokens": "Niet genoeg tokens voor deze tekst.",
     "job_in_progress": "De opname wordt nog gemaakt.",
     "not_found": "Niet gevonden. Misschien is het verwijderd.",

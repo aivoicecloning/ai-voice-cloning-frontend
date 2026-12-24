@@ -153,7 +153,18 @@
     "limitNote": "Chaque mois commence avec tous les jetons, ceux qui restent ne sont pas reportés. L’abonnement se renouvelle tout seul et peut être résilié à tout moment.",
     "promo": "Code promo",
     "preparing": "Préparation du paiement du forfait choisi…",
-    "preparingHint": "Cela prend généralement quelques secondes."
+    "preparingHint": "Cela prend généralement quelques secondes.",
+    "features": {
+      "cloning": "Clonage de voix",
+      "readyVoices": "Voix prêtes à l’emploi",
+      "languages": "30 langues avec traduction",
+      "mp3": "Téléchargement en MP3",
+      "allFree": "Tout ce qui est gratuit",
+      "voices": "Vos propres voix : {count, number}",
+      "projects": "Projets : {count, number}",
+      "activeJobs": "Enregistrements en même temps : {count, number}",
+      "severalTexts": "Lecture de plusieurs textes à la fois"
+    }
   },
   "admin": {
     "title": "Statistiques du site",
@@ -180,7 +191,8 @@
     "audio_unreadable": "Ce fichier n’a pas pu être lu. Essayez MP3 ou WAV.",
     "text_empty": "Saisissez d’abord un texte.",
     "text_too_long": "Le texte dépasse votre limite.",
-    "too_many_active_jobs": "Plusieurs enregistrements sont déjà en cours. Attendez que l’un d’eux soit terminé.",
+    "too_many_active_jobs": "Un enregistrement est déjà en cours. Attendez qu’il soit terminé.",
+    "paid_plan_required": "La lecture de plusieurs textes à la fois est réservée aux offres payantes.",
     "insufficient_tokens": "Pas assez de jetons pour ce texte.",
     "job_in_progress": "L’enregistrement est encore en cours.",
     "not_found": "Introuvable. L’élément a peut-être été supprimé.",

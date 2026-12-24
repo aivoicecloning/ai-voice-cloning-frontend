@@ -153,7 +153,18 @@
     "limitNote": "Cada mês começa com todos os tokens, e os não usados não se acumulam. A assinatura se renova sozinha e você pode cancelá-la quando quiser.",
     "promo": "Código promocional",
     "preparing": "Preparando o pagamento do plano escolhido…",
-    "preparingHint": "Isso costuma levar alguns segundos."
+    "preparingHint": "Isso costuma levar alguns segundos.",
+    "features": {
+      "cloning": "Clonagem de voz",
+      "readyVoices": "Vozes prontas",
+      "languages": "30 idiomas com tradução",
+      "mp3": "Download em MP3",
+      "allFree": "Tudo do plano gratuito",
+      "voices": "Vozes próprias: {count, number}",
+      "projects": "Projetos: {count, number}",
+      "activeJobs": "Gravações ao mesmo tempo: {count, number}",
+      "severalTexts": "Transformar vários textos de uma vez"
+    }
   },
   "admin": {
     "title": "Estatísticas do site",
@@ -180,7 +191,8 @@
     "audio_unreadable": "Não foi possível ler este arquivo. Tente MP3 ou WAV.",
     "text_empty": "Primeiro digite um texto.",
     "text_too_long": "O texto passa do seu limite.",
-    "too_many_active_jobs": "Já há várias gravações em andamento. Espere uma delas terminar.",
+    "too_many_active_jobs": "Já há uma gravação em andamento. Espere ela terminar.",
+    "paid_plan_required": "Transformar vários textos de uma vez está disponível nos planos pagos.",
     "insufficient_tokens": "Não há tokens suficientes para este texto.",
     "job_in_progress": "A gravação ainda está sendo feita.",
     "not_found": "Não encontrado. Pode ter sido excluído.",

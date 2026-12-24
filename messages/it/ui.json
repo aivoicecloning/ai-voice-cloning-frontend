@@ -153,7 +153,18 @@
     "limitNote": "Ogni mese inizia con tutti i token, quelli non usati non si accumulano. L’abbonamento si rinnova da solo e puoi disdirlo in qualsiasi momento.",
     "promo": "Codice promozionale",
     "preparing": "Preparazione del pagamento per il piano scelto…",
-    "preparingHint": "Di solito richiede qualche secondo."
+    "preparingHint": "Di solito richiede qualche secondo.",
+    "features": {
+      "cloning": "Clonazione della voce",
+      "readyVoices": "Voci già pronte",
+      "languages": "30 lingue con traduzione",
+      "mp3": "Download in MP3",
+      "allFree": "Tutto ciò che è gratis",
+      "voices": "Voci tue: {count, number}",
+      "projects": "Progetti: {count, number}",
+      "activeJobs": "Registrazioni in contemporanea: {count, number}",
+      "severalTexts": "Lettura di più testi insieme"
+    }
   },
   "admin": {
     "title": "Statistiche del sito",
@@ -180,7 +191,8 @@
     "audio_unreadable": "Impossibile leggere questo file. Prova con MP3 o WAV.",
     "text_empty": "Prima inserisci un testo.",
     "text_too_long": "Il testo supera il tuo limite.",
-    "too_many_active_jobs": "Ci sono già diverse registrazioni in corso. Attendi che una finisca.",
+    "too_many_active_jobs": "C’è già una registrazione in corso. Attendi che finisca.",
+    "paid_plan_required": "La lettura di più testi insieme è disponibile nei piani a pagamento.",
     "insufficient_tokens": "Non hai abbastanza token per questo testo.",
     "job_in_progress": "La registrazione è ancora in corso.",
     "not_found": "Non trovato. Potrebbe essere stato eliminato.",

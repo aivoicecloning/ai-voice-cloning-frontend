@@ -153,7 +153,18 @@
     "limitNote": "Every month starts with the full number of tokens, unused ones do not carry over. The subscription renews by itself, you can cancel it at any time.",
     "promo": "Promo code",
     "preparing": "Preparing payment for the selected plan…",
-    "preparingHint": "This usually takes a few seconds."
+    "preparingHint": "This usually takes a few seconds.",
+    "features": {
+      "cloning": "Voice cloning",
+      "readyVoices": "Ready voices",
+      "languages": "30 languages with translation",
+      "mp3": "Download as MP3",
+      "allFree": "Everything in Free",
+      "voices": "Your own voices: {count, number}",
+      "projects": "Projects: {count, number}",
+      "activeJobs": "Simultaneous recordings: {count, number}",
+      "severalTexts": "Voicing several texts at once"
+    }
   },
   "admin": {
     "title": "Site statistics",
@@ -180,7 +191,8 @@
     "audio_unreadable": "This file could not be read. Try MP3 or WAV.",
     "text_empty": "Enter a text first.",
     "text_too_long": "The text is longer than your limit.",
-    "too_many_active_jobs": "Several recordings are already in progress. Wait until one of them is finished.",
+    "too_many_active_jobs": "A recording is already in progress. Wait until it is finished.",
+    "paid_plan_required": "Voicing several texts at once is available on paid plans.",
     "insufficient_tokens": "Not enough tokens for this text.",
     "job_in_progress": "The recording is still being made.",
     "not_found": "Not found. It may have been deleted.",

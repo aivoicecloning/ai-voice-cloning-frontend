@@ -153,7 +153,18 @@
     "limitNote": "Jeder Monat beginnt mit der vollen Zahl an Token, nicht genutzte verfallen. Das Abo verlängert sich automatisch und ist jederzeit kündbar.",
     "promo": "Gutscheincode",
     "preparing": "Zahlung für den gewählten Tarif wird vorbereitet …",
-    "preparingHint": "Das dauert in der Regel ein paar Sekunden."
+    "preparingHint": "Das dauert in der Regel ein paar Sekunden.",
+    "features": {
+      "cloning": "Stimmen klonen",
+      "readyVoices": "Fertige Stimmen",
+      "languages": "30 Sprachen mit Übersetzung",
+      "mp3": "Download als MP3",
+      "allFree": "Alles aus dem kostenlosen Tarif",
+      "voices": "Eigene Stimmen: {count, number}",
+      "projects": "Projekte: {count, number}",
+      "activeJobs": "Aufnahmen gleichzeitig: {count, number}",
+      "severalTexts": "Mehrere Texte auf einmal vertonen"
+    }
   },
   "admin": {
     "title": "Website-Statistik",
@@ -180,7 +191,8 @@
     "audio_unreadable": "Diese Datei konnte nicht gelesen werden. Versuchen Sie MP3 oder WAV.",
     "text_empty": "Geben Sie zuerst einen Text ein.",
     "text_too_long": "Der Text ist länger als Ihr Limit.",
-    "too_many_active_jobs": "Es laufen bereits mehrere Aufnahmen. Warten Sie, bis eine davon fertig ist.",
+    "too_many_active_jobs": "Es läuft bereits eine Aufnahme. Warten Sie, bis sie fertig ist.",
+    "paid_plan_required": "Mehrere Texte auf einmal vertonen Sie mit einem bezahlten Tarif.",
     "insufficient_tokens": "Nicht genug Token für diesen Text.",
     "job_in_progress": "Die Aufnahme wird noch erstellt.",
     "not_found": "Nicht gefunden. Möglicherweise wurde es gelöscht.",

@@ -3,6 +3,7 @@ import { findBestValue, findYearDiscount, groupPlans, isSubscription, offerOf } 
 
 const offer = (id: string, tokens: number, months: number, price: number) => ({
   id, tokens, months, price, currency: "USD", acceptsPromo: false,
+  limits: { voices: 20, projects: 100, activeJobs: 3, severalTexts: true },
 });
 const plans = groupPlans([
   offer("start-month", 50_000, 1, 5.99),

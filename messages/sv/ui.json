@@ -153,7 +153,18 @@
     "limitNote": "Varje månad börjar med alla tokens, och oanvända följer inte med. Abonnemanget förnyas av sig självt och du kan säga upp det när som helst.",
     "promo": "Rabattkod",
     "preparing": "Förbereder betalningen för det valda paketet…",
-    "preparingHint": "Det tar oftast några sekunder."
+    "preparingHint": "Det tar oftast några sekunder.",
+    "features": {
+      "cloning": "Röstkloning",
+      "readyVoices": "Färdiga röster",
+      "languages": "30 språk med översättning",
+      "mp3": "Ladda ner som MP3",
+      "allFree": "Allt i gratisplanen",
+      "voices": "Egna röster: {count, number}",
+      "projects": "Projekt: {count, number}",
+      "activeJobs": "Inspelningar samtidigt: {count, number}",
+      "severalTexts": "Inläsning av flera texter på en gång"
+    }
   },
   "admin": {
     "title": "Webbplatsens statistik",
@@ -180,7 +191,8 @@
     "audio_unreadable": "Filen kunde inte läsas. Prova MP3 eller WAV.",
     "text_empty": "Skriv först en text.",
     "text_too_long": "Texten är längre än din gräns.",
-    "too_many_active_jobs": "Flera inspelningar pågår redan. Vänta tills en av dem är klar.",
+    "too_many_active_jobs": "En inspelning pågår redan. Vänta tills den är klar.",
+    "paid_plan_required": "Inläsning av flera texter på en gång ingår i betalplanerna.",
     "insufficient_tokens": "Det räcker inte med tokens för den här texten.",
     "job_in_progress": "Inspelningen görs fortfarande.",
     "not_found": "Hittades inte. Den kan ha raderats.",

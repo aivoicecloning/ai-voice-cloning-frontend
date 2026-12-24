@@ -6,6 +6,7 @@ import { Suspense } from "react";
 import { Faq } from "@/components/faq";
 import { BreadcrumbJsonLd } from "@/components/json-ld";
 import { card, container, secondaryButton } from "@/components/styles";
+import { Features } from "@/features/pricing/features";
 import { Packages } from "@/features/pricing/packages";
 import { Link } from "@/i18n/navigation";
 import { pageMetadata } from "@/lib/seo";
@@ -34,12 +35,13 @@ export default function PricingPage() {
       />
       <h1 className="text-4xl font-semibold sm:text-5xl">{pricingPage.title}</h1>
       <p className="mt-4 max-w-2xl text-lg text-muted">{pricingPage.lead}</p>
-      <div className="mt-12 grid items-start gap-4 lg:grid-cols-[1fr_3fr]">
+      <div className="mt-12 grid gap-4 lg:grid-cols-[1fr_3fr]">
         <div className={`${card} flex flex-col p-6`}>
           <h2 className="text-lg font-medium">{t("freeName")}</h2>
           <p className="mt-3 text-4xl font-semibold">{t("free")}</p>
-          <p className="mt-3 mb-6">{t("freeTokens", { tokens: FREE_LIMITS.signUpTokens })}</p>
-          <Link href="/" className={`${secondaryButton} mt-auto`}>
+          <p className="mt-3 mb-4">{t("freeTokens", { tokens: FREE_LIMITS.signUpTokens })}</p>
+          <Features limits={FREE_LIMITS} isFree />
+          <Link href="/" className={`${secondaryButton} mt-6 lg:mt-auto`}>
             {t("freeName")}
           </Link>
         </div>

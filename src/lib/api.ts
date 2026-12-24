@@ -85,6 +85,9 @@ export type NewRecording = {
   textId?: string;
 };
 
+/** What a person may do besides spending tokens. */
+export type PlanLimits = { voices: number; projects: number; activeJobs: number; severalTexts: boolean };
+
 export type TokenPackage = {
   id: string;
   /** Every month for a subscription. */
@@ -94,6 +97,7 @@ export type TokenPackage = {
   price: number;
   currency: string;
   acceptsPromo: boolean;
+  limits: PlanLimits;
 };
 
 export type NewOrder = {

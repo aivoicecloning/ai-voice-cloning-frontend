@@ -153,7 +153,18 @@
     "limitNote": "毎月、すべてのトークンが新しく付与されます。使わなかった分は繰り越されません。自動で更新され、いつでも解約できます。",
     "promo": "プロモコード",
     "preparing": "選択したプランのお支払いを準備しています…",
-    "preparingHint": "通常は数秒で完了します。"
+    "preparingHint": "通常は数秒で完了します。",
+    "features": {
+      "cloning": "音声クローン",
+      "readyVoices": "用意された声",
+      "languages": "30 言語、翻訳付き",
+      "mp3": "MP3 でダウンロード",
+      "allFree": "無料プランのすべて",
+      "voices": "自分の声: {count, number}",
+      "projects": "プロジェクト: {count, number}",
+      "activeJobs": "同時に作成できる音声: {count, number}",
+      "severalTexts": "複数のテキストをまとめて音声化"
+    }
   },
   "admin": {
     "title": "サイトの統計",
@@ -180,7 +191,8 @@
     "audio_unreadable": "このファイルを読み取れませんでした。MP3 か WAV をお試しください。",
     "text_empty": "先にテキストを入力してください。",
     "text_too_long": "テキストが上限を超えています。",
-    "too_many_active_jobs": "いくつかの音声を処理中です。どれかが終わるまでお待ちください。",
+    "too_many_active_jobs": "音声を処理中です。終わるまでお待ちください。",
+    "paid_plan_required": "複数のテキストをまとめて音声にするには、有料プランが必要です。",
     "insufficient_tokens": "このテキストにはトークンが足りません。",
     "job_in_progress": "音声はまだ作成中です。",
     "not_found": "見つかりません。削除された可能性があります。",

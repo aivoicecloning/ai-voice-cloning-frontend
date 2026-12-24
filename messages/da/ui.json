@@ -153,7 +153,18 @@
     "limitNote": "Hver måned starter med det fulde antal tokens, og ubrugte overføres ikke. Abonnementet fornyes automatisk, og du kan opsige det når som helst.",
     "promo": "Rabatkode",
     "preparing": "Forbereder betalingen for den valgte pakke…",
-    "preparingHint": "Det tager normalt et par sekunder."
+    "preparingHint": "Det tager normalt et par sekunder.",
+    "features": {
+      "cloning": "Stemmekloning",
+      "readyVoices": "Færdige stemmer",
+      "languages": "30 sprog med oversættelse",
+      "mp3": "Download som MP3",
+      "allFree": "Alt i den gratis plan",
+      "voices": "Egne stemmer: {count, number}",
+      "projects": "Projekter: {count, number}",
+      "activeJobs": "Optagelser på samme tid: {count, number}",
+      "severalTexts": "Indtaling af flere tekster på én gang"
+    }
   },
   "admin": {
     "title": "Webstedets statistik",
@@ -180,7 +191,8 @@
     "audio_unreadable": "Filen kunne ikke læses. Prøv MP3 eller WAV.",
     "text_empty": "Skriv først en tekst.",
     "text_too_long": "Teksten er længere end din grænse.",
-    "too_many_active_jobs": "Flere optagelser er allerede i gang. Vent, til en af dem er færdig.",
+    "too_many_active_jobs": "En optagelse er allerede i gang. Vent, til den er færdig.",
+    "paid_plan_required": "Indtaling af flere tekster på én gang kræver en betalt plan.",
     "insufficient_tokens": "Der er ikke nok tokens til denne tekst.",
     "job_in_progress": "Optagelsen er stadig i gang.",
     "not_found": "Ikke fundet. Den kan være slettet.",

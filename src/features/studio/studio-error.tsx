@@ -7,7 +7,10 @@ import { useErrorText } from "@/lib/use-error-text";
 
 export const isOutOfTokens = (error: unknown) => error instanceof ApiError && error.code === "insufficient_tokens";
 
-/** Says what went wrong, and where to buy tokens when they have run out. */
+const canBeBought = (error: unknown) =>
+  isOutOfTokens(error) || (error instanceof ApiError && error.code === "paid_plan_required");
+
+/** Says what went wrong, and where to buy what is missing. */
 export function StudioError({ error, className }: { error: unknown; className: string }) {
   const t = useTranslations("account");
   const errorText = useErrorText();
@@ -15,7 +18,7 @@ export function StudioError({ error, className }: { error: unknown; className: s
   return (
     <p role="alert" className={`text-record ${className}`}>
       {errorText(error)}{" "}
-      {isOutOfTokens(error) && (
+      {canBeBought(error) && (
         <button type="button" onClick={() => openPaywall()} className="underline">
           {t("buy")}
         </button>
