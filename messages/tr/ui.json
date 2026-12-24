@@ -17,7 +17,8 @@
     "theme": "Açık ve koyu tema arasında geçiş yap"
   },
   "dialog": {
-    "close": "Kapat"
+    "close": "Kapat",
+    "cancel": "İptal"
   },
   "signIn": {
     "title": "Neredeyse hazır",
@@ -149,7 +150,9 @@
     "perMonth": "/ ay",
     "tokensPerMonth": "Ayda {tokens, number} token",
     "limitNote": "Her ay tam token sayısıyla başlar, kullanılmayanlar devretmez. Abonelik kendiliğinden yenilenir, istediğiniz zaman iptal edebilirsiniz.",
-    "promo": "Promosyon kodu"
+    "promo": "Promosyon kodu",
+    "preparing": "Seçilen paket için ödeme hazırlanıyor…",
+    "preparingHint": "Bu genellikle birkaç saniye sürer."
   },
   "admin": {
     "title": "Site istatistikleri",

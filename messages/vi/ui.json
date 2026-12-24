@@ -17,7 +17,8 @@
     "theme": "Đổi giao diện sáng hoặc tối"
   },
   "dialog": {
-    "close": "Đóng"
+    "close": "Đóng",
+    "cancel": "Hủy"
   },
   "signIn": {
     "title": "Sắp xong rồi",
@@ -149,7 +150,9 @@
     "perMonth": "/ tháng",
     "tokensPerMonth": "{tokens, number} token mỗi tháng",
     "limitNote": "Mỗi tháng bắt đầu với đủ số token, phần chưa dùng không chuyển sang tháng sau. Gói đăng ký tự gia hạn và bạn có thể hủy bất cứ lúc nào.",
-    "promo": "Mã khuyến mãi"
+    "promo": "Mã khuyến mãi",
+    "preparing": "Đang chuẩn bị thanh toán cho gói đã chọn…",
+    "preparingHint": "Thường chỉ mất vài giây."
   },
   "admin": {
     "title": "Thống kê trang",

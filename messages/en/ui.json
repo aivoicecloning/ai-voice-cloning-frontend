@@ -17,7 +17,8 @@
     "theme": "Switch between light and dark"
   },
   "dialog": {
-    "close": "Close"
+    "close": "Close",
+    "cancel": "Cancel"
   },
   "signIn": {
     "title": "Almost ready",
@@ -149,7 +150,9 @@
     "perMonth": "/ month",
     "tokensPerMonth": "{tokens, number} tokens a month",
     "limitNote": "Every month starts with the full number of tokens, unused ones do not carry over. The subscription renews by itself, you can cancel it at any time.",
-    "promo": "Promo code"
+    "promo": "Promo code",
+    "preparing": "Preparing payment for the selected plan…",
+    "preparingHint": "This usually takes a few seconds."
   },
   "admin": {
     "title": "Site statistics",

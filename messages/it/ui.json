@@ -17,7 +17,8 @@
     "theme": "Passa dal chiaro allo scuro"
   },
   "dialog": {
-    "close": "Chiudi"
+    "close": "Chiudi",
+    "cancel": "Annulla"
   },
   "signIn": {
     "title": "Ci siamo quasi",
@@ -149,7 +150,9 @@
     "perMonth": "/ mese",
     "tokensPerMonth": "{tokens, number} token al mese",
     "limitNote": "Ogni mese inizia con tutti i token, quelli non usati non si accumulano. L’abbonamento si rinnova da solo e puoi disdirlo in qualsiasi momento.",
-    "promo": "Codice promozionale"
+    "promo": "Codice promozionale",
+    "preparing": "Preparazione del pagamento per il piano scelto…",
+    "preparingHint": "Di solito richiede qualche secondo."
   },
   "admin": {
     "title": "Statistiche del sito",

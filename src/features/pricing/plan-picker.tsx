@@ -1,30 +1,26 @@
 "use client";
 
-import { useLocale, useTranslations } from "next-intl";
+import { useTranslations } from "next-intl";
 import { useState } from "react";
 import { field, primaryButton } from "@/components/styles";
-import { isKnownToBrowsers } from "@/i18n/browser-support";
 import type { TokenPackage } from "@/lib/api";
 import { findBestValue, findYearDiscount, groupPlans, offerOf, planNameOf, type Choice, type Period } from "./plans";
-
-type PlanName = Parameters<ReturnType<typeof useTranslations<"pricing.packages">>>[0];
+import { useOfferTexts } from "./use-offer-texts";
 
 type Props = {
   packages: TokenPackage[];
   /** What was chosen before, if the window is shown again. */
   initial?: Choice;
-  isBusy: boolean;
   onBuy: (choice: Choice) => void;
 };
 
 const PERIODS: Period[] = ["month", "year"];
 
 /** Subscriptions and the single purchase side by side, one button for all of them. */
-export function PlanPicker({ packages, initial, isBusy, onBuy }: Props) {
+export function PlanPicker({ packages, initial, onBuy }: Props) {
   const t = useTranslations("pricing");
-  const tPlan = useTranslations("pricing.packages");
   const tErrors = useTranslations("errors");
-  const locale = useLocale();
+  const { numbers, describeName, describeTokens, formatPrice } = useOfferTexts();
   const plans = groupPlans(packages);
   const [period, setPeriod] = useState<Period>(initial?.packageId.endsWith("-month") ? "month" : "year");
   const [name, setName] = useState(() => (initial ? planNameOf(initial.packageId) : findBestValue(plans, "year")));
@@ -38,10 +34,6 @@ export function PlanPicker({ packages, initial, isBusy, onBuy }: Props) {
   const discount = findYearDiscount(plans);
   const hasPeriods = plans.some(({ month, year }) => month && year);
   const isPromoWrong = promoCode.trim() !== "" && !offer.acceptsPromo;
-
-  const numbers = isKnownToBrowsers(locale) ? locale : "en";
-  const formatPrice = (value: number, currency: string) =>
-    new Intl.NumberFormat(numbers, { style: "currency", currency, trailingZeroDisplay: "stripIfInteger" }).format(value);
 
   /** The form is the truth: it may have been filled in before the scripts have loaded. */
   function submit(form: FormData) {
@@ -81,7 +73,8 @@ export function PlanPicker({ packages, initial, isBusy, onBuy }: Props) {
       )}
       <ul className="mt-7 grid gap-4 sm:grid-cols-3">
         {plans.map((one) => {
-          const { tokens, price, currency, months } = offerOf(one, period);
+          const offered = offerOf(one, period);
+          const { price, currency, months } = offered;
           return (
             <li key={one.name} className="grid">
               <label className="relative flex cursor-pointer flex-col rounded-2xl border border-line bg-surface p-4 transition-colors hover:border-accent has-checked:border-accent has-checked:bg-accent-soft has-focus-visible:outline-2 has-focus-visible:outline-accent max-sm:grid max-sm:grid-cols-[minmax(min-content,1fr)_auto] max-sm:gap-x-3 sm:p-5">
@@ -98,14 +91,14 @@ export function PlanPicker({ packages, initial, isBusy, onBuy }: Props) {
                     {t("bestValue")}
                   </span>
                 )}
-                <span className="text-lg font-medium">{tPlan.has(one.name as PlanName) ? tPlan(one.name as PlanName) : one.name}</span>
+                <span className="text-lg font-medium">{describeName(one.name)}</span>
                 <span className="max-sm:text-end sm:mt-2">
                   <span className="text-2xl font-semibold tabular-nums sm:text-3xl">
                     {formatPrice(price / Math.max(months, 1), currency)}
                   </span>
                   {months > 0 && <span className="inline-block text-sm text-muted">&nbsp;{t("perMonth")}</span>}
                 </span>
-                <span className="max-sm:col-span-full max-sm:text-sm sm:mt-3">{t(months > 0 ? "tokensPerMonth" : "tokens", { tokens })}</span>
+                <span className="max-sm:col-span-full max-sm:text-sm sm:mt-3">{describeTokens(offered)}</span>
               </label>
             </li>
           );
@@ -130,9 +123,8 @@ export function PlanPicker({ packages, initial, isBusy, onBuy }: Props) {
         </label>
         <button
           type="submit"
-          disabled={isBusy || isPromoWrong}
-          aria-busy={isBusy}
-          className={`${primaryButton} aria-busy:cursor-progress aria-busy:opacity-100 ${isBusy ? "animate-pulse" : ""}`}
+          disabled={isPromoWrong}
+          className={primaryButton}
         >
           {t("buy")} · {formatPrice(offer.price, offer.currency)}
         </button>

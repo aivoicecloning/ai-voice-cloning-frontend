@@ -1,0 +1,45 @@
+import { useTranslations } from "next-intl";
+import { Dialog } from "@/components/dialog";
+import { Icon } from "@/components/icons";
+import { Spinner } from "@/components/spinner";
+import { secondaryButton } from "@/components/styles";
+
+type Props = {
+  /** What is being bought, in one line. */
+  purchase?: string;
+  onCancel: () => void;
+};
+
+/**
+ * Opens at the click on "Buy", over whatever the button is in. The payment system needs several seconds, and until then
+ * the person can go back.
+ */
+export function PreparingPayment({ purchase, onCancel }: Props) {
+  const t = useTranslations("pricing");
+  const tDialog = useTranslations("dialog");
+
+  return (
+    <Dialog isBare title={t("preparing")} onClose={onCancel} className="w-[min(26rem,calc(100vw-2rem))]">
+      <div className="grid justify-items-center text-center">
+        <span className="relative grid place-items-center text-accent">
+          <Spinner className="size-16" strokeWidth={1.5} />
+          <Icon name="card" className="absolute size-7" />
+        </span>
+        <h2 className="mt-4 text-xl font-semibold text-balance">{t("preparing")}</h2>
+        <p className="mt-2 min-h-6">{purchase}</p>
+        <p className="mt-1 text-muted">{t("preparingHint")}</p>
+        {/* The browser closes the window and gives the focus back to the button that was clicked. */}
+        <form method="dialog" className="mt-6">
+          <button
+            type="submit"
+            // The second half of a double click on "Buy" can land here.
+            onClick={(event) => event.detail > 1 && event.preventDefault()}
+            className={`${secondaryButton} min-w-40`}
+          >
+            {tDialog("cancel")}
+          </button>
+        </form>
+      </div>
+    </Dialog>
+  );
+}

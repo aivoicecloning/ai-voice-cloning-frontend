@@ -17,7 +17,8 @@
     "theme": "Växla mellan ljust och mörkt"
   },
   "dialog": {
-    "close": "Stäng"
+    "close": "Stäng",
+    "cancel": "Avbryt"
   },
   "signIn": {
     "title": "Nästan klart",
@@ -149,7 +150,9 @@
     "perMonth": "/ månad",
     "tokensPerMonth": "{tokens, number} tokens i månaden",
     "limitNote": "Varje månad börjar med alla tokens, och oanvända följer inte med. Abonnemanget förnyas av sig självt och du kan säga upp det när som helst.",
-    "promo": "Rabattkod"
+    "promo": "Rabattkod",
+    "preparing": "Förbereder betalningen för det valda paketet…",
+    "preparingHint": "Det tar oftast några sekunder."
   },
   "admin": {
     "title": "Webbplatsens statistik",

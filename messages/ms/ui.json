@@ -17,7 +17,8 @@
     "theme": "Tukar antara cerah dan gelap"
   },
   "dialog": {
-    "close": "Tutup"
+    "close": "Tutup",
+    "cancel": "Batal"
   },
   "signIn": {
     "title": "Hampir siap",
@@ -149,7 +150,9 @@
     "perMonth": "/ bulan",
     "tokensPerMonth": "{tokens, number} token sebulan",
     "limitNote": "Setiap bulan bermula dengan jumlah token penuh, baki tidak dibawa ke hadapan. Langganan diperbaharui sendiri dan boleh dibatalkan pada bila-bila masa.",
-    "promo": "Kod promosi"
+    "promo": "Kod promosi",
+    "preparing": "Menyediakan pembayaran untuk pakej yang dipilih…",
+    "preparingHint": "Biasanya mengambil masa beberapa saat."
   },
   "admin": {
     "title": "Statistik laman",

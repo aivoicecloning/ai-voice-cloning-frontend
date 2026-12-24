@@ -17,7 +17,8 @@
     "theme": "Cambiar entre claro y oscuro"
   },
   "dialog": {
-    "close": "Cerrar"
+    "close": "Cerrar",
+    "cancel": "Cancelar"
   },
   "signIn": {
     "title": "Ya casi está",
@@ -149,7 +150,9 @@
     "perMonth": "/ mes",
     "tokensPerMonth": "{tokens, number} tokens al mes",
     "limitNote": "Cada mes empieza con todos los tokens y los que no uses no se acumulan. La suscripción se renueva sola y puedes cancelarla cuando quieras.",
-    "promo": "Código promocional"
+    "promo": "Código promocional",
+    "preparing": "Preparando el pago del plan elegido…",
+    "preparingHint": "Suele tardar unos segundos."
   },
   "admin": {
     "title": "Estadísticas del sitio",

@@ -17,7 +17,8 @@
     "theme": "Wisselen tussen licht en donker"
   },
   "dialog": {
-    "close": "Sluiten"
+    "close": "Sluiten",
+    "cancel": "Annuleren"
   },
   "signIn": {
     "title": "Bijna klaar",
@@ -149,7 +150,9 @@
     "perMonth": "/ maand",
     "tokensPerMonth": "{tokens, number} tokens per maand",
     "limitNote": "Elke maand begint met het volledige aantal tokens, ongebruikte gaan niet mee. Het abonnement wordt vanzelf verlengd en je kunt het altijd opzeggen.",
-    "promo": "Kortingscode"
+    "promo": "Kortingscode",
+    "preparing": "Betaling voor het gekozen pakket voorbereiden…",
+    "preparingHint": "Dit duurt meestal een paar seconden."
   },
   "admin": {
     "title": "Statistieken van de site",

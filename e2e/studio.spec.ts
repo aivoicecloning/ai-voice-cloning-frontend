@@ -193,6 +193,72 @@ test("what was typed before the scripts are loaded stays", async ({ page }) => {
   await expect(text).toHaveValue("Typed early and later");
 });
 
+const themeOf = (page: Page) => page.evaluate(() => document.documentElement.dataset.theme);
+const themeButton = (page: Page) => page.getByRole("button", { name: "Switch between light and dark" });
+
+test("a button pressed before the scripts are loaded does its work as soon as it can, once", async ({ page }) => {
+  const load = await holdScripts(page);
+  await page.goto("/", { waitUntil: "commit" });
+  await expect(themeButton(page)).toBeVisible();
+  const theme = await themeOf(page);
+  // Impatient people press again.
+  for (let press = 0; press < 3; press++) await themeButton(page).click();
+  expect(await themeOf(page)).toBe(theme);
+  load();
+  await expect(page.getByRole("radio").first()).toBeAttached();
+  await expect.poll(() => themeOf(page)).not.toBe(theme);
+  const changed = await themeOf(page);
+  await page.waitForTimeout(1000);
+  expect(await themeOf(page)).toBe(changed);
+});
+
+test("of several buttons pressed early only the last one counts", async ({ page }) => {
+  const load = await holdScripts(page);
+  await page.goto("/", { waitUntil: "commit" });
+  await expect(themeButton(page)).toBeVisible();
+  const theme = await themeOf(page);
+  await themeButton(page).click();
+  await page.getByRole("button", { name: "Your voice" }).click();
+  load();
+  await expect(page.getByRole("dialog")).toBeVisible();
+  expect(await themeOf(page)).toBe(theme);
+});
+
+test("an early press is forgotten when the person does something else", async ({ page }) => {
+  const load = await holdScripts(page);
+  await page.goto("/", { waitUntil: "commit" });
+  await page.getByRole("button", { name: "Your voice" }).click();
+  await textOf(page).click();
+  load();
+  await expect(page.getByRole("radio").first()).toBeAttached();
+  await page.waitForTimeout(1000);
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+});
+
+test("a press that the page holds back is repeated until it gets through", async ({ page }) => {
+  await page.goto("/");
+  await expect(page.getByRole("radio").first()).toBeAttached();
+  // React does this to a press on a part of the page that has not come to life yet.
+  await page.evaluate(() => {
+    const holdBack = (event: Event) => event.stopPropagation();
+    document.addEventListener("click", holdBack, true);
+    setTimeout(() => document.removeEventListener("click", holdBack, true), 1000);
+  });
+  await page.getByRole("button", { name: "Your voice" }).click();
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+  await expect(page.getByRole("dialog")).toBeVisible();
+});
+
+test("an example can be started before the scripts are loaded", async ({ page }) => {
+  const load = await holdScripts(page);
+  await page.goto("/", { waitUntil: "commit" });
+  const example = page.getByRole("button", { name: /^Play: / }).first();
+  const text = (await example.getAttribute("aria-label"))!.replace("Play: ", "");
+  await example.click();
+  load();
+  await expect(page.getByRole("button", { name: `Pause: ${text}` })).toBeVisible();
+});
+
 test("a language chosen before the scripts are loaded is used", async ({ page }) => {
   const load = await holdScripts(page);
   await page.goto("/", { waitUntil: "commit" });

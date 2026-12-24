@@ -17,7 +17,8 @@
     "theme": "Vaihda vaalean ja tumman välillä"
   },
   "dialog": {
-    "close": "Sulje"
+    "close": "Sulje",
+    "cancel": "Peruuta"
   },
   "signIn": {
     "title": "Melkein valmista",
@@ -149,7 +150,9 @@
     "perMonth": "/ kk",
     "tokensPerMonth": "{tokens, number} tokenia kuukaudessa",
     "limitNote": "Joka kuukausi alkaa täydellä tokenmäärällä, eivätkä käyttämättömät siirry. Tilaus uusiutuu itsestään, ja voit perua sen milloin tahansa.",
-    "promo": "Alennuskoodi"
+    "promo": "Alennuskoodi",
+    "preparing": "Valmistellaan valitun paketin maksua…",
+    "preparingHint": "Tämä kestää yleensä muutaman sekunnin."
   },
   "admin": {
     "title": "Sivuston tilastot",

@@ -17,7 +17,8 @@
     "theme": "Skift mellem lyst og mørkt"
   },
   "dialog": {
-    "close": "Luk"
+    "close": "Luk",
+    "cancel": "Annuller"
   },
   "signIn": {
     "title": "Næsten klar",
@@ -149,7 +150,9 @@
     "perMonth": "/ måned",
     "tokensPerMonth": "{tokens, number} tokens om måneden",
     "limitNote": "Hver måned starter med det fulde antal tokens, og ubrugte overføres ikke. Abonnementet fornyes automatisk, og du kan opsige det når som helst.",
-    "promo": "Rabatkode"
+    "promo": "Rabatkode",
+    "preparing": "Forbereder betalingen for den valgte pakke…",
+    "preparingHint": "Det tager normalt et par sekunder."
   },
   "admin": {
     "title": "Webstedets statistik",

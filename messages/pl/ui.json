@@ -17,7 +17,8 @@
     "theme": "Przełącz jasny i ciemny motyw"
   },
   "dialog": {
-    "close": "Zamknij"
+    "close": "Zamknij",
+    "cancel": "Anuluj"
   },
   "signIn": {
     "title": "Prawie gotowe",
@@ -149,7 +150,9 @@
     "perMonth": "/ mies.",
     "tokensPerMonth": "{tokens, number} tokenów miesięcznie",
     "limitNote": "Każdy miesiąc zaczyna się z pełną liczbą tokenów, niewykorzystane nie przechodzą dalej. Subskrypcja odnawia się sama i możesz ją anulować w każdej chwili.",
-    "promo": "Kod promocyjny"
+    "promo": "Kod promocyjny",
+    "preparing": "Przygotowujemy płatność za wybrany plan…",
+    "preparingHint": "Zwykle trwa to kilka sekund."
   },
   "admin": {
     "title": "Statystyki serwisu",

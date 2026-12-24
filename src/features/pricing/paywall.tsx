@@ -1,7 +1,7 @@
 "use client";
 
 import { useLocale, useTranslations, type Locale } from "next-intl";
-import { useEffect, useEffectEvent, useState, type FormEvent } from "react";
+import { useEffect, useEffectEvent, useRef, useState, type FormEvent } from "react";
 import { Dialog } from "@/components/dialog";
 import { field, primaryButton } from "@/components/styles";
 import { useTrack } from "@/features/analytics/track";
@@ -14,6 +14,8 @@ import { useErrorText } from "@/lib/use-error-text";
 import { useLoad } from "@/lib/use-load";
 import { PlanPicker } from "./plan-picker";
 import type { Choice } from "./plans";
+import { PreparingPayment } from "./preparing-payment";
+import { useOfferTexts } from "./use-offer-texts";
 
 type Props = {
   /** Chosen before the window was opened. The prices have been seen, so they are not shown again. */
@@ -40,6 +42,7 @@ export function Paywall({ choice, onClose }: Props) {
   const tAccount = useTranslations("account");
   const locale = useLocale();
   const errorText = useErrorText();
+  const { describe } = useOfferTexts();
   const track = useTrack();
   const { session, isSignedIn, isLoaded, setSignInError, refresh } = useSession();
   const { data: packages, error: loadError } = useLoad(api.getPackages);
@@ -49,23 +52,45 @@ export function Paywall({ choice, onClose }: Props) {
   const [isSending, setIsSending] = useState(false);
   const [isEmailAsked, setIsEmailAsked] = useState(false);
   const [error, setError] = useState<unknown>();
+  /** Counts the orders and the cancellations. The answer to anything but the last order is of no interest any more. */
+  const attempt = useRef(0);
+  /** The page of the card is being loaded, this one is shown until then. */
+  const isLeaving = useRef(false);
 
   // Telegram does not give an email address, and the receipt needs one. The payment system may refuse the one there is.
   const hasEmail = !!session?.email && !isEmailAsked;
   const isReady = chosen !== undefined && isSignedIn && hasEmail;
 
   async function pay(email?: string) {
+    const number = ++attempt.current;
+    const isCancelled = () => number !== attempt.current;
     try {
       const { url } = await api.createOrder({ ...chosen!, returnPath: getReturnPath(locale), email, locale });
+      if (isCancelled()) return;
       track("package_ordered");
       keepUnfinished();
+      isLeaving.current = true;
       window.location.assign(url);
     } catch (reason) {
+      if (isCancelled()) return;
       setError(reason);
       setIsSending(false);
       if (isAboutEmail(reason)) setIsEmailAsked(true);
       else setChosen(undefined);
     }
+  }
+
+  /** Leads back to where "Buy" was clicked. */
+  function cancel() {
+    attempt.current++;
+    if (isLeaving.current) {
+      isLeaving.current = false;
+      window.stop();
+      forgetUnfinished();
+    }
+    if (isSending) setIsSending(false);
+    else if (choice) onClose();
+    else setChosen(undefined);
   }
 
   const proceed = useEffectEvent(() => void pay());
@@ -75,6 +100,7 @@ export function Paywall({ choice, onClose }: Props) {
   }, [isReady]);
 
   const startAnew = useEffectEvent(() => {
+    isLeaving.current = false;
     forgetUnfinished();
     if (choice) onClose();
     setChosen(undefined);
@@ -104,6 +130,9 @@ export function Paywall({ choice, onClose }: Props) {
     void pay(String(new FormData(event.currentTarget).get("email")).trim());
   }
 
+  const offer = packages?.find(({ id }) => id === chosen?.packageId);
+  const preparing = <PreparingPayment purchase={offer && describe(offer)} onCancel={cancel} />;
+
   const alert = error !== undefined && (
     <p role="alert" className="mt-4 text-record">
       {errorText(error)}
@@ -122,34 +151,36 @@ export function Paywall({ choice, onClose }: Props) {
 
   if (chosen !== undefined && isSignedIn && !hasEmail) {
     return (
-      <Dialog key="email" title={tAccount("buy")} onClose={onClose} className="w-[min(26rem,calc(100vw-2rem))]">
-        <form onSubmit={submitEmail} className="mt-5 grid gap-5">
-          <label className="grid gap-1.5 text-[15px]">
-            {t("email")}
-            <input
-              name="email"
-              type="email"
-              defaultValue={session?.email ?? undefined}
-              autoComplete="email"
-              required
-              maxLength={254}
-              autoFocus
-              dir="ltr"
-              className={field}
-            />
-          </label>
-          <button type="submit" disabled={isSending} className={primaryButton}>
-            {t("buy")}
-          </button>
-        </form>
-        {alert}
-      </Dialog>
+      <>
+        <Dialog key="email" title={tAccount("buy")} onClose={onClose} className="w-[min(26rem,calc(100vw-2rem))]">
+          <form onSubmit={submitEmail} className="mt-5 grid gap-5">
+            <label className="grid gap-1.5 text-[15px]">
+              {t("email")}
+              <input
+                name="email"
+                type="email"
+                defaultValue={session?.email ?? undefined}
+                autoComplete="email"
+                required
+                maxLength={254}
+                autoFocus
+                dir="ltr"
+                className={field}
+              />
+            </label>
+            <button type="submit" disabled={isSending} className={primaryButton}>
+              {t("buy")}
+            </button>
+          </form>
+          {alert}
+        </Dialog>
+        {isSending && preparing}
+      </>
     );
   }
 
   if (choice) {
-    // The button that was clicked shows that the page of the card is being opened.
-    if (chosen !== undefined) return null;
+    if (chosen !== undefined) return preparing;
     return (
       <Dialog key="failed" title={tAccount("buy")} onClose={onClose} className="w-[min(26rem,calc(100vw-2rem))]">
         {alert}
@@ -169,21 +200,24 @@ export function Paywall({ choice, onClose }: Props) {
   }
 
   return (
-    <Dialog key="packages" title={tAccount("buy")} onClose={onClose} className="w-[min(50rem,calc(100vw-2rem))]">
-      {alert}
-      {loadError !== undefined && !packages ? (
-        <p role="alert" className="mt-6 text-record">
-          {t("loadFailed")}
-        </p>
-      ) : (
-        <div className="mt-6">
-          {packages ? (
-            <PlanPicker packages={packages} initial={last} isBusy={chosen !== undefined} onBuy={choose} />
-          ) : (
-            <div className="h-96 animate-pulse rounded-2xl bg-accent-soft" />
-          )}
-        </div>
-      )}
-    </Dialog>
+    <>
+      <Dialog key="packages" title={tAccount("buy")} onClose={onClose} className="w-[min(50rem,calc(100vw-2rem))]">
+        {alert}
+        {loadError !== undefined && !packages ? (
+          <p role="alert" className="mt-6 text-record">
+            {t("loadFailed")}
+          </p>
+        ) : (
+          <div className="mt-6">
+            {packages ? (
+              <PlanPicker packages={packages} initial={last} onBuy={choose} />
+            ) : (
+              <div className="h-96 animate-pulse rounded-2xl bg-accent-soft" />
+            )}
+          </div>
+        )}
+      </Dialog>
+      {chosen !== undefined && preparing}
+    </>
   );
 }

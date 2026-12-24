@@ -17,7 +17,8 @@
     "theme": "ライトとダークを切り替え"
   },
   "dialog": {
-    "close": "閉じる"
+    "close": "閉じる",
+    "cancel": "キャンセル"
   },
   "signIn": {
     "title": "あと少しです",
@@ -149,7 +150,9 @@
     "perMonth": "/ 月",
     "tokensPerMonth": "毎月 {tokens, number} トークン",
     "limitNote": "毎月、すべてのトークンが新しく付与されます。使わなかった分は繰り越されません。自動で更新され、いつでも解約できます。",
-    "promo": "プロモコード"
+    "promo": "プロモコード",
+    "preparing": "選択したプランのお支払いを準備しています…",
+    "preparingHint": "通常は数秒で完了します。"
   },
   "admin": {
     "title": "サイトの統計",

@@ -17,7 +17,8 @@
     "theme": "Zwischen hell und dunkel wechseln"
   },
   "dialog": {
-    "close": "Schließen"
+    "close": "Schließen",
+    "cancel": "Abbrechen"
   },
   "signIn": {
     "title": "Fast geschafft",
@@ -149,7 +150,9 @@
     "perMonth": "/ Monat",
     "tokensPerMonth": "{tokens, number} Token im Monat",
     "limitNote": "Jeder Monat beginnt mit der vollen Zahl an Token, nicht genutzte verfallen. Das Abo verlängert sich automatisch und ist jederzeit kündbar.",
-    "promo": "Gutscheincode"
+    "promo": "Gutscheincode",
+    "preparing": "Zahlung für den gewählten Tarif wird vorbereitet …",
+    "preparingHint": "Das dauert in der Regel ein paar Sekunden."
   },
   "admin": {
     "title": "Website-Statistik",

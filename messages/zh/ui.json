@@ -17,7 +17,8 @@
     "theme": "切换浅色或深色"
   },
   "dialog": {
-    "close": "关闭"
+    "close": "关闭",
+    "cancel": "取消"
   },
   "signIn": {
     "title": "马上就好",
@@ -149,7 +150,9 @@
     "perMonth": "/ 月",
     "tokensPerMonth": "每月 {tokens, number} 个代币",
     "limitNote": "每月都会重新获得全部代币，未用完的不会累积。订阅自动续订，可随时取消。",
-    "promo": "优惠码"
+    "promo": "优惠码",
+    "preparing": "正在为所选套餐准备付款…",
+    "preparingHint": "通常只需几秒钟。"
   },
   "admin": {
     "title": "网站统计",

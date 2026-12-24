@@ -17,7 +17,8 @@
     "theme": "Badilisha mwanga au giza"
   },
   "dialog": {
-    "close": "Funga"
+    "close": "Funga",
+    "cancel": "Ghairi"
   },
   "signIn": {
     "title": "Karibu tumalize",
@@ -149,7 +150,9 @@
     "perMonth": "/ mwezi",
     "tokensPerMonth": "Tokeni {tokens, number} kwa mwezi",
     "limitNote": "Kila mwezi huanza na tokeni zote, na ambazo hazikutumika haziendi mwezi ujao. Usajili hujirudia wenyewe na unaweza kuusitisha wakati wowote.",
-    "promo": "Msimbo wa ofa"
+    "promo": "Msimbo wa ofa",
+    "preparing": "Tunaandaa malipo ya kifurushi ulichochagua…",
+    "preparingHint": "Kwa kawaida huchukua sekunde chache."
   },
   "admin": {
     "title": "Takwimu za tovuti",

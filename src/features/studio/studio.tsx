@@ -1,7 +1,6 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import dynamic from "next/dynamic";
 import { useCallback, useEffect, useEffectEvent, useRef, useState, type ReactNode } from "react";
 import { Spinner } from "@/components/spinner";
 import { card, field, primaryButton } from "@/components/styles";
@@ -16,6 +15,7 @@ import { useLanguageNames } from "@/lib/use-language-names";
 import { useLoad } from "@/lib/use-load";
 import { useUnfinished } from "@/lib/unfinished";
 import { CurrentRecording } from "./current-recording";
+import { NewVoiceDialog } from "./new-voice-dialog";
 import { RecordingList } from "./recording-list";
 import { RecordingSearch } from "./recording-search";
 import { handOver, takeOver, type StartedRecording } from "./started-recording";
@@ -33,8 +33,6 @@ const isSame = (a: NewRecording, b: NewRecording) =>
   a.projectId === b.projectId;
 
 const mainButton = `${primaryButton} min-h-13 min-w-48 px-8 text-lg aria-busy:cursor-progress aria-busy:opacity-100`;
-
-const NewVoiceDialog = dynamic(() => import("./new-voice-dialog").then((module) => module.NewVoiceDialog));
 
 /** What the web app adds to the studio. */
 export type StudioProject = {

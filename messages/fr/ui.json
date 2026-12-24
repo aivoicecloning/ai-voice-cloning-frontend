@@ -17,7 +17,8 @@
     "theme": "Basculer entre clair et sombre"
   },
   "dialog": {
-    "close": "Fermer"
+    "close": "Fermer",
+    "cancel": "Annuler"
   },
   "signIn": {
     "title": "C’est presque prêt",
@@ -149,7 +150,9 @@
     "perMonth": "/ mois",
     "tokensPerMonth": "{tokens, number} jetons par mois",
     "limitNote": "Chaque mois commence avec tous les jetons, ceux qui restent ne sont pas reportés. L’abonnement se renouvelle tout seul et peut être résilié à tout moment.",
-    "promo": "Code promo"
+    "promo": "Code promo",
+    "preparing": "Préparation du paiement du forfait choisi…",
+    "preparingHint": "Cela prend généralement quelques secondes."
   },
   "admin": {
     "title": "Statistiques du site",
