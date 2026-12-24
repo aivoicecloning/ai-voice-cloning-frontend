@@ -5,8 +5,6 @@ import { Spinner } from "@/components/spinner";
 import { secondaryButton } from "@/components/styles";
 
 type Props = {
-  /** What is being bought, in one line. */
-  purchase?: string;
   onCancel: () => void;
 };
 
@@ -14,7 +12,7 @@ type Props = {
  * Opens at the click on "Buy", over whatever the button is in. The payment system needs several seconds, and until then
  * the person can go back.
  */
-export function PreparingPayment({ purchase, onCancel }: Props) {
+export function PreparingPayment({ onCancel }: Props) {
   const t = useTranslations("pricing");
   const tDialog = useTranslations("dialog");
 
@@ -26,8 +24,7 @@ export function PreparingPayment({ purchase, onCancel }: Props) {
           <Icon name="card" className="absolute size-7" />
         </span>
         <h2 className="mt-4 text-xl font-semibold text-balance">{t("preparing")}</h2>
-        <p className="mt-2 min-h-6">{purchase}</p>
-        <p className="mt-1 text-muted">{t("preparingHint")}</p>
+        <p className="mt-2 text-muted">{t("preparingHint")}</p>
         {/* The browser closes the window and gives the focus back to the button that was clicked. */}
         <form method="dialog" className="mt-6">
           <button

@@ -183,7 +183,7 @@ test("an account without an email address is asked for one", async ({ page }) =>
   await email.fill("maria@example.com");
   const answer = await holdAnswer(page, "**/api/billing/orders");
   await paywall(page).getByRole("button", { name: "Subscribe" }).click();
-  await expect(preparing(page)).toContainText("Studio · 700,000 tokens a month · $335.92");
+  await expect(preparing(page)).toBeVisible();
 
   await cancel(page);
   await expect(email).toHaveValue("maria@example.com");
@@ -213,7 +213,7 @@ test("the pricing page leads to the card without showing the prices again", asyn
   const answer = await holdAnswer(page, "**/api/billing/orders");
   await page.goto("/pricing");
   await buy(page).click();
-  await expect(preparing(page)).toContainText("Studio · 700,000 tokens a month · $335.92");
+  await expect(preparing(page)).toBeVisible();
   await expect(paywall(page)).toHaveCount(0);
 
   await cancel(page);
@@ -234,7 +234,7 @@ test("a click on Buy opens a window at once, and cancelling leads back to the pr
   await paywall(page).getByLabel("Promo code").fill("MINUS20");
   const place = await paywall(page).boundingBox();
   await buy(page).click();
-  await expect(preparing(page)).toContainText("Start · 50,000 tokens a month · $50.32");
+  await expect(preparing(page)).not.toContainText("$");
   await expect(preparing(page)).toContainText("This usually takes a few seconds.");
   await expect(preparing(page)).toBeInViewport({ ratio: 1 });
   expect(await paywall(page).boundingBox()).toEqual(place);
