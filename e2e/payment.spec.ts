@@ -204,7 +204,7 @@ test("prices are shown and paid in the chosen currency", async ({ page }) => {
   await page.locator("[data-closes]").filter({ hasText: "RUB" }).click();
   await expect(currencies(page)).toHaveText("RUB");
   await expect(page.locator("[data-closes]").filter({ hasText: "EUR" })).toBeHidden();
-  await expect(plans(page)).toContainText([/₽459/, /₽3,333/, /₽7,690/]);
+  await expect(plans(page)).toContainText([/₽5,500\s\/ year/, /₽39,990\s\/ year/, /₽7,690/]);
   await expect(page.locator("form").filter({ has: plans(page) })).not.toContainText("$");
 
   // By keyboard: the arrows choose, Enter closes the list and buys nothing.
@@ -218,6 +218,21 @@ test("prices are shown and paid in the chosen currency", async ({ page }) => {
   await buy(page).click();
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
   expect(orders).toEqual([{ packageId: "studio-year", currency: "EUR", returnPath: "/app", locale: "en" }]);
+});
+
+test("nothing moves when another plan is chosen", async ({ page }) => {
+  await replacePayments(page, { account: person });
+  await page.goto("/pricing");
+  // On the page, not on the screen: a click may scroll.
+  const place = () => buy(page).evaluate((button) => button.getBoundingClientRect().top + window.scrollY);
+  const before = await place();
+  for (const code of ["", "MINUS20"]) {
+    await page.getByLabel("Promo code").fill(code);
+    for (const name of ["Pay as You Go", "Start", "Studio"]) {
+      await choose(page, name);
+      expect(await place()).toEqual(before);
+    }
+  }
 });
 
 test("the window keeps the currency after cancelling, and Escape closes only the list", async ({ page }) => {

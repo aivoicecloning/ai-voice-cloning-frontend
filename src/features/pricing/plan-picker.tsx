@@ -6,7 +6,7 @@ import { field, primaryButton } from "@/components/styles";
 import type { TokenPackage } from "@/lib/api";
 import { CurrencySwitch } from "./currency-switch";
 import { Features } from "./features";
-import { findBestValue, findCurrencies, findYearDiscount, groupPlans, inCurrency, isSubscription, offerOf, planNameOf, type Choice, type Currency, type Period } from "./plans";
+import { describePrice, findBestValue, findCurrencies, findYearDiscount, groupPlans, inCurrency, isSubscription, offerOf, planNameOf, type Choice, type Period } from "./plans";
 import { useOfferTexts } from "./use-offer-texts";
 
 type Props = {
@@ -89,7 +89,7 @@ export function PlanPicker({ packages, initial, hasFeatures, onBuy }: Props) {
       <ul className="mt-7 grid gap-4 sm:grid-cols-3">
         {plans.map((one) => {
           const offered = offerOf(one, period);
-          const { price, months } = offered;
+          const { amount, per } = describePrice(offered);
           return (
             <li key={one.name} className="grid min-w-0">
               <label className="relative flex cursor-pointer flex-col rounded-2xl border border-line bg-surface p-4 transition-colors hover:border-accent has-checked:border-accent has-checked:bg-accent-soft has-focus-visible:outline-2 has-focus-visible:outline-accent max-sm:grid max-sm:grid-cols-[minmax(min-content,1fr)_auto] max-sm:gap-x-3 sm:p-5">
@@ -108,10 +108,10 @@ export function PlanPicker({ packages, initial, hasFeatures, onBuy }: Props) {
                 )}
                 <span className="text-lg font-medium">{describeName(one.name)}</span>
                 <span className="max-sm:text-end sm:mt-2">
-                  <span className="text-2xl font-semibold tabular-nums max-[359px]:text-xl lg:text-3xl">
-                    {formatPrice(price / Math.max(months, 1), offered.currency)}
+                  <span className="text-2xl font-semibold tabular-nums max-[359px]:text-xl sm:text-xl lg:text-2xl xl:text-3xl">
+                    {formatPrice(amount, offered.currency)}
                   </span>
-                  {months > 0 && <span className="inline-block text-sm text-muted">&nbsp;{t("perMonth")}</span>}
+                  {per && <span className="inline-block text-sm text-muted">&nbsp;{t(per)}</span>}
                 </span>
                 <span className="max-sm:col-span-full max-sm:text-sm sm:mt-3">{describeTokens(offered)}</span>
                 {/* Prices loaded just before an update of the server do not have it. */}
@@ -125,7 +125,16 @@ export function PlanPicker({ packages, initial, hasFeatures, onBuy }: Props) {
           );
         })}
       </ul>
-      <p className="mt-4 text-sm text-muted">{t(offer.months > 0 ? "limitNote" : "once")}</p>
+      {/* All of them take their place, so that nothing moves when another plan is chosen. */}
+      <div className="mt-4 grid text-sm text-muted *:[grid-area:1/1]">
+        {plans.some(({ once }) => !once) && <p className={isPromoWrong || offer.months === 0 ? "invisible" : ""}>{t("limitNote")}</p>}
+        <p className={isPromoWrong || offer.months > 0 ? "invisible" : ""}>{t("once")}</p>
+        {isPromoWrong && (
+          <p role="alert" className="text-record">
+            {tErrors("promo_not_allowed")}
+          </p>
+        )}
+      </div>
       <div className="mt-5 grid items-end gap-3 sm:grid-cols-[14rem_1fr]">
         <label className="grid gap-1.5 text-[15px]">
           {t("promo")}
@@ -150,11 +159,6 @@ export function PlanPicker({ packages, initial, hasFeatures, onBuy }: Props) {
           {t(isSubscription(offer.id) ? "subscribe" : "buy")}
         </button>
       </div>
-      {isPromoWrong && (
-        <p role="alert" className="mt-2 text-sm text-record">
-          {tErrors("promo_not_allowed")}
-        </p>
-      )}
     </form>
   );
 }

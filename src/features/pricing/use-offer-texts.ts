@@ -20,8 +20,7 @@ export function useOfferTexts() {
       currency,
       currencyDisplay: "narrowSymbol",
       trailingZeroDisplay: "stripIfInteger",
-      // Nobody counts kopecks. A twelfth of a year is rounded up, so that nobody is promised less than is paid.
-    }).format(currency === "RUB" ? Math.ceil(value) : value);
+    }).format(value);
 
   return { numbers, describeName, describeTokens, formatPrice };
 }
