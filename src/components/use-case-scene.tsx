@@ -1,4 +1,5 @@
 import { useLocale } from "next-intl";
+import type { CSSProperties } from "react";
 import { sceneAudio } from "@/lib/scene-audio";
 import type { UseCase } from "@/lib/use-cases";
 import { PlayButton } from "./play-button";
@@ -8,12 +9,13 @@ import { Voiceprint } from "./voiceprint";
 export function UseCaseScene({ slug, lines }: { slug: UseCase; lines: string[][] }) {
   const locale = useLocale();
   return (
-    <ul className="grid gap-3 rounded-3xl bg-accent-soft p-5 sm:p-8">
+    <ul className="grid grid-cols-1 gap-3 rounded-3xl bg-accent-soft p-5 sm:p-8">
       {lines.map(([label, text], index) => (
         <li
           key={label}
-          className="flex items-center gap-4 rounded-2xl bg-surface p-4 shadow-sm"
-          style={{ marginInlineStart: `${index * 6}%`, marginInlineEnd: `${(lines.length - 1 - index) * 6}%` }}
+          // The steps start at 640 px: a phone has no room for them.
+          className="flex items-center gap-4 rounded-2xl bg-surface p-4 shadow-sm sm:ms-(--step-start) sm:me-(--step-end)"
+          style={{ "--step-start": `${index * 6}%`, "--step-end": `${(lines.length - 1 - index) * 6}%` } as CSSProperties}
         >
           <PlayButton src={sceneAudio(locale, slug, label, index)} text={text} />
           <div className="min-w-0 flex-1">
