@@ -2,7 +2,7 @@ import { expect, test, type Page } from "@playwright/test";
 
 type Project = { id: string; name: string; isDefault: boolean };
 type Order = { textIds: string[]; voiceId: string; language: string | null; allowExternal: boolean; again: boolean };
-type Recording = { id: string; voiceName: string; language: string; status: string };
+type Recording = { id: string; name: string | null; voiceName: string; language: string; status: string };
 
 /** The person has already signed in, and everything that belongs to them is replaced. Voices are real. */
 async function replaceAccount(page: Page) {
@@ -15,7 +15,7 @@ async function replaceAccount(page: Page) {
     recordings: [] as Recording[],
   }));
   const record = (id: string, voiceName = "Oliver") =>
-    texts.find((text) => text.id === id)!.recordings.push({ id: `${id}-${voiceName}`, voiceName, language: "en", status: "completed" });
+    texts.find((text) => text.id === id)!.recordings.push({ id: `${id}-${voiceName}`, name: null, voiceName, language: "en", status: "completed" });
   record("First");
   record("First", "Emma");
   record("Second", "James");
@@ -80,6 +80,12 @@ async function replaceAccount(page: Page) {
     renamed.name = route.request().postDataJSON().name;
     return route.fulfill({ json: renamed });
   });
+  await page.route("**/api/speech/*/name", (route) => {
+    const id = route.request().url().split("/").at(-2);
+    const renamed = texts.flatMap(({ recordings }) => recordings).find((recording) => recording.id === id)!;
+    renamed.name = route.request().postDataJSON().name;
+    return route.fulfill({ json: renamed });
+  });
   await page.route(/\/api\/speech(\?|$)/, (route) => {
     if (route.request().method() === "GET") {
       const { search, searchParams } = new URL(route.request().url());
@@ -91,7 +97,7 @@ async function replaceAccount(page: Page) {
         .flatMap(({ name, text, recordings }) =>
           recordings.map((recording, index) => ({ ...recording, text, title: name ?? text, number: index + 1 })),
         )
-        .filter(({ text, voiceName }) => `${text} ${voiceName}`.toLowerCase().includes(words.toLowerCase()));
+        .filter(({ name, text, voiceName }) => `${name} ${text} ${voiceName}`.toLowerCase().includes(words.toLowerCase()));
       return route.fulfill({ json: { items, total: items.length } });
     }
     const order = route.request().postDataJSON();
@@ -99,10 +105,15 @@ async function replaceAccount(page: Page) {
     const text = texts.find(({ id }) => id === order.textId) ?? texts[0];
     text.text = order.text;
     record(text.id);
-    return route.fulfill({ json: { id: "made", textId: text.id, title: order.text, number: 1, language: "en", text: order.text, status: "completed" } });
+    return route.fulfill({ json: { id: "made", textId: text.id, name: null, title: order.text, number: 1, language: "en", text: order.text, status: "completed" } });
   });
   return { orders, speech, recordingLists };
 }
+
+/** Stands in the place of a name while it is being changed. */
+const nameField = (page: Page) => page.getByRole("textbox", { name: /^Rename: / });
+const newProjectField = (page: Page) => page.getByRole("textbox", { name: "Project name" });
+const clickElsewhere = (page: Page) => page.locator("#text-counter").click();
 
 test("projects are created, renamed and deleted", async ({ page, isMobile }) => {
   await replaceAccount(page);
@@ -120,8 +131,8 @@ test("projects are created, renamed and deleted", async ({ page, isMobile }) => 
   await openMenu();
   await expect(action("Delete project")).toHaveCount(0);
   await action("Create new project").click();
-  await page.getByLabel("Project name").fill("Podcast");
-  await page.getByRole("button", { name: "Create", exact: true }).click();
+  await newProjectField(page).fill("Podcast");
+  await clickElsewhere(page);
   await expect(page.getByRole("heading", { name: "Podcast" })).toBeAttached();
 
   const podcast = page.getByRole("button", { name: "Podcast", exact: true });
@@ -136,15 +147,69 @@ test("projects are created, renamed and deleted", async ({ page, isMobile }) => 
   await showActions("Podcast");
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(page.viewportSize()!.width);
   await action("Rename: Podcast").click();
-  await page.getByLabel("Project name").fill("Lectures");
-  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await expect(nameField(page)).toBeFocused();
+  await expect(nameField(page)).toHaveValue("Podcast");
+  await nameField(page).press("Escape");
+  await expect(action("Rename: Podcast")).toBeFocused();
+  await action("Rename: Podcast").click();
+  await nameField(page).fill("Lectures");
+  await clickElsewhere(page);
   await expect(page.getByRole("heading", { name: "Lectures" })).toBeAttached();
+  await expect(nameField(page)).toHaveCount(0);
+  await expect(page.getByRole("dialog")).toHaveCount(0);
 
   await page.reload();
   await expect(page.getByRole("heading", { name: "Lectures" })).toBeAttached();
   await showActions("Lectures");
   await action("Delete project").click();
   await expect(page.getByRole("heading", { name: "Default" })).toBeAttached();
+});
+
+test("the button for a new project gives its place to the name", async ({ page, isMobile }) => {
+  await replaceAccount(page);
+  const sent: string[] = [];
+  page.on("request", (request) => {
+    if (request.method() === "POST" && request.url().endsWith("/api/projects")) sent.push(request.postDataJSON().name);
+  });
+  await page.goto("/app");
+  const menu = page.locator("main details", { has: page.locator('summary[aria-label^="Project:"]') });
+  if (isMobile) await menu.locator("summary").click();
+  const create = page.getByRole("button", { name: "Create new project" }).filter({ visible: true });
+  const name = newProjectField(page);
+
+  // Nothing is created without a name or after Escape, and nothing around the button moves.
+  const place = (await create.boundingBox())!;
+  await create.click();
+  await expect(name).toBeFocused();
+  expect(await create.boundingBox()).toEqual(place);
+  const field = (await name.boundingBox())!;
+  expect(field.y).toBeGreaterThan(place.y);
+  expect(field.y + field.height).toBeLessThan(place.y + place.height);
+  await name.fill("  ");
+  await name.press("Enter");
+  await expect(name).toHaveCount(0);
+  await expect(create).toBeFocused();
+  await create.click();
+  await name.fill("Podcast");
+  await name.press("Escape");
+  await expect(name).toHaveCount(0);
+  await expect(create).toBeVisible();
+  expect(sent).toEqual([]);
+
+  await page.route("**/api/projects", (route) => route.fulfill({ status: 409, json: { code: "project_limit_reached" } }), { times: 1 });
+  await create.click();
+  await name.fill("Podcast");
+  await name.press("Enter");
+  await expect(panelOf(page).getByRole("alert")).toContainText("limit of projects");
+  await expect(name).toHaveValue("Podcast");
+  await name.click();
+  await name.press("Enter");
+  await expect(page.getByRole("heading", { name: "Podcast" })).toBeAttached();
+  await expect(name).toHaveCount(0);
+  expect(sent).toEqual(["Podcast", "Podcast"]);
+  // On a phone the menu has done its work.
+  await expect(menu).not.toHaveAttribute("open");
+  await expect(page.getByRole("dialog")).toHaveCount(0);
 });
 
 /** The list of projects and texts. */
@@ -268,9 +333,9 @@ test("a text is renamed and deleted in its row", async ({ page, isMobile }) => {
 
   await row("Second").hover();
   await row("Rename: Second").click();
-  await expect(page.getByLabel("Text name")).toHaveValue("Second");
-  await page.getByLabel("Text name").fill("Chapter two");
-  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await expect(nameField(page)).toHaveValue("Second");
+  await nameField(page).fill("Chapter two");
+  await clickElsewhere(page);
   // The words stay the same.
   await row("Chapter two").click();
   await expect(editorOf(page)).toHaveValue("Second");
@@ -280,6 +345,116 @@ test("a text is renamed and deleted in its row", async ({ page, isMobile }) => {
   await expect(panel.getByRole("checkbox")).toHaveCount(3);
   await expect(editorOf(page)).toHaveValue("");
   expect(questions).toEqual(["Delete the text “Chapter two” with all its recordings?"]);
+});
+
+test("a name is changed in its place, and leaving it saves it", async ({ page, isMobile }) => {
+  await replaceAccount(page);
+  const sent: string[] = [];
+  page.on("request", (request) => {
+    if (request.url().endsWith("/name")) sent.push(request.postDataJSON().name);
+  });
+  await page.goto("/app");
+  const panel = panelOf(page);
+  const row = (name: string) => panel.getByRole("button", { name, exact: true });
+  const field = nameField(page);
+  async function rename(name: string) {
+    await row(name).hover();
+    await row(`Rename: ${name}`).click();
+    await expect(field).toBeFocused();
+  }
+
+  // The words and the rows below stay where they are.
+  const words = (await row("Second").locator("bdi").boundingBox())!;
+  const below = await row("Third").boundingBox();
+  await rename("Second");
+  expect(await field.evaluate((input: HTMLInputElement) => getSelection()?.toString() || input.value.slice(input.selectionStart!, input.selectionEnd!))).toBe("Second");
+  const place = await field.evaluate((input) => {
+    const { x, y, height } = input.getBoundingClientRect();
+    return { x: x + parseFloat(getComputedStyle(input).paddingLeft), middle: y + height / 2 };
+  });
+  expect(place.x).toBeCloseTo(words.x, 0);
+  expect(place.middle).toBeCloseTo(words.y + words.height / 2, 0);
+  if (!isMobile) expect(await row("Third").boundingBox()).toEqual(below);
+
+  // The old name stays without a change, without a name and after Escape.
+  await clickElsewhere(page);
+  await expect(field).toHaveCount(0);
+  await rename("Second");
+  await field.fill("  ");
+  await clickElsewhere(page);
+  await expect(row("Second")).toBeVisible();
+  await rename("Second");
+  await field.fill("Something else");
+  await field.press("Escape");
+  await expect(row("Rename: Second")).toBeFocused();
+  await expect(row("Second")).toBeVisible();
+  expect(sent).toEqual([]);
+
+  await rename("Second");
+  await field.fill(" Chapter two ");
+  await field.press("Enter");
+  await expect(row("Rename: Chapter two")).toBeFocused();
+  expect(sent).toEqual(["Chapter two"]);
+
+  // A click on another text saves the name and opens that text.
+  await rename("Chapter two");
+  await field.fill("Chapter 2");
+  await row("Third").click();
+  await expect(editorOf(page)).toHaveValue("Third");
+  await expect(row("Chapter 2")).toBeVisible();
+  await expect(field).toHaveCount(0);
+  expect(sent).toEqual(["Chapter two", "Chapter 2"]);
+});
+
+test("a name that could not be saved stays in its field", async ({ page }) => {
+  await replaceAccount(page);
+  await page.goto("/app");
+  const panel = panelOf(page);
+  const row = (name: string) => panel.getByRole("button", { name, exact: true });
+  await page.route("**/name", (route) => route.abort(), { times: 1 });
+  await row("Second").hover();
+  await row("Rename: Second").click();
+  await nameField(page).fill("Chapter two");
+  await clickElsewhere(page);
+  await expect(panel.getByRole("alert")).toBeVisible();
+  await expect(nameField(page)).toHaveValue("Chapter two");
+  await nameField(page).click();
+  await clickElsewhere(page);
+  await expect(row("Chapter two")).toBeVisible();
+  await expect(panel.getByRole("alert")).toHaveCount(0);
+});
+
+test("touching an empty place saves the name even where the focus stays in the field", async ({ page }) => {
+  await replaceAccount(page);
+  await page.goto("/app");
+  const row = (name: string) => panelOf(page).getByRole("button", { name, exact: true });
+  await row("Second").hover();
+  await row("Rename: Second").click();
+  await nameField(page).fill("Chapter two");
+  // Only this event comes from an iPhone, without a click after it.
+  await page.locator("#text-counter").dispatchEvent("pointerup", { pointerType: "touch" });
+  await expect(row("Chapter two")).toBeVisible();
+  await expect(nameField(page)).toHaveCount(0);
+});
+
+test("the name of a text without one is not taken from its words by accident", async ({ page }) => {
+  await replaceAccount(page);
+  const sent: string[] = [];
+  page.on("request", (request) => {
+    if (request.url().endsWith("/name")) sent.push(request.postDataJSON().name);
+  });
+  await page.goto("/app");
+  const panel = panelOf(page);
+  await panel.getByRole("button", { name: "First", exact: true }).click();
+  await editorOf(page).fill(`Two\n lines ${"and many more words ".repeat(10)}`);
+  await saveOf(page).click();
+  await panel.getByRole("button", { name: /^Two/ }).hover();
+  await panel.getByRole("button", { name: /^Rename: Two/ }).click();
+  await expect(nameField(page)).toHaveValue(/^Two lines and many more words .{20,}/);
+  expect((await nameField(page).inputValue()).length).toBeLessThanOrEqual(60);
+  await clickElsewhere(page);
+  await expect(nameField(page)).toHaveCount(0);
+  expect(sent).toEqual([]);
 });
 
 test("the keyboard reaches the buttons of a row", async ({ page, isMobile }) => {
@@ -464,12 +639,50 @@ test("recordings are called after their text, also when it gets another name", a
   const name = "A name much longer than the list of recordings is on a phone";
   await panel.getByRole("button", { name: "First", exact: true }).hover();
   await panel.getByRole("button", { name: "Rename: First", exact: true }).click();
-  await page.getByLabel("Text name").fill(name);
-  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await nameField(page).fill(name);
+  await clickElsewhere(page);
   await expect(listed.last()).toContainText(`${name}-en-2`);
   await page.setViewportSize({ width: 320, height: 800 });
   const ending = (await listed.last().getByText("-en-2", { exact: true }).boundingBox())!;
   expect(ending.x + ending.width).toBeLessThanOrEqual(320);
+});
+
+test("a recording gets a name of its own", async ({ page, isMobile }) => {
+  await replaceAccount(page);
+  await page.goto("/app");
+  const list = page.getByRole("region", { name: "Your recordings" });
+  const listed = list.getByRole("listitem");
+  const rename = (name: string) => list.getByRole("button", { name: `Rename: ${name}`, exact: true });
+  await expect(listed).toHaveCount(3);
+  await listed.nth(1).scrollIntoViewIfNeeded();
+  if (isMobile) await expect(rename("First-en-2")).toBeInViewport();
+  else await expect(rename("First-en-2")).not.toBeInViewport();
+
+  const height = (await listed.nth(1).boundingBox())!.height;
+  await listed.nth(1).hover();
+  await rename("First-en-2").click();
+  await expect(nameField(page)).toHaveValue("First-en-2");
+  expect((await listed.nth(1).boundingBox())!.height).toBe(height);
+  await nameField(page).fill("The best take");
+  await clickElsewhere(page);
+  await expect(listed.nth(1)).toContainText("The best take");
+  await expect(listed.nth(1)).not.toContainText("-en-2");
+  await expect(listed.nth(1).getByRole("link", { name: "Download" })).toHaveAttribute("download", "The best take.mp3");
+  await expect(listed.first()).toContainText("First-en-1");
+
+  // The same among the found ones, and the list behind them knows the new name too.
+  const search = page.getByRole("searchbox", { name: "Search: Your recordings" });
+  await search.fill("best");
+  await expect(listed).toHaveCount(1);
+  await listed.first().hover();
+  await rename("The best take").click();
+  await nameField(page).fill("The best take of all");
+  await nameField(page).press("Enter");
+  await expect(listed.first()).toContainText("The best take of all");
+  await expect(rename("The best take of all")).toBeFocused();
+  await search.fill("");
+  await expect(listed).toHaveCount(3);
+  await expect(listed.nth(1)).toContainText("The best take of all");
 });
 
 test("recordings of the whole project are searched", async ({ page }) => {

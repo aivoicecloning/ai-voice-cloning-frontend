@@ -7,7 +7,6 @@ import { Studio } from "@/features/studio/studio";
 import { announceChange } from "@/lib/announce-change";
 import { api, type Project, type Recording, type SavedText, type VoiceOrder } from "@/lib/api";
 import { useUnfinished } from "@/lib/unfinished";
-import { NAME_LENGTH, NameDialog } from "./name-dialog";
 import { ProjectsPanel } from "./projects-panel";
 import { titleOf } from "./title-of";
 import { useExpanded } from "./use-expanded";
@@ -21,9 +20,6 @@ type Draft = { textId?: string; text: string };
 
 const NEW_TEXT: Draft = { text: "" };
 
-/** What gets a name in the open window: a new project, a project or a text. */
-type NameRequest = { project?: Project; text?: SavedText };
-
 type Props = { projects: Project[]; onProjectsChange: () => Promise<unknown> };
 
 /** Projects with their texts on one side, the studio for the opened text on the other. */
@@ -36,7 +32,6 @@ export function Workspace({ projects, onProjectsChange }: Props) {
   /** Only texts of the opened project can be selected. */
   const [selectedIds, setSelectedIds] = useState<string[]>([]);
   const [search, setSearch] = useState("");
-  const [nameRequest, setNameRequest] = useState<NameRequest>();
   const [isBusy, setIsBusy] = useState(false);
   const [error, setError] = useState<unknown>();
 
@@ -157,17 +152,17 @@ export function Workspace({ projects, onProjectsChange }: Props) {
     announceChange();
   }
 
-  async function saveName(name: string) {
-    if (nameRequest?.project && nameRequest.text) {
-      await api.renameSavedText(nameRequest.project.id, nameRequest.text.id, name);
-      await reloadTexts();
-      return;
-    }
-    if (nameRequest?.project) {
-      await api.renameProject(nameRequest.project.id, name);
-      await refreshProjects();
-      return;
-    }
+  async function renameText(projectId: string, textId: string, name: string) {
+    await api.renameSavedText(projectId, textId, name);
+    await reloadTexts();
+  }
+
+  async function renameProject({ id }: Project, name: string) {
+    await api.renameProject(id, name);
+    await refreshProjects();
+  }
+
+  async function createProject(name: string) {
     await saveDraft();
     const { id } = await api.createProject(name);
     await refreshProjects();
@@ -224,30 +219,16 @@ export function Workspace({ projects, onProjectsChange }: Props) {
           onExpand={toggleExpanded}
           onOpen={open}
           onToggleText={toggleText}
-          onRenameText={(projectId, text) =>
-            setNameRequest({ project: projects.find(({ id }) => id === projectId), text })
-          }
+          onRenameText={renameText}
           onDeleteText={deleteText}
           onClearSelection={() => setSelectedIds([])}
           onMerge={merge}
           onDeleteSelected={deleteSelected}
-          onCreateProject={() => setNameRequest({})}
-          onRenameProject={(project) => setNameRequest({ project })}
+          onCreateProject={createProject}
+          onRenameProject={renameProject}
           onDeleteProject={deleteProject}
         />
       </Studio>
-
-      {nameRequest && (
-        <NameDialog
-          title={t(nameRequest.project ? "rename" : "create")}
-          label={t(nameRequest.text ? "textName" : "name")}
-          placeholder={nameRequest.text ? undefined : t("namePlaceholder")}
-          action={t(nameRequest.project ? "save" : "add")}
-          name={nameRequest.text ? titleOf(nameRequest.text).slice(0, NAME_LENGTH) : nameRequest.project?.name}
-          onSave={saveName}
-          onClose={() => setNameRequest(undefined)}
-        />
-      )}
     </div>
   );
 }

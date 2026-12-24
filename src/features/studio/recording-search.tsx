@@ -12,13 +12,14 @@ const PAUSE_MS = 300;
 type Props = {
   project: StudioProject;
   onFinished: () => void;
+  onRename: (id: string, name: string) => Promise<unknown>;
   onDelete: (id: string) => void;
   /** Shown while nothing is searched for or found yet. */
   children: ReactNode;
 };
 
 /** A search among all recordings of the project, and the list below it. They are two cells of the grid of the web app. */
-export function RecordingSearch({ project, onFinished, onDelete, children }: Props) {
+export function RecordingSearch({ project, onFinished, onRename, onDelete, children }: Props) {
   const t = useTranslations("studio");
   const tProjects = useTranslations("projects");
   const [typed, setTyped] = useState("");
@@ -48,7 +49,7 @@ export function RecordingSearch({ project, onFinished, onDelete, children }: Pro
           {t("recordings")}
         </h2>
         {typed.trim() && search ? (
-          <Found project={project} search={search} onFinished={onFinished} onDelete={onDelete}>
+          <Found project={project} search={search} onFinished={onFinished} onRename={onRename} onDelete={onDelete}>
             {children}
           </Found>
         ) : (
@@ -59,9 +60,9 @@ export function RecordingSearch({ project, onFinished, onDelete, children }: Pro
   );
 }
 
-function Found({ project, search, onFinished, onDelete, children }: Props & { search: string }) {
+function Found({ project, search, onFinished, onRename, onDelete, children }: Props & { search: string }) {
   const t = useTranslations("projects");
-  const { recordings, isLoaded, hasMore, showMore } = useRecordings(
+  const { recordings, isLoaded, hasMore, showMore, reload } = useRecordings(
     onFinished,
     { projectId: project.id, search },
     project.contents,
@@ -73,6 +74,7 @@ function Found({ project, search, onFinished, onDelete, children }: Props & { se
       recordings={recordings}
       emptyText={t("nothingFound")}
       onShowMore={hasMore ? showMore : undefined}
+      onRename={(id, name) => onRename(id, name).then(reload)}
       onDelete={onDelete}
     />
   );

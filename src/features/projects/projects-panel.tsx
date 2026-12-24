@@ -5,8 +5,9 @@ import { Icon } from "@/components/icons";
 import { card, dangerButton, field, iconButton, primaryButton } from "@/components/styles";
 import type { Project, SavedText } from "@/lib/api";
 import { useErrorText } from "@/lib/use-error-text";
+import { NewProject } from "./new-project";
 import { ProjectMenu } from "./project-menu";
-import { RowActions } from "./row-actions";
+import { ProjectRow } from "./project-row";
 import { TextItem } from "./text-item";
 import { titleOf } from "./title-of";
 
@@ -27,13 +28,13 @@ type Props = {
   /** Without a text opens the editor for a new one. */
   onOpen: (projectId: string, text?: SavedText) => void;
   onToggleText: (projectId: string, textId: string) => void;
-  onRenameText: (projectId: string, text: SavedText) => void;
+  onRenameText: (projectId: string, textId: string, name: string) => Promise<unknown>;
   onDeleteText: (projectId: string, text: SavedText) => void;
   onClearSelection: () => void;
   onMerge: () => void;
   onDeleteSelected: () => void;
-  onCreateProject: () => void;
-  onRenameProject: (project: Project) => void;
+  onCreateProject: (name: string) => Promise<unknown>;
+  onRenameProject: (project: Project, name: string) => Promise<unknown>;
   onDeleteProject: (project: Project) => void;
 };
 
@@ -95,33 +96,15 @@ export function ProjectsPanel(props: Props) {
           const isExpanded = wanted !== "" || props.isExpanded(project.id);
           return (
             <li key={project.id} className={isCurrent ? undefined : "max-lg:hidden"}>
-              <div className="group/row flex items-center rounded-xl pe-1 transition-colors hover:bg-accent-soft has-aria-current:bg-accent-soft max-lg:hidden">
-                <button
-                  type="button"
-                  onClick={() => props.onOpen(project.id)}
-                  aria-current={isCurrent || undefined}
-                  className="min-h-11 min-w-0 flex-1 truncate ps-3 text-start aria-current:font-medium"
-                >
-                  {project.name}
-                </button>
-                {!project.isDefault && (
-                  <RowActions
-                    name={project.name}
-                    deleteLabel={t("delete")}
-                    onRename={() => props.onRenameProject(project)}
-                    onDelete={() => props.onDeleteProject(project)}
-                  />
-                )}
-                <button
-                  type="button"
-                  onClick={() => props.onExpand(project.id)}
-                  aria-expanded={isExpanded}
-                  aria-label={t("showTexts", { name: project.name })}
-                  className={`${iconButton} size-9! shrink-0`}
-                >
-                  <Icon name="triangle" className={`size-4 transition-transform ${isExpanded ? "" : "rotate-180"}`} />
-                </button>
-              </div>
+              <ProjectRow
+                project={project}
+                isCurrent={isCurrent}
+                isExpanded={isExpanded}
+                onOpen={() => props.onOpen(project.id)}
+                onExpand={() => props.onExpand(project.id)}
+                onRename={(name) => props.onRenameProject(project, name)}
+                onDelete={() => props.onDeleteProject(project)}
+              />
               {(isExpanded || isCurrent) && (
                 <div className={`lg:ms-6 ${isExpanded ? "" : "lg:hidden"}`}>
                   <ul className="lg:mt-1">
@@ -133,7 +116,7 @@ export function ProjectsPanel(props: Props) {
                         isSelected={selected.some(({ id }) => id === text.id)}
                         onToggle={() => props.onToggleText(project.id, text.id)}
                         onOpen={() => props.onOpen(project.id, text)}
-                        onRename={() => props.onRenameText(project.id, text)}
+                        onRename={(name) => props.onRenameText(project.id, text.id, name)}
                         onDelete={() => props.onDeleteText(project.id, text)}
                       />
                     ))}
@@ -191,9 +174,11 @@ export function ProjectsPanel(props: Props) {
           </div>
         </div>
       ) : (
-        <button type="button" onClick={props.onCreateProject} className={`${primaryButton} shrink-0 max-lg:hidden`}>
-          {t("create")}
-        </button>
+        <div className="shrink-0 max-lg:hidden">
+          <NewProject onCreate={props.onCreateProject} className={primaryButton}>
+            {t("create")}
+          </NewProject>
+        </div>
       )}
     </nav>
   );

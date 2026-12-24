@@ -236,6 +236,12 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
     });
   }
 
+  /** The field with the name shows the errors of this one. */
+  async function renameRecording(id: string, name: string) {
+    await api.renameRecording(id, name);
+    await reloadRecordings();
+  }
+
   function deleteRecording(id: string) {
     if (!window.confirm(t("deleteRecordingConfirm"))) return;
     void attempt(async () => {
@@ -249,6 +255,7 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
       recordings={recordings}
       emptyText={t("recordingsEmpty")}
       onShowMore={hasMore ? showMore : undefined}
+      onRename={renameRecording}
       onDelete={deleteRecording}
     />
   );
@@ -334,6 +341,7 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
           key={`${project.id} ${project.textId}`}
           project={project}
           onFinished={refreshQuietly}
+          onRename={renameRecording}
           onDelete={deleteRecording}
         >
           {list}

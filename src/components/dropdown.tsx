@@ -12,7 +12,10 @@ type Props = {
   children: ReactNode;
 };
 
-/** Closes on a click outside, on Escape, on a followed link and on elements marked with data-closes. */
+/**
+ * Closes on a click outside, on Escape, on a followed link and on elements marked with data-closes. Something inside can
+ * keep Escape for itself.
+ */
 export function Dropdown({
   label,
   trigger,
@@ -29,8 +32,8 @@ export function Dropdown({
       const isInside = target instanceof Element && details.contains(target);
       if (!isInside || target.closest("a, [data-closes]")) details.open = false;
     }
-    function onKeyDown({ key }: KeyboardEvent) {
-      if (key === "Escape") details.open = false;
+    function onKeyDown({ key, defaultPrevented }: KeyboardEvent) {
+      if (key === "Escape" && !defaultPrevented) details.open = false;
     }
     document.addEventListener("click", onClick);
     document.addEventListener("keydown", onKeyDown);

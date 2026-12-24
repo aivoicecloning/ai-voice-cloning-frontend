@@ -12,7 +12,7 @@ async function replaceSpeech(page: Page) {
   const createdAt = new Date().toISOString();
   const recordings = () =>
     orders.map(({ text }) => ({
-      id: "1", textId: "text", title: text, number: 1, voiceName: "Emma", text, language: "en", cost: text.length, usedFallback: false, errorCode: null,
+      id: "1", textId: "text", name: null, title: text, number: 1, voiceName: "Emma", text, language: "en", cost: text.length, usedFallback: false, errorCode: null,
       createdAt, ...recording,
     }));
 

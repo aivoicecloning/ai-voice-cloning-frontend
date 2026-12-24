@@ -55,6 +55,8 @@ export type Recording = {
   id: string;
   projectId: string;
   textId: string;
+  /** Missing until the person names the recording. */
+  name: string | null;
   /** What the text is called now. */
   title: string;
   /** Counts the recordings of the text in this language. */
@@ -107,9 +109,13 @@ export type Order = { state: "pending" | "paid" | "refused"; tokens: number; isT
 export type RecordingFilter = {
   projectId?: string;
   textId?: string;
-  /** Part of the text, of its name, of its translation or of the name of the voice. */
+  /** Part of the name, of the text, of its name, of its translation or of the name of the voice. */
   search?: string;
 };
+
+/** How long a name may be: of a project or a text, and of a recording, which has more to tell. */
+export const NAME_LENGTH = 60;
+export const RECORDING_NAME_LENGTH = 100;
 
 type TextKey = Pick<SavedText, "id" | "text">;
 
@@ -206,6 +212,7 @@ export const api = {
     return request<{ items: Recording[]; total: number }>("GET", `speech?${query}`);
   },
   createRecording: (recording: NewRecording) => request<Recording>("POST", "speech", { ...recording, ...OWN_SERVERS }),
+  renameRecording: (id: string, name: string) => request<Recording>("PUT", `speech/${id}/name`, { name }),
   deleteRecording: (id: string) => request<null>("DELETE", `speech/${id}`),
   audioUrl: (id: string) => `/api/speech/${id}/audio`,
 
