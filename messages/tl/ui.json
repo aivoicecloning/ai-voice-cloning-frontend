@@ -16,7 +16,7 @@
     "language": "Wika",
     "theme": "Magpalit ng maliwanag o madilim"
   },
-  "dialog": { "close": "Isara" },
+  "dialog": { "cancel": "Kanselahin", "close": "Isara" },
   "signIn": {
     "title": "Malapit na",
     "lead": "Mag-sign in at gagawin na namin agad ang audio. Mananatili ang boses at teksto mo.",
@@ -122,6 +122,8 @@
     "bestValue": "Pinakasulit",
     "once": "Isang beses lang magbabayad. Hindi nag-e-expire ang mga token.",
     "email": "Email para sa resibo",
+    "preparing": "Inihahanda ang bayad para sa napiling package…",
+    "preparingHint": "Karaniwang ilang segundo lang ito.",
     "checking": "Sinusuri ang bayad…",
     "late": "Pinoproseso pa ang bayad. Kusang lalabas ang mga token sa account mo.",
     "unpaid": "Hindi natapos ang pagbabayad."

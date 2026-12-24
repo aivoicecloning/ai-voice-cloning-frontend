@@ -16,7 +16,7 @@
     "language": "Lugha",
     "theme": "Badilisha mwanga au giza"
   },
-  "dialog": { "close": "Funga" },
+  "dialog": { "cancel": "Ghairi", "close": "Funga" },
   "signIn": {
     "title": "Karibu tumalize",
     "lead": "Ingia nasi tutaanza kutengeneza sauti mara moja. Sauti na maandishi yako yatabaki kama yalivyo.",
@@ -122,6 +122,8 @@
     "bestValue": "Nafuu zaidi",
     "once": "Lipa mara moja. Tokeni haziishi muda.",
     "email": "Barua pepe ya risiti",
+    "preparing": "Tunaandaa malipo ya kifurushi ulichochagua…",
+    "preparingHint": "Kwa kawaida huchukua sekunde chache.",
     "checking": "Tunakagua malipo…",
     "late": "Malipo bado yanashughulikiwa. Tokeni zitaonekana zenyewe kwenye akaunti yako.",
     "unpaid": "Malipo hayakukamilika."

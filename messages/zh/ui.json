@@ -16,7 +16,7 @@
     "language": "语言",
     "theme": "切换浅色或深色"
   },
-  "dialog": { "close": "关闭" },
+  "dialog": { "cancel": "取消", "close": "关闭" },
   "signIn": {
     "title": "马上就好",
     "lead": "登录后，我们会立即开始生成音频。你的声音和文本都会保留。",
@@ -122,6 +122,8 @@
     "bestValue": "最划算",
     "once": "一次付款，代币不会过期。",
     "email": "接收收据的邮箱",
+    "preparing": "正在为所选套餐准备付款…",
+    "preparingHint": "通常只需几秒钟。",
     "checking": "正在确认付款…",
     "late": "付款仍在处理中，代币会自动存入你的账户。",
     "unpaid": "付款未完成。"

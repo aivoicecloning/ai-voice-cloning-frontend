@@ -16,7 +16,7 @@
     "language": "Taal",
     "theme": "Wisselen tussen licht en donker"
   },
-  "dialog": { "close": "Sluiten" },
+  "dialog": { "cancel": "Annuleren", "close": "Sluiten" },
   "signIn": {
     "title": "Bijna klaar",
     "lead": "Log in, dan maken we je audio meteen. Je stem en tekst blijven staan.",
@@ -122,6 +122,8 @@
     "bestValue": "Voordeligst",
     "once": "Betaal één keer. Tokens verlopen niet.",
     "email": "E-mailadres voor de bon",
+    "preparing": "Betaling voor het gekozen pakket voorbereiden…",
+    "preparingHint": "Dit duurt meestal een paar seconden.",
     "checking": "Betaling controleren…",
     "late": "De betaling wordt nog verwerkt. De tokens verschijnen vanzelf op je account.",
     "unpaid": "De betaling is niet voltooid."

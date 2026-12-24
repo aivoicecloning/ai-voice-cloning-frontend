@@ -169,26 +169,122 @@ test("an account without an email address is asked for one", async ({ page }) =>
   await expect(paywall(page).getByRole("alert")).toHaveText("Enter a correct email address.");
   expect(orders).toEqual([]);
 
+  await expect(email).toHaveValue("maria@example");
   await email.fill("maria@example.com");
+  const answer = await holdAnswer(page, "**/api/billing/orders");
+  await paywall(page).getByRole("button", { name: "Buy" }).click();
+  await expect(preparing(page)).toContainText("Creator · 200,000 tokens · $15");
+
+  await cancel(page);
+  await expect(email).toHaveValue("maria@example.com");
+  answer();
   await paywall(page).getByRole("button", { name: "Buy" }).click();
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
-  expect(orders).toEqual([{ packageId: "creator", returnPath: "/app", locale: "en", email: "maria@example.com" }]);
+  expect(orders.at(-1)).toEqual({ packageId: "creator", returnPath: "/app", locale: "en", email: "maria@example.com" });
 });
+
+/** The payment system takes its time. Returns what lets it answer. */
+async function holdAnswer(page: Page, url: string) {
+  let answer = () => {};
+  const isAnswered = new Promise<void>((resolve) => (answer = resolve));
+  await page.route(url, async (route) => {
+    await isAnswered;
+    // The browser may have given up the request.
+    await route.fallback().catch(() => {});
+  });
+  return answer;
+}
+
+const preparing = (page: Page) => page.getByRole("dialog", { name: "Preparing payment for the selected plan…" });
+const cancel = (page: Page) => preparing(page).getByRole("button", { name: "Cancel" }).click();
 
 test("the pricing page leads to the card without showing the prices again", async ({ page }) => {
   await replacePayments(page, { account: person });
-  let answer = () => {};
-  const isAnswered = new Promise<void>((resolve) => (answer = resolve));
-  await page.route("**/api/billing/orders", async (route) => {
-    await isAnswered;
-    await route.fallback();
-  });
+  const answer = await holdAnswer(page, "**/api/billing/orders");
   await page.goto("/pricing");
   const buy = page.getByRole("button", { name: /Buy.*Creator/ });
   await buy.click();
-  await expect(buy).toHaveAttribute("aria-busy", "true");
-  await expect(page.getByRole("button", { name: /Buy.*Start/ })).toBeDisabled();
+  await expect(preparing(page)).toContainText("Creator · 200,000 tokens · $15");
+  await expect(paywall(page)).toHaveCount(0);
+
+  await cancel(page);
   await expect(page.getByRole("dialog")).toHaveCount(0);
+  await expect(buy).toBeFocused();
+  answer();
+  await buy.click();
+  await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
+});
+
+test("a click on Buy opens a window at once, and cancelling leads back to the prices", async ({ page }) => {
+  const orders = await replacePayments(page, { account: person });
+  const answer = await holdAnswer(page, "**/api/billing/orders");
+  await page.goto("/");
+  await type(page);
+  await page.getByRole("button", { name: "10 left" }).click();
+  const buy = paywall(page).getByRole("button", { name: /Buy.*Start/ });
+  await expect(buy).toBeVisible();
+  const place = await paywall(page).boundingBox();
+  await buy.click();
+  await expect(preparing(page)).toContainText("Start · 50,000 tokens · $5");
+  await expect(preparing(page)).toContainText("This usually takes a few seconds.");
+  await expect(preparing(page)).toBeInViewport({ ratio: 1 });
+  expect(await paywall(page).boundingBox()).toEqual(place);
+
+  await cancel(page);
+  await expect(preparing(page)).toHaveCount(0);
+  await expect(buy).toBeFocused();
+  expect(await paywall(page).boundingBox()).toEqual(place);
+
+  // The answer to the cancelled order comes too late and leads nowhere.
+  const isAnswered = page.waitForResponse("**/api/billing/orders");
+  answer();
+  await isAnswered;
+  await page.waitForTimeout(500);
+  await expect(paywall(page)).toBeVisible();
+  await expect(page).toHaveURL(/\/$/);
+
+  await paywall(page).getByRole("button", { name: /Buy.*Creator/ }).click();
+  await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
+  expect(orders.map(({ packageId }) => packageId)).toEqual(["start", "creator"]);
+});
+
+test("the payment page does not open any more when the person cancels at the last moment", async ({ page }) => {
+  await replacePayments(page, { account: person });
+  const answer = await holdAnswer(page, "https://pay.test/card");
+  await page.goto("/");
+  await type(page);
+  await page.getByRole("button", { name: "10 left" }).click();
+  const isLeaving = page.waitForRequest("https://pay.test/card");
+  await paywall(page).getByRole("button", { name: /Buy.*Start/ }).click();
+  await isLeaving;
+  // Playwright looks at the page only after the next one has opened, but keys work.
+  await page.keyboard.press("Escape");
+  await page.waitForTimeout(300);
+  answer();
+  await page.waitForTimeout(700);
+  await expect(preparing(page)).toHaveCount(0);
+  await expect(paywall(page)).toBeVisible();
+  await expect(page).toHaveURL(/\/$/);
+
+  // What was kept for the way back is not needed any more.
+  expect(await page.evaluate(() => sessionStorage.getItem("unfinished"))).toBeNull();
+});
+
+test("a double click on Buy does not cancel the payment", async ({ page }) => {
+  await replacePayments(page, { account: person });
+  const answer = await holdAnswer(page, "**/api/billing/orders");
+  await page.goto("/");
+  await page.getByRole("button", { name: "10 left" }).click();
+  await paywall(page).getByRole("button", { name: /Buy.*Start/ }).click();
+  const button = (await preparing(page).getByRole("button", { name: "Cancel" }).boundingBox())!;
+  await cancel(page);
+  // Now one of the prices is where the button to cancel is going to appear.
+  await paywall(page).getByRole("button", { name: /Buy.*Creator/ }).evaluate((buy, { x, y, width }) => {
+    Object.assign(buy.style, { position: "fixed", left: `${x}px`, top: `${y}px`, width: `${width}px`, zIndex: 1 });
+  }, button);
+  await page.mouse.dblclick(button.x + button.width / 2, button.y + button.height / 2);
+  await page.waitForTimeout(500);
+  await expect(preparing(page)).toContainText("Creator");
   answer();
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
 });

@@ -16,7 +16,7 @@
     "language": "Bahasa",
     "theme": "Beralih antara terang dan gelap"
   },
-  "dialog": { "close": "Tutup" },
+  "dialog": { "cancel": "Batal", "close": "Tutup" },
   "signIn": {
     "title": "Hampir selesai",
     "lead": "Masuk dan kami langsung membuat audionya. Suara dan teks Anda tetap tersimpan.",
@@ -122,6 +122,8 @@
     "bestValue": "Paling hemat",
     "once": "Bayar sekali. Token tidak kedaluwarsa.",
     "email": "Email untuk tanda terima",
+    "preparing": "Menyiapkan pembayaran untuk paket yang dipilih…",
+    "preparingHint": "Biasanya hanya perlu beberapa detik.",
     "checking": "Memeriksa pembayaran…",
     "late": "Pembayaran masih diproses. Token akan muncul sendiri di akun Anda.",
     "unpaid": "Pembayaran tidak selesai."

@@ -16,7 +16,7 @@
     "language": "Dil",
     "theme": "Açık ve koyu tema arasında geçiş yap"
   },
-  "dialog": { "close": "Kapat" },
+  "dialog": { "cancel": "İptal", "close": "Kapat" },
   "signIn": {
     "title": "Neredeyse hazır",
     "lead": "Giriş yapın, sesinizi hemen oluşturalım. Sesiniz ve metniniz yerinde kalır.",
@@ -122,6 +122,8 @@
     "bestValue": "En avantajlı",
     "once": "Bir kez ödeyin. Tokenların süresi dolmaz.",
     "email": "Makbuz için e-posta",
+    "preparing": "Seçilen paket için ödeme hazırlanıyor…",
+    "preparingHint": "Bu genellikle birkaç saniye sürer.",
     "checking": "Ödeme kontrol ediliyor…",
     "late": "Ödeme hâlâ işleniyor. Tokenlar hesabınıza kendiliğinden eklenecek.",
     "unpaid": "Ödeme tamamlanmadı."

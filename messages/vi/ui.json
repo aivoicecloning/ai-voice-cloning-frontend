@@ -16,7 +16,7 @@
     "language": "Ngôn ngữ",
     "theme": "Đổi giao diện sáng hoặc tối"
   },
-  "dialog": { "close": "Đóng" },
+  "dialog": { "cancel": "Hủy", "close": "Đóng" },
   "signIn": {
     "title": "Sắp xong rồi",
     "lead": "Hãy đăng nhập, chúng tôi sẽ tạo âm thanh ngay. Giọng nói và văn bản của bạn vẫn được giữ nguyên.",
@@ -122,6 +122,8 @@
     "bestValue": "Lợi nhất",
     "once": "Trả một lần. Token không hết hạn.",
     "email": "Email nhận biên lai",
+    "preparing": "Đang chuẩn bị thanh toán cho gói đã chọn…",
+    "preparingHint": "Thường chỉ mất vài giây.",
     "checking": "Đang kiểm tra thanh toán…",
     "late": "Khoản thanh toán vẫn đang được xử lý. Token sẽ tự xuất hiện trong tài khoản của bạn.",
     "unpaid": "Thanh toán chưa hoàn tất."

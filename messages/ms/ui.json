@@ -16,7 +16,7 @@
     "language": "Bahasa",
     "theme": "Tukar antara cerah dan gelap"
   },
-  "dialog": { "close": "Tutup" },
+  "dialog": { "cancel": "Batal", "close": "Tutup" },
   "signIn": {
     "title": "Hampir siap",
     "lead": "Log masuk dan kami akan terus menjana audio anda. Suara dan teks anda kekal di tempatnya.",
@@ -122,6 +122,8 @@
     "bestValue": "Paling jimat",
     "once": "Bayar sekali. Token tidak luput.",
     "email": "E-mel untuk resit",
+    "preparing": "Menyediakan pembayaran untuk pakej yang dipilih…",
+    "preparingHint": "Biasanya mengambil masa beberapa saat.",
     "checking": "Menyemak pembayaran…",
     "late": "Pembayaran masih diproses. Token akan muncul sendiri dalam akaun anda.",
     "unpaid": "Pembayaran tidak selesai."

@@ -16,7 +16,7 @@
     "language": "Sprog",
     "theme": "Skift mellem lyst og mørkt"
   },
-  "dialog": { "close": "Luk" },
+  "dialog": { "cancel": "Annuller", "close": "Luk" },
   "signIn": {
     "title": "Næsten klar",
     "lead": "Log ind, så laver vi din lyd med det samme. Stemmen og teksten bliver, hvor de er.",
@@ -122,6 +122,8 @@
     "bestValue": "Bedste pris",
     "once": "Betal én gang. Tokens udløber ikke.",
     "email": "E-mail til kvitteringen",
+    "preparing": "Forbereder betalingen for den valgte pakke…",
+    "preparingHint": "Det tager normalt et par sekunder.",
     "checking": "Kontrollerer betalingen…",
     "late": "Betalingen behandles stadig. Dine tokens kommer automatisk ind på kontoen.",
     "unpaid": "Betalingen blev ikke gennemført."

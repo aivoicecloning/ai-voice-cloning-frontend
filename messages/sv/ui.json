@@ -16,7 +16,7 @@
     "language": "Språk",
     "theme": "Växla mellan ljust och mörkt"
   },
-  "dialog": { "close": "Stäng" },
+  "dialog": { "cancel": "Avbryt", "close": "Stäng" },
   "signIn": {
     "title": "Nästan klart",
     "lead": "Logga in så skapar vi ditt ljud direkt. Rösten och texten finns kvar.",
@@ -122,6 +122,8 @@
     "bestValue": "Bästa pris",
     "once": "Betala en gång. Tokens går inte ut.",
     "email": "E-post för kvittot",
+    "preparing": "Förbereder betalningen för det valda paketet…",
+    "preparingHint": "Det tar oftast några sekunder.",
     "checking": "Kontrollerar betalningen…",
     "late": "Betalningen behandlas fortfarande. Dina tokens dyker upp på kontot av sig själva.",
     "unpaid": "Betalningen slutfördes inte."

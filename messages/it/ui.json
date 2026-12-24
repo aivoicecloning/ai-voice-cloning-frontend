@@ -16,7 +16,7 @@
     "language": "Lingua",
     "theme": "Passa dal chiaro allo scuro"
   },
-  "dialog": { "close": "Chiudi" },
+  "dialog": { "cancel": "Annulla", "close": "Chiudi" },
   "signIn": {
     "title": "Ci siamo quasi",
     "lead": "Accedi e genereremo subito il tuo audio. La voce e il testo restano al loro posto.",
@@ -122,6 +122,8 @@
     "bestValue": "Più conveniente",
     "once": "Paghi una volta sola. I token non scadono.",
     "email": "Email per la ricevuta",
+    "preparing": "Preparazione del pagamento per il piano scelto…",
+    "preparingHint": "Di solito richiede qualche secondo.",
     "checking": "Verifica del pagamento…",
     "late": "Il pagamento è ancora in elaborazione. I token compariranno da soli sul tuo account.",
     "unpaid": "Il pagamento non è stato completato."

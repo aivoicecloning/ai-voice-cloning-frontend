@@ -16,7 +16,7 @@
     "language": "Kieli",
     "theme": "Vaihda vaalean ja tumman välillä"
   },
-  "dialog": { "close": "Sulje" },
+  "dialog": { "cancel": "Peruuta", "close": "Sulje" },
   "signIn": {
     "title": "Melkein valmista",
     "lead": "Kirjaudu sisään, niin luomme puheen heti. Äänesi ja tekstisi pysyvät tallessa.",
@@ -122,6 +122,8 @@
     "bestValue": "Edullisin",
     "once": "Maksa kerran. Tokenit eivät vanhene.",
     "email": "Sähköposti kuittia varten",
+    "preparing": "Valmistellaan valitun paketin maksua…",
+    "preparingHint": "Tämä kestää yleensä muutaman sekunnin.",
     "checking": "Tarkistetaan maksua…",
     "late": "Maksua käsitellään vielä. Tokenit ilmestyvät tilillesi itsestään.",
     "unpaid": "Maksua ei suoritettu loppuun."

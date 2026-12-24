@@ -16,7 +16,7 @@
     "language": "Idioma",
     "theme": "Cambiar entre claro y oscuro"
   },
-  "dialog": { "close": "Cerrar" },
+  "dialog": { "cancel": "Cancelar", "close": "Cerrar" },
   "signIn": {
     "title": "Ya casi está",
     "lead": "Inicia sesión y generaremos tu audio enseguida. Tu voz y tu texto se conservan.",
@@ -122,6 +122,8 @@
     "bestValue": "Mejor precio",
     "once": "Paga una sola vez. Los tokens no caducan.",
     "email": "Correo para el recibo",
+    "preparing": "Preparando el pago del plan elegido…",
+    "preparingHint": "Suele tardar unos segundos.",
     "checking": "Comprobando el pago…",
     "late": "El pago aún se está procesando. Los tokens aparecerán solos en tu cuenta.",
     "unpaid": "El pago no se ha completado."

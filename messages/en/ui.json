@@ -16,7 +16,7 @@
     "language": "Language",
     "theme": "Switch between light and dark"
   },
-  "dialog": { "close": "Close" },
+  "dialog": { "cancel": "Cancel", "close": "Close" },
   "signIn": {
     "title": "Almost ready",
     "lead": "Sign in, and we will generate your speech right away. Your voice and text stay in place.",
@@ -122,6 +122,8 @@
     "bestValue": "Best value",
     "once": "Pay once. Tokens do not expire.",
     "email": "Email for the receipt",
+    "preparing": "Preparing payment for the selected plan…",
+    "preparingHint": "This usually takes a few seconds.",
     "checking": "Checking the payment…",
     "late": "The payment is still being processed. The tokens will appear on your account by themselves.",
     "unpaid": "The payment was not completed."

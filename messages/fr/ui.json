@@ -16,7 +16,7 @@
     "language": "Langue",
     "theme": "Basculer entre clair et sombre"
   },
-  "dialog": { "close": "Fermer" },
+  "dialog": { "cancel": "Annuler", "close": "Fermer" },
   "signIn": {
     "title": "C’est presque prêt",
     "lead": "Connectez-vous et nous générerons votre audio aussitôt. Votre voix et votre texte restent en place.",
@@ -122,6 +122,8 @@
     "bestValue": "Le plus avantageux",
     "once": "Payez une seule fois. Les jetons n’expirent pas.",
     "email": "E-mail pour le reçu",
+    "preparing": "Préparation du paiement du forfait choisi…",
+    "preparingHint": "Cela prend généralement quelques secondes.",
     "checking": "Vérification du paiement…",
     "late": "Le paiement est encore en cours de traitement. Les jetons apparaîtront automatiquement sur votre compte.",
     "unpaid": "Le paiement n’a pas abouti."

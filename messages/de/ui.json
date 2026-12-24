@@ -16,7 +16,7 @@
     "language": "Sprache",
     "theme": "Zwischen hell und dunkel wechseln"
   },
-  "dialog": { "close": "Schließen" },
+  "dialog": { "cancel": "Abbrechen", "close": "Schließen" },
   "signIn": {
     "title": "Fast geschafft",
     "lead": "Melden Sie sich an, dann erzeugen wir Ihre Aufnahme sofort. Stimme und Text bleiben erhalten.",
@@ -122,6 +122,8 @@
     "bestValue": "Bester Preis",
     "once": "Einmal zahlen. Token verfallen nicht.",
     "email": "E-Mail für den Beleg",
+    "preparing": "Zahlung für den gewählten Tarif wird vorbereitet …",
+    "preparingHint": "Das dauert in der Regel ein paar Sekunden.",
     "checking": "Zahlung wird geprüft …",
     "late": "Die Zahlung wird noch bearbeitet. Die Token erscheinen automatisch auf Ihrem Konto.",
     "unpaid": "Die Zahlung wurde nicht abgeschlossen."
