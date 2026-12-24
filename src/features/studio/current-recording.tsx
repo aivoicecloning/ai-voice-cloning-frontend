@@ -8,7 +8,6 @@ import { api, type Recording } from "@/lib/api";
 import { useErrorText } from "@/lib/use-error-text";
 import { formatTime } from "@/lib/audio";
 import { Player } from "./player";
-import { SoundWave } from "./sound-wave";
 
 type Props = {
   /** Missing while the request is on its way to the server. */
@@ -29,14 +28,21 @@ export function CurrentRecording({ recording }: Props) {
 
   return (
     <div ref={panel} className="scroll-mb-4 rounded-xl bg-accent-soft p-4 lg:col-span-3">
-      <div className={`flex items-center gap-3 ${status === "failed" ? "text-record" : "text-accent"}`}>
-        {!isFinished && <SoundWave />}
-        <p role="status" className="text-lg font-semibold">
+      <div className={`flex justify-between gap-3 text-lg ${status === "failed" ? "text-record" : "text-accent"}`}>
+        <p role="status" className="font-semibold">
           {t(`progress.${status}`)}
         </p>
         {!isFinished && <Elapsed />}
       </div>
-      {!isFinished && <p className="mt-1 text-[15px] text-muted">{t("progressHint")}</p>}
+      {/* As tall as the player, which takes its place. */}
+      {!isFinished && (
+        <div className="mt-3 grid min-h-11 content-between gap-3">
+          <div aria-hidden className="h-1.5 overflow-hidden rounded-full bg-accent/20 rtl:-scale-x-100">
+            <div className="h-full w-2/5 animate-progress rounded-full bg-accent" />
+          </div>
+          <p className="text-[15px] text-muted">{t("progressHint")}</p>
+        </div>
+      )}
       {recording?.errorCode && <p className="mt-1 text-[15px] text-muted">{errorText(recording.errorCode)}</p>}
       {recording?.status === "completed" && (
         <div className="mt-3 flex items-center gap-1">
@@ -66,7 +72,7 @@ function Elapsed() {
 
   // Hidden from screen readers, which would read out every second.
   return (
-    <span aria-hidden className="ms-auto text-lg tabular-nums">
+    <span aria-hidden className="tabular-nums">
       {formatTime(seconds)}
     </span>
   );

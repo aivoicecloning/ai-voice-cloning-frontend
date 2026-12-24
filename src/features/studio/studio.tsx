@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import dynamic from "next/dynamic";
 import { useCallback, useEffect, useEffectEvent, useRef, useState, type ReactNode } from "react";
+import { Spinner } from "@/components/spinner";
 import { card, field, primaryButton } from "@/components/styles";
 import { useTrack } from "@/features/analytics/track";
 import { usePaywall } from "@/features/pricing/paywall-provider";
@@ -17,7 +18,6 @@ import { useUnfinished } from "@/lib/unfinished";
 import { CurrentRecording } from "./current-recording";
 import { RecordingList } from "./recording-list";
 import { RecordingSearch } from "./recording-search";
-import { SoundWave } from "./sound-wave";
 import { handOver, takeOver, type StartedRecording } from "./started-recording";
 import { isOutOfTokens, StudioError } from "./studio-error";
 import { TextPanel } from "./text-panel";
@@ -87,6 +87,7 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
   const router = useRouter();
   const openPaywall = usePaywall();
   const [voiceId, setVoiceId] = useState<string>();
+  /** Empty while the voice speaks its own language. */
   const [language, setLanguage] = useState("");
   const [newVoice, setNewVoice] = useState<{ sample?: File }>();
   const [isSending, setIsSending] = useState(false);
@@ -138,6 +139,12 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
     void reloadRecordings();
   }, [account, reloadVoices, reloadRecordings]);
 
+  const chosenVoice = voices.data?.find(({ id }) => id === voiceId);
+  const spoken = language || chosenVoice?.language || "";
+  const canTranslate = !spoken || (translations.data?.includes(spoken) ?? true);
+  // Nobody translates into some languages, but a voice still speaks its own.
+  const spokenLanguages = [...new Set([...(translations.data ?? []), chosenVoice?.language ?? "", spoken])].filter(Boolean);
+
   const maxLength = session?.maxCharacters ?? FREE_LIMITS.characters;
   const selected = project?.selected ?? [];
   const cost = selected.length > 0 ? selected.reduce((sum, { text }) => sum + text.length, 0) : text.trim().length;
@@ -145,6 +152,9 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
     ? { voiceId, text, language: language || null, projectId, textId: project?.textId }
     : undefined;
   const ordered = recordings.find(({ id }) => id === order?.recordingId);
+  const translated = recordings.find(
+    (recording) => recording.translatedText && recording.text === text.trim() && recording.language === spoken,
+  );
   // The same text cannot be ordered twice by impatient clicks, but a changed one can join the queue.
   const isGenerating =
     isSending || (ordered !== undefined && isActive(ordered) && !!request && isSame(request, order!.request));
@@ -207,9 +217,15 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
     setIsSending(false);
   }
 
+  function chooseVoice(voice: Voice) {
+    // Another language was chosen for the previous voice, the new one starts with its own.
+    if (chosenVoice && chosenVoice.language !== voice.language) setLanguage("");
+    setVoiceId(voice.id);
+  }
+
   function addVoice(voice: Voice) {
     setNewVoice(undefined);
-    setVoiceId(voice.id);
+    chooseVoice(voice);
     void reloadVoices();
   }
 
@@ -249,7 +265,7 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
             voices={voices.data}
             hasFailed={voices.error !== undefined}
             selectedId={voiceId}
-            onSelect={setVoiceId}
+            onSelect={chooseVoice}
             onAdd={(sample) => setNewVoice({ sample })}
             onDelete={deleteVoice}
             onRetry={reloadVoices}
@@ -257,6 +273,7 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
           <TextPanel
             text={text}
             maxLength={maxLength}
+            translation={translated?.translatedText ?? undefined}
             onChange={onTextChange}
             onSave={project?.onSave}
           />
@@ -266,19 +283,19 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
           <label className="grid gap-1 text-sm text-muted">
             {t("speakIn")}
             <select
-              value={language}
-              onChange={(event) => setLanguage(event.target.value)}
+              value={spoken}
+              onChange={(event) => setLanguage(event.target.value === chosenVoice?.language ? "" : event.target.value)}
               className={`${field} text-base text-ink`}
             >
-              <option value="">{t("originalLanguage")}</option>
-              {sort(translations.data ?? []).map((code) => (
+              {!spoken && <option value="">{t("filter")}</option>}
+              {sort(spokenLanguages).map((code) => (
                 <option key={code} value={code}>
                   {nameOf(code)}
                 </option>
               ))}
             </select>
           </label>
-          <p className="text-[15px] text-muted max-lg:empty:hidden">{language && t("translateHint")}</p>
+          <p className="text-[15px] text-muted">{t(canTranslate ? "translateHint" : "noTranslateHint")}</p>
           {selected.length > 0 ? (
             <button
               type="button"
@@ -296,8 +313,14 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
               aria-busy={isGenerating}
               className={mainButton}
             >
-              {isGenerating && <SoundWave />}
-              {t(isGenerating ? "generating" : "generate")}
+              {/* The hidden label keeps the button as wide as it was. */}
+              <span className="grid justify-items-center *:[grid-area:1/1]">
+                <span className={isGenerating ? "invisible" : ""}>{t("generate")}</span>
+                <span className={isGenerating ? "flex items-center gap-2" : "invisible ps-7"}>
+                  {isGenerating && <Spinner />}
+                  {t("generating")}
+                </span>
+              </span>
             </button>
           )}
           {order && (isSending || ordered) && (
