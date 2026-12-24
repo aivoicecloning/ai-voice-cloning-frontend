@@ -1,12 +1,11 @@
 "use client";
 
-import { useLocale, useTranslations } from "next-intl";
+import { useLocale } from "next-intl";
 import { Icon } from "@/components/icons";
-import { secondaryButton } from "@/components/styles";
-import { useTrack } from "@/features/analytics/track";
 import { site } from "@/lib/site";
-import { useScript } from "@/lib/use-script";
 import { useSession } from "./session";
+import { SignInButton } from "./sign-in-button";
+import { useSignIn } from "./use-sign-in";
 
 declare global {
   interface Window {
@@ -21,41 +20,48 @@ declare global {
   }
 }
 
-export function TelegramButton() {
-  const t = useTranslations("account");
-  const locale = useLocale();
-  const track = useTrack();
-  const { signIn, setSignInError } = useSession();
-  const isLoaded = useScript("https://oauth.telegram.org/js/telegram-login.js");
+/** Telegram does not tell that the browser has not let its window open. */
+function isWindowBlocked(openWindow: () => void) {
+  const open = window.open;
+  let isBlocked = false;
+  window.open = (...target) => {
+    const opened = open.apply(window, target);
+    isBlocked = !opened;
+    return opened;
+  };
+  try {
+    openWindow();
+  } finally {
+    window.open = open;
+  }
+  return isBlocked;
+}
 
-  function open() {
-    setSignInError(undefined);
-    if (!window.Telegram?.Login) {
-      setSignInError("telegram_token_invalid");
-      return;
-    }
-    window.Telegram.Login.auth(
-      { client_id: Number(site.telegramClientId), scope: ["profile"], lang: locale },
-      ({ id_token, error }) => {
-        if (id_token)
-          signIn("telegram", id_token).then(
-            () => track("signed_in"),
-            () => {}, // The reason is in signInError.
-          );
-        else if (error !== "popup_closed") setSignInError("telegram_token_invalid");
-      },
+export function TelegramButton() {
+  const locale = useLocale();
+  const { setSignInError } = useSession();
+  const signIn = useSignIn();
+
+  function openWindow() {
+    const { Login } = window.Telegram!;
+    const isBlocked = isWindowBlocked(() =>
+      Login.auth(
+        { client_id: Number(site.telegramClientId), scope: ["profile"], lang: locale },
+        ({ id_token, error }) => {
+          if (id_token) signIn("telegram", { idToken: id_token });
+          else if (error !== "popup_closed") setSignInError("telegram_token_invalid");
+        },
+      ),
     );
+    if (isBlocked) setSignInError("popup_blocked");
   }
 
   return (
-    <button
-      type="button"
-      onClick={open}
-      disabled={isLoaded === undefined} // If the script has failed, a click tells about it.
-      className={`${secondaryButton} w-full max-w-[254px] text-sm`}
-    >
-      <Icon name="telegram" />
-      {t("telegram")}
-    </button>
+    <SignInButton
+      method="telegram"
+      script="https://oauth.telegram.org/js/telegram-login.js"
+      logo={<Icon name="telegram" />}
+      openWindow={openWindow}
+    />
   );
 }

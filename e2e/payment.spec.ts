@@ -21,18 +21,10 @@ async function replacePayments(page: Page, { account, outcome = "paid" }: { acco
     route.fulfill({
       contentType: "text/javascript",
       body: `
-        let callback;
-        window.google = { accounts: { id: {
-          initialize: (options) => { callback = options.callback; },
-          prompt: () => {},
-          cancel: () => {},
-          renderButton: (parent) => {
-            const button = document.createElement("button");
-            button.textContent = "Google";
-            button.onclick = () => callback({ credential: "test" });
-            parent.replaceChildren(button);
-          },
-        } } };`,
+        window.google = { accounts: {
+          id: { initialize: () => {}, prompt: () => {}, cancel: () => {} },
+          oauth2: { initTokenClient: ({ callback }) => ({ requestAccessToken: () => callback({ access_token: "test" }) }) },
+        } };`,
     }),
   );
   await page.route("**/api/session/google", (route) => route.fulfill({ json: (session = { ...person }) }));

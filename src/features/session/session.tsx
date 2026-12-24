@@ -2,7 +2,7 @@
 
 import { createContext, use, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { announceChange } from "@/lib/announce-change";
-import { api, type Session, type SignInMethod } from "@/lib/api";
+import { api, type Session, type SignInMethod, type SignInToken } from "@/lib/api";
 import { forgetUnfinished } from "@/lib/unfinished";
 
 type SessionContextValue = {
@@ -19,7 +19,7 @@ type SessionContextValue = {
   refresh: () => Promise<void>;
   /** Creates a guest account if there is no account, so that visitors can save a voice before signing in. */
   ensure: () => Promise<void>;
-  signIn: (method: SignInMethod, idToken: string) => Promise<void>;
+  signIn: (method: SignInMethod, token: SignInToken) => Promise<void>;
   signOut: () => Promise<void>;
   deleteAccount: () => Promise<void>;
 };
@@ -76,10 +76,10 @@ export function SessionProvider({ children }: { children: ReactNode }) {
         const started = await api.startSession();
         if (changes.current === before) changeSession(started);
       },
-      signIn: async (method: SignInMethod, idToken: string) => {
+      signIn: async (method: SignInMethod, token: SignInToken) => {
         setSignInError(undefined);
         try {
-          changeSession(await api.signIn(method, idToken));
+          changeSession(await api.signIn(method, token));
         } catch (reason) {
           setSignInError(reason);
           throw reason;

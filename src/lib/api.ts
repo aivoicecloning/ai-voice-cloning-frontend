@@ -9,6 +9,9 @@ export type Session = {
 
 export type SignInMethod = "google" | "telegram";
 
+/** Google gives an access token to the window opened by our button and an ID token to its own offer. */
+export type SignInToken = { idToken: string } | { accessToken: string };
+
 export type Voice = { id: string; name: string; language: string; isPreset: boolean };
 
 export type NewVoice = {
@@ -136,7 +139,7 @@ const OWN_SERVERS = { allowExternal: false };
 export const api = {
   getSession: () => request<Session | null>("GET", "session"),
   startSession: () => request<Session>("POST", "session"),
-  signIn: (method: SignInMethod, idToken: string) => request<Session>("POST", `session/${method}`, { idToken }),
+  signIn: (method: SignInMethod, token: SignInToken) => request<Session>("POST", `session/${method}`, token),
   signOut: () => request<null>("DELETE", "session"),
   deleteAccount: () => request<null>("DELETE", "session/account"),
 

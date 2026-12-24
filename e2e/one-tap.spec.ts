@@ -2,7 +2,7 @@ import { expect, test, type Page } from "@playwright/test";
 
 const person = { isGuest: false, email: "maria@example.com", displayName: "Maria", balance: 300, maxCharacters: 5000, isAdmin: false };
 
-/** Counts the offers of One Tap instead of showing them. */
+/** Counts what is asked of One Tap instead of showing it. */
 async function replaceGoogle(page: Page, session?: object) {
   let current = session;
   await page.route("https://accounts.google.com/gsi/client", (route) =>
@@ -10,12 +10,12 @@ async function replaceGoogle(page: Page, session?: object) {
       contentType: "text/javascript",
       body: `
         window.offers = 0;
+        window.cancellations = 0;
         window.initializations = 0;
         window.google = { accounts: { id: {
           initialize: ({ callback }) => { window.initializations++; window.accept = () => callback({ credential: "test" }); },
-          renderButton: () => {},
           prompt: () => { window.offers++; },
-          cancel: () => {},
+          cancel: () => { window.cancellations++; },
         } } };`,
     }),
   );
@@ -26,7 +26,7 @@ async function replaceGoogle(page: Page, session?: object) {
   });
 }
 
-const read = (page: Page, name: "offers" | "initializations") =>
+const read = (page: Page, name: "offers" | "cancellations" | "initializations") =>
   page.evaluate((name) => (window as unknown as Record<string, number>)[name], name);
 
 test("a visitor is offered One Tap once after five seconds and stays on the page", async ({ page }) => {
@@ -62,4 +62,21 @@ test("One Tap waits until the open window is closed", async ({ page }) => {
   expect(await read(page, "offers")).toBe(0);
   await page.getByRole("dialog").getByRole("button", { name: "Close" }).click();
   await expect.poll(() => read(page, "offers"), { timeout: 7000 }).toBe(1);
+});
+
+// It appears on top of the menu and would catch the clicks on the buttons there.
+test("One Tap gives way to the account menu", async ({ page }) => {
+  await replaceGoogle(page);
+  await page.goto("/about");
+  const menu = page.locator("header summary[title=Account]");
+  await menu.click();
+  await expect(page.getByText("You are not signed in")).toBeVisible();
+  await page.waitForTimeout(6000);
+  expect(await read(page, "offers")).toBe(0);
+  await menu.click();
+  await expect.poll(() => read(page, "offers"), { timeout: 7000 }).toBe(1);
+
+  const before = await read(page, "cancellations");
+  await menu.click();
+  await expect.poll(() => read(page, "cancellations")).toBeGreaterThan(before);
 });
