@@ -356,6 +356,30 @@ test("only the triangle collapses a project", async ({ page, isMobile }) => {
   await expect(texts).toHaveCount(1);
 });
 
+test("every expanded project ends with a button for a new text", async ({ page, isMobile }) => {
+  test.skip(isMobile, "There only the texts of one project are shown.");
+  await replaceAccount(page);
+  await addBook(page);
+  await page.goto("/app");
+  const panel = panelOf(page);
+  const topOf = async (locator: ReturnType<Page["locator"]>) => (await locator.boundingBox())!.y;
+  await expect(panel.getByRole("button", { name: "New text" })).toHaveCount(1);
+  await panel.getByRole("button", { name: "Texts of the project “Book”" }).click();
+  await expect(panel.getByRole("button", { name: "New text" })).toHaveCount(2);
+
+  const inBook = panel.getByRole("button", { name: "New text: Book" });
+  expect(await topOf(panel.getByRole("button", { name: "New text: Default Project" }))).toBeGreaterThan(
+    await topOf(panel.getByRole("checkbox", { name: "Fourth" })),
+  );
+  expect(await topOf(inBook)).toBeGreaterThan(await topOf(panel.getByRole("checkbox", { name: "Chapter" })));
+
+  const before = await topOf(inBook);
+  await inBook.click();
+  await expect(page.getByRole("heading", { name: "Book" })).toBeAttached();
+  await expect(editorOf(page)).toHaveValue("");
+  expect(await topOf(inBook)).toBe(before);
+});
+
 test("the panel ends together with the list of recordings", async ({ page, isMobile }) => {
   test.skip(isMobile, "There is only one column.");
   await replaceAccount(page);
