@@ -69,6 +69,8 @@ test("a voice speaks its own language until another one is chosen", async ({ pag
 });
 
 test("the translation is shown while the voice is still at work, and nothing jumps when it has finished", async ({ page, isMobile }) => {
+  // Here the hint takes two lines, more than the player.
+  if (!isMobile) await page.setViewportSize({ width: 1024, height: 900 });
   const { recording } = await replaceSpeech(page);
   const text = page.getByRole("textbox", { name: "Text", exact: true });
   await text.fill(TEXT);

@@ -34,29 +34,29 @@ export function CurrentRecording({ recording }: Props) {
         </p>
         {!isFinished && <Elapsed />}
       </div>
-      {/* As tall as the player, which takes its place. */}
-      {!isFinished && (
-        <div className="mt-3 grid min-h-11 content-between gap-3">
+      {/* The result takes the place of the bar and the hint, which keep their height, so nothing below moves. */}
+      <div className="mt-3 grid min-h-11 *:[grid-area:1/1]">
+        <div className={`grid content-between gap-3 ${isFinished ? "invisible" : ""}`}>
           <div aria-hidden className="h-1.5 overflow-hidden rounded-full bg-accent/20 rtl:-scale-x-100">
-            <div className="h-full w-2/5 animate-progress rounded-full bg-accent" />
+            {!isFinished && <div className="h-full w-2/5 animate-progress rounded-full bg-accent" />}
           </div>
           <p className="text-[15px] text-muted">{t("progressHint")}</p>
         </div>
-      )}
-      {recording?.errorCode && <p className="mt-1 text-[15px] text-muted">{errorText(recording.errorCode)}</p>}
-      {recording?.status === "completed" && (
-        <div className="mt-3 flex items-center gap-1">
-          <Player src={api.audioUrl(recording.id)} />
-          <a
-            href={api.audioUrl(recording.id)}
-            download={`${recording.id}.mp3`}
-            aria-label={t("download")}
-            className={iconButton}
-          >
-            <Icon name="download" />
-          </a>
-        </div>
-      )}
+        {recording?.errorCode && <p className="text-[15px] text-muted">{errorText(recording.errorCode)}</p>}
+        {recording?.status === "completed" && (
+          <div className="flex items-center gap-1">
+            <Player src={api.audioUrl(recording.id)} />
+            <a
+              href={api.audioUrl(recording.id)}
+              download={`${recording.id}.mp3`}
+              aria-label={t("download")}
+              className={iconButton}
+            >
+              <Icon name="download" />
+            </a>
+          </div>
+        )}
+      </div>
     </div>
   );
 }
