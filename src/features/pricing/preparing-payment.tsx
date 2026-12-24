@@ -31,6 +31,8 @@ export function PreparingPayment({ onCancel }: Props) {
             type="submit"
             // The second half of a double click on "Buy" can land here.
             onClick={(event) => event.detail > 1 && event.preventDefault()}
+            // So does Enter that is still held down.
+            onKeyDown={(event) => event.repeat && event.preventDefault()}
             className={`${secondaryButton} min-w-40`}
           >
             {tDialog("cancel")}

@@ -301,6 +301,34 @@ test("a double click on Buy does not cancel the payment", async ({ page }) => {
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
 });
 
+test("holding Enter orders once and does not cancel the payment", async ({ page }) => {
+  const orders = await replacePayments(page, { account: person });
+  const answer = await holdAnswer(page, "**/api/billing/orders");
+  let sent = 0;
+  page.on("request", (request) => {
+    if (request.method() === "POST" && request.url().endsWith("/api/billing/orders")) sent++;
+  });
+  await page.goto("/");
+  await page.getByRole("button", { name: "10 left" }).click();
+  for (const start of [buy(page), paywall(page).getByLabel("Promo code")]) {
+    sent = 0;
+    await start.focus();
+    // Without letting go the key repeats itself.
+    for (let press = 0; press < 8; press++) await page.keyboard.down("Enter");
+    await page.keyboard.up("Enter");
+    await expect(preparing(page)).toBeVisible();
+    expect(sent).toBe(1);
+
+    await page.keyboard.press("Enter");
+    // Not only closed, but gone: the next press must not come before the page knows about it.
+    await expect(page.locator("dialog")).toHaveCount(1);
+  }
+  await buy(page).click();
+  answer();
+  await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
+  expect(orders.at(-1)).toEqual({ packageId: "studio-year", returnPath: "/", locale: "en" });
+});
+
 test("an order that has failed can be repeated without choosing again", async ({ page }) => {
   const orders = await replacePayments(page, { account: person });
   await page.route("**/api/billing/orders", (route) => route.fulfill({ status: 503, json: { code: "service_unavailable" } }), { times: 1 });
