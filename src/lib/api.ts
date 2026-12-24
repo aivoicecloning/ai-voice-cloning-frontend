@@ -146,7 +146,11 @@ export const api = {
   deleteVoice: (id: string) => request<null>("DELETE", `voices/${id}`),
   sampleUrl: (id: string) => `/api/voices/${id}/sample`,
 
-  getProjects: () => request<Project[]>("GET", "projects"),
+  getProjects: async () => {
+    const projects = await request<Project[]>("GET", "projects");
+    // The server calls it just "Default".
+    return projects.map((project) => (project.isDefault ? { ...project, name: "Default Project" } : project));
+  },
   createProject: (name: string) => request<Project>("POST", "projects", { name }),
   renameProject: (id: string, name: string) => request<Project>("PUT", `projects/${id}`, { name }),
   deleteProject: (id: string) => request<null>("DELETE", `projects/${id}`),

@@ -34,7 +34,7 @@ export function RecordingItem({ recording, onDelete }: Props) {
         {recording.usedFallback && <p className="mt-1 text-sm text-muted">{t("fallback")}</p>}
       </div>
 
-      <div className="flex items-center gap-1">
+      <div className="flex min-w-0 items-center gap-1">
         {status === "completed" ? (
           <Player src={api.audioUrl(id)} />
         ) : (

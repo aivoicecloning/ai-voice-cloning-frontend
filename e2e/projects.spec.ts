@@ -148,6 +148,7 @@ test("projects are created, renamed and deleted", async ({ page, isMobile }) => 
 /** The list of projects and texts. */
 const panelOf = (page: Page) => page.getByRole("navigation", { name: "Projects" });
 const editorOf = (page: Page) => page.getByRole("textbox", { name: "Text", exact: true });
+const saveOf = (page: Page) => page.getByRole("region", { name: "Text", exact: true }).getByRole("button", { name: "Save" });
 
 test("a text shows its recordings, and what was typed is not lost", async ({ page }) => {
   const { speech, recordingLists } = await replaceAccount(page);
@@ -171,12 +172,8 @@ test("a text shows its recordings, and what was typed is not lost", async ({ pag
 
   await panel.getByRole("button", { name: "New text" }).click();
   await expect(editorOf(page)).toHaveValue("");
-  const textMenu = page.getByRole("region", { name: "Text", exact: true }).locator("summary");
-  await textMenu.click();
-  await expect(page.getByText("Open a text file")).toBeVisible();
-  await expect(page.getByRole("button", { name: "Save", exact: true })).toBeHidden();
   await editorOf(page).fill("Fifth");
-  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await saveOf(page).click();
   await expect(panel.getByRole("checkbox")).toHaveCount(5);
 
   await panel.getByRole("button", { name: "Third", exact: true }).click();
@@ -184,6 +181,40 @@ test("a text shows its recordings, and what was typed is not lost", async ({ pag
   await page.getByRole("button", { name: "Generate speech" }).click();
   await expect(listed).toHaveCount(1);
   expect(speech).toMatchObject([{ text: "Third", textId: "Third" }]);
+});
+
+test("a changed text is saved with the button below it", async ({ page }) => {
+  await replaceAccount(page);
+  await page.goto("/app");
+  const panel = panelOf(page);
+  const editor = editorOf(page);
+  await panel.getByRole("button", { name: "First", exact: true }).click();
+  await expect(editor).toHaveValue("First");
+  await expect(saveOf(page)).toBeHidden();
+  const height = (await editor.boundingBox())!.height;
+
+  await editor.fill("First, changed");
+  await expect(saveOf(page)).toBeVisible();
+  expect((await editor.boundingBox())!.height).toBe(height);
+  await saveOf(page).click();
+  await expect(saveOf(page)).toBeHidden();
+  await expect(panel.getByRole("button", { name: "First, changed", exact: true })).toBeVisible();
+
+  // What is typed while the text is being saved stays in the editor and can be saved too.
+  await page.route("**/api/projects/default/texts/First", async (route) => {
+    await editor.fill("First, changed again and longer");
+    await route.fallback();
+  }, { times: 1 });
+  await editor.fill("First, changed again");
+  await saveOf(page).click();
+  await expect(panel.getByRole("button", { name: "First, changed again", exact: true })).toBeVisible();
+  await expect(editor).toHaveValue("First, changed again and longer");
+  await saveOf(page).click();
+  await expect(panel.getByRole("button", { name: "First, changed again and longer", exact: true })).toBeVisible();
+  await expect(panel.getByRole("checkbox")).toHaveCount(4);
+
+  await editor.fill("a".repeat(5001));
+  await expect(saveOf(page)).toBeDisabled();
 });
 
 test("merged texts keep all recordings", async ({ page }) => {
@@ -261,17 +292,32 @@ test("the keyboard reaches the buttons of a row", async ({ page, isMobile }) => 
   await expect(rename).toBeInViewport({ ratio: 0.9 });
 });
 
-test("the panel ends together with the search of recordings", async ({ page, isMobile }) => {
+test("the panel ends together with the list of recordings", async ({ page, isMobile }) => {
   test.skip(isMobile, "There is only one column.");
   await replaceAccount(page);
   await page.goto("/app");
-  await expect(panelOf(page).getByRole("checkbox")).toHaveCount(4);
   const bottomOf = async (locator: ReturnType<Page["locator"]>) => {
     const { y, height } = (await locator.boundingBox())!;
     return Math.round(y + height);
   };
-  const search = page.getByRole("searchbox", { name: "Search: Your recordings" });
-  expect(await bottomOf(panelOf(page))).toBe(await bottomOf(search));
+  const list = page.getByRole("region", { name: "Your recordings" });
+  await expect(list.getByRole("listitem")).toHaveCount(3);
+  const longest = await bottomOf(list);
+  expect(await bottomOf(panelOf(page))).toBe(longest);
+
+  await panelOf(page).getByRole("button", { name: "Second", exact: true }).click();
+  await expect(list.getByRole("listitem")).toHaveCount(1);
+  expect(await bottomOf(list)).toBeLessThan(longest);
+  expect(await bottomOf(panelOf(page))).toBe(await bottomOf(list));
+});
+
+test("recordings fit the narrowest screen", async ({ page, isMobile }) => {
+  test.skip(isMobile, "sets its own width");
+  await page.setViewportSize({ width: 320, height: 800 });
+  await replaceAccount(page);
+  await page.goto("/app");
+  await expect(page.getByRole("region", { name: "Your recordings" }).getByRole("listitem")).toHaveCount(3);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
 });
 
 test("several texts are voiced at once", async ({ page }) => {
@@ -337,7 +383,7 @@ test("projects and texts are searched", async ({ page, isMobile }) => {
   await panel.getByRole("searchbox").fill("nothing like this");
   await expect(panel.getByText("Nothing found")).toBeVisible();
   await panel.getByRole("searchbox").fill("");
-  await panel.getByRole("button", { name: "Texts of the project “Default”" }).click();
+  await panel.getByRole("button", { name: "Texts of the project “Default Project”" }).click();
   await expect(panel.getByRole("checkbox")).toHaveCount(0);
 });
 

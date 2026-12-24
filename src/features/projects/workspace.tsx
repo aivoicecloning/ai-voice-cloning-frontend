@@ -63,10 +63,11 @@ export function Workspace({ projects, onProjectsChange }: Props) {
 
   async function saveDraft() {
     if (!isUnsaved) return;
-    const { id, text } = stored
+    const { id } = stored
       ? await api.changeSavedText(project.id, stored.id, words)
       : await api.addText(project.id, words);
-    setDraft({ textId: id, text });
+    // The person may have typed more meanwhile.
+    setDraft((current) => ({ ...current, textId: id }));
   }
 
   async function run(action: () => Promise<unknown>) {
@@ -149,9 +150,9 @@ export function Workspace({ projects, onProjectsChange }: Props) {
 
   /** The words that were just voiced have become a text of the project. */
   async function openOrdered({ textId, text }: Recording) {
-    await reloadTexts();
     // The person may have opened or typed something else meanwhile.
     setDraft((current) => (current.text.trim() === text ? { ...current, textId } : current));
+    await reloadTexts();
   }
 
   async function refreshProjects() {
@@ -201,7 +202,8 @@ export function Workspace({ projects, onProjectsChange }: Props) {
           textId: stored?.id,
           contents: ownTexts.map(({ id, recordings }) => [id, ...recordings.map(({ id }) => id)].join()).join(";"),
           selected,
-          onSave: isUnsaved && !isBusy ? () => run(saveDraft) : undefined,
+          // Until the texts are loaded it is not known whether this one is among them.
+          onSave: isUnsaved && texts[project.id] ? () => run(saveDraft) : undefined,
           onRecordingDeleted: reloadTexts,
           onOrdered: openOrdered,
           onVoice: voice,

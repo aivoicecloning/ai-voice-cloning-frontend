@@ -37,7 +37,10 @@ type Props = {
   onDeleteProject: (project: Project) => void;
 };
 
-/** Projects and their texts. As tall as the studio next to it, the lists are scrolled inside. Narrow screens show only the texts of the current project. */
+/**
+ * Projects and their texts. Ends together with the list of recordings next to it, longer lists are scrolled inside. Narrow
+ * screens show only the texts of the current project.
+ */
 export function ProjectsPanel(props: Props) {
   const { projects, current, texts, selected, search, error, isBusy } = props;
   const t = useTranslations("projects");
@@ -55,7 +58,7 @@ export function ProjectsPanel(props: Props) {
   return (
     <nav
       aria-label={t("title")}
-      className={`${card} flex max-h-[45dvh] flex-col gap-3 p-3 lg:row-span-2 lg:max-h-none lg:contain-size`}
+      className={`${card} flex max-h-[45dvh] flex-col gap-3 p-3 lg:row-span-3 lg:max-h-none lg:contain-size`}
     >
       <div className="flex lg:hidden">
         <ProjectMenu
