@@ -159,6 +159,7 @@
     "google_token_invalid": "Inloggen met Google is mislukt. Probeer het opnieuw.",
     "telegram_token_invalid": "Inloggen met Telegram is mislukt. Probeer het opnieuw.",
     "email_invalid": "Vul een geldig e-mailadres in.",
+    "email_refused": "Dit e-mailadres kan niet voor de betaling worden gebruikt. Vul een ander adres in.",
     "service_unavailable": "De dienst is tijdelijk niet beschikbaar. Probeer het later opnieuw.",
     "generation_failed": "De opname kon niet worden gemaakt. Probeer het later opnieuw.",
     "voice_unavailable": "Deze stem is verwijderd.",

@@ -159,6 +159,7 @@
     "google_token_invalid": "Google sign-in failed. Please try again.",
     "telegram_token_invalid": "Telegram sign-in failed. Please try again.",
     "email_invalid": "Enter a correct email address.",
+    "email_refused": "This email address cannot be used for the payment. Enter another one.",
     "service_unavailable": "The service is temporarily unavailable. Please try again later.",
     "generation_failed": "The recording could not be made. Please try again later.",
     "voice_unavailable": "This voice has been deleted.",

@@ -159,6 +159,7 @@
     "google_token_invalid": "Hindi gumana ang pag-sign in gamit ang Google. Pakisubukan ulit.",
     "telegram_token_invalid": "Hindi gumana ang pag-sign in gamit ang Telegram. Pakisubukan ulit.",
     "email_invalid": "Maglagay ng tamang email address.",
+    "email_refused": "Hindi magagamit ang email address na ito sa pagbabayad. Maglagay ng iba.",
     "service_unavailable": "Pansamantalang hindi available ang serbisyo. Subukan ulit mamaya.",
     "generation_failed": "Hindi nagawa ang recording. Subukan ulit mamaya.",
     "voice_unavailable": "Nabura na ang boses na ito.",

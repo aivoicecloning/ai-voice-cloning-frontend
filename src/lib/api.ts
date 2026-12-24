@@ -68,7 +68,7 @@ export type NewOrder = {
   packageId: string;
   /** Where the person comes back to after the payment. */
   returnPath: string;
-  /** Only for accounts without an email address. */
+  /** Only when the account has no email address or has one that is refused. */
   email?: string;
   locale: string;
 };

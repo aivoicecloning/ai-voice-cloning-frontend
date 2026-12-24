@@ -159,6 +159,7 @@
     "google_token_invalid": "Não foi possível entrar com o Google. Tente novamente.",
     "telegram_token_invalid": "Não foi possível entrar com o Telegram. Tente novamente.",
     "email_invalid": "Digite um endereço de e-mail válido.",
+    "email_refused": "Este endereço de e-mail não pode ser usado para o pagamento. Digite outro.",
     "service_unavailable": "O serviço está temporariamente indisponível. Tente mais tarde.",
     "generation_failed": "Não foi possível fazer a gravação. Tente mais tarde.",
     "voice_unavailable": "Esta voz foi excluída.",

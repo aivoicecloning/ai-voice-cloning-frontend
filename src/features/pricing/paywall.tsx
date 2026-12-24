@@ -14,7 +14,15 @@ import { useErrorText } from "@/lib/use-error-text";
 import { useLoad } from "@/lib/use-load";
 import { findBestValue, PackageCard } from "./package-card";
 
-type Props = { packageId?: string; onClose: () => void };
+type Props = {
+  /** Chosen before the window was opened. The prices have been seen, so they are not shown again. */
+  packageId?: string;
+  onClose: () => void;
+};
+
+/** With another address the payment will go through. */
+const isAboutEmail = (error: unknown) =>
+  error instanceof ApiError && ["email_invalid", "email_refused"].includes(error.code);
 
 /** The page the person is on if speech is made there, otherwise the web app. */
 function getReturnPath(locale: Locale) {
@@ -36,10 +44,11 @@ export function Paywall({ packageId, onClose }: Props) {
   const { data: packages, error: loadError } = useLoad(api.getPackages);
   const [chosenId, setChosenId] = useState(packageId);
   const [isSending, setIsSending] = useState(false);
+  const [isEmailAsked, setIsEmailAsked] = useState(false);
   const [error, setError] = useState<unknown>();
 
-  // Telegram does not give an email address, and the receipt needs one.
-  const hasEmail = !!session?.email;
+  // Telegram does not give an email address, and the receipt needs one. The payment system may refuse the one there is.
+  const hasEmail = !!session?.email && !isEmailAsked;
   const isReady = chosenId !== undefined && isSignedIn && hasEmail;
 
   async function pay(email?: string) {
@@ -51,7 +60,8 @@ export function Paywall({ packageId, onClose }: Props) {
     } catch (reason) {
       setError(reason);
       setIsSending(false);
-      if (!(reason instanceof ApiError && reason.code === "email_invalid")) setChosenId(undefined);
+      if (isAboutEmail(reason)) setIsEmailAsked(true);
+      else setChosenId(undefined);
     }
   }
 
@@ -63,6 +73,7 @@ export function Paywall({ packageId, onClose }: Props) {
 
   const startAnew = useEffectEvent(() => {
     forgetUnfinished();
+    if (packageId) onClose();
     setChosenId(undefined);
     setIsSending(false);
     void refresh().catch(() => {});
@@ -111,13 +122,36 @@ export function Paywall({ packageId, onClose }: Props) {
         <form onSubmit={submitEmail} className="mt-5 grid gap-5">
           <label className="grid gap-1.5 text-[15px]">
             {t("email")}
-            <input name="email" type="email" autoComplete="email" required maxLength={254} autoFocus dir="ltr" className={field} />
+            <input
+              name="email"
+              type="email"
+              defaultValue={session?.email ?? undefined}
+              autoComplete="email"
+              required
+              maxLength={254}
+              autoFocus
+              dir="ltr"
+              className={field}
+            />
           </label>
           <button type="submit" disabled={isSending} className={primaryButton}>
             {t("buy")}
           </button>
         </form>
         {alert}
+      </Dialog>
+    );
+  }
+
+  if (packageId) {
+    // The button that was clicked shows that the page of the card is being opened.
+    if (chosenId !== undefined) return null;
+    return (
+      <Dialog key="failed" title={tAccount("buy")} onClose={onClose} className="w-[min(26rem,calc(100vw-2rem))]">
+        {alert}
+        <button type="button" onClick={() => choose(packageId)} className={`${primaryButton} mt-6 w-full`}>
+          {t("buy")}
+        </button>
       </Dialog>
     );
   }

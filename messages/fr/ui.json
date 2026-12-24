@@ -159,6 +159,7 @@
     "google_token_invalid": "La connexion avec Google a échoué. Veuillez réessayer.",
     "telegram_token_invalid": "La connexion avec Telegram a échoué. Veuillez réessayer.",
     "email_invalid": "Saisissez une adresse e-mail valide.",
+    "email_refused": "Cette adresse e-mail ne peut pas être utilisée pour le paiement. Saisissez-en une autre.",
     "service_unavailable": "Le service est momentanément indisponible. Réessayez plus tard.",
     "generation_failed": "L’enregistrement n’a pas pu être fait. Réessayez plus tard.",
     "voice_unavailable": "Cette voix a été supprimée.",

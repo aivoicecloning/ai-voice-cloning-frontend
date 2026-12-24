@@ -159,6 +159,7 @@
     "google_token_invalid": "Google 登录失败，请重试。",
     "telegram_token_invalid": "Telegram 登录失败，请重试。",
     "email_invalid": "请输入正确的邮箱地址。",
+    "email_refused": "此邮箱地址无法用于付款。请输入其他邮箱。",
     "service_unavailable": "服务暂时不可用，请稍后再试。",
     "generation_failed": "录音生成失败，请稍后再试。",
     "voice_unavailable": "这个声音已被删除。",

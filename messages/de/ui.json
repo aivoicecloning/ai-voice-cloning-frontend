@@ -159,6 +159,7 @@
     "google_token_invalid": "Die Anmeldung mit Google ist fehlgeschlagen. Bitte versuchen Sie es erneut.",
     "telegram_token_invalid": "Die Anmeldung mit Telegram ist fehlgeschlagen. Bitte versuchen Sie es erneut.",
     "email_invalid": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+    "email_refused": "Mit dieser E-Mail-Adresse kann nicht bezahlt werden. Bitte geben Sie eine andere ein.",
     "service_unavailable": "Der Dienst ist vorübergehend nicht verfügbar. Bitte versuchen Sie es später.",
     "generation_failed": "Die Aufnahme konnte nicht erstellt werden. Bitte versuchen Sie es später.",
     "voice_unavailable": "Diese Stimme wurde gelöscht.",

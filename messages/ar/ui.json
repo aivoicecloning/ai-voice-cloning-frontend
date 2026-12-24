@@ -159,6 +159,7 @@
     "google_token_invalid": "فشل تسجيل الدخول عبر Google. حاول مرة أخرى.",
     "telegram_token_invalid": "فشل تسجيل الدخول عبر Telegram. حاول مرة أخرى.",
     "email_invalid": "أدخل عنوان بريد إلكتروني صحيحًا.",
+    "email_refused": "لا يمكن الدفع بهذا العنوان. أدخل عنوان بريد إلكتروني آخر.",
     "service_unavailable": "الخدمة غير متاحة مؤقتًا. حاول لاحقًا.",
     "generation_failed": "تعذّر إنشاء التسجيل. حاول لاحقًا.",
     "voice_unavailable": "تم حذف هذا الصوت.",

@@ -183,6 +183,52 @@ test("an account without an email address is asked for one", async ({ page }) =>
   expect(orders).toEqual([{ packageId: "creator", returnPath: "/app", locale: "en", email: "maria@example.com" }]);
 });
 
+test("the pricing page leads to the card without showing the prices again", async ({ page }) => {
+  await replacePayments(page, { account: person });
+  let answer = () => {};
+  const isAnswered = new Promise<void>((resolve) => (answer = resolve));
+  await page.route("**/api/billing/orders", async (route) => {
+    await isAnswered;
+    await route.fallback();
+  });
+  await page.goto("/pricing");
+  const buy = page.getByRole("button", { name: /Buy.*Creator/ });
+  await buy.click();
+  await expect(buy).toHaveAttribute("aria-busy", "true");
+  await expect(page.getByRole("button", { name: /Buy.*Start/ })).toBeDisabled();
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+  answer();
+  await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
+});
+
+test("an order that has failed can be repeated without choosing again", async ({ page }) => {
+  const orders = await replacePayments(page, { account: person });
+  await page.route("**/api/billing/orders", (route) => route.fulfill({ status: 503, json: { code: "service_unavailable" } }), { times: 1 });
+  await page.goto("/pricing");
+  await page.getByRole("button", { name: /Buy.*Creator/ }).click();
+  await expect(paywall(page).getByRole("alert")).toBeVisible();
+  await expect(paywall(page)).not.toContainText("$");
+  await paywall(page).getByRole("button", { name: "Buy" }).click();
+  await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
+  expect(orders).toEqual([{ packageId: "creator", returnPath: "/app", locale: "en" }]);
+});
+
+test("an email address the payment system refuses can be replaced", async ({ page }) => {
+  const orders = await replacePayments(page, { account: person });
+  await page.route("**/api/billing/orders", (route) =>
+    route.request().postDataJSON().email ? route.fallback() : route.fulfill({ status: 400, json: { code: "email_refused" } }),
+  );
+  await page.goto("/pricing");
+  await page.getByRole("button", { name: /Buy.*Start/ }).click();
+  await expect(paywall(page).getByRole("alert")).toHaveText("This email address cannot be used for the payment. Enter another one.");
+  const email = paywall(page).getByLabel("Email for the receipt");
+  await expect(email).toHaveValue("maria@example.com");
+  await email.fill("other@example.com");
+  await paywall(page).getByRole("button", { name: "Buy" }).click();
+  await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
+  expect(orders).toEqual([{ packageId: "start", returnPath: "/app", locale: "en", email: "other@example.com" }]);
+});
+
 for (const outcome of ["refused", "canceled"] as const) {
   test(`a ${outcome} payment is reported and can be repeated`, async ({ page }) => {
     await replacePayments(page, { account: person, outcome });

@@ -159,6 +159,7 @@
     "google_token_invalid": "No se pudo iniciar sesión con Google. Inténtalo de nuevo.",
     "telegram_token_invalid": "No se pudo iniciar sesión con Telegram. Inténtalo de nuevo.",
     "email_invalid": "Introduce un correo electrónico válido.",
+    "email_refused": "Este correo electrónico no se puede usar para el pago. Introduce otro.",
     "service_unavailable": "El servicio no está disponible temporalmente. Inténtalo más tarde.",
     "generation_failed": "No se pudo hacer la grabación. Inténtalo más tarde.",
     "voice_unavailable": "Esta voz se ha eliminado.",

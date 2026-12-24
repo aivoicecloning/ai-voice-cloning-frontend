@@ -159,6 +159,7 @@
     "google_token_invalid": "Google ile giriş başarısız oldu. Lütfen tekrar deneyin.",
     "telegram_token_invalid": "Telegram ile giriş başarısız oldu. Lütfen tekrar deneyin.",
     "email_invalid": "Geçerli bir e-posta adresi girin.",
+    "email_refused": "Bu e-posta adresi ödeme için kullanılamaz. Başka bir adres girin.",
     "service_unavailable": "Hizmet geçici olarak kullanılamıyor. Lütfen daha sonra deneyin.",
     "generation_failed": "Kayıt yapılamadı. Lütfen daha sonra deneyin.",
     "voice_unavailable": "Bu ses silindi.",

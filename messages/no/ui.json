@@ -159,6 +159,7 @@
     "google_token_invalid": "Innlogging med Google mislyktes. Prøv igjen.",
     "telegram_token_invalid": "Innlogging med Telegram mislyktes. Prøv igjen.",
     "email_invalid": "Skriv inn en gyldig e-postadresse.",
+    "email_refused": "Denne e-postadressen kan ikke brukes til betalingen. Skriv inn en annen.",
     "service_unavailable": "Tjenesten er midlertidig utilgjengelig. Prøv senere.",
     "generation_failed": "Opptaket kunne ikke lages. Prøv senere.",
     "voice_unavailable": "Denne stemmen er slettet.",

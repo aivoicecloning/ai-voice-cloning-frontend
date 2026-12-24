@@ -159,6 +159,7 @@
     "google_token_invalid": "Google でのログインに失敗しました。もう一度お試しください。",
     "telegram_token_invalid": "Telegram でのログインに失敗しました。もう一度お試しください。",
     "email_invalid": "正しいメールアドレスを入力してください。",
+    "email_refused": "このメールアドレスはお支払いに使用できません。別のアドレスを入力してください。",
     "service_unavailable": "サービスは一時的に利用できません。後でもう一度お試しください。",
     "generation_failed": "音声を作成できませんでした。後でもう一度お試しください。",
     "voice_unavailable": "この声は削除されています。",

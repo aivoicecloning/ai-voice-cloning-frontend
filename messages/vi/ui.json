@@ -159,6 +159,7 @@
     "google_token_invalid": "Đăng nhập bằng Google không thành công. Vui lòng thử lại.",
     "telegram_token_invalid": "Đăng nhập bằng Telegram không thành công. Vui lòng thử lại.",
     "email_invalid": "Hãy nhập đúng địa chỉ email.",
+    "email_refused": "Không thể dùng địa chỉ email này để thanh toán. Hãy nhập địa chỉ khác.",
     "service_unavailable": "Dịch vụ tạm thời không hoạt động. Hãy thử lại sau.",
     "generation_failed": "Không tạo được bản ghi. Hãy thử lại sau.",
     "voice_unavailable": "Giọng nói này đã bị xóa.",

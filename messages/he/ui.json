@@ -159,6 +159,7 @@
     "google_token_invalid": "הכניסה עם Google נכשלה. נסו שוב.",
     "telegram_token_invalid": "הכניסה עם Telegram נכשלה. נסו שוב.",
     "email_invalid": "הזינו כתובת אימייל תקינה.",
+    "email_refused": "אי אפשר להשתמש בכתובת האימייל הזו לתשלום. הזינו כתובת אחרת.",
     "service_unavailable": "השירות אינו זמין כרגע. נסו מאוחר יותר.",
     "generation_failed": "לא הצלחנו ליצור את ההקלטה. נסו מאוחר יותר.",
     "voice_unavailable": "הקול הזה נמחק.",

@@ -159,6 +159,7 @@
     "google_token_invalid": "Google-kirjautuminen epäonnistui. Yritä uudelleen.",
     "telegram_token_invalid": "Telegram-kirjautuminen epäonnistui. Yritä uudelleen.",
     "email_invalid": "Anna oikea sähköpostiosoite.",
+    "email_refused": "Tätä sähköpostiosoitetta ei voi käyttää maksuun. Anna toinen osoite.",
     "service_unavailable": "Palvelu on tilapäisesti poissa käytöstä. Yritä myöhemmin.",
     "generation_failed": "Tallennetta ei voitu tehdä. Yritä myöhemmin.",
     "voice_unavailable": "Tämä ääni on poistettu.",

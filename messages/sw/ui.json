@@ -159,6 +159,7 @@
     "google_token_invalid": "Kuingia kwa Google kumeshindikana. Tafadhali jaribu tena.",
     "telegram_token_invalid": "Kuingia kwa Telegram kumeshindikana. Tafadhali jaribu tena.",
     "email_invalid": "Weka anwani sahihi ya barua pepe.",
+    "email_refused": "Anwani hii ya barua pepe haiwezi kutumika kwa malipo. Weka nyingine.",
     "service_unavailable": "Huduma haipatikani kwa muda. Jaribu tena baadaye.",
     "generation_failed": "Rekodi haikuweza kutengenezwa. Jaribu tena baadaye.",
     "voice_unavailable": "Sauti hii imefutwa.",

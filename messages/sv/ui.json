@@ -159,6 +159,7 @@
     "google_token_invalid": "Inloggningen med Google misslyckades. Försök igen.",
     "telegram_token_invalid": "Inloggningen med Telegram misslyckades. Försök igen.",
     "email_invalid": "Ange en giltig e-postadress.",
+    "email_refused": "Den här e-postadressen kan inte användas för betalningen. Ange en annan.",
     "service_unavailable": "Tjänsten är tillfälligt otillgänglig. Försök senare.",
     "generation_failed": "Inspelningen kunde inte göras. Försök senare.",
     "voice_unavailable": "Den här rösten har raderats.",

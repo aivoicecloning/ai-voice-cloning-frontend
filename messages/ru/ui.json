@@ -159,6 +159,7 @@
     "google_token_invalid": "Войти через Google не удалось. Попробуйте ещё раз.",
     "telegram_token_invalid": "Войти через Telegram не удалось. Попробуйте ещё раз.",
     "email_invalid": "Введите правильный адрес email.",
+    "email_refused": "С этим адресом email оплатить нельзя. Введите другой.",
     "service_unavailable": "Сервис временно недоступен. Попробуйте позже.",
     "generation_failed": "Запись сделать не удалось. Попробуйте позже.",
     "voice_unavailable": "Этот голос удалён.",
