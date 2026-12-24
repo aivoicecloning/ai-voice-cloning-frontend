@@ -103,7 +103,7 @@ Selvitä jokaisesta vertailemastasi työkalusta seuraavat asiat:
 
 ### Näin palvelumme vastaa
 
-[AI Voice Cloning](https://aivoicecloning.dev/fi) puhuu 30 kieltä, käyttää näytteestä 5–30 sekuntia eikä kouluta sillä malleja. Äänen voi poistaa milloin tahansa. Näyte lähetetään kumppanipalveluun vain käyttäjän luvalla. [Ehdot](https://aivoicecloning.dev/fi/terms) sallivat kaupallisen käytön. Maksu perustuu merkkimäärään ilman tilausta, ja uusi tili saa 300 ilmaista tokenia. Verkkosivusto ja taustajärjestelmä ovat avointa lähdekoodia; puhemoottori ei sisälly niihin.
+[AI Voice Cloning](https://aivoicecloning.dev/fi) puhuu 30 kieltä, käyttää näytteestä 5–30 sekuntia eikä kouluta sillä malleja. Äänen voi poistaa milloin tahansa. Näyte lähetetään kumppanipalveluun vain käyttäjän luvalla. [Ehdot](https://aivoicecloning.dev/fi/terms) sallivat kaupallisen käytön. Maksu perustuu merkkimäärään, joko tilauksena tai kertaostoksena, ja uusi tili saa 300 ilmaista tokenia. Verkkosivusto ja taustajärjestelmä ovat avointa lähdekoodia; puhemoottori ei sisälly niihin.
 
 ## Kysymyksiä ja vastauksia
 

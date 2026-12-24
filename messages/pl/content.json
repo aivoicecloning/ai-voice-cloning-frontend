@@ -29,7 +29,7 @@
       { "question": "Jakie nagranie da najlepszy efekt?", "answer": "Jedna osoba, cichy pokój, stała odległość od mikrofonu i żadnej muzyki. Mów tak, jak ma brzmieć wynik: spokojna próbka da spokojną mowę. Przyjmujemy MP3, WAV, M4A, OGG, FLAC i WebM, a wykorzystujemy od 5 do 30 sekund nagrania." },
       { "question": "Czy mogę sklonować głos z pliku audio?", "answer": "Tak. Prześlij plik MP3, WAV, M4A, OGG, FLAC lub WebM, w którym mówi jedna osoba, bez muzyki. Jeśli głos jest w filmie, najpierw zapisz dźwięk jako plik audio." },
       { "question": "Czy głos może mówić w języku, którego nie znam?", "answer": "Tak. Wybierz język, a tekst zostanie przetłumaczony i przeczytany Twoim głosem. Może pozostać lekki akcent. Ważne teksty daj do sprawdzenia rodzimemu użytkownikowi języka, bo tłumaczenie maszynowe popełnia błędy." },
-      { "question": "Czy klonowanie głosu jest tu za darmo?", "answer": "Głos możesz nagrać, a tekst napisać bez konta. Aby usłyszeć wynik, zaloguj się przez Google lub Telegram: nowe konto otrzymuje 300 darmowych tokenów. Jeden token to jeden znak tekstu. Gdy się skończą, możesz kupić pakiet; abonamentu nie ma." },
+      { "question": "Czy klonowanie głosu jest tu za darmo?", "answer": "Głos możesz nagrać, a tekst napisać bez konta. Aby usłyszeć wynik, zaloguj się przez Google lub Telegram: nowe konto otrzymuje 300 darmowych tokenów. Jeden token to jeden znak tekstu. Gdy się skończą, możesz wykupić subskrypcję lub kupić tokeny jednorazowo." },
       { "question": "Czym to się różni od zwykłej syntezy mowy?", "answer": "Zwykłe serwisy czytają stałym zestawem głosów lektorów. Tutaj głos jest Twój i znajomi go rozpoznają. Jeśli nie chcesz używać własnego, są też głosy gotowe." },
       { "question": "Kto może usłyszeć próbkę mojego głosu?", "answer": "Tylko Ty. Próbka jest na Twoim koncie, nie jest pokazywana innym i nie służy do uczenia modeli. Do serwisu partnerskiego trafia tylko wtedy, gdy zgodzisz się na to, aby przyspieszyć generowanie. Głos lub całe konto możesz usunąć w każdej chwili, a pliki znikną razem z nimi." },
       { "question": "Czy mogę sklonować cudzy głos?", "answer": "Tylko za zgodą tej osoby. Kopiowanie głosu, aby oszukiwać ludzi lub podszywać się pod kogoś, jest zabronione, a takie konta zamykamy." }
@@ -138,10 +138,10 @@
     }
   },
   "pricingPage": {
-    "metaTitle": "Ceny klonowania głosu: płacisz raz, bez abonamentu",
-    "metaDescription": "Darmowe tokeny na start i pakiety bez abonamentu. Jeden token to jeden znak, a tokeny nigdy nie wygasają.",
-    "title": "Płać za tekst, nie za miesiące",
-    "lead": "Jeden token to jeden znak tekstu. Pakiet kupuje się raz, a tokeny nie wygasają.",
+    "metaTitle": "Ceny klonowania głosu: subskrypcja lub jedna płatność",
+    "metaDescription": "Darmowe tokeny na początek, potem subskrypcja miesięczna lub roczna albo jednorazowy zakup. Jeden token to jeden znak tekstu.",
+    "title": "Subskrypcja lub jedna płatność",
+    "lead": "Jeden token to jeden znak tekstu. Subskrypcja daje tokeny co miesiąc. Tokeny kupione jednorazowo nie wygasają.",
     "faq": [
       { "question": "Ile to jest nagrania?", "answer": "Tysiąc znaków to mniej więcej minuta mowy. Dokładna długość zależy od języka i tempa głosu." },
       { "question": "Ile kosztuje tłumaczenie?", "answer": "Nic dodatkowo. Płacisz za znaki wpisanego tekstu, bez względu na język, w jakim zostanie przeczytany." },

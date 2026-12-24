@@ -29,7 +29,7 @@
       { "question": "Rakaman yang bagaimana memberi hasil terbaik?", "answer": "Seorang sahaja, bilik yang sunyi, jarak tetap dari mikrofon dan tanpa muzik. Bercakaplah seperti hasil yang anda mahukan: sampel yang tenang memberi pertuturan yang tenang. MP3, WAV, M4A, OGG, FLAC dan WebM diterima, dan rakaman yang digunakan berdurasi antara 5 hingga 30 saat." },
       { "question": "Bolehkah saya mengklon suara daripada fail audio?", "answer": "Boleh. Muat naik fail MP3, WAV, M4A, OGG, FLAC atau WebM dengan seorang sahaja yang bercakap dan tanpa muzik. Jika suara itu ada dalam video, simpan bunyinya sebagai fail audio dahulu." },
       { "question": "Bolehkah suara itu bertutur dalam bahasa yang saya tidak tahu?", "answer": "Boleh. Pilih bahasa, dan teks anda akan diterjemahkan serta dibaca dengan suara anda. Sedikit loghat mungkin kekal. Minta penutur asli menyemak teks penting kerana terjemahan mesin boleh tersilap." },
-      { "question": "Adakah klon suara di sini percuma?", "answer": "Anda boleh merakam suara dan menulis teks tanpa akaun. Untuk mendengar hasilnya, log masuk dengan Google atau Telegram: akaun baharu mendapat 300 token percuma. Satu token ialah satu aksara teks. Apabila habis, anda boleh membeli pakej; tiada langganan." },
+      { "question": "Adakah klon suara di sini percuma?", "answer": "Anda boleh merakam suara dan menulis teks tanpa akaun. Untuk mendengar hasilnya, log masuk dengan Google atau Telegram: akaun baharu mendapat 300 token percuma. Satu token ialah satu aksara teks. Apabila habis, anda boleh melanggan atau membeli token sekali bayar." },
       { "question": "Apakah bezanya dengan pembaca teks biasa?", "answer": "Perkhidmatan biasa membaca dengan set suara juruhebah yang tetap. Di sini suara itu milik anda, dan orang yang mengenali anda akan mengecamnya. Suara sedia guna juga ada jika anda tidak mahu menggunakan suara sendiri." },
       { "question": "Siapa boleh mendengar sampel suara saya?", "answer": "Hanya anda. Sampel disimpan dalam akaun anda, tidak ditunjukkan kepada pengguna lain dan tidak digunakan untuk melatih model. Sampel dihantar kepada perkhidmatan rakan kongsi hanya jika anda membenarkannya untuk penjanaan yang lebih pantas. Anda boleh memadam suara atau seluruh akaun pada bila-bila masa, dan failnya turut dipadam." },
       { "question": "Bolehkah saya mengklon suara orang lain?", "answer": "Hanya dengan kebenaran orang itu. Menyalin suara untuk menipu orang atau menyamar sebagai orang lain dilarang, dan akaun sedemikian ditutup." }
@@ -138,10 +138,10 @@
     }
   },
   "pricingPage": {
-    "metaTitle": "Harga klon suara: bayar sekali, tanpa langganan",
-    "metaDescription": "Token percuma untuk bermula dan pakej tanpa langganan. Satu token ialah satu aksara, dan token tidak pernah luput.",
-    "title": "Bayar untuk teks, bukan untuk bulan",
-    "lead": "Satu token ialah satu aksara teks. Pakej dibeli sekali, dan token tidak luput.",
+    "metaTitle": "Harga pengklonan suara: langganan atau sekali bayar",
+    "metaDescription": "Token percuma untuk bermula, kemudian langganan bulanan atau tahunan, atau sekali beli. Satu token ialah satu aksara teks.",
+    "title": "Langgan atau bayar sekali",
+    "lead": "Satu token ialah satu aksara teks. Langganan memberikan token setiap bulan. Token yang dibeli sekali bayar tidak tamat tempoh.",
     "faq": [
       { "question": "Berapa banyak audio itu?", "answer": "Seribu aksara bersamaan kira-kira seminit pertuturan. Tempoh sebenar bergantung pada bahasa dan rentak suara." },
       { "question": "Berapakah kos terjemahan?", "answer": "Tiada tambahan. Anda membayar aksara teks yang dimasukkan, walau dalam apa bahasa pun ia dibaca." },

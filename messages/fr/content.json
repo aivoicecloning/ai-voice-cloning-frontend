@@ -29,7 +29,7 @@
       { "question": "Quel enregistrement donne le meilleur résultat ?", "answer": "Une seule personne, une pièce calme, une distance constante au micro et pas de musique. Parlez comme le résultat doit sonner : un échantillon calme donne une parole calme. Les formats MP3, WAV, M4A, OGG, FLAC et WebM sont acceptés, et 5 à 30 secondes sont utilisées." },
       { "question": "Peut-on cloner une voix à partir d’un audio ?", "answer": "Oui. Importez un fichier MP3, WAV, M4A, OGG, FLAC ou WebM où une seule personne parle, sans musique. Si la voix se trouve dans une vidéo, enregistrez d’abord le son dans un fichier audio." },
       { "question": "La voix peut-elle parler une langue que je ne connais pas ?", "answer": "Oui. Choisissez la langue : votre texte sera traduit et lu avec votre voix. Un léger accent peut rester. Faites relire les textes importants par un locuteur natif, car la traduction automatique fait des erreurs." },
-      { "question": "Le clonage de voix est-il gratuit ici ?", "answer": "Vous pouvez enregistrer une voix et écrire un texte sans compte. Pour entendre le résultat, connectez-vous avec Google ou Telegram : un nouveau compte reçoit 300 jetons gratuits. Un jeton correspond à un caractère de texte. Quand il n’y en a plus, vous pouvez acheter un pack de jetons ; il n’y a pas d’abonnement." },
+      { "question": "Le clonage de voix est-il gratuit ici ?", "answer": "Vous pouvez enregistrer une voix et écrire un texte sans compte. Pour entendre le résultat, connectez-vous avec Google ou Telegram : un nouveau compte reçoit 300 jetons gratuits. Un jeton correspond à un caractère de texte. Quand il n’y en a plus, vous pouvez vous abonner ou acheter des jetons en une fois." },
       { "question": "Quelle différence avec une synthèse vocale ordinaire ?", "answer": "Les services ordinaires lisent avec un choix fixe de voix de comédiens. Ici, la voix est la vôtre, et ceux qui vous connaissent vous reconnaîtront. Des voix prêtes à l’emploi sont aussi disponibles si vous ne voulez pas utiliser la vôtre." },
       { "question": "Qui peut entendre mon échantillon de voix ?", "answer": "Vous seul. L’échantillon est conservé dans votre compte, n’est pas montré aux autres utilisateurs et ne sert pas à entraîner des modèles. Il n’est transmis à un service partenaire que si vous l’autorisez, pour une génération plus rapide. Vous pouvez supprimer une voix ou tout le compte à tout moment, et les fichiers disparaissent avec." },
       { "question": "Puis-je cloner la voix de quelqu’un d’autre ?", "answer": "Uniquement avec son autorisation. Il est interdit de copier une voix pour tromper les gens ou se faire passer pour quelqu’un d’autre, et ces comptes sont fermés." }
@@ -138,10 +138,10 @@
     }
   },
   "pricingPage": {
-    "metaTitle": "Tarifs du clonage de voix : un seul paiement, sans abonnement",
-    "metaDescription": "Des jetons gratuits pour commencer et des forfaits sans abonnement. Un jeton vaut un caractère, et les jetons n’expirent jamais.",
-    "title": "Payez le texte, pas les mois",
-    "lead": "Un jeton correspond à un caractère de texte. Un forfait s’achète une fois, et les jetons n’expirent pas.",
+    "metaTitle": "Prix du clonage de voix : abonnement ou achat unique",
+    "metaDescription": "Des jetons gratuits pour commencer, puis un abonnement mensuel ou annuel, ou un achat unique. Un jeton correspond à un caractère.",
+    "title": "Abonnez-vous ou payez une fois",
+    "lead": "Un jeton correspond à un caractère de texte. L’abonnement donne des jetons chaque mois. Les jetons achetés en une fois n’expirent pas.",
     "faq": [
       { "question": "Combien d’audio cela représente-t-il ?", "answer": "Mille caractères font environ une minute de parole. La durée exacte dépend de la langue et du rythme de la voix." },
       { "question": "Combien coûte une traduction ?", "answer": "Rien de plus. Vous payez les caractères du texte que vous saisissez, quelle que soit la langue dans laquelle il est lu." },

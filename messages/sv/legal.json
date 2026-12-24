@@ -23,7 +23,7 @@
       { "title": "Vems röst som får klonas", "text": "Din egen, eller rösten hos en person som gett tydlig tillåtelse. Du ansvarar för att ha tillåtelsen och ska kunna styrka den." },
       { "title": "Vad som är förbjudet", "text": "Att lura människor eller utge sig för att vara någon annan, bedrägeri, trakasserier, falska uttalanden i verkliga personers namn, att kringgå röstidentifiering och allt som lagen förbjuder. Vi raderar sådana inspelningar, stänger kontona och besvarar lagliga förfrågningar från myndigheter." },
       { "title": "Rätt till inspelningar", "text": "Inspelningarna tillhör dig i den mån lagen tillåter, och du får använda dem kommersiellt. Du ansvarar för texten och för att tala om för lyssnarna att rösten är syntetisk där det krävs." },
-      { "title": "Tokens och betalning", "text": "Tokens används för tecknen i din text. Misslyckas en inspelning återlämnas de automatiskt. Oanvända paket kan återbetalas inom 14 dagar från köpet." },
+      { "title": "Tokens och betalning", "text": "Tokens används för tecknen i din text. Misslyckas en inspelning återlämnas de automatiskt. Oanvända paket kan återbetalas inom 14 dagar från köpet. Ett abonnemang förnyas automatiskt tills du säger upp det. Dess oanvända tokens följer inte med till nästa månad." },
       { "title": "Kvalitet", "text": "Syntes och översättning sker automatiskt och kan innehålla fel. Kontrollera inspelningarna innan du publicerar dem. Tjänsten tillhandahålls i befintligt skick, utan garanti för avbrottsfri drift." },
       { "title": "Ändringar", "text": "Vi kan ändra villkoren och publicerar i så fall den nya versionen på den här sidan." }
     ]

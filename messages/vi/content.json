@@ -29,7 +29,7 @@
       { "question": "Bản thu thế nào cho kết quả tốt nhất?", "answer": "Một người, phòng yên tĩnh, khoảng cách đều với micrô và không có nhạc. Hãy nói theo cách bạn muốn nghe ở kết quả: mẫu bình tĩnh cho giọng đọc bình tĩnh. Chấp nhận MP3, WAV, M4A, OGG, FLAC và WebM, dùng từ 5 đến 30 giây." },
       { "question": "Tôi có thể clone giọng nói từ tệp âm thanh không?", "answer": "Có. Hãy tải lên tệp MP3, WAV, M4A, OGG, FLAC hoặc WebM có một người nói và không có nhạc. Nếu giọng nằm trong video, trước tiên hãy lưu phần tiếng thành tệp âm thanh." },
       { "question": "Giọng nói có nói được ngôn ngữ tôi không biết không?", "answer": "Có. Hãy chọn ngôn ngữ, văn bản sẽ được dịch và đọc bằng giọng của bạn. Giọng đọc có thể hơi lơ lớ một chút. Hãy nhờ người bản ngữ kiểm tra văn bản quan trọng, vì bản dịch máy có thể sai." },
-      { "question": "Clone giọng nói ở đây có miễn phí không?", "answer": "Bạn có thể thu giọng và viết văn bản mà không cần tài khoản. Để nghe kết quả, hãy đăng nhập bằng Google hoặc Telegram: tài khoản mới nhận 300 token miễn phí. Một token là một ký tự văn bản. Khi hết, bạn có thể mua gói; không cần đăng ký trả phí định kỳ." },
+      { "question": "Clone giọng nói ở đây có miễn phí không?", "answer": "Bạn có thể thu giọng và viết văn bản mà không cần tài khoản. Để nghe kết quả, hãy đăng nhập bằng Google hoặc Telegram: tài khoản mới nhận 300 token miễn phí. Một token là một ký tự văn bản. Khi hết, bạn có thể đăng ký trả phí định kỳ hoặc mua token một lần." },
       { "question": "Khác gì so với công cụ đọc văn bản thông thường?", "answer": "Dịch vụ thông thường đọc bằng một số giọng phát thanh viên cố định. Ở đây giọng là của bạn, và người quen sẽ nhận ra. Nếu không muốn dùng giọng mình, cũng có sẵn các giọng khác." },
       { "question": "Ai nghe được mẫu giọng của tôi?", "answer": "Chỉ mình bạn. Mẫu được lưu trong tài khoản của bạn, không hiển thị cho người dùng khác và không dùng để huấn luyện mô hình. Mẫu chỉ được gửi cho dịch vụ đối tác nếu bạn cho phép để tạo giọng nhanh hơn. Bạn có thể xóa giọng nói hoặc cả tài khoản bất cứ lúc nào, các tệp cũng bị xóa theo." },
       { "question": "Tôi có được nhân bản giọng của người khác không?", "answer": "Chỉ khi người đó cho phép. Cấm sao chép giọng để lừa đảo hoặc mạo danh, và những tài khoản như vậy sẽ bị đóng." }
@@ -138,10 +138,10 @@
     }
   },
   "pricingPage": {
-    "metaTitle": "Giá nhân bản giọng nói: trả một lần, không thuê bao",
-    "metaDescription": "Token miễn phí để bắt đầu và các gói không cần thuê bao. Một token là một ký tự, và token không bao giờ hết hạn.",
-    "title": "Trả cho văn bản, không trả theo tháng",
-    "lead": "Một token là một ký tự văn bản. Gói được mua một lần, và token không hết hạn.",
+    "metaTitle": "Giá nhân bản giọng nói: đăng ký hoặc trả một lần",
+    "metaDescription": "Token miễn phí để bắt đầu, sau đó đăng ký theo tháng hoặc năm, hoặc mua một lần. Một token là một ký tự văn bản.",
+    "title": "Đăng ký hoặc trả một lần",
+    "lead": "Một token là một ký tự văn bản. Gói đăng ký cấp token mỗi tháng. Token mua một lần không hết hạn.",
     "faq": [
       { "question": "Tương đương bao nhiêu âm thanh?", "answer": "Một nghìn ký tự là khoảng một phút giọng đọc. Độ dài chính xác tùy vào ngôn ngữ và nhịp của giọng." },
       { "question": "Bản dịch tốn bao nhiêu?", "answer": "Không tính thêm. Bạn trả cho số ký tự của văn bản đã nhập, dù được đọc bằng ngôn ngữ nào." },

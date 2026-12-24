@@ -29,7 +29,7 @@
       { "question": "En iyi sonucu hangi kayıt verir?", "answer": "Tek kişi, sessiz bir oda, mikrofona sabit uzaklık ve müzik olmadan. Sonucun nasıl duyulmasını istiyorsanız öyle konuşun: sakin bir örnek sakin bir konuşma verir. MP3, WAV, M4A, OGG, FLAC ve WebM kabul edilir; 5 ile 30 saniye arası kullanılır." },
       { "question": "Bir ses dosyasından ses klonlayabilir miyim?", "answer": "Evet. Tek bir kişinin konuştuğu, müziksiz bir MP3, WAV, M4A, OGG, FLAC veya WebM dosyası yükleyin. Ses bir videodaysa önce sesi ayrı bir ses dosyası olarak kaydedin." },
       { "question": "Ses, bilmediğim bir dili konuşabilir mi?", "answer": "Evet. Dili seçin; metniniz çevrilir ve sizin sesinizle okunur. Hafif bir aksan kalabilir. Önemli metinleri ana dili o dil olan birine kontrol ettirin, çünkü makine çevirisi hata yapar." },
-      { "question": "Burada ses klonlama ücretsiz mi?", "answer": "Hesap açmadan ses kaydedebilir ve metin yazabilirsiniz. Sonucu dinlemek için Google veya Telegram ile giriş yapın: yeni hesaba 300 ücretsiz token verilir. Bir token bir karakterdir. Bitince paket satın alabilirsiniz; abonelik yoktur." },
+      { "question": "Burada ses klonlama ücretsiz mi?", "answer": "Hesap açmadan ses kaydedebilir ve metin yazabilirsiniz. Sonucu dinlemek için Google veya Telegram ile giriş yapın: yeni hesaba 300 ücretsiz token verilir. Bir token bir karakterdir. Bitince abone olabilir veya bir kerelik token satın alabilirsiniz." },
       { "question": "Sıradan metin okuma hizmetlerinden farkı ne?", "answer": "Sıradan hizmetler sabit bir spiker sesi listesiyle okur. Burada ses sizindir ve sizi tanıyanlar sesinizi tanır. Kendi sesinizi kullanmak istemezseniz hazır sesler de var." },
       { "question": "Ses örneğimi kim dinleyebilir?", "answer": "Yalnızca siz. Örnek hesabınızda saklanır, diğer kullanıcılara gösterilmez ve model eğitiminde kullanılmaz. Yalnızca daha hızlı oluşturma için izin verirseniz bir iş ortağı hizmetine gönderilir. Bir sesi veya tüm hesabı istediğiniz zaman silebilirsiniz; dosyalar da birlikte silinir." },
       { "question": "Başkasının sesini klonlayabilir miyim?", "answer": "Yalnızca o kişinin izniyle. İnsanları aldatmak veya başkası gibi davranmak için ses kopyalamak yasaktır ve böyle hesaplar kapatılır." }
@@ -138,10 +138,10 @@
     }
   },
   "pricingPage": {
-    "metaTitle": "Ses klonlama fiyatları: bir kez ödeyin, abonelik yok",
-    "metaDescription": "Başlangıç için ücretsiz token ve aboneliksiz paketler. Bir token bir karakterdir ve tokenların süresi dolmaz.",
-    "title": "Aylara değil, metne ödeyin",
-    "lead": "Bir token bir karakterdir. Paket bir kez satın alınır ve tokenların süresi dolmaz.",
+    "metaTitle": "Ses klonlama fiyatları: abonelik veya tek ödeme",
+    "metaDescription": "Başlangıç için ücretsiz token, ardından aylık ya da yıllık abonelik veya tek seferlik alım. Bir token bir karakterdir.",
+    "title": "Abone olun veya bir kez ödeyin",
+    "lead": "Bir token bir karakterdir. Abonelik her ay token verir. Tek seferde satın alınan tokenların süresi dolmaz.",
     "faq": [
       { "question": "Bu ne kadar ses eder?", "answer": "Bin karakter yaklaşık bir dakikalık konuşmadır. Kesin süre dile ve sesin temposuna bağlıdır." },
       { "question": "Çeviri ne kadar?", "answer": "Ek ücret yok. Hangi dilde okunursa okunsun, girdiğiniz metnin karakterleri için ödersiniz." },

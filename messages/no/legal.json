@@ -23,7 +23,7 @@
       { "title": "Hvem sin stemme som kan klones", "text": "Din egen, eller stemmen til en person som har gitt klar tillatelse. Du er ansvarlig for å ha tillatelsen og må kunne dokumentere den." },
       { "title": "Hva som er forbudt", "text": "Å lure folk eller utgi seg for å være en annen, svindel, trakassering, falske uttalelser på vegne av virkelige personer, omgåelse av stemmegjenkjenning og alt loven forbyr. Vi sletter slike opptak, stenger kontoene og svarer på lovlige henvendelser fra myndighetene." },
       { "title": "Rettigheter til opptak", "text": "Opptakene tilhører deg så langt loven tillater, og du kan bruke dem kommersielt. Du er ansvarlig for teksten og for å fortelle lytterne at stemmen er syntetisk der det kreves." },
-      { "title": "Tokens og betaling", "text": "Tokens brukes på tegnene i teksten din. Hvis et opptak mislykkes, returneres de automatisk. Ubrukte pakker kan refunderes innen 14 dager etter kjøpet." },
+      { "title": "Tokens og betaling", "text": "Tokens brukes på tegnene i teksten din. Hvis et opptak mislykkes, returneres de automatisk. Ubrukte pakker kan refunderes innen 14 dager etter kjøpet. Et abonnement fornyes automatisk til du sier det opp. Ubrukte tokens fra abonnementet overføres ikke til neste måned." },
       { "title": "Kvalitet", "text": "Talesyntese og oversettelse skjer automatisk og kan inneholde feil. Sjekk opptakene før du publiserer dem. Tjenesten leveres som den er, uten garanti for uavbrutt drift." },
       { "title": "Endringer", "text": "Vi kan endre disse vilkårene og publiserer den nye versjonen på denne siden." }
     ]

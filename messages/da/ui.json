@@ -16,7 +16,9 @@
     "language": "Sprog",
     "theme": "Skift mellem lyst og mørkt"
   },
-  "dialog": { "close": "Luk" },
+  "dialog": {
+    "close": "Luk"
+  },
   "signIn": {
     "title": "Næsten klar",
     "lead": "Log ind, så laver vi din lyd med det samme. Stemmen og teksten bliver, hvor de er.",
@@ -36,7 +38,11 @@
     "settings": "Kontoindstillinger",
     "signOut": "Log ud",
     "delete": "Slet konto og data",
-    "deleteConfirm": "Din konto, dine stemmer og optagelser slettes for altid. Ubrugte tokens går tabt. Fortsæt?"
+    "deleteConfirm": "Din konto, dine stemmer og optagelser slettes for altid. Ubrugte tokens går tabt. Fortsæt?",
+    "renews": "Fornyes {date}",
+    "worksUntil": "Gælder til {date}",
+    "cancelSubscription": "Opsig abonnement",
+    "cancelConfirm": "Der trækkes ikke flere penge. Abonnementet gælder til {date}. Vil du opsige det?"
   },
   "studio": {
     "voices": "Stemme",
@@ -70,9 +76,18 @@
     "recordings": "Dine optagelser",
     "recordingsEmpty": "Færdige optagelser vises her.",
     "more": "Vis flere",
-    "progress": { "sending": "Sender teksten", "queued": "Venter i kø", "running": "Stemmen læser din tekst", "completed": "Klar til afspilning", "failed": "Ikke optaget, tokens returneret" },
+    "progress": {
+      "sending": "Sender teksten",
+      "queued": "Venter i kø",
+      "running": "Stemmen læser din tekst",
+      "completed": "Klar til afspilning",
+      "failed": "Ikke optaget, tokens returneret"
+    },
     "progressHint": "Det kan tage flere minutter. Du kan lukke siden: optagelsen dukker op på listen herunder.",
-    "status": { "queued": "Venter i kø", "failed": "Ikke optaget, tokens returneret" },
+    "status": {
+      "queued": "Venter i kø",
+      "failed": "Ikke optaget, tokens returneret"
+    },
     "fallback": "Lavet af en partnertjeneste, stemmen kan afvige lidt",
     "translation": "Oversættelse",
     "play": "Afspil",
@@ -114,7 +129,11 @@
     "signInFirst": "Log ind for at købe tokens",
     "tokens": "{tokens, number} tokens",
     "perThousand": "{price} pr. 1.000 tegn",
-    "packages": { "start": "Start", "creator": "Skaber", "studio": "Studie" },
+    "packages": {
+      "start": "Start",
+      "studio": "Studie",
+      "payg": "Pay as You Go"
+    },
     "loadFailed": "Priserne kunne ikke indlæses. Opdater siden.",
     "testOrder": "Webstedet kører i testtilstand: ordren kan bekræftes uden penge.",
     "confirmTest": "Bekræft testbetalingen",
@@ -124,7 +143,14 @@
     "email": "E-mail til kvitteringen",
     "checking": "Kontrollerer betalingen…",
     "late": "Betalingen behandles stadig. Dine tokens kommer automatisk ind på kontoen.",
-    "unpaid": "Betalingen blev ikke gennemført."
+    "unpaid": "Betalingen blev ikke gennemført.",
+    "month": "Månedligt",
+    "year": "Årligt",
+    "perMonth": "/ måned",
+    "tokensPerMonth": "{tokens, number} tokens om måneden",
+    "billedYearly": "{price} betales én gang om året",
+    "limitNote": "Hver måned starter med det fulde antal tokens, og ubrugte overføres ikke. Abonnementet fornyes automatisk, og du kan opsige det når som helst.",
+    "promo": "Rabatkode"
   },
   "admin": {
     "title": "Webstedets statistik",
@@ -165,6 +191,9 @@
     "service_unavailable": "Tjenesten er midlertidigt utilgængelig. Prøv senere.",
     "generation_failed": "Optagelsen kunne ikke laves. Prøv senere.",
     "voice_unavailable": "Denne stemme er slettet.",
-    "external_required": "Optagelsen kunne ikke laves. Prøv senere."
+    "external_required": "Optagelsen kunne ikke laves. Prøv senere.",
+    "promo_refused": "Rabatkoden findes ikke, er udløbet eller passer ikke til denne plan.",
+    "promo_not_allowed": "Rabatkoder gælder ikke for denne plan.",
+    "already_subscribed": "Du har allerede et abonnement. Opsig det i kontomenuen for at vælge et andet."
   }
 }

@@ -29,7 +29,7 @@
       { "question": "Vilken inspelning ger bäst resultat?", "answer": "En person, ett tyst rum, jämnt avstånd till mikrofonen och ingen musik. Tala så som resultatet ska låta: ett lugnt prov ger lugnt tal. MP3, WAV, M4A, OGG, FLAC och WebM går bra, och 5 till 30 sekunder används." },
       { "question": "Kan jag klona en röst från en ljudfil?", "answer": "Ja. Ladda upp en MP3-, WAV-, M4A-, OGG-, FLAC- eller WebM-fil där en person talar utan musik. Finns rösten i en video sparar du först ljudet som en ljudfil." },
       { "question": "Kan rösten tala ett språk som jag inte kan?", "answer": "Ja. Välj språk, så översätts texten och läses med din röst. En lätt brytning kan finnas kvar. Låt en modersmålstalare granska viktiga texter, för maskinöversättning gör fel." },
-      { "question": "Är röstkloning gratis här?", "answer": "Du kan spela in en röst och skriva en text utan konto. För att höra resultatet loggar du in med Google eller Telegram: ett nytt konto får 300 gratis tokens. En token är ett tecken. När de är slut kan du köpa ett paket; det finns inget abonnemang." },
+      { "question": "Är röstkloning gratis här?", "answer": "Du kan spela in en röst och skriva en text utan konto. För att höra resultatet loggar du in med Google eller Telegram: ett nytt konto får 300 gratis tokens. En token är ett tecken. När de är slut kan du skaffa ett abonnemang eller köpa tokens en gång." },
       { "question": "Hur skiljer det sig från vanlig talsyntes?", "answer": "Vanliga tjänster läser med en fast uppsättning speakerröster. Här är rösten din egen, och de som känner dig känner igen dig. Vill du inte använda din egen finns det även färdiga röster." },
       { "question": "Vem kan höra mitt röstprov?", "answer": "Bara du. Provet ligger på ditt konto, visas inte för andra användare och används inte för att träna modeller. Det skickas till en partnertjänst bara om du tillåter det för snabbare generering. Du kan radera en röst eller hela kontot när som helst, och filerna raderas samtidigt." },
       { "question": "Får jag klona någon annans röst?", "answer": "Bara med personens tillåtelse. Det är förbjudet att kopiera en röst för att lura människor eller utge sig för att vara någon annan, och sådana konton stängs." }
@@ -138,10 +138,10 @@
     }
   },
   "pricingPage": {
-    "metaTitle": "Priser för röstkloning: betala en gång, inget abonnemang",
-    "metaDescription": "Gratis tokens att börja med och paket utan abonnemang. En token är ett tecken, och tokens går aldrig ut.",
-    "title": "Betala för text, inte för månader",
-    "lead": "En token är ett tecken. Ett paket köps en gång, och tokens går inte ut.",
+    "metaTitle": "Priser för röstkloning: abonnemang eller en betalning",
+    "metaDescription": "Gratis tokens till att börja med, sedan ett månads- eller årsabonnemang eller ett engångsköp. En token är ett tecken.",
+    "title": "Abonnera eller betala en gång",
+    "lead": "En token är ett tecken. Ett abonnemang ger tokens varje månad. Tokens som köps en gång går inte ut.",
     "faq": [
       { "question": "Hur mycket ljud är det?", "answer": "Tusen tecken är ungefär en minuts tal. Den exakta längden beror på språket och röstens tempo." },
       { "question": "Vad kostar en översättning?", "answer": "Inget extra. Du betalar för tecknen i texten du skriver, oavsett vilket språk den läses på." },

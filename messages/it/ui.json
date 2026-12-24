@@ -16,7 +16,9 @@
     "language": "Lingua",
     "theme": "Passa dal chiaro allo scuro"
   },
-  "dialog": { "close": "Chiudi" },
+  "dialog": {
+    "close": "Chiudi"
+  },
   "signIn": {
     "title": "Ci siamo quasi",
     "lead": "Accedi e genereremo subito il tuo audio. La voce e il testo restano al loro posto.",
@@ -36,7 +38,11 @@
     "settings": "Impostazioni account",
     "signOut": "Esci",
     "delete": "Elimina account e dati",
-    "deleteConfirm": "Il tuo account, le voci e le registrazioni verranno eliminati per sempre. I token non usati andranno persi. Continuare?"
+    "deleteConfirm": "Il tuo account, le voci e le registrazioni verranno eliminati per sempre. I token non usati andranno persi. Continuare?",
+    "renews": "Si rinnova il {date}",
+    "worksUntil": "Attivo fino al {date}",
+    "cancelSubscription": "Disdici abbonamento",
+    "cancelConfirm": "Non ci saranno altri addebiti. L’abbonamento resta attivo fino al {date}. Vuoi disdirlo?"
   },
   "studio": {
     "voices": "Voce",
@@ -70,9 +76,18 @@
     "recordings": "Le tue registrazioni",
     "recordingsEmpty": "Le registrazioni pronte appariranno qui.",
     "more": "Mostra altre",
-    "progress": { "sending": "Invio del testo", "queued": "In coda", "running": "La voce sta leggendo il tuo testo", "completed": "Pronto per l’ascolto", "failed": "Non registrato, token restituiti" },
+    "progress": {
+      "sending": "Invio del testo",
+      "queued": "In coda",
+      "running": "La voce sta leggendo il tuo testo",
+      "completed": "Pronto per l’ascolto",
+      "failed": "Non registrato, token restituiti"
+    },
     "progressHint": "Possono servire diversi minuti. Puoi chiudere la pagina: la registrazione apparirà nell’elenco qui sotto.",
-    "status": { "queued": "In coda", "failed": "Non registrato, token restituiti" },
+    "status": {
+      "queued": "In coda",
+      "failed": "Non registrato, token restituiti"
+    },
     "fallback": "Fatto da un servizio partner, la voce può differire leggermente",
     "translation": "Traduzione",
     "play": "Riproduci",
@@ -114,7 +129,11 @@
     "signInFirst": "Accedi per acquistare token",
     "tokens": "{tokens, number} token",
     "perThousand": "{price} ogni 1.000 caratteri",
-    "packages": { "start": "Base", "creator": "Creator", "studio": "Studio" },
+    "packages": {
+      "start": "Base",
+      "studio": "Studio",
+      "payg": "Pay as You Go"
+    },
     "loadFailed": "Impossibile caricare i prezzi. Aggiorna la pagina.",
     "testOrder": "Questo sito è in modalità di prova: l’ordine può essere confermato senza denaro.",
     "confirmTest": "Conferma il pagamento di prova",
@@ -124,7 +143,14 @@
     "email": "Email per la ricevuta",
     "checking": "Verifica del pagamento…",
     "late": "Il pagamento è ancora in elaborazione. I token compariranno da soli sul tuo account.",
-    "unpaid": "Il pagamento non è stato completato."
+    "unpaid": "Il pagamento non è stato completato.",
+    "month": "Mensile",
+    "year": "Annuale",
+    "perMonth": "/ mese",
+    "tokensPerMonth": "{tokens, number} token al mese",
+    "billedYearly": "{price} in un unico pagamento l’anno",
+    "limitNote": "Ogni mese inizia con tutti i token, quelli non usati non si accumulano. L’abbonamento si rinnova da solo e puoi disdirlo in qualsiasi momento.",
+    "promo": "Codice promozionale"
   },
   "admin": {
     "title": "Statistiche del sito",
@@ -165,6 +191,9 @@
     "service_unavailable": "Il servizio è temporaneamente non disponibile. Riprova più tardi.",
     "generation_failed": "Impossibile creare la registrazione. Riprova più tardi.",
     "voice_unavailable": "Questa voce è stata eliminata.",
-    "external_required": "Impossibile creare la registrazione. Riprova più tardi."
+    "external_required": "Impossibile creare la registrazione. Riprova più tardi.",
+    "promo_refused": "Questo codice non esiste, è scaduto o non vale per questo piano.",
+    "promo_not_allowed": "I codici promozionali non valgono per questo piano.",
+    "already_subscribed": "Hai già un abbonamento. Disdicilo nel menu dell’account per sceglierne un altro."
   }
 }

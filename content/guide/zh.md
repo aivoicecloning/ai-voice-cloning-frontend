@@ -103,7 +103,7 @@ ffmpeg -ss 5 -t 20 -i interview.mp3 -ac 1 sample.wav
 
 ### 以我们的服务为例
 
-[AI Voice Cloning](https://aivoicecloning.dev/zh) 支持 30 种语言，所需的声音样本为 5 到 30 秒。我们不会用样本训练模型。您可以随时删除声音。只有经您同意，样本才会发送给合作方的语音处理服务。[使用条款](https://aivoicecloning.dev/zh/terms)允许商用。服务按字符收费，无需订阅，新账户可获赠 300 个免费点数。网站和后端代码均已开源，但不包括语音引擎。
+[AI Voice Cloning](https://aivoicecloning.dev/zh) 支持 30 种语言，所需的声音样本为 5 到 30 秒。我们不会用样本训练模型。您可以随时删除声音。只有经您同意，样本才会发送给合作方的语音处理服务。[使用条款](https://aivoicecloning.dev/zh/terms)允许商用。服务按字符收费，可订阅或一次性付款，新账户可获赠 300 个免费点数。网站和后端代码均已开源，但不包括语音引擎。
 
 ## 问与答
 

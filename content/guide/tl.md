@@ -103,7 +103,7 @@ Ito ang mga dapat mong alamin tungkol sa bawat tool na ikinukumpara mo:
 
 ### Paano ito sinasagot ng aming serbisyo
 
-Kayang magsalita ng [AI Voice Cloning](https://aivoicecloning.dev/tl) sa 30 wika at kailangan nito ng 5 hanggang 30 segundong sample. Hindi ginagamit ang sample sa pagsasanay ng mga model. Mabubura ang boses anumang oras. Ipinapadala lang ang sample sa serbisyo sa pagproseso ng boses ng aming partner kung papayag ang user. Pinapayagan ng [mga tuntunin](https://aivoicecloning.dev/tl/terms) ang komersiyal na paggamit. Batay sa bilang ng character ang singil, walang subscription, at may 300 libreng token ang bagong account. Open source ang website at backend. Hindi kasama ang speech engine.
+Kayang magsalita ng [AI Voice Cloning](https://aivoicecloning.dev/tl) sa 30 wika at kailangan nito ng 5 hanggang 30 segundong sample. Hindi ginagamit ang sample sa pagsasanay ng mga model. Mabubura ang boses anumang oras. Ipinapadala lang ang sample sa serbisyo sa pagproseso ng boses ng aming partner kung papayag ang user. Pinapayagan ng [mga tuntunin](https://aivoicecloning.dev/tl/terms) ang komersiyal na paggamit. Batay sa bilang ng character ang singil, sa subscription o isang beses na bayad, at may 300 libreng token ang bagong account. Open source ang website at backend. Hindi kasama ang speech engine.
 
 ## Mga tanong at sagot
 

@@ -103,7 +103,7 @@ Tanya soalan ini tentang setiap alat yang anda bandingkan:
 
 ### Jawapan perkhidmatan kami
 
-[AI Voice Cloning](https://aivoicecloning.dev/ms) menyokong 30 bahasa dan menggunakan sampel suara sepanjang 5 hingga 30 saat. Sampel itu tidak digunakan untuk melatih model. Suara boleh dipadamkan pada bila-bila masa. Sampel hanya dihantar kepada perkhidmatan pertuturan rakan kongsi jika pengguna membenarkannya. [Terma](https://aivoicecloning.dev/ms/terms) membenarkan penggunaan komersial. Bayaran dikenakan bagi setiap aksara tanpa langganan, dan akaun baharu menerima 300 token percuma. Laman web dan perisian pelayan menggunakan kod sumber terbuka. Enjin pertuturan tidak disertakan.
+[AI Voice Cloning](https://aivoicecloning.dev/ms) menyokong 30 bahasa dan menggunakan sampel suara sepanjang 5 hingga 30 saat. Sampel itu tidak digunakan untuk melatih model. Suara boleh dipadamkan pada bila-bila masa. Sampel hanya dihantar kepada perkhidmatan pertuturan rakan kongsi jika pengguna membenarkannya. [Terma](https://aivoicecloning.dev/ms/terms) membenarkan penggunaan komersial. Bayaran dikenakan bagi setiap aksara, secara langganan atau sekali bayar, dan akaun baharu menerima 300 token percuma. Laman web dan perisian pelayan menggunakan kod sumber terbuka. Enjin pertuturan tidak disertakan.
 
 ## Soalan dan jawapan
 

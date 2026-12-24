@@ -16,7 +16,9 @@
     "language": "Språk",
     "theme": "Växla mellan ljust och mörkt"
   },
-  "dialog": { "close": "Stäng" },
+  "dialog": {
+    "close": "Stäng"
+  },
   "signIn": {
     "title": "Nästan klart",
     "lead": "Logga in så skapar vi ditt ljud direkt. Rösten och texten finns kvar.",
@@ -36,7 +38,11 @@
     "settings": "Kontoinställningar",
     "signOut": "Logga ut",
     "delete": "Radera konto och data",
-    "deleteConfirm": "Ditt konto, dina röster och inspelningar raderas för gott. Oanvända tokens går förlorade. Fortsätta?"
+    "deleteConfirm": "Ditt konto, dina röster och inspelningar raderas för gott. Oanvända tokens går förlorade. Fortsätta?",
+    "renews": "Förnyas {date}",
+    "worksUntil": "Gäller till {date}",
+    "cancelSubscription": "Säg upp abonnemang",
+    "cancelConfirm": "Inga fler betalningar dras. Abonnemanget gäller till {date}. Vill du säga upp det?"
   },
   "studio": {
     "voices": "Röst",
@@ -70,9 +76,18 @@
     "recordings": "Dina inspelningar",
     "recordingsEmpty": "Färdiga inspelningar visas här.",
     "more": "Visa fler",
-    "progress": { "sending": "Skickar texten", "queued": "Väntar i kö", "running": "Rösten läser din text", "completed": "Klart att lyssna på", "failed": "Inte inspelat, tokens återlämnade" },
+    "progress": {
+      "sending": "Skickar texten",
+      "queued": "Väntar i kö",
+      "running": "Rösten läser din text",
+      "completed": "Klart att lyssna på",
+      "failed": "Inte inspelat, tokens återlämnade"
+    },
     "progressHint": "Det kan ta flera minuter. Du kan stänga sidan: inspelningen dyker upp i listan nedan.",
-    "status": { "queued": "Väntar i kö", "failed": "Inte inspelat, tokens återlämnade" },
+    "status": {
+      "queued": "Väntar i kö",
+      "failed": "Inte inspelat, tokens återlämnade"
+    },
     "fallback": "Gjord av en partnertjänst, rösten kan skilja sig något",
     "translation": "Översättning",
     "play": "Spela",
@@ -114,7 +129,11 @@
     "signInFirst": "Logga in för att köpa tokens",
     "tokens": "{tokens, number} tokens",
     "perThousand": "{price} per 1 000 tecken",
-    "packages": { "start": "Start", "creator": "Kreatör", "studio": "Studio" },
+    "packages": {
+      "start": "Start",
+      "studio": "Studio",
+      "payg": "Pay as You Go"
+    },
     "loadFailed": "Priserna kunde inte laddas. Uppdatera sidan.",
     "testOrder": "Den här webbplatsen körs i testläge: beställningen kan bekräftas utan pengar.",
     "confirmTest": "Bekräfta testbetalningen",
@@ -124,7 +143,14 @@
     "email": "E-post för kvittot",
     "checking": "Kontrollerar betalningen…",
     "late": "Betalningen behandlas fortfarande. Dina tokens dyker upp på kontot av sig själva.",
-    "unpaid": "Betalningen slutfördes inte."
+    "unpaid": "Betalningen slutfördes inte.",
+    "month": "Månadsvis",
+    "year": "Årsvis",
+    "perMonth": "/ månad",
+    "tokensPerMonth": "{tokens, number} tokens i månaden",
+    "billedYearly": "{price} betalas en gång om året",
+    "limitNote": "Varje månad börjar med alla tokens, och oanvända följer inte med. Abonnemanget förnyas av sig självt och du kan säga upp det när som helst.",
+    "promo": "Rabattkod"
   },
   "admin": {
     "title": "Webbplatsens statistik",
@@ -165,6 +191,9 @@
     "service_unavailable": "Tjänsten är tillfälligt otillgänglig. Försök senare.",
     "generation_failed": "Inspelningen kunde inte göras. Försök senare.",
     "voice_unavailable": "Den här rösten har raderats.",
-    "external_required": "Inspelningen kunde inte göras. Försök senare."
+    "external_required": "Inspelningen kunde inte göras. Försök senare.",
+    "promo_refused": "Rabattkoden finns inte, har gått ut eller passar inte den här planen.",
+    "promo_not_allowed": "Rabattkoder gäller inte för den här planen.",
+    "already_subscribed": "Du har redan ett abonnemang. Säg upp det i kontomenyn för att välja ett annat."
   }
 }

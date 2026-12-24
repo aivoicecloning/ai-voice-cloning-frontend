@@ -103,7 +103,7 @@ Zadaj te pytania o każde porównywane narzędzie:
 
 ### Jak odpowiada na nie nasza usługa
 
-[AI Voice Cloning](https://aivoicecloning.dev/pl) obsługuje 30 języków, wykorzystuje od 5 do 30 sekund nagrania i nie używa go do trenowania modeli. Głos można usunąć w każdej chwili. Próbka trafia do usługi partnerskiej tylko za zgodą użytkownika. [Regulamin](https://aivoicecloning.dev/pl/terms) pozwala na użytek komercyjny. Płaci się za znaki, bez abonamentu, a każde nowe konto otrzymuje 300 darmowych tokenów. Kod źródłowy strony i backendu jest otwarty. Nie obejmuje silnika syntezy mowy.
+[AI Voice Cloning](https://aivoicecloning.dev/pl) obsługuje 30 języków, wykorzystuje od 5 do 30 sekund nagrania i nie używa go do trenowania modeli. Głos można usunąć w każdej chwili. Próbka trafia do usługi partnerskiej tylko za zgodą użytkownika. [Regulamin](https://aivoicecloning.dev/pl/terms) pozwala na użytek komercyjny. Płaci się za znaki, w subskrypcji lub jednorazowo, a każde nowe konto otrzymuje 300 darmowych tokenów. Kod źródłowy strony i backendu jest otwarty. Nie obejmuje silnika syntezy mowy.
 
 ## Pytania i odpowiedzi
 

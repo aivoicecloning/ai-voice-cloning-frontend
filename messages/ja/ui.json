@@ -16,7 +16,9 @@
     "language": "言語",
     "theme": "ライトとダークを切り替え"
   },
-  "dialog": { "close": "閉じる" },
+  "dialog": {
+    "close": "閉じる"
+  },
   "signIn": {
     "title": "あと少しです",
     "lead": "ログインすると、すぐに音声の作成を始めます。声とテキストはそのまま残ります。",
@@ -36,7 +38,11 @@
     "settings": "アカウント設定",
     "signOut": "ログアウト",
     "delete": "アカウントとデータを削除",
-    "deleteConfirm": "アカウント、声、録音は完全に削除されます。未使用のトークンも失われます。続けますか？"
+    "deleteConfirm": "アカウント、声、録音は完全に削除されます。未使用のトークンも失われます。続けますか？",
+    "renews": "{date} に更新",
+    "worksUntil": "{date} まで有効",
+    "cancelSubscription": "定期購入を解約",
+    "cancelConfirm": "今後の支払いはなくなります。定期購入は {date} まで有効です。解約しますか？"
   },
   "studio": {
     "voices": "声",
@@ -70,9 +76,18 @@
     "recordings": "あなたの音声",
     "recordingsEmpty": "完成した音声はここに表示されます。",
     "more": "もっと見る",
-    "progress": { "sending": "テキストを送信しています", "queued": "順番を待っています", "running": "声がテキストを読み上げています", "completed": "再生できます", "failed": "作成できませんでした。トークンは戻りました" },
+    "progress": {
+      "sending": "テキストを送信しています",
+      "queued": "順番を待っています",
+      "running": "声がテキストを読み上げています",
+      "completed": "再生できます",
+      "failed": "作成できませんでした。トークンは戻りました"
+    },
     "progressHint": "数分かかることがあります。ページを閉じても、音声は下の一覧に表示されます。",
-    "status": { "queued": "順番待ち", "failed": "作成できませんでした。トークンは戻りました" },
+    "status": {
+      "queued": "順番待ち",
+      "failed": "作成できませんでした。トークンは戻りました"
+    },
     "fallback": "提携サービスが作成したため、声が少し異なる場合があります",
     "translation": "翻訳",
     "play": "再生",
@@ -114,7 +129,11 @@
     "signInFirst": "ログインしてトークンを購入",
     "tokens": "{tokens, number} トークン",
     "perThousand": "1,000 文字あたり {price}",
-    "packages": { "start": "スターター", "creator": "クリエイター", "studio": "スタジオ" },
+    "packages": {
+      "start": "スターター",
+      "studio": "スタジオ",
+      "payg": "Pay as You Go"
+    },
     "loadFailed": "料金を読み込めませんでした。ページを再読み込みしてください。",
     "testOrder": "サイトはテストモードです。お金を払わずに注文を確定できます。",
     "confirmTest": "テスト支払いを確定",
@@ -124,7 +143,14 @@
     "email": "領収書を受け取るメールアドレス",
     "checking": "お支払いを確認しています…",
     "late": "お支払いはまだ処理中です。トークンは自動的にアカウントに追加されます。",
-    "unpaid": "お支払いは完了していません。"
+    "unpaid": "お支払いは完了していません。",
+    "month": "月払い",
+    "year": "年払い",
+    "perMonth": "/ 月",
+    "tokensPerMonth": "毎月 {tokens, number} トークン",
+    "billedYearly": "年に 1 回 {price}",
+    "limitNote": "毎月、すべてのトークンが新しく付与されます。使わなかった分は繰り越されません。自動で更新され、いつでも解約できます。",
+    "promo": "プロモコード"
   },
   "admin": {
     "title": "サイトの統計",
@@ -165,6 +191,9 @@
     "service_unavailable": "サービスは一時的に利用できません。後でもう一度お試しください。",
     "generation_failed": "音声を作成できませんでした。後でもう一度お試しください。",
     "voice_unavailable": "この声は削除されています。",
-    "external_required": "音声を作成できませんでした。後でもう一度お試しください。"
+    "external_required": "音声を作成できませんでした。後でもう一度お試しください。",
+    "promo_refused": "このプロモコードは存在しないか、期限切れか、このプランでは使えません。",
+    "promo_not_allowed": "このプランではプロモコードを使えません。",
+    "already_subscribed": "すでに定期購入中です。別のプランを選ぶには、アカウントメニューで解約してください。"
   }
 }

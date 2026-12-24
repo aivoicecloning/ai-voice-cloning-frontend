@@ -16,7 +16,9 @@
     "language": "语言",
     "theme": "切换浅色或深色"
   },
-  "dialog": { "close": "关闭" },
+  "dialog": {
+    "close": "关闭"
+  },
   "signIn": {
     "title": "马上就好",
     "lead": "登录后，我们会立即开始生成音频。你的声音和文本都会保留。",
@@ -36,7 +38,11 @@
     "settings": "账户设置",
     "signOut": "退出登录",
     "delete": "删除账户和数据",
-    "deleteConfirm": "你的账户、声音和录音将被永久删除，未使用的代币也会作废。要继续吗？"
+    "deleteConfirm": "你的账户、声音和录音将被永久删除，未使用的代币也会作废。要继续吗？",
+    "renews": "{date} 续订",
+    "worksUntil": "有效期至 {date}",
+    "cancelSubscription": "取消订阅",
+    "cancelConfirm": "不会再扣款。订阅有效期至 {date}。确定取消吗？"
   },
   "studio": {
     "voices": "声音",
@@ -70,9 +76,18 @@
     "recordings": "你的录音",
     "recordingsEmpty": "完成的录音会显示在这里。",
     "more": "显示更多",
-    "progress": { "sending": "正在发送文本", "queued": "正在排队", "running": "声音正在朗读你的文本", "completed": "可以播放了", "failed": "生成失败，代币已退回" },
+    "progress": {
+      "sending": "正在发送文本",
+      "queued": "正在排队",
+      "running": "声音正在朗读你的文本",
+      "completed": "可以播放了",
+      "failed": "生成失败，代币已退回"
+    },
     "progressHint": "可能需要几分钟。你可以关闭页面：录音会出现在下面的列表里。",
-    "status": { "queued": "排队中", "failed": "生成失败，代币已退回" },
+    "status": {
+      "queued": "排队中",
+      "failed": "生成失败，代币已退回"
+    },
     "fallback": "由合作服务生成，声音可能略有不同",
     "translation": "译文",
     "play": "播放",
@@ -114,7 +129,11 @@
     "signInFirst": "登录后购买代币",
     "tokens": "{tokens, number} 个代币",
     "perThousand": "每 1,000 个字符 {price}",
-    "packages": { "start": "入门", "creator": "创作者", "studio": "工作室" },
+    "packages": {
+      "start": "入门",
+      "studio": "工作室",
+      "payg": "Pay as You Go"
+    },
     "loadFailed": "价格加载失败。请刷新页面。",
     "testOrder": "网站正在测试模式下运行：无需付款即可确认订单。",
     "confirmTest": "确认测试付款",
@@ -124,7 +143,14 @@
     "email": "接收收据的邮箱",
     "checking": "正在确认付款…",
     "late": "付款仍在处理中，代币会自动存入你的账户。",
-    "unpaid": "付款未完成。"
+    "unpaid": "付款未完成。",
+    "month": "按月",
+    "year": "按年",
+    "perMonth": "/ 月",
+    "tokensPerMonth": "每月 {tokens, number} 个代币",
+    "billedYearly": "每年一次付 {price}",
+    "limitNote": "每月都会重新获得全部代币，未用完的不会累积。订阅自动续订，可随时取消。",
+    "promo": "优惠码"
   },
   "admin": {
     "title": "网站统计",
@@ -165,6 +191,9 @@
     "service_unavailable": "服务暂时不可用，请稍后再试。",
     "generation_failed": "录音生成失败，请稍后再试。",
     "voice_unavailable": "这个声音已被删除。",
-    "external_required": "录音生成失败，请稍后再试。"
+    "external_required": "录音生成失败，请稍后再试。",
+    "promo_refused": "该优惠码不存在、已过期或不适用于此方案。",
+    "promo_not_allowed": "此方案不能使用优惠码。",
+    "already_subscribed": "您已有订阅。如需更换，请先在账户菜单中取消。"
   }
 }

@@ -103,7 +103,7 @@ Uliza maswali haya kuhusu kila zana unayolinganisha:
 
 ### Jinsi huduma yetu inavyoyajibu
 
-[AI Voice Cloning](https://aivoicecloning.dev/sw) huzungumza lugha 30 na hutumia sampuli ya sekunde 5 hadi 30. Sampuli hiyo haitumiki kufunza modeli. Sauti inaweza kufutwa wakati wowote. Sampuli hutumwa kwa huduma ya uchakataji wa sauti ya mshirika wetu ikiwa tu mtumiaji ameruhusu. [Masharti](https://aivoicecloning.dev/sw/terms) yanaruhusu matumizi ya kibiashara. Unalipia kila kibambo cha maandishi bila ada ya usajili, na akaunti mpya hupata tokeni 300 bila malipo. Msimbo wa tovuti na wa programu ya seva ni huria. Injini ya usanisi wa usemi haijajumuishwa.
+[AI Voice Cloning](https://aivoicecloning.dev/sw) huzungumza lugha 30 na hutumia sampuli ya sekunde 5 hadi 30. Sampuli hiyo haitumiki kufunza modeli. Sauti inaweza kufutwa wakati wowote. Sampuli hutumwa kwa huduma ya uchakataji wa sauti ya mshirika wetu ikiwa tu mtumiaji ameruhusu. [Masharti](https://aivoicecloning.dev/sw/terms) yanaruhusu matumizi ya kibiashara. Unalipia kila kibambo cha maandishi kwa usajili au kwa malipo ya mara moja, na akaunti mpya hupata tokeni 300 bila malipo. Msimbo wa tovuti na wa programu ya seva ni huria. Injini ya usanisi wa usemi haijajumuishwa.
 
 ## Maswali na majibu
 

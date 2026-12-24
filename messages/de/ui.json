@@ -16,7 +16,9 @@
     "language": "Sprache",
     "theme": "Zwischen hell und dunkel wechseln"
   },
-  "dialog": { "close": "Schließen" },
+  "dialog": {
+    "close": "Schließen"
+  },
   "signIn": {
     "title": "Fast geschafft",
     "lead": "Melden Sie sich an, dann erzeugen wir Ihre Aufnahme sofort. Stimme und Text bleiben erhalten.",
@@ -36,7 +38,11 @@
     "settings": "Kontoeinstellungen",
     "signOut": "Abmelden",
     "delete": "Konto und Daten löschen",
-    "deleteConfirm": "Ihr Konto, Ihre Stimmen und Ihre Aufnahmen werden endgültig gelöscht. Nicht genutzte Token verfallen. Fortfahren?"
+    "deleteConfirm": "Ihr Konto, Ihre Stimmen und Ihre Aufnahmen werden endgültig gelöscht. Nicht genutzte Token verfallen. Fortfahren?",
+    "renews": "Verlängert sich am {date}",
+    "worksUntil": "Gültig bis {date}",
+    "cancelSubscription": "Abo kündigen",
+    "cancelConfirm": "Es wird nichts mehr abgebucht. Das Abo gilt bis {date}. Möchten Sie es kündigen?"
   },
   "studio": {
     "voices": "Stimme",
@@ -70,9 +76,18 @@
     "recordings": "Ihre Aufnahmen",
     "recordingsEmpty": "Fertige Aufnahmen erscheinen hier.",
     "more": "Mehr anzeigen",
-    "progress": { "sending": "Text wird gesendet", "queued": "In der Warteschlange", "running": "Die Stimme liest Ihren Text", "completed": "Bereit zum Anhören", "failed": "Nicht aufgenommen, Token erstattet" },
+    "progress": {
+      "sending": "Text wird gesendet",
+      "queued": "In der Warteschlange",
+      "running": "Die Stimme liest Ihren Text",
+      "completed": "Bereit zum Anhören",
+      "failed": "Nicht aufgenommen, Token erstattet"
+    },
     "progressHint": "Es kann mehrere Minuten dauern. Sie können die Seite schließen: Die Aufnahme erscheint in der Liste unten.",
-    "status": { "queued": "In der Warteschlange", "failed": "Nicht aufgenommen, Token erstattet" },
+    "status": {
+      "queued": "In der Warteschlange",
+      "failed": "Nicht aufgenommen, Token erstattet"
+    },
     "fallback": "Von einem Partnerdienst erstellt, die Stimme kann leicht abweichen",
     "translation": "Übersetzung",
     "play": "Abspielen",
@@ -114,7 +129,11 @@
     "signInFirst": "Melden Sie sich an, um Token zu kaufen",
     "tokens": "{tokens, number} Token",
     "perThousand": "{price} pro 1.000 Zeichen",
-    "packages": { "start": "Start", "creator": "Kreativ", "studio": "Studio" },
+    "packages": {
+      "start": "Start",
+      "studio": "Studio",
+      "payg": "Pay as You Go"
+    },
     "loadFailed": "Die Preise konnten nicht geladen werden. Bitte laden Sie die Seite neu.",
     "testOrder": "Diese Website läuft im Testmodus: Die Bestellung kann ohne Geld bestätigt werden.",
     "confirmTest": "Testzahlung bestätigen",
@@ -124,7 +143,14 @@
     "email": "E-Mail für den Beleg",
     "checking": "Zahlung wird geprüft …",
     "late": "Die Zahlung wird noch bearbeitet. Die Token erscheinen automatisch auf Ihrem Konto.",
-    "unpaid": "Die Zahlung wurde nicht abgeschlossen."
+    "unpaid": "Die Zahlung wurde nicht abgeschlossen.",
+    "month": "Monatlich",
+    "year": "Jährlich",
+    "perMonth": "/ Monat",
+    "tokensPerMonth": "{tokens, number} Token im Monat",
+    "billedYearly": "{price} einmal im Jahr",
+    "limitNote": "Jeder Monat beginnt mit der vollen Zahl an Token, nicht genutzte verfallen. Das Abo verlängert sich automatisch und ist jederzeit kündbar.",
+    "promo": "Gutscheincode"
   },
   "admin": {
     "title": "Website-Statistik",
@@ -165,6 +191,9 @@
     "service_unavailable": "Der Dienst ist vorübergehend nicht verfügbar. Bitte versuchen Sie es später.",
     "generation_failed": "Die Aufnahme konnte nicht erstellt werden. Bitte versuchen Sie es später.",
     "voice_unavailable": "Diese Stimme wurde gelöscht.",
-    "external_required": "Die Aufnahme konnte nicht erstellt werden. Bitte versuchen Sie es später."
+    "external_required": "Die Aufnahme konnte nicht erstellt werden. Bitte versuchen Sie es später.",
+    "promo_refused": "Dieser Gutscheincode existiert nicht, ist abgelaufen oder gilt nicht für diesen Tarif.",
+    "promo_not_allowed": "Für diesen Tarif gelten keine Gutscheincodes.",
+    "already_subscribed": "Sie haben bereits ein Abo. Kündigen Sie es im Kontomenü, um ein anderes zu wählen."
   }
 }

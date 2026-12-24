@@ -23,7 +23,7 @@
       { "title": "Kimin sesi klonlanabilir", "text": "Kendi sesiniz veya açıkça izin vermiş bir kişinin sesi. Bu izni almak sizin sorumluluğunuzdadır ve kanıtlayabilmeniz gerekir." },
       { "title": "Neler yasaktır", "text": "İnsanları aldatmak veya başkası gibi davranmak, dolandırıcılık, taciz, gerçek kişiler adına yalan beyan, sesle kimlik doğrulamayı aşmak ve yasanın yasakladığı her şey. Böyle kayıtları siler, hesapları kapatır ve yetkililerin yasal taleplerini yanıtlarız." },
       { "title": "Kayıtların hakları", "text": "Kayıtlar yasanın izin verdiği ölçüde size aittir ve bunları ticari olarak kullanabilirsiniz. Metinden ve gerektiğinde dinleyicilere sesin sentetik olduğunu bildirmekten siz sorumlusunuz." },
-      { "title": "Tokenlar ve ödeme", "text": "Tokenlar metninizin karakterlerine harcanır. Bir kayıt başarısız olursa otomatik olarak iade edilir. Kullanılmayan paketler satın alımdan sonraki 14 gün içinde iade edilebilir." },
+      { "title": "Tokenlar ve ödeme", "text": "Tokenlar metninizin karakterlerine harcanır. Bir kayıt başarısız olursa otomatik olarak iade edilir. Kullanılmayan paketler satın alımdan sonraki 14 gün içinde iade edilebilir. Abonelik, siz iptal edene kadar otomatik olarak yenilenir. Aboneliğin kullanılmayan tokenları sonraki aya devretmez." },
       { "title": "Kalite", "text": "Sentez ve çeviri otomatiktir ve hata içerebilir. Yayımlamadan önce kayıtları kontrol edin. Hizmet, kesintisiz çalışma garantisi olmadan olduğu gibi sunulur." },
       { "title": "Değişiklikler", "text": "Bu koşulları değiştirebiliriz; yeni sürümü bu sayfada yayımlarız." }
     ]

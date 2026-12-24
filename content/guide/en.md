@@ -118,7 +118,7 @@ Ask these questions about each of the voice cloning tools you compare:
 
 [AI Voice Cloning](https://aivoicecloning.dev) speaks 30 languages, uses a sample of 5 to 30 seconds and doesn't train
 models on it. You can delete a voice at any time. A sample goes to a partner speech service only if you allow it. The
-[terms](https://aivoicecloning.dev/terms) allow commercial use. You pay per character, without a subscription, and a new
+[terms](https://aivoicecloning.dev/terms) allow commercial use. You pay per character, by subscription or once, and a new
 account gets 300 free tokens. The website and backend are open source. The speech engine is not included.
 
 ## Questions

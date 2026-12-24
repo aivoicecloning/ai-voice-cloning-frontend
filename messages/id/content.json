@@ -29,7 +29,7 @@
       { "question": "Rekaman seperti apa yang hasilnya paling baik?", "answer": "Satu orang, ruangan tenang, jarak tetap dari mikrofon, dan tanpa musik. Bicaralah seperti hasil yang Anda inginkan: sampel yang tenang menghasilkan ucapan yang tenang. MP3, WAV, M4A, OGG, FLAC, dan WebM bisa dipakai, dan rekaman yang digunakan berdurasi antara 5 dan 30 detik." },
       { "question": "Bisakah mengkloning suara dari file audio?", "answer": "Bisa. Unggah file MP3, WAV, M4A, OGG, FLAC, atau WebM yang berisi satu orang berbicara tanpa musik. Jika suaranya ada di video, simpan dulu suaranya sebagai file audio." },
       { "question": "Bisakah suara itu berbicara dalam bahasa yang tidak saya kuasai?", "answer": "Bisa. Pilih bahasanya, dan teks Anda diterjemahkan lalu dibacakan dengan suara Anda. Sedikit logat mungkin tersisa. Mintalah penutur asli memeriksa teks penting, karena terjemahan mesin bisa salah." },
-      { "question": "Apakah kloning suara di sini gratis?", "answer": "Anda bisa merekam suara dan menulis teks tanpa akun. Untuk mendengar hasilnya, masuk dengan Google atau Telegram: akun baru mendapat 300 token gratis. Satu token adalah satu karakter teks. Jika habis, Anda bisa membeli paket; tidak ada langganan." },
+      { "question": "Apakah kloning suara di sini gratis?", "answer": "Anda bisa merekam suara dan menulis teks tanpa akun. Untuk mendengar hasilnya, masuk dengan Google atau Telegram: akun baru mendapat 300 token gratis. Satu token adalah satu karakter teks. Jika habis, Anda bisa berlangganan atau membeli token sekali bayar." },
       { "question": "Apa bedanya dengan pembaca teks biasa?", "answer": "Layanan biasa membaca dengan sejumlah suara penyiar yang tetap. Di sini suaranya milik Anda, dan orang yang mengenal Anda akan mengenalinya. Jika tidak ingin memakai suara sendiri, tersedia juga suara siap pakai." },
       { "question": "Siapa yang bisa mendengar sampel suara saya?", "answer": "Hanya Anda. Sampel disimpan di akun Anda, tidak ditampilkan ke pengguna lain, dan tidak dipakai untuk melatih model. Sampel dikirim ke layanan mitra hanya jika Anda mengizinkannya agar pembuatan lebih cepat. Anda bisa menghapus suara atau seluruh akun kapan saja, dan berkasnya ikut terhapus." },
       { "question": "Bolehkah saya mengkloning suara orang lain?", "answer": "Hanya dengan izin orang itu. Menyalin suara untuk menipu orang atau menyamar sebagai orang lain dilarang, dan akun seperti itu ditutup." }
@@ -138,10 +138,10 @@
     }
   },
   "pricingPage": {
-    "metaTitle": "Harga kloning suara: bayar sekali, tanpa langganan",
-    "metaDescription": "Token gratis untuk memulai dan paket tanpa langganan. Satu token adalah satu karakter, dan token tidak pernah hangus.",
-    "title": "Bayar teksnya, bukan bulannya",
-    "lead": "Satu token adalah satu karakter teks. Paket dibeli sekali, dan token tidak kedaluwarsa.",
+    "metaTitle": "Harga kloning suara: langganan atau sekali bayar",
+    "metaDescription": "Token gratis untuk memulai, lalu langganan bulanan atau tahunan, atau sekali beli. Satu token adalah satu karakter teks.",
+    "title": "Berlangganan atau bayar sekali",
+    "lead": "Satu token adalah satu karakter teks. Langganan memberi token setiap bulan. Token yang dibeli sekali bayar tidak kedaluwarsa.",
     "faq": [
       { "question": "Berapa banyak audionya?", "answer": "Seribu karakter kira-kira satu menit ucapan. Durasi tepatnya bergantung pada bahasa dan tempo suara." },
       { "question": "Berapa biaya terjemahan?", "answer": "Tidak ada tambahan. Anda membayar karakter teks yang dimasukkan, apa pun bahasa pembacaannya." },

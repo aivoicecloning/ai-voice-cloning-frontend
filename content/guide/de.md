@@ -103,7 +103,7 @@ Stell dir diese Fragen zu jedem Tool, das du vergleichst:
 
 ### So beantwortet unser Dienst diese Fragen
 
-[AI Voice Cloning](https://aivoicecloning.dev/de) spricht 30 Sprachen, verwendet Stimmproben von 5 bis 30 Sekunden Länge und trainiert damit keine Modelle. Stimmen lassen sich jederzeit löschen. Eine Stimmprobe wird nur mit Zustimmung des Nutzers an einen Partnerdienst übermittelt. Die [Nutzungsbedingungen](https://aivoicecloning.dev/de/terms) erlauben die kommerzielle Nutzung. Bezahlt wird pro Zeichen, ohne Abo, und ein neues Konto erhält 300 kostenlose Tokens. Website und Backend sind Open Source. Die Sprach-Engine ist nicht enthalten.
+[AI Voice Cloning](https://aivoicecloning.dev/de) spricht 30 Sprachen, verwendet Stimmproben von 5 bis 30 Sekunden Länge und trainiert damit keine Modelle. Stimmen lassen sich jederzeit löschen. Eine Stimmprobe wird nur mit Zustimmung des Nutzers an einen Partnerdienst übermittelt. Die [Nutzungsbedingungen](https://aivoicecloning.dev/de/terms) erlauben die kommerzielle Nutzung. Bezahlt wird pro Zeichen, im Abo oder einmalig, und ein neues Konto erhält 300 kostenlose Tokens. Website und Backend sind Open Source. Die Sprach-Engine ist nicht enthalten.
 
 ## Fragen und Antworten
 

@@ -16,7 +16,9 @@
     "language": "Language",
     "theme": "Switch between light and dark"
   },
-  "dialog": { "close": "Close" },
+  "dialog": {
+    "close": "Close"
+  },
   "signIn": {
     "title": "Almost ready",
     "lead": "Sign in, and we will generate your speech right away. Your voice and text stay in place.",
@@ -36,7 +38,11 @@
     "settings": "Account settings",
     "signOut": "Sign out",
     "delete": "Delete account and data",
-    "deleteConfirm": "Your account, voices and recordings will be deleted for good. Unused tokens will be lost. Continue?"
+    "deleteConfirm": "Your account, voices and recordings will be deleted for good. Unused tokens will be lost. Continue?",
+    "renews": "Renews on {date}",
+    "worksUntil": "Works until {date}",
+    "cancelSubscription": "Cancel subscription",
+    "cancelConfirm": "No more payments will be taken. The subscription works until {date}. Cancel it?"
   },
   "studio": {
     "voices": "Voice",
@@ -70,9 +76,18 @@
     "recordings": "Your recordings",
     "recordingsEmpty": "Finished recordings will appear here.",
     "more": "Show more",
-    "progress": { "sending": "Sending the text", "queued": "Waiting in line", "running": "The voice is reading your text", "completed": "Ready to play", "failed": "Not recorded, tokens returned" },
+    "progress": {
+      "sending": "Sending the text",
+      "queued": "Waiting in line",
+      "running": "The voice is reading your text",
+      "completed": "Ready to play",
+      "failed": "Not recorded, tokens returned"
+    },
     "progressHint": "This may take several minutes. You can close the page: the recording will appear in the list below.",
-    "status": { "queued": "Waiting in line", "failed": "Not recorded, tokens returned" },
+    "status": {
+      "queued": "Waiting in line",
+      "failed": "Not recorded, tokens returned"
+    },
     "fallback": "Made by a partner service, the voice may differ slightly",
     "translation": "Translation",
     "play": "Play",
@@ -114,7 +129,11 @@
     "signInFirst": "Sign in to buy tokens",
     "tokens": "{tokens, number} tokens",
     "perThousand": "{price} per 1,000 characters",
-    "packages": { "start": "Start", "creator": "Creator", "studio": "Studio" },
+    "packages": {
+      "start": "Start",
+      "studio": "Studio",
+      "payg": "Pay as You Go"
+    },
     "loadFailed": "Prices did not load. Please refresh the page.",
     "testOrder": "This site runs in test mode: the order can be confirmed without money.",
     "confirmTest": "Confirm the test payment",
@@ -124,7 +143,14 @@
     "email": "Email for the receipt",
     "checking": "Checking the payment…",
     "late": "The payment is still being processed. The tokens will appear on your account by themselves.",
-    "unpaid": "The payment was not completed."
+    "unpaid": "The payment was not completed.",
+    "month": "Monthly",
+    "year": "Yearly",
+    "perMonth": "/ month",
+    "tokensPerMonth": "{tokens, number} tokens a month",
+    "billedYearly": "{price} charged once a year",
+    "limitNote": "Every month starts with the full number of tokens, unused ones do not carry over. The subscription renews by itself, you can cancel it at any time.",
+    "promo": "Promo code"
   },
   "admin": {
     "title": "Site statistics",
@@ -165,6 +191,9 @@
     "service_unavailable": "The service is temporarily unavailable. Please try again later.",
     "generation_failed": "The recording could not be made. Please try again later.",
     "voice_unavailable": "This voice has been deleted.",
-    "external_required": "The recording could not be made. Please try again later."
+    "external_required": "The recording could not be made. Please try again later.",
+    "promo_refused": "This promo code does not exist, has expired or does not fit this plan.",
+    "promo_not_allowed": "Promo codes do not work for this plan.",
+    "already_subscribed": "You already have a subscription. Cancel it in the account menu to choose another one."
   }
 }

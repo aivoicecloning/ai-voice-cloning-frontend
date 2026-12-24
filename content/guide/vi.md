@@ -103,7 +103,7 @@ Hãy đặt những câu hỏi này cho từng công cụ bạn so sánh:
 
 ### Dịch vụ của chúng tôi trả lời thế nào
 
-[AI Voice Cloning](https://aivoicecloning.dev/vi) hỗ trợ 30 ngôn ngữ, dùng mẫu giọng dài từ 5 đến 30 giây và không dùng mẫu để huấn luyện mô hình. Bạn có thể xóa giọng bất cứ lúc nào. Mẫu chỉ được gửi đến dịch vụ xử lý giọng nói của đối tác nếu người dùng cho phép. [Điều khoản](https://aivoicecloning.dev/vi/terms) cho phép sử dụng thương mại. Phí được tính theo ký tự, không cần đăng ký thuê bao. Tài khoản mới nhận 300 token miễn phí. Trang web và phần mềm phía máy chủ đều có mã nguồn mở. Bộ tổng hợp giọng nói không được cung cấp kèm theo.
+[AI Voice Cloning](https://aivoicecloning.dev/vi) hỗ trợ 30 ngôn ngữ, dùng mẫu giọng dài từ 5 đến 30 giây và không dùng mẫu để huấn luyện mô hình. Bạn có thể xóa giọng bất cứ lúc nào. Mẫu chỉ được gửi đến dịch vụ xử lý giọng nói của đối tác nếu người dùng cho phép. [Điều khoản](https://aivoicecloning.dev/vi/terms) cho phép sử dụng thương mại. Phí được tính theo ký tự, qua gói đăng ký hoặc trả một lần. Tài khoản mới nhận 300 token miễn phí. Trang web và phần mềm phía máy chủ đều có mã nguồn mở. Bộ tổng hợp giọng nói không được cung cấp kèm theo.
 
 ## Hỏi và đáp
 

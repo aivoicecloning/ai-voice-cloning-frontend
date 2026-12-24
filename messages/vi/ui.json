@@ -16,7 +16,9 @@
     "language": "Ngôn ngữ",
     "theme": "Đổi giao diện sáng hoặc tối"
   },
-  "dialog": { "close": "Đóng" },
+  "dialog": {
+    "close": "Đóng"
+  },
   "signIn": {
     "title": "Sắp xong rồi",
     "lead": "Hãy đăng nhập, chúng tôi sẽ tạo âm thanh ngay. Giọng nói và văn bản của bạn vẫn được giữ nguyên.",
@@ -36,7 +38,11 @@
     "settings": "Cài đặt tài khoản",
     "signOut": "Đăng xuất",
     "delete": "Xóa tài khoản và dữ liệu",
-    "deleteConfirm": "Tài khoản, giọng nói và bản ghi của bạn sẽ bị xóa vĩnh viễn. Token chưa dùng sẽ mất. Tiếp tục?"
+    "deleteConfirm": "Tài khoản, giọng nói và bản ghi của bạn sẽ bị xóa vĩnh viễn. Token chưa dùng sẽ mất. Tiếp tục?",
+    "renews": "Gia hạn vào {date}",
+    "worksUntil": "Dùng được đến {date}",
+    "cancelSubscription": "Hủy đăng ký",
+    "cancelConfirm": "Sẽ không thu thêm tiền. Gói đăng ký dùng được đến {date}. Hủy gói này?"
   },
   "studio": {
     "voices": "Giọng nói",
@@ -70,9 +76,18 @@
     "recordings": "Bản ghi của bạn",
     "recordingsEmpty": "Các bản ghi hoàn thành sẽ xuất hiện ở đây.",
     "more": "Xem thêm",
-    "progress": { "sending": "Đang gửi văn bản", "queued": "Đang chờ đến lượt", "running": "Giọng nói đang đọc văn bản của bạn", "completed": "Sẵn sàng phát", "failed": "Không tạo được, đã hoàn token" },
+    "progress": {
+      "sending": "Đang gửi văn bản",
+      "queued": "Đang chờ đến lượt",
+      "running": "Giọng nói đang đọc văn bản của bạn",
+      "completed": "Sẵn sàng phát",
+      "failed": "Không tạo được, đã hoàn token"
+    },
     "progressHint": "Có thể mất vài phút. Bạn có thể đóng trang: bản ghi sẽ xuất hiện trong danh sách bên dưới.",
-    "status": { "queued": "Đang chờ đến lượt", "failed": "Không tạo được, đã hoàn token" },
+    "status": {
+      "queued": "Đang chờ đến lượt",
+      "failed": "Không tạo được, đã hoàn token"
+    },
     "fallback": "Do dịch vụ đối tác tạo, giọng có thể hơi khác",
     "translation": "Bản dịch",
     "play": "Phát",
@@ -114,7 +129,11 @@
     "signInFirst": "Đăng nhập để mua token",
     "tokens": "{tokens, number} token",
     "perThousand": "{price} cho mỗi 1.000 ký tự",
-    "packages": { "start": "Khởi đầu", "creator": "Sáng tạo", "studio": "Studio" },
+    "packages": {
+      "start": "Khởi đầu",
+      "studio": "Studio",
+      "payg": "Pay as You Go"
+    },
     "loadFailed": "Không tải được bảng giá. Hãy tải lại trang.",
     "testOrder": "Trang đang chạy ở chế độ thử nghiệm: có thể xác nhận đơn mà không mất tiền.",
     "confirmTest": "Xác nhận thanh toán thử",
@@ -124,7 +143,14 @@
     "email": "Email nhận biên lai",
     "checking": "Đang kiểm tra thanh toán…",
     "late": "Khoản thanh toán vẫn đang được xử lý. Token sẽ tự xuất hiện trong tài khoản của bạn.",
-    "unpaid": "Thanh toán chưa hoàn tất."
+    "unpaid": "Thanh toán chưa hoàn tất.",
+    "month": "Hàng tháng",
+    "year": "Hàng năm",
+    "perMonth": "/ tháng",
+    "tokensPerMonth": "{tokens, number} token mỗi tháng",
+    "billedYearly": "{price} trả một lần mỗi năm",
+    "limitNote": "Mỗi tháng bắt đầu với đủ số token, phần chưa dùng không chuyển sang tháng sau. Gói đăng ký tự gia hạn và bạn có thể hủy bất cứ lúc nào.",
+    "promo": "Mã khuyến mãi"
   },
   "admin": {
     "title": "Thống kê trang",
@@ -165,6 +191,9 @@
     "service_unavailable": "Dịch vụ tạm thời không hoạt động. Hãy thử lại sau.",
     "generation_failed": "Không tạo được bản ghi. Hãy thử lại sau.",
     "voice_unavailable": "Giọng nói này đã bị xóa.",
-    "external_required": "Không tạo được bản ghi. Hãy thử lại sau."
+    "external_required": "Không tạo được bản ghi. Hãy thử lại sau.",
+    "promo_refused": "Mã khuyến mãi này không tồn tại, đã hết hạn hoặc không dùng được cho gói này.",
+    "promo_not_allowed": "Mã khuyến mãi không áp dụng cho gói này.",
+    "already_subscribed": "Bạn đã có gói đăng ký. Hãy hủy trong menu tài khoản để chọn gói khác."
   }
 }

@@ -103,7 +103,7 @@ Ställ de här frågorna om varje verktyg du jämför:
 
 ### Så svarar vår tjänst
 
-[AI Voice Cloning](https://aivoicecloning.dev/sv) talar 30 språk, använder röstprov på 5 till 30 sekunder och tränar inga modeller på dem. Röster kan raderas när som helst. Ett röstprov skickas till en partnertjänst bara om användaren tillåter det. [Villkoren](https://aivoicecloning.dev/sv/terms) tillåter kommersiell användning. Du betalar per tecken utan abonnemang, och ett nytt konto får 300 gratis tokens. Webbplatsen och backenden har öppen källkod. Talmotorn ingår inte.
+[AI Voice Cloning](https://aivoicecloning.dev/sv) talar 30 språk, använder röstprov på 5 till 30 sekunder och tränar inga modeller på dem. Röster kan raderas när som helst. Ett röstprov skickas till en partnertjänst bara om användaren tillåter det. [Villkoren](https://aivoicecloning.dev/sv/terms) tillåter kommersiell användning. Du betalar per tecken, med abonnemang eller som engångsköp, och ett nytt konto får 300 gratis tokens. Webbplatsen och backenden har öppen källkod. Talmotorn ingår inte.
 
 ## Frågor och svar
 

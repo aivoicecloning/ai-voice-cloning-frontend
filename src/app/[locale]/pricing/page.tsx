@@ -34,19 +34,21 @@ export default function PricingPage() {
       />
       <h1 className="text-4xl font-semibold sm:text-5xl">{pricingPage.title}</h1>
       <p className="mt-4 max-w-2xl text-lg text-muted">{pricingPage.lead}</p>
-      <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        <li className={`${card} flex flex-col p-6`}>
+      <div className="mt-12 grid items-start gap-4 lg:grid-cols-[1fr_3fr]">
+        <div className={`${card} flex flex-col p-6`}>
           <h2 className="text-lg font-medium">{t("freeName")}</h2>
           <p className="mt-3 text-4xl font-semibold">{t("free")}</p>
           <p className="mt-3 mb-6">{t("freeTokens", { tokens: FREE_LIMITS.signUpTokens })}</p>
           <Link href="/" className={`${secondaryButton} mt-auto`}>
             {t("freeName")}
           </Link>
-        </li>
-        <Suspense fallback={<PackagesPlaceholder />}>
-          <LoadedPackages />
-        </Suspense>
-      </ul>
+        </div>
+        <div className={`${card} p-5 sm:p-6`}>
+          <Suspense fallback={<div className="h-96 animate-pulse rounded-2xl bg-accent-soft" />}>
+            <LoadedPackages />
+          </Suspense>
+        </div>
+      </div>
       <section className="mt-20 max-w-3xl">
         <Faq items={pricingPage.faq} />
       </section>
@@ -58,9 +60,5 @@ async function LoadedPackages() {
   await connection();
   const t = await getTranslations("pricing");
   const packages = await getPackages().catch(() => null);
-  return packages ? <Packages packages={packages} /> : <li className="text-muted">{t("loadFailed")}</li>;
-}
-
-function PackagesPlaceholder() {
-  return ["start", "creator", "studio"].map((id) => <li key={id} className={`${card} h-64 animate-pulse`} />);
+  return packages ? <Packages packages={packages} /> : <p className="text-muted">{t("loadFailed")}</p>;
 }

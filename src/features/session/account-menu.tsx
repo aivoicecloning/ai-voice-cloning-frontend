@@ -8,6 +8,7 @@ import { Link } from "@/i18n/navigation";
 import { FREE_LIMITS } from "@/lib/site";
 import { useSession } from "./session";
 import { SignInButtons } from "./sign-in-buttons";
+import { Subscription } from "./subscription";
 
 const item = "rounded-lg px-2 py-2 text-start transition-colors hover:bg-accent-soft";
 
@@ -18,7 +19,7 @@ export function AccountMenu() {
 
   return (
     <Dropdown label={t("title")} trigger={<Icon name="user" />}>
-      <div className="grid gap-3">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-3">
         {session && isSignedIn ? (
           <div>
             <p className="font-medium">{session.displayName}</p>
@@ -32,6 +33,7 @@ export function AccountMenu() {
             <p className="text-sm text-muted">{t("retention")}</p>
           </>
         ) : null}
+        {session?.subscription && <Subscription {...session.subscription} />}
         {session && (
           <div className="-mx-2 flex flex-col border-t border-line pt-3 text-[15px]">
             {isSignedIn && (

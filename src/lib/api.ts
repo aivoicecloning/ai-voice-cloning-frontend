@@ -5,6 +5,17 @@ export type Session = {
   balance: number;
   maxCharacters: number;
   isAdmin: boolean;
+  subscription: Subscription | null;
+};
+
+export type Subscription = {
+  packageId: string;
+  monthlyTokens: number;
+  tokensLeft: number;
+  /** When the tokens become full again without another payment. */
+  refillsAt: string | null;
+  paidUntil: string;
+  isCanceled: boolean;
 };
 
 export type SignInMethod = "google" | "telegram";
@@ -65,10 +76,20 @@ export type NewRecording = {
   textId?: string;
 };
 
-export type TokenPackage = { id: string; tokens: number; price: number; currency: string };
+export type TokenPackage = {
+  id: string;
+  /** Every month for a subscription. */
+  tokens: number;
+  /** For how many months one payment pays, 0 for a single purchase. */
+  months: number;
+  price: number;
+  currency: string;
+  acceptsPromo: boolean;
+};
 
 export type NewOrder = {
   packageId: string;
+  promoCode?: string;
   /** Where the person comes back to after the payment. */
   returnPath: string;
   /** Only when the account has no email address or has one that is refused. */
@@ -189,6 +210,8 @@ export const api = {
   createOrder: (order: NewOrder) => request<{ orderId: string; url: string }>("POST", "billing/orders", order),
   getOrder: (id: string) => request<Order>("GET", `billing/orders/${id}`),
   confirmTestPayment: (orderId: string) => request<null>("POST", `billing/orders/${orderId}/test-payment`),
+  /** Stops the payments. The tokens stay until the end of the paid time. */
+  cancelSubscription: () => request<null>("DELETE", "billing/subscription"),
 
   getAnalytics: (days: number) => request<AnalyticsSummary>("GET", `analytics/summary?days=${days}`),
 };

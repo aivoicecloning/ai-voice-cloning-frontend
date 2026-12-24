@@ -29,7 +29,7 @@
       { "question": "Qual gravação dá o melhor resultado?", "answer": "Uma só pessoa, um ambiente silencioso, distância constante do microfone e nada de música. Fale do jeito que o resultado deve soar: uma amostra calma gera uma fala calma. São aceitos MP3, WAV, M4A, OGG, FLAC e WebM, e são usados de 5 a 30 segundos." },
       { "question": "Posso clonar uma voz a partir de um áudio?", "answer": "Sim. Envie um arquivo MP3, WAV, M4A, OGG, FLAC ou WebM em que só uma pessoa fale, sem música. Se a voz estiver em um vídeo, salve antes o som como arquivo de áudio." },
       { "question": "A voz pode falar um idioma que eu não conheço?", "answer": "Sim. Escolha o idioma, e o seu texto será traduzido e lido na sua voz. Pode restar um leve sotaque. Peça a um falante nativo que revise textos importantes, porque a tradução automática comete erros." },
-      { "question": "Dá para clonar voz grátis?", "answer": "Você pode gravar uma voz e escrever um texto sem ter conta. Para ouvir o resultado, entre com o Google ou o Telegram: uma conta nova recebe 300 tokens grátis. Um token é um caractere de texto. Quando acabarem, você pode comprar um pacote; não há assinatura." },
+      { "question": "Dá para clonar voz grátis?", "answer": "Você pode gravar uma voz e escrever um texto sem ter conta. Para ouvir o resultado, entre com o Google ou o Telegram: uma conta nova recebe 300 tokens grátis. Um token é um caractere de texto. Quando acabarem, você pode assinar ou comprar tokens uma única vez." },
       { "question": "Qual é a diferença para um leitor de texto comum?", "answer": "Os serviços comuns leem com um conjunto fixo de vozes de locutores. Aqui a voz é sua, e quem conhece você vai reconhecê-la. Também há vozes prontas, se você não quiser usar a sua." },
       { "question": "Quem pode ouvir minha amostra de voz?", "answer": "Só você. A amostra fica na sua conta, não é mostrada a outros usuários e não é usada para treinar modelos. Ela só é enviada a um serviço parceiro se você autorizar, para uma geração mais rápida. Você pode excluir uma voz ou a conta inteira a qualquer momento, e os arquivos são excluídos junto." },
       { "question": "Posso clonar a voz de outra pessoa?", "answer": "Só com a permissão dela. É proibido copiar uma voz para enganar pessoas ou se passar por alguém, e essas contas são encerradas." }
@@ -138,10 +138,10 @@
     }
   },
   "pricingPage": {
-    "metaTitle": "Preços da clonagem de voz: pague uma vez, sem assinatura",
-    "metaDescription": "Tokens grátis para começar e pacotes sem assinatura. Um token é um caractere, e os tokens não expiram.",
-    "title": "Pague pelo texto, não pelos meses",
-    "lead": "Um token é um caractere de texto. O pacote é comprado uma vez, e os tokens não expiram.",
+    "metaTitle": "Preços da clonagem de voz: assinatura ou uma só vez",
+    "metaDescription": "Tokens grátis para começar e depois uma assinatura mensal ou anual, ou uma compra única. Um token é um caractere de texto.",
+    "title": "Assine ou pague uma vez",
+    "lead": "Um token é um caractere de texto. A assinatura dá tokens todo mês. Tokens comprados uma única vez não expiram.",
     "faq": [
       { "question": "Quanto áudio é isso?", "answer": "Mil caracteres dão mais ou menos um minuto de fala. A duração exata depende do idioma e do ritmo da voz." },
       { "question": "Quanto custa a tradução?", "answer": "Nada a mais. Você paga pelos caracteres do texto que digita, seja qual for o idioma em que ele é lido." },

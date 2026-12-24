@@ -64,7 +64,7 @@ test("the About page names the author", async ({ request }) => {
 });
 
 test("prices are in the HTML itself", async ({ request }) => {
-  expect(await (await request.get("/pricing")).text()).toContain("$15");
+  expect(await (await request.get("/pricing")).text()).toContain("$27.99");
 });
 
 test("the root address is English for every browser", async ({ request }) => {

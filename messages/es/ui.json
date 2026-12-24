@@ -16,7 +16,9 @@
     "language": "Idioma",
     "theme": "Cambiar entre claro y oscuro"
   },
-  "dialog": { "close": "Cerrar" },
+  "dialog": {
+    "close": "Cerrar"
+  },
   "signIn": {
     "title": "Ya casi está",
     "lead": "Inicia sesión y generaremos tu audio enseguida. Tu voz y tu texto se conservan.",
@@ -36,7 +38,11 @@
     "settings": "Ajustes de la cuenta",
     "signOut": "Cerrar sesión",
     "delete": "Eliminar cuenta y datos",
-    "deleteConfirm": "Tu cuenta, tus voces y tus grabaciones se eliminarán para siempre. Los tokens sin usar se perderán. ¿Continuar?"
+    "deleteConfirm": "Tu cuenta, tus voces y tus grabaciones se eliminarán para siempre. Los tokens sin usar se perderán. ¿Continuar?",
+    "renews": "Se renueva el {date}",
+    "worksUntil": "Activa hasta el {date}",
+    "cancelSubscription": "Cancelar suscripción",
+    "cancelConfirm": "No se harán más cobros. La suscripción sigue activa hasta el {date}. ¿Quieres cancelarla?"
   },
   "studio": {
     "voices": "Voz",
@@ -70,9 +76,18 @@
     "recordings": "Tus grabaciones",
     "recordingsEmpty": "Las grabaciones terminadas aparecerán aquí.",
     "more": "Mostrar más",
-    "progress": { "sending": "Enviando el texto", "queued": "En cola", "running": "La voz está leyendo tu texto", "completed": "Listo para escuchar", "failed": "No se grabó, tokens devueltos" },
+    "progress": {
+      "sending": "Enviando el texto",
+      "queued": "En cola",
+      "running": "La voz está leyendo tu texto",
+      "completed": "Listo para escuchar",
+      "failed": "No se grabó, tokens devueltos"
+    },
     "progressHint": "Puede tardar varios minutos. Puedes cerrar la página: la grabación aparecerá en la lista de abajo.",
-    "status": { "queued": "En cola", "failed": "No se grabó, tokens devueltos" },
+    "status": {
+      "queued": "En cola",
+      "failed": "No se grabó, tokens devueltos"
+    },
     "fallback": "Hecho por un servicio asociado, la voz puede variar un poco",
     "translation": "Traducción",
     "play": "Reproducir",
@@ -114,7 +129,11 @@
     "signInFirst": "Inicia sesión para comprar tokens",
     "tokens": "{tokens, number} tokens",
     "perThousand": "{price} por 1000 caracteres",
-    "packages": { "start": "Inicio", "creator": "Creador", "studio": "Estudio" },
+    "packages": {
+      "start": "Inicio",
+      "studio": "Estudio",
+      "payg": "Pay as You Go"
+    },
     "loadFailed": "No se pudieron cargar los precios. Actualiza la página.",
     "testOrder": "Este sitio funciona en modo de prueba: el pedido se puede confirmar sin dinero.",
     "confirmTest": "Confirmar el pago de prueba",
@@ -124,7 +143,14 @@
     "email": "Correo para el recibo",
     "checking": "Comprobando el pago…",
     "late": "El pago aún se está procesando. Los tokens aparecerán solos en tu cuenta.",
-    "unpaid": "El pago no se ha completado."
+    "unpaid": "El pago no se ha completado.",
+    "month": "Mensual",
+    "year": "Anual",
+    "perMonth": "/ mes",
+    "tokensPerMonth": "{tokens, number} tokens al mes",
+    "billedYearly": "{price} en un solo pago al año",
+    "limitNote": "Cada mes empieza con todos los tokens y los que no uses no se acumulan. La suscripción se renueva sola y puedes cancelarla cuando quieras.",
+    "promo": "Código promocional"
   },
   "admin": {
     "title": "Estadísticas del sitio",
@@ -165,6 +191,9 @@
     "service_unavailable": "El servicio no está disponible temporalmente. Inténtalo más tarde.",
     "generation_failed": "No se pudo hacer la grabación. Inténtalo más tarde.",
     "voice_unavailable": "Esta voz se ha eliminado.",
-    "external_required": "No se pudo hacer la grabación. Inténtalo más tarde."
+    "external_required": "No se pudo hacer la grabación. Inténtalo más tarde.",
+    "promo_refused": "Este código no existe, ha caducado o no sirve para este plan.",
+    "promo_not_allowed": "Los códigos promocionales no sirven para este plan.",
+    "already_subscribed": "Ya tienes una suscripción. Cancélala en el menú de la cuenta para elegir otra."
   }
 }

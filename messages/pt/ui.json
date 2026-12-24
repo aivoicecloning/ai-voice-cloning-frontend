@@ -16,7 +16,9 @@
     "language": "Idioma",
     "theme": "Alternar entre claro e escuro"
   },
-  "dialog": { "close": "Fechar" },
+  "dialog": {
+    "close": "Fechar"
+  },
   "signIn": {
     "title": "Quase pronto",
     "lead": "Entre na sua conta e geraremos o seu áudio na hora. Sua voz e seu texto continuam no lugar.",
@@ -36,7 +38,11 @@
     "settings": "Configurações da conta",
     "signOut": "Sair",
     "delete": "Excluir conta e dados",
-    "deleteConfirm": "Sua conta, suas vozes e suas gravações serão excluídas para sempre. Os tokens não usados serão perdidos. Continuar?"
+    "deleteConfirm": "Sua conta, suas vozes e suas gravações serão excluídas para sempre. Os tokens não usados serão perdidos. Continuar?",
+    "renews": "Renova em {date}",
+    "worksUntil": "Válida até {date}",
+    "cancelSubscription": "Cancelar assinatura",
+    "cancelConfirm": "Não haverá mais cobranças. A assinatura vale até {date}. Cancelar?"
   },
   "studio": {
     "voices": "Voz",
@@ -70,9 +76,18 @@
     "recordings": "Suas gravações",
     "recordingsEmpty": "As gravações prontas aparecerão aqui.",
     "more": "Mostrar mais",
-    "progress": { "sending": "Enviando o texto", "queued": "Aguardando na fila", "running": "A voz está lendo seu texto", "completed": "Pronto para ouvir", "failed": "Não foi gravado, tokens devolvidos" },
+    "progress": {
+      "sending": "Enviando o texto",
+      "queued": "Aguardando na fila",
+      "running": "A voz está lendo seu texto",
+      "completed": "Pronto para ouvir",
+      "failed": "Não foi gravado, tokens devolvidos"
+    },
     "progressHint": "Isso pode levar vários minutos. Você pode fechar a página: a gravação aparecerá na lista abaixo.",
-    "status": { "queued": "Aguardando na fila", "failed": "Não foi gravado, tokens devolvidos" },
+    "status": {
+      "queued": "Aguardando na fila",
+      "failed": "Não foi gravado, tokens devolvidos"
+    },
     "fallback": "Feito por um serviço parceiro, a voz pode variar um pouco",
     "translation": "Tradução",
     "play": "Reproduzir",
@@ -114,7 +129,11 @@
     "signInFirst": "Entre para comprar tokens",
     "tokens": "{tokens, number} tokens",
     "perThousand": "{price} por 1.000 caracteres",
-    "packages": { "start": "Inicial", "creator": "Criador", "studio": "Estúdio" },
+    "packages": {
+      "start": "Inicial",
+      "studio": "Estúdio",
+      "payg": "Pay as You Go"
+    },
     "loadFailed": "Não foi possível carregar os preços. Atualize a página.",
     "testOrder": "Este site está em modo de teste: o pedido pode ser confirmado sem dinheiro.",
     "confirmTest": "Confirmar o pagamento de teste",
@@ -124,7 +143,14 @@
     "email": "E-mail para o recibo",
     "checking": "Verificando o pagamento…",
     "late": "O pagamento ainda está sendo processado. Os tokens aparecerão sozinhos na sua conta.",
-    "unpaid": "O pagamento não foi concluído."
+    "unpaid": "O pagamento não foi concluído.",
+    "month": "Mensal",
+    "year": "Anual",
+    "perMonth": "/ mês",
+    "tokensPerMonth": "{tokens, number} tokens por mês",
+    "billedYearly": "{price} em um único pagamento por ano",
+    "limitNote": "Cada mês começa com todos os tokens, e os não usados não se acumulam. A assinatura se renova sozinha e você pode cancelá-la quando quiser.",
+    "promo": "Código promocional"
   },
   "admin": {
     "title": "Estatísticas do site",
@@ -165,6 +191,9 @@
     "service_unavailable": "O serviço está temporariamente indisponível. Tente mais tarde.",
     "generation_failed": "Não foi possível fazer a gravação. Tente mais tarde.",
     "voice_unavailable": "Esta voz foi excluída.",
-    "external_required": "Não foi possível fazer a gravação. Tente mais tarde."
+    "external_required": "Não foi possível fazer a gravação. Tente mais tarde.",
+    "promo_refused": "Este código não existe, expirou ou não serve para este plano.",
+    "promo_not_allowed": "Códigos promocionais não valem para este plano.",
+    "already_subscribed": "Você já tem uma assinatura. Cancele-a no menu da conta para escolher outra."
   }
 }

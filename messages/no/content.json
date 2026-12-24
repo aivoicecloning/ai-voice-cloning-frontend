@@ -29,7 +29,7 @@
       { "question": "Hvilket opptak gir best resultat?", "answer": "Én person, et stille rom, jevn avstand til mikrofonen og ingen musikk. Snakk slik resultatet skal høres ut: en rolig prøve gir rolig tale. MP3, WAV, M4A, OGG, FLAC og WebM godtas, og 5 til 30 sekunder brukes." },
       { "question": "Kan jeg klone en stemme fra en lydfil?", "answer": "Ja. Last opp en MP3-, WAV-, M4A-, OGG-, FLAC- eller WebM-fil der én person snakker uten musikk. Er stemmen i en video, lagrer du først lyden som en lydfil." },
       { "question": "Kan stemmen snakke et språk jeg ikke kan?", "answer": "Ja. Velg språket, så blir teksten oversatt og lest med stemmen din. En lett aksent kan henge igjen. La en morsmålsbruker sjekke viktige tekster, for maskinoversettelse gjør feil." },
-      { "question": "Er stemmekloning gratis her?", "answer": "Du kan ta opp en stemme og skrive en tekst uten konto. For å høre resultatet logger du inn med Google eller Telegram: en ny konto får 300 gratis tokens. Én token er ett tegn. Når de er brukt opp, kan du kjøpe en pakke; det finnes ikke noe abonnement." },
+      { "question": "Er stemmekloning gratis her?", "answer": "Du kan ta opp en stemme og skrive en tekst uten konto. For å høre resultatet logger du inn med Google eller Telegram: en ny konto får 300 gratis tokens. Én token er ett tegn. Når de er brukt opp, kan du tegne et abonnement eller kjøpe tokens én gang." },
       { "question": "Hvordan skiller det seg fra vanlig opplesning?", "answer": "Vanlige tjenester leser med et fast utvalg av opplesere. Her er stemmen din egen, og de som kjenner deg, kjenner deg igjen. Vil du ikke bruke din egen, finnes det også ferdige stemmer." },
       { "question": "Hvem kan høre stemmeprøven min?", "answer": "Bare du. Prøven ligger på kontoen din, vises ikke til andre brukere og brukes ikke til å trene modeller. Den sendes til en partnertjeneste bare hvis du tillater det for raskere generering. Du kan slette en stemme eller hele kontoen når som helst, og filene slettes samtidig." },
       { "question": "Kan jeg klone stemmen til noen andre?", "answer": "Bare med tillatelse fra personen. Det er forbudt å kopiere en stemme for å lure folk eller utgi seg for å være en annen, og slike kontoer stenges." }
@@ -138,10 +138,10 @@
     }
   },
   "pricingPage": {
-    "metaTitle": "Priser på stemmekloning: betal én gang, uten abonnement",
-    "metaDescription": "Gratis tokens å begynne med og pakker uten abonnement. Én token er ett tegn, og tokens utløper aldri.",
-    "title": "Betal for tekst, ikke for måneder",
-    "lead": "Én token er ett tegn. En pakke kjøpes én gang, og tokens utløper ikke.",
+    "metaTitle": "Priser på stemmekloning: abonnement eller én betaling",
+    "metaDescription": "Gratis tokens til å begynne med, deretter et månedlig eller årlig abonnement eller et enkeltkjøp. Én token er ett tegn.",
+    "title": "Abonner, eller betal én gang",
+    "lead": "Én token er ett tegn. Et abonnement gir tokens hver måned. Tokens kjøpt én gang utløper ikke.",
     "faq": [
       { "question": "Hvor mye lyd er det?", "answer": "Tusen tegn er omtrent ett minutt tale. Den nøyaktige lengden avhenger av språket og tempoet i stemmen." },
       { "question": "Hva koster en oversettelse?", "answer": "Ingenting ekstra. Du betaler for tegnene i teksten du skriver, uansett hvilket språk den leses på." },

@@ -16,7 +16,9 @@
     "language": "Język",
     "theme": "Przełącz jasny i ciemny motyw"
   },
-  "dialog": { "close": "Zamknij" },
+  "dialog": {
+    "close": "Zamknij"
+  },
   "signIn": {
     "title": "Prawie gotowe",
     "lead": "Zaloguj się, a od razu wygenerujemy nagranie. Głos i tekst zostaną na miejscu.",
@@ -36,7 +38,11 @@
     "settings": "Ustawienia konta",
     "signOut": "Wyloguj się",
     "delete": "Usuń konto i dane",
-    "deleteConfirm": "Konto, głosy i nagrania zostaną trwale usunięte. Niewykorzystane tokeny przepadną. Kontynuować?"
+    "deleteConfirm": "Konto, głosy i nagrania zostaną trwale usunięte. Niewykorzystane tokeny przepadną. Kontynuować?",
+    "renews": "Odnowi się {date}",
+    "worksUntil": "Działa do {date}",
+    "cancelSubscription": "Anuluj subskrypcję",
+    "cancelConfirm": "Nie będzie kolejnych opłat. Subskrypcja działa do {date}. Anulować ją?"
   },
   "studio": {
     "voices": "Głos",
@@ -70,9 +76,18 @@
     "recordings": "Twoje nagrania",
     "recordingsEmpty": "Tutaj pojawią się gotowe nagrania.",
     "more": "Pokaż więcej",
-    "progress": { "sending": "Wysyłanie tekstu", "queued": "W kolejce", "running": "Głos czyta Twój tekst", "completed": "Gotowe do odsłuchu", "failed": "Nie nagrano, tokeny zwrócone" },
+    "progress": {
+      "sending": "Wysyłanie tekstu",
+      "queued": "W kolejce",
+      "running": "Głos czyta Twój tekst",
+      "completed": "Gotowe do odsłuchu",
+      "failed": "Nie nagrano, tokeny zwrócone"
+    },
     "progressHint": "Może to potrwać kilka minut. Możesz zamknąć stronę: nagranie pojawi się na liście poniżej.",
-    "status": { "queued": "W kolejce", "failed": "Nie nagrano, tokeny zwrócone" },
+    "status": {
+      "queued": "W kolejce",
+      "failed": "Nie nagrano, tokeny zwrócone"
+    },
     "fallback": "Wykonane przez serwis partnerski, głos może się nieco różnić",
     "translation": "Tłumaczenie",
     "play": "Odtwórz",
@@ -114,7 +129,11 @@
     "signInFirst": "Zaloguj się, aby kupić tokeny",
     "tokens": "{tokens, number} tokenów",
     "perThousand": "{price} za 1000 znaków",
-    "packages": { "start": "Start", "creator": "Twórca", "studio": "Studio" },
+    "packages": {
+      "start": "Start",
+      "studio": "Studio",
+      "payg": "Pay as You Go"
+    },
     "loadFailed": "Nie udało się wczytać cen. Odśwież stronę.",
     "testOrder": "Serwis działa w trybie testowym: zamówienie można potwierdzić bez płacenia.",
     "confirmTest": "Potwierdź płatność testową",
@@ -124,7 +143,14 @@
     "email": "E-mail do potwierdzenia",
     "checking": "Sprawdzamy płatność…",
     "late": "Płatność jest jeszcze przetwarzana. Tokeny same pojawią się na Twoim koncie.",
-    "unpaid": "Płatność nie została dokończona."
+    "unpaid": "Płatność nie została dokończona.",
+    "month": "Miesięcznie",
+    "year": "Rocznie",
+    "perMonth": "/ mies.",
+    "tokensPerMonth": "{tokens, number} tokenów miesięcznie",
+    "billedYearly": "{price} raz w roku",
+    "limitNote": "Każdy miesiąc zaczyna się z pełną liczbą tokenów, niewykorzystane nie przechodzą dalej. Subskrypcja odnawia się sama i możesz ją anulować w każdej chwili.",
+    "promo": "Kod promocyjny"
   },
   "admin": {
     "title": "Statystyki serwisu",
@@ -165,6 +191,9 @@
     "service_unavailable": "Usługa jest chwilowo niedostępna. Spróbuj później.",
     "generation_failed": "Nie udało się wykonać nagrania. Spróbuj później.",
     "voice_unavailable": "Ten głos został usunięty.",
-    "external_required": "Nie udało się wykonać nagrania. Spróbuj później."
+    "external_required": "Nie udało się wykonać nagrania. Spróbuj później.",
+    "promo_refused": "Taki kod nie istnieje, wygasł lub nie pasuje do tego planu.",
+    "promo_not_allowed": "Kody promocyjne nie działają w tym planie.",
+    "already_subscribed": "Masz już subskrypcję. Aby wybrać inną, anuluj ją w menu konta."
   }
 }

@@ -29,7 +29,7 @@
       { "question": "Ni rekodi gani hutoa matokeo bora?", "answer": "Mtu mmoja, chumba tulivu, umbali uleule kutoka kwa maikrofoni na bila muziki. Zungumza kama unavyotaka matokeo yasikike: sampuli tulivu hutoa usemi tulivu. MP3, WAV, M4A, OGG, FLAC na WebM zinakubalika, na kati ya sekunde 5 na 30 hutumika." },
       { "question": "Naweza kunakili sauti kutoka faili la sauti?", "answer": "Ndiyo. Pakia faili la MP3, WAV, M4A, OGG, FLAC au WebM lenye mtu mmoja anayezungumza bila muziki. Ikiwa sauti iko kwenye video, kwanza hifadhi sauti hiyo kama faili la sauti." },
       { "question": "Je, sauti inaweza kuzungumza lugha nisiyoijua?", "answer": "Ndiyo. Chagua lugha, na maandishi yako yatatafsiriwa na kusomwa kwa sauti yako. Lafudhi kidogo inaweza kubaki. Mwombe mzungumzaji asilia akague maandishi muhimu, kwa sababu tafsiri ya mashine inaweza kukosea." },
-      { "question": "Je, kunakili sauti hapa ni bure?", "answer": "Unaweza kurekodi sauti na kuandika maandishi bila akaunti. Ili kusikia matokeo, ingia kwa Google au Telegram: akaunti mpya hupata tokeni 300 za bure. Tokeni moja ni herufi moja ya maandishi. Zikiisha, unaweza kununua kifurushi kwa malipo ya mara moja; hakuna malipo ya kujirudia." },
+      { "question": "Je, kunakili sauti hapa ni bure?", "answer": "Unaweza kurekodi sauti na kuandika maandishi bila akaunti. Ili kusikia matokeo, ingia kwa Google au Telegram: akaunti mpya hupata tokeni 300 za bure. Tokeni moja ni herufi moja ya maandishi. Zikiisha, unaweza kujisajili au kununua tokeni kwa malipo ya mara moja." },
       { "question": "Inatofautianaje na kisoma maandishi cha kawaida?", "answer": "Huduma ya kawaida husoma kwa sauti chache maalum za watangazaji. Hapa sauti ni yako, na watu wanaokujua wataitambua. Pia kuna sauti zilizo tayari ikiwa hutaki kutumia yako." },
       { "question": "Nani anaweza kusikia sampuli ya sauti yangu?", "answer": "Wewe tu. Sampuli iko kwenye akaunti yako, haionyeshwi kwa watumiaji wengine na haitumiki kufunza modeli. Hutumwa kwa huduma mshirika ikiwa tu utaruhusu, ili sauti itengenezwe haraka zaidi. Unaweza kufuta sauti au akaunti nzima wakati wowote, na faili hufutwa pamoja nayo." },
       { "question": "Naweza kunakili sauti ya mtu mwingine?", "answer": "Kwa ruhusa ya mtu huyo tu. Ni marufuku kunakili sauti ili kudanganya watu au kujifanya mtu mwingine, na akaunti za aina hiyo hufungwa." }
@@ -138,10 +138,10 @@
     }
   },
   "pricingPage": {
-    "metaTitle": "Bei ya kunakili sauti: lipa mara moja, bila usajili",
-    "metaDescription": "Tokeni za bure za kuanzia na vifurushi bila usajili wa kila mwezi. Tokeni moja ni herufi moja, na tokeni haziishi muda.",
-    "title": "Lipia maandishi, si mwezi",
-    "lead": "Tokeni moja ni herufi moja ya maandishi. Vifurushi hununuliwa mara moja, na tokeni haziishi muda.",
+    "metaTitle": "Bei za kunakili sauti: usajili au malipo ya mara moja",
+    "metaDescription": "Tokeni za bure za kuanzia, kisha usajili wa mwezi au mwaka, au ununuzi wa mara moja. Tokeni moja ni herufi moja ya maandishi.",
+    "title": "Jisajili au lipa mara moja",
+    "lead": "Tokeni moja ni herufi moja ya maandishi. Usajili hutoa tokeni kila mwezi. Tokeni zilizonunuliwa mara moja haziishi muda.",
     "faq": [
       { "question": "Hiyo ni sauti ya muda gani?", "answer": "Herufi elfu moja ni takribani dakika moja ya usemi. Urefu kamili hutegemea lugha na kasi ya sauti." },
       { "question": "Tafsiri inagharimu kiasi gani?", "answer": "Hakuna nyongeza. Unalipia herufi za maandishi uliyoweka, yasomwe kwa lugha yoyote." },

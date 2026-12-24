@@ -16,7 +16,9 @@
     "language": "Bahasa",
     "theme": "Beralih antara terang dan gelap"
   },
-  "dialog": { "close": "Tutup" },
+  "dialog": {
+    "close": "Tutup"
+  },
   "signIn": {
     "title": "Hampir selesai",
     "lead": "Masuk dan kami langsung membuat audionya. Suara dan teks Anda tetap tersimpan.",
@@ -36,7 +38,11 @@
     "settings": "Pengaturan akun",
     "signOut": "Keluar",
     "delete": "Hapus akun dan data",
-    "deleteConfirm": "Akun, suara, dan rekaman Anda akan dihapus selamanya. Token yang belum terpakai akan hangus. Lanjutkan?"
+    "deleteConfirm": "Akun, suara, dan rekaman Anda akan dihapus selamanya. Token yang belum terpakai akan hangus. Lanjutkan?",
+    "renews": "Diperpanjang {date}",
+    "worksUntil": "Berlaku hingga {date}",
+    "cancelSubscription": "Batalkan langganan",
+    "cancelConfirm": "Tidak akan ada penagihan lagi. Langganan berlaku hingga {date}. Batalkan?"
   },
   "studio": {
     "voices": "Suara",
@@ -70,9 +76,18 @@
     "recordings": "Rekaman Anda",
     "recordingsEmpty": "Rekaman yang selesai akan muncul di sini.",
     "more": "Tampilkan lagi",
-    "progress": { "sending": "Mengirim teks", "queued": "Menunggu antrean", "running": "Suara sedang membaca teks Anda", "completed": "Siap diputar", "failed": "Tidak terekam, token dikembalikan" },
+    "progress": {
+      "sending": "Mengirim teks",
+      "queued": "Menunggu antrean",
+      "running": "Suara sedang membaca teks Anda",
+      "completed": "Siap diputar",
+      "failed": "Tidak terekam, token dikembalikan"
+    },
     "progressHint": "Prosesnya bisa beberapa menit. Anda boleh menutup halaman: rekaman akan muncul di daftar di bawah.",
-    "status": { "queued": "Menunggu antrean", "failed": "Tidak terekam, token dikembalikan" },
+    "status": {
+      "queued": "Menunggu antrean",
+      "failed": "Tidak terekam, token dikembalikan"
+    },
     "fallback": "Dibuat oleh layanan mitra, suaranya mungkin sedikit berbeda",
     "translation": "Terjemahan",
     "play": "Putar",
@@ -114,7 +129,11 @@
     "signInFirst": "Masuk untuk membeli token",
     "tokens": "{tokens, number} token",
     "perThousand": "{price} per 1.000 karakter",
-    "packages": { "start": "Awal", "creator": "Kreator", "studio": "Studio" },
+    "packages": {
+      "start": "Awal",
+      "studio": "Studio",
+      "payg": "Pay as You Go"
+    },
     "loadFailed": "Harga gagal dimuat. Muat ulang halaman.",
     "testOrder": "Situs ini berjalan dalam mode uji: pesanan bisa dikonfirmasi tanpa uang.",
     "confirmTest": "Konfirmasi pembayaran uji",
@@ -124,7 +143,14 @@
     "email": "Email untuk tanda terima",
     "checking": "Memeriksa pembayaran…",
     "late": "Pembayaran masih diproses. Token akan muncul sendiri di akun Anda.",
-    "unpaid": "Pembayaran tidak selesai."
+    "unpaid": "Pembayaran tidak selesai.",
+    "month": "Bulanan",
+    "year": "Tahunan",
+    "perMonth": "/ bulan",
+    "tokensPerMonth": "{tokens, number} token per bulan",
+    "billedYearly": "{price} dibayar sekali setahun",
+    "limitNote": "Setiap bulan dimulai dengan jumlah token penuh, sisanya tidak terbawa. Langganan diperpanjang otomatis dan bisa dibatalkan kapan saja.",
+    "promo": "Kode promo"
   },
   "admin": {
     "title": "Statistik situs",
@@ -165,6 +191,9 @@
     "service_unavailable": "Layanan sedang tidak tersedia. Coba lagi nanti.",
     "generation_failed": "Rekaman tidak bisa dibuat. Coba lagi nanti.",
     "voice_unavailable": "Suara ini sudah dihapus.",
-    "external_required": "Rekaman tidak bisa dibuat. Coba lagi nanti."
+    "external_required": "Rekaman tidak bisa dibuat. Coba lagi nanti.",
+    "promo_refused": "Kode promo ini tidak ada, sudah kedaluwarsa, atau tidak cocok untuk paket ini.",
+    "promo_not_allowed": "Kode promo tidak berlaku untuk paket ini.",
+    "already_subscribed": "Anda sudah berlangganan. Batalkan di menu akun untuk memilih yang lain."
   }
 }

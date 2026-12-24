@@ -16,7 +16,9 @@
     "language": "Langue",
     "theme": "Basculer entre clair et sombre"
   },
-  "dialog": { "close": "Fermer" },
+  "dialog": {
+    "close": "Fermer"
+  },
   "signIn": {
     "title": "C’est presque prêt",
     "lead": "Connectez-vous et nous générerons votre audio aussitôt. Votre voix et votre texte restent en place.",
@@ -36,7 +38,11 @@
     "settings": "Paramètres du compte",
     "signOut": "Se déconnecter",
     "delete": "Supprimer le compte et les données",
-    "deleteConfirm": "Votre compte, vos voix et vos enregistrements seront supprimés définitivement. Les jetons non utilisés seront perdus. Continuer ?"
+    "deleteConfirm": "Votre compte, vos voix et vos enregistrements seront supprimés définitivement. Les jetons non utilisés seront perdus. Continuer ?",
+    "renews": "Renouvellement le {date}",
+    "worksUntil": "Valable jusqu’au {date}",
+    "cancelSubscription": "Résilier l’abonnement",
+    "cancelConfirm": "Aucun autre paiement ne sera prélevé. L’abonnement reste valable jusqu’au {date}. Le résilier ?"
   },
   "studio": {
     "voices": "Voix",
@@ -70,9 +76,18 @@
     "recordings": "Vos enregistrements",
     "recordingsEmpty": "Les enregistrements terminés apparaîtront ici.",
     "more": "Afficher plus",
-    "progress": { "sending": "Envoi du texte", "queued": "En file d’attente", "running": "La voix lit votre texte", "completed": "Prêt à écouter", "failed": "Non enregistré, jetons rendus" },
+    "progress": {
+      "sending": "Envoi du texte",
+      "queued": "En file d’attente",
+      "running": "La voix lit votre texte",
+      "completed": "Prêt à écouter",
+      "failed": "Non enregistré, jetons rendus"
+    },
     "progressHint": "Cela peut prendre plusieurs minutes. Vous pouvez fermer la page : l’enregistrement apparaîtra dans la liste ci-dessous.",
-    "status": { "queued": "En file d’attente", "failed": "Non enregistré, jetons rendus" },
+    "status": {
+      "queued": "En file d’attente",
+      "failed": "Non enregistré, jetons rendus"
+    },
     "fallback": "Fait par un service partenaire, la voix peut légèrement différer",
     "translation": "Traduction",
     "play": "Écouter",
@@ -114,7 +129,11 @@
     "signInFirst": "Connectez-vous pour acheter des jetons",
     "tokens": "{tokens, number} jetons",
     "perThousand": "{price} pour 1 000 caractères",
-    "packages": { "start": "Départ", "creator": "Créateur", "studio": "Studio" },
+    "packages": {
+      "start": "Départ",
+      "studio": "Studio",
+      "payg": "Pay as You Go"
+    },
     "loadFailed": "Les tarifs n’ont pas pu être chargés. Actualisez la page.",
     "testOrder": "Ce site fonctionne en mode test : la commande peut être confirmée sans argent.",
     "confirmTest": "Confirmer le paiement test",
@@ -124,7 +143,14 @@
     "email": "E-mail pour le reçu",
     "checking": "Vérification du paiement…",
     "late": "Le paiement est encore en cours de traitement. Les jetons apparaîtront automatiquement sur votre compte.",
-    "unpaid": "Le paiement n’a pas abouti."
+    "unpaid": "Le paiement n’a pas abouti.",
+    "month": "Mensuel",
+    "year": "Annuel",
+    "perMonth": "/ mois",
+    "tokensPerMonth": "{tokens, number} jetons par mois",
+    "billedYearly": "{price} en un seul paiement par an",
+    "limitNote": "Chaque mois commence avec tous les jetons, ceux qui restent ne sont pas reportés. L’abonnement se renouvelle tout seul et peut être résilié à tout moment.",
+    "promo": "Code promo"
   },
   "admin": {
     "title": "Statistiques du site",
@@ -165,6 +191,9 @@
     "service_unavailable": "Le service est momentanément indisponible. Réessayez plus tard.",
     "generation_failed": "L’enregistrement n’a pas pu être fait. Réessayez plus tard.",
     "voice_unavailable": "Cette voix a été supprimée.",
-    "external_required": "L’enregistrement n’a pas pu être fait. Réessayez plus tard."
+    "external_required": "L’enregistrement n’a pas pu être fait. Réessayez plus tard.",
+    "promo_refused": "Ce code promo n’existe pas, a expiré ou ne convient pas à cette offre.",
+    "promo_not_allowed": "Les codes promo ne s’appliquent pas à cette offre.",
+    "already_subscribed": "Vous avez déjà un abonnement. Résiliez-le dans le menu du compte pour en choisir un autre."
   }
 }

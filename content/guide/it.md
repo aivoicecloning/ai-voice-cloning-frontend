@@ -103,7 +103,7 @@ Fai queste domande su ogni strumento che confronti:
 
 ### Come risponde il nostro servizio
 
-[AI Voice Cloning](https://aivoicecloning.dev/it) parla 30 lingue, accetta campioni vocali da 5 a 30 secondi e non li usa per addestrare modelli. Puoi eliminare una voce in qualsiasi momento. Il campione viene inviato a un servizio vocale partner solo se l'utente lo autorizza. I [termini](https://aivoicecloning.dev/it/terms) consentono l'uso commerciale. Si paga a carattere, senza abbonamento, e ogni nuovo account riceve 300 token gratuiti. Il sito e il backend sono open source. Il motore vocale non è incluso.
+[AI Voice Cloning](https://aivoicecloning.dev/it) parla 30 lingue, accetta campioni vocali da 5 a 30 secondi e non li usa per addestrare modelli. Puoi eliminare una voce in qualsiasi momento. Il campione viene inviato a un servizio vocale partner solo se l'utente lo autorizza. I [termini](https://aivoicecloning.dev/it/terms) consentono l'uso commerciale. Si paga a carattere, con abbonamento o una volta sola, e ogni nuovo account riceve 300 token gratuiti. Il sito e il backend sono open source. Il motore vocale non è incluso.
 
 ## Domande frequenti
 

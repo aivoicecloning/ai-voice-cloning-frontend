@@ -16,7 +16,9 @@
     "language": "Taal",
     "theme": "Wisselen tussen licht en donker"
   },
-  "dialog": { "close": "Sluiten" },
+  "dialog": {
+    "close": "Sluiten"
+  },
   "signIn": {
     "title": "Bijna klaar",
     "lead": "Log in, dan maken we je audio meteen. Je stem en tekst blijven staan.",
@@ -36,7 +38,11 @@
     "settings": "Accountinstellingen",
     "signOut": "Uitloggen",
     "delete": "Account en gegevens verwijderen",
-    "deleteConfirm": "Je account, stemmen en opnames worden definitief verwijderd. Ongebruikte tokens gaan verloren. Doorgaan?"
+    "deleteConfirm": "Je account, stemmen en opnames worden definitief verwijderd. Ongebruikte tokens gaan verloren. Doorgaan?",
+    "renews": "Verlengt op {date}",
+    "worksUntil": "Geldig tot {date}",
+    "cancelSubscription": "Abonnement opzeggen",
+    "cancelConfirm": "Er wordt niets meer afgeschreven. Het abonnement is geldig tot {date}. Opzeggen?"
   },
   "studio": {
     "voices": "Stem",
@@ -70,9 +76,18 @@
     "recordings": "Je opnames",
     "recordingsEmpty": "Voltooide opnames verschijnen hier.",
     "more": "Meer tonen",
-    "progress": { "sending": "Tekst wordt verstuurd", "queued": "In de wachtrij", "running": "De stem leest je tekst voor", "completed": "Klaar om te luisteren", "failed": "Niet opgenomen, tokens teruggegeven" },
+    "progress": {
+      "sending": "Tekst wordt verstuurd",
+      "queued": "In de wachtrij",
+      "running": "De stem leest je tekst voor",
+      "completed": "Klaar om te luisteren",
+      "failed": "Niet opgenomen, tokens teruggegeven"
+    },
     "progressHint": "Dit kan enkele minuten duren. Je kunt de pagina sluiten: de opname verschijnt in de lijst hieronder.",
-    "status": { "queued": "In de wachtrij", "failed": "Niet opgenomen, tokens teruggegeven" },
+    "status": {
+      "queued": "In de wachtrij",
+      "failed": "Niet opgenomen, tokens teruggegeven"
+    },
     "fallback": "Gemaakt door een partnerdienst, de stem kan iets afwijken",
     "translation": "Vertaling",
     "play": "Afspelen",
@@ -114,7 +129,11 @@
     "signInFirst": "Log in om tokens te kopen",
     "tokens": "{tokens, number} tokens",
     "perThousand": "{price} per 1.000 tekens",
-    "packages": { "start": "Start", "creator": "Maker", "studio": "Studio" },
+    "packages": {
+      "start": "Start",
+      "studio": "Studio",
+      "payg": "Pay as You Go"
+    },
     "loadFailed": "De prijzen konden niet worden geladen. Ververs de pagina.",
     "testOrder": "Deze site draait in testmodus: de bestelling kan zonder geld worden bevestigd.",
     "confirmTest": "Testbetaling bevestigen",
@@ -124,7 +143,14 @@
     "email": "E-mailadres voor de bon",
     "checking": "Betaling controleren…",
     "late": "De betaling wordt nog verwerkt. De tokens verschijnen vanzelf op je account.",
-    "unpaid": "De betaling is niet voltooid."
+    "unpaid": "De betaling is niet voltooid.",
+    "month": "Maandelijks",
+    "year": "Jaarlijks",
+    "perMonth": "/ maand",
+    "tokensPerMonth": "{tokens, number} tokens per maand",
+    "billedYearly": "{price} één keer per jaar",
+    "limitNote": "Elke maand begint met het volledige aantal tokens, ongebruikte gaan niet mee. Het abonnement wordt vanzelf verlengd en je kunt het altijd opzeggen.",
+    "promo": "Kortingscode"
   },
   "admin": {
     "title": "Statistieken van de site",
@@ -165,6 +191,9 @@
     "service_unavailable": "De dienst is tijdelijk niet beschikbaar. Probeer het later opnieuw.",
     "generation_failed": "De opname kon niet worden gemaakt. Probeer het later opnieuw.",
     "voice_unavailable": "Deze stem is verwijderd.",
-    "external_required": "De opname kon niet worden gemaakt. Probeer het later opnieuw."
+    "external_required": "De opname kon niet worden gemaakt. Probeer het later opnieuw.",
+    "promo_refused": "Deze kortingscode bestaat niet, is verlopen of past niet bij dit abonnement.",
+    "promo_not_allowed": "Kortingscodes werken niet voor deze keuze.",
+    "already_subscribed": "Je hebt al een abonnement. Zeg het op in het accountmenu om een ander te kiezen."
   }
 }

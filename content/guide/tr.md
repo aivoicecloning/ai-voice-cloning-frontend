@@ -103,7 +103,7 @@ Karşılaştırdığınız her araç için şu soruları sorun:
 
 ### Bizim hizmetimiz bu sorulara nasıl yanıt veriyor?
 
-[AI Voice Cloning](https://aivoicecloning.dev/tr) 30 dili destekler, ses kaydının 5–30 saniyelik bir bölümünü kullanır ve bu kayıtla model eğitmez. Sesler istendiği an silinebilir. Ses örneği yalnızca kullanıcının izniyle bir iş ortağımızın sunduğu ses işleme hizmetine gönderilir. [Koşullar](https://aivoicecloning.dev/tr/terms) ticari kullanıma izin verir. Ücret karakter başına hesaplanır. Abonelik yoktur ve her yeni hesaba 300 ücretsiz token verilir. Web sitesi ve arka uç açık kaynaklıdır. Konuşma sentezi motoru buna dâhil değildir.
+[AI Voice Cloning](https://aivoicecloning.dev/tr) 30 dili destekler, ses kaydının 5–30 saniyelik bir bölümünü kullanır ve bu kayıtla model eğitmez. Sesler istendiği an silinebilir. Ses örneği yalnızca kullanıcının izniyle bir iş ortağımızın sunduğu ses işleme hizmetine gönderilir. [Koşullar](https://aivoicecloning.dev/tr/terms) ticari kullanıma izin verir. Ücret karakter başına hesaplanır. Abonelikle veya tek seferde ödeyebilirsiniz ve her yeni hesaba 300 ücretsiz token verilir. Web sitesi ve arka uç açık kaynaklıdır. Konuşma sentezi motoru buna dâhil değildir.
 
 ## Sorular ve cevaplar
 

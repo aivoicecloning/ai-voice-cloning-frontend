@@ -16,7 +16,9 @@
     "language": "Lugha",
     "theme": "Badilisha mwanga au giza"
   },
-  "dialog": { "close": "Funga" },
+  "dialog": {
+    "close": "Funga"
+  },
   "signIn": {
     "title": "Karibu tumalize",
     "lead": "Ingia nasi tutaanza kutengeneza sauti mara moja. Sauti na maandishi yako yatabaki kama yalivyo.",
@@ -36,7 +38,11 @@
     "settings": "Mipangilio ya akaunti",
     "signOut": "Ondoka",
     "delete": "Futa akaunti na data",
-    "deleteConfirm": "Akaunti, sauti na rekodi zako zitafutwa kabisa. Tokeni ambazo hazijatumika zitapotea. Uendelee?"
+    "deleteConfirm": "Akaunti, sauti na rekodi zako zitafutwa kabisa. Tokeni ambazo hazijatumika zitapotea. Uendelee?",
+    "renews": "Utajirudia {date}",
+    "worksUntil": "Unatumika hadi {date}",
+    "cancelSubscription": "Sitisha usajili",
+    "cancelConfirm": "Hakuna malipo mengine yatakayochukuliwa. Usajili unatumika hadi {date}. Uusitishe?"
   },
   "studio": {
     "voices": "Sauti",
@@ -70,9 +76,18 @@
     "recordings": "Rekodi zako",
     "recordingsEmpty": "Rekodi zilizokamilika zitaonekana hapa.",
     "more": "Onyesha zaidi",
-    "progress": { "sending": "Inatuma maandishi", "queued": "Inasubiri zamu", "running": "Sauti inasoma maandishi yako", "completed": "Tayari kuchezwa", "failed": "Haikutengenezwa, tokeni zimerudishwa" },
+    "progress": {
+      "sending": "Inatuma maandishi",
+      "queued": "Inasubiri zamu",
+      "running": "Sauti inasoma maandishi yako",
+      "completed": "Tayari kuchezwa",
+      "failed": "Haikutengenezwa, tokeni zimerudishwa"
+    },
     "progressHint": "Inaweza kuchukua dakika kadhaa. Unaweza kufunga ukurasa: rekodi itaonekana kwenye orodha hapa chini.",
-    "status": { "queued": "Inasubiri zamu", "failed": "Haikutengenezwa, tokeni zimerudishwa" },
+    "status": {
+      "queued": "Inasubiri zamu",
+      "failed": "Haikutengenezwa, tokeni zimerudishwa"
+    },
     "fallback": "Imetengenezwa na huduma mshirika, sauti inaweza kutofautiana kidogo",
     "translation": "Tafsiri",
     "play": "Cheza",
@@ -114,7 +129,11 @@
     "signInFirst": "Ingia ili kununua tokeni",
     "tokens": "Tokeni {tokens, number}",
     "perThousand": "{price} kwa kila herufi 1,000",
-    "packages": { "start": "Mwanzo", "creator": "Mbunifu", "studio": "Studio" },
+    "packages": {
+      "start": "Mwanzo",
+      "studio": "Studio",
+      "payg": "Pay as You Go"
+    },
     "loadFailed": "Bei hazikuweza kupakiwa. Pakia ukurasa upya.",
     "testOrder": "Tovuti inafanya kazi katika hali ya majaribio: oda inaweza kuthibitishwa bila pesa.",
     "confirmTest": "Thibitisha malipo ya majaribio",
@@ -124,7 +143,14 @@
     "email": "Barua pepe ya risiti",
     "checking": "Tunakagua malipo…",
     "late": "Malipo bado yanashughulikiwa. Tokeni zitaonekana zenyewe kwenye akaunti yako.",
-    "unpaid": "Malipo hayakukamilika."
+    "unpaid": "Malipo hayakukamilika.",
+    "month": "Kila mwezi",
+    "year": "Kila mwaka",
+    "perMonth": "/ mwezi",
+    "tokensPerMonth": "Tokeni {tokens, number} kwa mwezi",
+    "billedYearly": "{price} hulipwa mara moja kwa mwaka",
+    "limitNote": "Kila mwezi huanza na tokeni zote, na ambazo hazikutumika haziendi mwezi ujao. Usajili hujirudia wenyewe na unaweza kuusitisha wakati wowote.",
+    "promo": "Msimbo wa ofa"
   },
   "admin": {
     "title": "Takwimu za tovuti",
@@ -165,6 +191,9 @@
     "service_unavailable": "Huduma haipatikani kwa muda. Jaribu tena baadaye.",
     "generation_failed": "Rekodi haikuweza kutengenezwa. Jaribu tena baadaye.",
     "voice_unavailable": "Sauti hii imefutwa.",
-    "external_required": "Rekodi haikuweza kutengenezwa. Jaribu tena baadaye."
+    "external_required": "Rekodi haikuweza kutengenezwa. Jaribu tena baadaye.",
+    "promo_refused": "Msimbo huu wa ofa haupo, umeisha muda au haufai kwa mpango huu.",
+    "promo_not_allowed": "Misimbo ya ofa haitumiki kwa mpango huu.",
+    "already_subscribed": "Tayari una usajili. Usitishe kwenye menyu ya akaunti ili uchague mwingine."
   }
 }

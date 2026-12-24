@@ -103,7 +103,7 @@ Stil disse spørgsmål om hvert værktøj, du sammenligner:
 
 ### Sådan svarer vores tjeneste
 
-[AI Voice Cloning](https://aivoicecloning.dev/da) taler 30 sprog, bruger stemmeprøver på 5 til 30 sekunder og træner ikke modeller på dem. Stemmer kan slettes når som helst. En stemmeprøve sendes kun til en partnertjeneste, hvis brugeren tillader det. [Vilkårene](https://aivoicecloning.dev/da/terms) tillader kommerciel brug. Du betaler pr. tegn uden abonnement, og en ny konto får 300 gratis tokens. Websitet og backenden har åben kildekode. Talemotoren er ikke med.
+[AI Voice Cloning](https://aivoicecloning.dev/da) taler 30 sprog, bruger stemmeprøver på 5 til 30 sekunder og træner ikke modeller på dem. Stemmer kan slettes når som helst. En stemmeprøve sendes kun til en partnertjeneste, hvis brugeren tillader det. [Vilkårene](https://aivoicecloning.dev/da/terms) tillader kommerciel brug. Du betaler pr. tegn, med abonnement eller som engangskøb, og en ny konto får 300 gratis tokens. Websitet og backenden har åben kildekode. Talemotoren er ikke med.
 
 ## Spørgsmål og svar
 

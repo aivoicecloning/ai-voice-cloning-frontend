@@ -16,7 +16,9 @@
     "language": "Dil",
     "theme": "Açık ve koyu tema arasında geçiş yap"
   },
-  "dialog": { "close": "Kapat" },
+  "dialog": {
+    "close": "Kapat"
+  },
   "signIn": {
     "title": "Neredeyse hazır",
     "lead": "Giriş yapın, sesinizi hemen oluşturalım. Sesiniz ve metniniz yerinde kalır.",
@@ -36,7 +38,11 @@
     "settings": "Hesap ayarları",
     "signOut": "Çıkış yap",
     "delete": "Hesabı ve verileri sil",
-    "deleteConfirm": "Hesabınız, sesleriniz ve kayıtlarınız kalıcı olarak silinecek. Kullanılmayan tokenlar kaybolacak. Devam edilsin mi?"
+    "deleteConfirm": "Hesabınız, sesleriniz ve kayıtlarınız kalıcı olarak silinecek. Kullanılmayan tokenlar kaybolacak. Devam edilsin mi?",
+    "renews": "{date} tarihinde yenilenir",
+    "worksUntil": "{date} tarihine kadar geçerli",
+    "cancelSubscription": "Aboneliği iptal et",
+    "cancelConfirm": "Başka ödeme alınmayacak. Abonelik {date} tarihine kadar geçerli. İptal edilsin mi?"
   },
   "studio": {
     "voices": "Ses",
@@ -70,9 +76,18 @@
     "recordings": "Kayıtlarınız",
     "recordingsEmpty": "Tamamlanan kayıtlar burada görünür.",
     "more": "Daha fazla göster",
-    "progress": { "sending": "Metin gönderiliyor", "queued": "Sırada bekliyor", "running": "Ses metninizi okuyor", "completed": "Dinlemeye hazır", "failed": "Kaydedilemedi, tokenlar iade edildi" },
+    "progress": {
+      "sending": "Metin gönderiliyor",
+      "queued": "Sırada bekliyor",
+      "running": "Ses metninizi okuyor",
+      "completed": "Dinlemeye hazır",
+      "failed": "Kaydedilemedi, tokenlar iade edildi"
+    },
     "progressHint": "Bu işlem birkaç dakika sürebilir. Sayfayı kapatabilirsiniz: kayıt aşağıdaki listede görünecek.",
-    "status": { "queued": "Sırada bekliyor", "failed": "Kaydedilemedi, tokenlar iade edildi" },
+    "status": {
+      "queued": "Sırada bekliyor",
+      "failed": "Kaydedilemedi, tokenlar iade edildi"
+    },
     "fallback": "İş ortağı bir hizmet tarafından yapıldı, ses biraz farklı olabilir",
     "translation": "Çeviri",
     "play": "Oynat",
@@ -114,7 +129,11 @@
     "signInFirst": "Token satın almak için giriş yapın",
     "tokens": "{tokens, number} token",
     "perThousand": "1.000 karakter için {price}",
-    "packages": { "start": "Başlangıç", "creator": "Üretici", "studio": "Stüdyo" },
+    "packages": {
+      "start": "Başlangıç",
+      "studio": "Stüdyo",
+      "payg": "Pay as You Go"
+    },
     "loadFailed": "Fiyatlar yüklenemedi. Lütfen sayfayı yenileyin.",
     "testOrder": "Bu site deneme modunda çalışıyor: sipariş para ödemeden onaylanabilir.",
     "confirmTest": "Deneme ödemesini onayla",
@@ -124,7 +143,14 @@
     "email": "Makbuz için e-posta",
     "checking": "Ödeme kontrol ediliyor…",
     "late": "Ödeme hâlâ işleniyor. Tokenlar hesabınıza kendiliğinden eklenecek.",
-    "unpaid": "Ödeme tamamlanmadı."
+    "unpaid": "Ödeme tamamlanmadı.",
+    "month": "Aylık",
+    "year": "Yıllık",
+    "perMonth": "/ ay",
+    "tokensPerMonth": "Ayda {tokens, number} token",
+    "billedYearly": "Yılda bir kez {price}",
+    "limitNote": "Her ay tam token sayısıyla başlar, kullanılmayanlar devretmez. Abonelik kendiliğinden yenilenir, istediğiniz zaman iptal edebilirsiniz.",
+    "promo": "Promosyon kodu"
   },
   "admin": {
     "title": "Site istatistikleri",
@@ -165,6 +191,9 @@
     "service_unavailable": "Hizmet geçici olarak kullanılamıyor. Lütfen daha sonra deneyin.",
     "generation_failed": "Kayıt yapılamadı. Lütfen daha sonra deneyin.",
     "voice_unavailable": "Bu ses silindi.",
-    "external_required": "Kayıt yapılamadı. Lütfen daha sonra deneyin."
+    "external_required": "Kayıt yapılamadı. Lütfen daha sonra deneyin.",
+    "promo_refused": "Bu promosyon kodu yok, süresi dolmuş ya da bu plana uygun değil.",
+    "promo_not_allowed": "Promosyon kodları bu planda geçerli değil.",
+    "already_subscribed": "Zaten bir aboneliğiniz var. Başka birini seçmek için hesap menüsünden iptal edin."
   }
 }

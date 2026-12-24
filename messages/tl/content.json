@@ -29,7 +29,7 @@
       { "question": "Anong recording ang may pinakamagandang resulta?", "answer": "Isang tao, tahimik na silid, pantay na layo sa mikropono, at walang musika. Magsalita sa paraang gusto mong marinig sa resulta: kalmado ang kalalabasan ng kalmadong sample. Puwede ang MP3, WAV, M4A, OGG, FLAC, at WebM, at 5 hanggang 30 segundo ang ginagamit." },
       { "question": "Puwede ba akong mag-clone ng boses mula sa audio file?", "answer": "Oo. Mag-upload ng MP3, WAV, M4A, OGG, FLAC, o WebM na iisang tao ang nagsasalita at walang musika. Kung nasa video ang boses, i-save muna ang tunog bilang audio file." },
       { "question": "Kaya bang magsalita ang boses sa wikang hindi ko alam?", "answer": "Oo. Pumili ng wika, at isasalin ang teksto mo at babasahin sa boses mo. Maaaring may kaunting punto. Ipasuri sa katutubong nagsasalita ang mahahalagang teksto, dahil puwedeng magkamali ang machine translation." },
-      { "question": "Libre ba ang voice cloning dito?", "answer": "Puwede kang mag-record ng boses at magsulat ng teksto nang walang account. Para marinig ang resulta, mag-sign in gamit ang Google o Telegram: may 300 libreng token ang bagong account. Ang isang token ay isang character ng teksto. Kapag naubos, puwede kang bumili ng package; walang subscription." },
+      { "question": "Libre ba ang voice cloning dito?", "answer": "Puwede kang mag-record ng boses at magsulat ng teksto nang walang account. Para marinig ang resulta, mag-sign in gamit ang Google o Telegram: may 300 libreng token ang bagong account. Ang isang token ay isang character ng teksto. Kapag naubos, puwede kang mag-subscribe o bumili ng token nang isang beses." },
       { "question": "Ano ang kaibahan nito sa karaniwang text to speech?", "answer": "Nagbabasa ang karaniwang serbisyo gamit ang iilang nakatakdang boses ng tagapagbalita. Dito, sa iyo ang boses, at makikilala ito ng mga kakilala mo. May mga handang boses din kung ayaw mong gamitin ang sa iyo." },
       { "question": "Sino ang makakarinig ng sample ng boses ko?", "answer": "Ikaw lang. Nasa account mo ang sample, hindi ito ipinapakita sa ibang user, at hindi ginagamit sa pagsasanay ng mga model. Ipinapadala lang ito sa partner na serbisyo kung papayag ka para sa mas mabilis na paggawa. Puwede mong burahin ang boses o ang buong account anumang oras, at kasamang mabubura ang mga file." },
       { "question": "Puwede ko bang i-clone ang boses ng ibang tao?", "answer": "Kung may pahintulot lang ng taong iyon. Bawal kumopya ng boses para manlinlang o magpanggap na ibang tao, at isinasara ang ganoong mga account." }
@@ -138,10 +138,10 @@
     }
   },
   "pricingPage": {
-    "metaTitle": "Presyo ng voice cloning: isang bayad, walang subscription",
-    "metaDescription": "May libreng token sa simula at mga package na walang subscription. Isang character ang isang token, at hindi nag-e-expire ang mga token.",
-    "title": "Magbayad para sa teksto, hindi para sa buwan",
-    "lead": "Isang character ng teksto ang isang token. Isang beses binibili ang mga package, at hindi nag-e-expire ang mga token.",
+    "metaTitle": "Presyo ng voice cloning: subscription o isang bayad",
+    "metaDescription": "Libreng token para makapagsimula, tapos buwanan o taunang subscription, o isang beses na pagbili. Ang isang token ay isang character.",
+    "title": "Mag-subscribe o magbayad nang isang beses",
+    "lead": "Ang isang token ay isang character ng teksto. Nagbibigay ng token ang subscription kada buwan. Hindi nag-e-expire ang mga token na binili nang isang beses.",
     "faq": [
       { "question": "Gaano karaming audio iyon?", "answer": "Halos isang minutong pagsasalita ang isang libong character. Depende sa wika at bilis ng boses ang eksaktong haba." },
       { "question": "Magkano ang pagsasalin?", "answer": "Walang dagdag. Babayaran mo ang mga character ng inilagay na teksto, saanmang wika ito basahin." },

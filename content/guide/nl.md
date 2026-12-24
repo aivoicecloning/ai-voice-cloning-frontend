@@ -103,7 +103,7 @@ Stel deze vragen over elke tool die je vergelijkt:
 
 ### Zo beantwoordt onze dienst deze vragen
 
-[AI Voice Cloning](https://aivoicecloning.dev/nl) spreekt 30 talen, gebruikt stemopnamen van 5 tot 30 seconden en traint er geen modellen mee. Stemmen kun je altijd verwijderen. Een opname gaat alleen naar een partnerdienst als de gebruiker dat toestaat. Commercieel gebruik mag volgens de [voorwaarden](https://aivoicecloning.dev/nl/terms). Je betaalt per teken, zonder abonnement, en een nieuw account krijgt 300 gratis tokens. De website en de backend zijn open source. De spraakengine zit er niet bij.
+[AI Voice Cloning](https://aivoicecloning.dev/nl) spreekt 30 talen, gebruikt stemopnamen van 5 tot 30 seconden en traint er geen modellen mee. Stemmen kun je altijd verwijderen. Een opname gaat alleen naar een partnerdienst als de gebruiker dat toestaat. Commercieel gebruik mag volgens de [voorwaarden](https://aivoicecloning.dev/nl/terms). Je betaalt per teken, met een abonnement of eenmalig, en een nieuw account krijgt 300 gratis tokens. De website en de backend zijn open source. De spraakengine zit er niet bij.
 
 ## Vragen en antwoorden
 

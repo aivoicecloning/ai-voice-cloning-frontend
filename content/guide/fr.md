@@ -103,7 +103,7 @@ Posez ces questions pour chaque outil que vous comparez :
 
 ### Les réponses de notre service
 
-[AI Voice Cloning](https://aivoicecloning.dev/fr) parle 30 langues et accepte des échantillons de 5 à 30 secondes sans les utiliser pour entraîner des modèles. Vous pouvez supprimer une voix à tout moment. L'échantillon n'est transmis à un service vocal partenaire qu'avec l'autorisation de l'utilisateur. Les [conditions](https://aivoicecloning.dev/fr/terms) permettent l'usage commercial. La facturation se fait au caractère, sans abonnement, et chaque nouveau compte reçoit 300 jetons gratuits. Le site et le backend sont open source. Le moteur vocal n'est pas inclus.
+[AI Voice Cloning](https://aivoicecloning.dev/fr) parle 30 langues et accepte des échantillons de 5 à 30 secondes sans les utiliser pour entraîner des modèles. Vous pouvez supprimer une voix à tout moment. L'échantillon n'est transmis à un service vocal partenaire qu'avec l'autorisation de l'utilisateur. Les [conditions](https://aivoicecloning.dev/fr/terms) permettent l'usage commercial. La facturation se fait au caractère, par abonnement ou en une fois, et chaque nouveau compte reçoit 300 jetons gratuits. Le site et le backend sont open source. Le moteur vocal n'est pas inclus.
 
 ## Questions fréquentes
 
