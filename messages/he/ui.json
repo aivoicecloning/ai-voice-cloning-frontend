@@ -127,6 +127,7 @@
     "freeName": "לניסיון",
     "freeTokens": "{tokens, number} אסימונים אחרי הכניסה לחשבון",
     "buy": "קנייה",
+    "subscribe": "רכישת מינוי",
     "signInFirst": "היכנסו כדי לקנות אסימונים",
     "tokens": "{tokens, number} אסימונים",
     "perThousand": "{price} ל-1,000 תווים",

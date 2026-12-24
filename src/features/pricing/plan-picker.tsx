@@ -4,7 +4,7 @@ import { useTranslations } from "next-intl";
 import { useState } from "react";
 import { field, primaryButton } from "@/components/styles";
 import type { TokenPackage } from "@/lib/api";
-import { findBestValue, findYearDiscount, groupPlans, offerOf, planNameOf, type Choice, type Period } from "./plans";
+import { findBestValue, findYearDiscount, groupPlans, isSubscription, offerOf, planNameOf, type Choice, type Period } from "./plans";
 import { useOfferTexts } from "./use-offer-texts";
 
 type Props = {
@@ -126,7 +126,7 @@ export function PlanPicker({ packages, initial, onBuy }: Props) {
           disabled={isPromoWrong}
           className={primaryButton}
         >
-          {t("buy")} · {formatPrice(offer.price, offer.currency)}
+          {t(isSubscription(offer.id) ? "subscribe" : "buy")}
         </button>
       </div>
       {isPromoWrong && (

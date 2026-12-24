@@ -127,6 +127,7 @@
     "freeName": "Para subukan",
     "freeTokens": "{tokens, number} token pagkatapos mag-sign in",
     "buy": "Bumili",
+    "subscribe": "Mag-subscribe",
     "signInFirst": "Mag-sign in para bumili ng token",
     "tokens": "{tokens, number} token",
     "perThousand": "{price} kada 1,000 character",

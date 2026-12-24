@@ -127,6 +127,7 @@
     "freeName": "お試し用",
     "freeTokens": "ログインすると {tokens, number} トークン",
     "buy": "購入",
+    "subscribe": "定期購入",
     "signInFirst": "ログインしてトークンを購入",
     "tokens": "{tokens, number} トークン",
     "perThousand": "1,000 文字あたり {price}",

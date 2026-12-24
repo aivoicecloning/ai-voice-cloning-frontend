@@ -127,6 +127,7 @@
     "freeName": "先试试看",
     "freeTokens": "登录后获得 {tokens, number} 个代币",
     "buy": "购买",
+    "subscribe": "订阅",
     "signInFirst": "登录后购买代币",
     "tokens": "{tokens, number} 个代币",
     "perThousand": "每 1,000 个字符 {price}",
