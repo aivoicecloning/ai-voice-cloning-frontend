@@ -292,6 +292,17 @@ test("the keyboard reaches the buttons of a row", async ({ page, isMobile }) => 
   await expect(rename).toBeInViewport({ ratio: 0.9 });
 });
 
+test("texts stand under the name of their project", async ({ page, isMobile }) => {
+  test.skip(isMobile, "There the project is chosen in the menu.");
+  await replaceAccount(page);
+  await page.goto("/app");
+  const leftOf = async (locator: ReturnType<Page["locator"]>) => (await locator.boundingBox())!.x;
+  const project = await leftOf(panelOf(page).getByRole("button", { name: "Default Project", exact: true }));
+  const nameIndent = 12;
+  expect(await leftOf(panelOf(page).getByRole("checkbox", { name: "Third" }))).toBeGreaterThan(project + nameIndent);
+  expect(await leftOf(panelOf(page).getByRole("button", { name: "New text" }))).toBeGreaterThan(project + nameIndent);
+});
+
 test("the panel ends together with the list of recordings", async ({ page, isMobile }) => {
   test.skip(isMobile, "There is only one column.");
   await replaceAccount(page);
