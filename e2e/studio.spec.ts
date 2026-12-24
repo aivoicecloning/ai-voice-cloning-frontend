@@ -316,10 +316,22 @@ test("the text and the voice stay when the language changes", async ({ page }) =
   await page.getByRole("radio").nth(2).check({ force: true });
   const another = await nameOfChosen();
   await languageOf(page).selectOption("en");
-  await expect(page).toHaveURL(/\/en$/);
+  await expect(page).toHaveURL(({ pathname }) => pathname === "/");
   await expect(textOf(page)).toHaveValue("In German");
   await expect.poll(nameOfChosen).toBe(another);
   await expect(page.getByRole("button", { name: "Generate speech" })).toBeEnabled();
+});
+
+test("the page becomes quiet after a change of the language to English", async ({ page }) => {
+  await page.goto("/ru/guide");
+  await languageOf(page).selectOption("en");
+  await expect(page).toHaveURL(/\.?[^/]\/guide$/);
+  await page.waitForTimeout(1000);
+  const { origin } = new URL(page.url());
+  const requests: string[] = [];
+  page.on("request", (request) => request.url().startsWith(origin) && requests.push(request.url()));
+  await page.waitForTimeout(1000);
+  expect(requests).toEqual([]);
 });
 
 test("a text file longer than the limit cannot be sent", async ({ page }) => {

@@ -15,6 +15,8 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   cacheComponents: true,
   partialPrefetching: true,
+  // After a visit to /ru it would take /pricing for one more language and ask for it again and again without an end.
+  experimental: { optimisticRouting: false },
   // The guide is read from the disk, the build does not notice such files by itself.
   outputFileTracingIncludes: { "/[locale]/guide": ["./content/guide/*.md"] },
   turbopack: {
