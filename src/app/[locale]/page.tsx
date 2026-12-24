@@ -4,6 +4,7 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { Faq } from "@/components/faq";
 import { Icon } from "@/components/icons";
 import { JsonLd } from "@/components/json-ld";
+import { StepPicture } from "@/components/step-picture";
 import { container } from "@/components/styles";
 import { UseCaseScene } from "@/components/use-case-scene";
 import { QuickStudio } from "@/features/studio/quick-studio";
@@ -50,8 +51,9 @@ export default function HomePage() {
         <h2 className="text-3xl font-semibold sm:text-4xl">{t("howTitle")}</h2>
         <ol className="mt-10 grid gap-10 md:grid-cols-3">
           {home.steps.map((step, index) => (
-            <li key={step.title} className="border-t-2 border-accent pt-5">
-              <span className="text-muted tabular-nums">{index + 1}</span>
+            <li key={step.title}>
+              <StepPicture step={index} />
+              <span className="mt-5 block text-muted tabular-nums">{index + 1}</span>
               <h3 className="mt-1 text-xl font-semibold">{step.title}</h3>
               <p className="mt-2 leading-relaxed text-muted">{step.text}</p>
             </li>
@@ -65,13 +67,14 @@ export default function HomePage() {
 
       <section className={`${container} pt-28`}>
         <h2 className="text-3xl font-semibold sm:text-4xl">{t("useCasesTitle")}</h2>
+        <p className="mt-4 max-w-2xl text-lg text-muted">{useCases.sceneNote}</p>
         <div className="mt-12 grid gap-20">
           {USE_CASES.map((slug) => {
             const { name, summary, scene } = useCases.items[slug];
             return (
               <article key={slug} className="group grid items-center gap-8 md:grid-cols-2 md:gap-16">
                 <div className="group-even:md:order-2">
-                  <UseCaseScene lines={scene} />
+                  <UseCaseScene slug={slug} lines={scene} />
                 </div>
                 <div>
                   <h3 className="text-2xl font-semibold sm:text-3xl">{name}</h3>

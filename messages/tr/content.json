@@ -41,6 +41,7 @@
     "title": "Klonlanmış ses nerede işe yarar",
     "lead": "Her şeyi elle kaydetmenin çok uzun sürdüğü altı iş türü ve her biri için öneriler.",
     "tryIt": "Kendi sesinizle deneyin",
+    "sceneNote": "Oynat düğmesine basın: bu cümleleri hizmetin hazır sesleri söylüyor.",
     "tipsTitle": "İyi sonuç nasıl alınır",
     "otherTitle": "Diğer kullanım alanları",
     "items": {
@@ -151,6 +152,7 @@
     "metaTitle": "Hizmet hakkında",
     "metaDescription": "Ses klonlama hizmeti kimler için, kayıtları nasıl ele alıyor ve kodu neden açık.",
     "title": "Kendi sesinizle konuşma için basit bir araç",
+    "authorTitle": "Hizmeti kim geliştiriyor",
     "sections": [
       { "title": "Ne yapar", "text": "Hizmet kısa bir kayıttan sesi kopyalar ve onunla her metni özgün dilde ya da çevirerek okur. Tek sayfa, tek düğme vardır; önce kurs almanız gerekmez." },
       { "title": "Sesinize nasıl davranır", "text": "Ses kişisel veridir, bu yüzden kurallar sıkıdır: örnekleri yalnızca sahibi görür, hiçbir modeli eğitmezler ve silmek gerçekten silmektir. Bir kaydı iş ortağı bir hizmetin yapması gerekiyorsa önce izin isteriz." },

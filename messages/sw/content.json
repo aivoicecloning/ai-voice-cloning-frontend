@@ -41,6 +41,7 @@
     "title": "Wapi sauti iliyonakiliwa husaidia",
     "lead": "Aina sita za kazi zinazochukua muda mrefu mno ukirekodi kila kitu mwenyewe, pamoja na ushauri kwa kila moja.",
     "tryIt": "Jaribu kwa sauti yako",
+    "sceneNote": "Bonyeza cheza: sentensi hizi zimesemwa na sauti zilizo tayari za huduma hii.",
     "tipsTitle": "Jinsi ya kupata matokeo mazuri",
     "otherTitle": "Matumizi mengine",
     "items": {
@@ -151,6 +152,7 @@
     "metaTitle": "Kuhusu huduma",
     "metaDescription": "Huduma hii ya kunakili sauti ni ya nani, inashughulikiaje rekodi, na kwa nini msimbo wake uko wazi.",
     "title": "Zana rahisi ya kuzungumza kwa sauti yako mwenyewe",
+    "authorTitle": "Nani ametengeneza huduma hii",
     "sections": [
       { "title": "Inafanya nini", "text": "Huduma hunakili sauti kutoka rekodi fupi na kusoma maandishi yoyote kwa sauti hiyo, katika lugha ya asili au tafsiri. Kuna ukurasa mmoja, kitufe kimoja na hakuna mafunzo ya kupitia kwanza." },
       { "title": "Jinsi tunavyotunza sauti yako", "text": "Sauti ni data ya kibinafsi, kwa hiyo sheria ni kali: ni mmiliki pekee anayeona sampuli, haifunzi modeli yoyote, na kufutwa ni kufutwa kweli. Ikiwa rekodi lazima itengenezwe na huduma mshirika, tunaomba ruhusa kwanza." },

@@ -41,6 +41,7 @@
     "title": "Di mana suara klon membantu",
     "lead": "Enam jenis kerja yang mengambil masa terlalu lama jika semuanya dirakam sendiri, dengan nasihat bagi setiap satu.",
     "tryIt": "Cuba dengan suara anda",
+    "sceneNote": "Tekan main: ayat-ayat ini dituturkan oleh suara sedia ada perkhidmatan ini.",
     "tipsTitle": "Cara mendapat hasil yang baik",
     "otherTitle": "Kegunaan lain",
     "items": {
@@ -151,6 +152,7 @@
     "metaTitle": "Tentang perkhidmatan",
     "metaDescription": "Untuk siapa perkhidmatan klon suara ini, bagaimana ia mengendalikan rakaman dan mengapa kodnya terbuka.",
     "title": "Alat mudah untuk bertutur dengan suara anda sendiri",
+    "authorTitle": "Siapa pembangun perkhidmatan ini",
     "sections": [
       { "title": "Apa yang dilakukannya", "text": "Perkhidmatan ini menyalin suara daripada rakaman pendek dan membaca apa-apa teks dengannya, dalam bahasa asal atau terjemahan. Ada satu halaman, satu butang dan tiada kursus perlu diikuti dahulu." },
       { "title": "Bagaimana suara anda dilayan", "text": "Suara ialah data peribadi, jadi peraturannya ketat: sampel hanya boleh dilihat oleh pemiliknya, tidak melatih apa-apa model, dan padam bermakna benar-benar dipadam. Jika rakaman perlu dibuat oleh perkhidmatan rakan kongsi, kami meminta kebenaran dahulu." },

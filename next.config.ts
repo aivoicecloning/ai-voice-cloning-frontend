@@ -25,7 +25,10 @@ const nextConfig: NextConfig = {
       },
     },
   },
-  headers: async () => [{ source: "/:path*", headers: securityHeaders }],
+  headers: async () => [
+    { source: "/:path*", headers: securityHeaders },
+    { source: "/audio/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=604800" }] },
+  ],
   // In production the reverse proxy sends /api to the backend before it gets here.
   rewrites: async () => [
     { source: "/api/:path*", destination: `${process.env.API_URL ?? "http://localhost:5080"}/api/:path*` },

@@ -26,9 +26,16 @@ export function languageAlternates(path: string): Record<string, string> {
   };
 }
 
-export function pageMetadata(locale: Locale, path: string, title: string, description: string): Metadata {
+/** @param imagePath the page whose opengraph-image is shown, the home page unless the page has its own. */
+export function pageMetadata(
+  locale: Locale,
+  path: string,
+  title: string,
+  description: string,
+  imagePath = "",
+): Metadata {
   // Has to be repeated here: the openGraph object of a page replaces the inherited one completely.
-  const images = [{ url: absoluteUrl(locale, "/opengraph-image"), width: 1200, height: 630, alt: site.name }];
+  const images = [{ url: absoluteUrl(locale, `${imagePath}/opengraph-image`), width: 1200, height: 630, alt: title }];
   return {
     title,
     description,

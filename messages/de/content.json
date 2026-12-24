@@ -25,7 +25,7 @@
     "faqTitle": "Fragen und Antworten",
     "faq": [
       { "question": "Was bedeutet Stimmenklonen mit KI?", "answer": "Beim Stimmenklonen bildet ein KI-Modell für Sprachsynthese die Stimme eines Menschen nach. Es bekommt eine kurze Aufnahme und liest danach jeden neuen Text mit einer ähnlichen Stimme vor. Um eine Stimme zu klonen, genügt hier eine Probe von 5 bis 30 Sekunden, ein Training ist nicht nötig." },
-      { "question": "Wie funktioniert das Klonen einer Stimme?", "answer": "Ein Sprachmodell hört sich Ihre Probe an und erfasst, was die Stimme erkennbar macht: Klang, Tempo und Sprechweise. Dann liest es einen neuen Text auf dieselbe Art. Das Modell wird nicht mit Ihrer Stimme trainiert, die Probe wird nur im Moment der Synthese verwendet." },
+      { "question": "Wie funktioniert das Klonen einer Stimme?", "answer": "Ein Modell für Sprachsynthese hört sich Ihre Probe an und erfasst, was die Stimme erkennbar macht: Klang, Tempo und Sprechweise. Dann liest es einen neuen Text auf dieselbe Art. Das Modell wird nicht mit Ihrer Stimme trainiert, die Probe wird nur im Moment der Synthese verwendet." },
       { "question": "Welche Aufnahme liefert das beste Ergebnis?", "answer": "Eine Person, ein ruhiger Raum, gleichbleibender Abstand zum Mikrofon und keine Musik. Sprechen Sie so, wie das Ergebnis klingen soll: Eine ruhige Probe ergibt ruhige Sprache. Möglich sind MP3, WAV, M4A, OGG, FLAC und WebM; verwendet werden 5 bis 30 Sekunden." },
       { "question": "Kann ich eine Stimme aus einer Audiodatei klonen?", "answer": "Ja. Laden Sie eine MP3-, WAV-, M4A-, OGG-, FLAC- oder WebM-Datei hoch, in der eine Person ohne Musik spricht. Steckt die Stimme in einem Video, speichern Sie den Ton zuerst als Audiodatei." },
       { "question": "Kann die Stimme eine Sprache sprechen, die ich nicht kann?", "answer": "Ja. Wählen Sie die Sprache, und Ihr Text wird übersetzt und mit Ihrer geklonten Stimme gesprochen. Ein leichter Akzent kann bleiben. Lassen Sie wichtige Texte von Muttersprachlern prüfen, denn maschinelle Übersetzung macht Fehler." },
@@ -41,6 +41,7 @@
     "title": "Wo eine geklonte Stimme hilft",
     "lead": "Sechs Arten von Arbeit, bei denen es zu lange dauert, alles von Hand aufzunehmen, mit Tipps für jede.",
     "tryIt": "Mit der eigenen Stimme testen",
+    "sceneNote": "Drücken Sie auf Wiedergabe: Diese Sätze sprechen die fertigen Stimmen des Dienstes.",
     "tipsTitle": "So gelingt ein gutes Ergebnis",
     "otherTitle": "Weitere Anwendungen",
     "items": {
@@ -151,6 +152,7 @@
     "metaTitle": "Über den Dienst",
     "metaDescription": "Für wen der Dienst zum Stimmenklonen gedacht ist, wie er mit Aufnahmen umgeht und warum sein Code offen ist.",
     "title": "Ein einfaches Werkzeug zum Sprechen mit der eigenen Stimme",
+    "authorTitle": "Wer hinter dem Dienst steht",
     "sections": [
       { "title": "Was er macht", "text": "Der Dienst kopiert eine Stimme aus einer kurzen Aufnahme und liest damit jeden Text, in der Originalsprache oder übersetzt. Es gibt eine Seite, einen Knopf und keinen Kurs vorab." },
       { "title": "Wie er mit Ihrer Stimme umgeht", "text": "Eine Stimme gehört zu den persönlichen Daten, deshalb sind die Regeln streng: Proben sieht nur ihr Besitzer, sie trainieren kein Modell, und Löschen heißt Löschen. Muss eine Aufnahme von einem Partnerdienst erstellt werden, fragen wir vorher um Erlaubnis." },

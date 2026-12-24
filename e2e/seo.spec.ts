@@ -33,6 +33,36 @@ for (const locale of routing.locales) {
   }
 }
 
+test("a use case has a preview image of its own", async ({ page, request }) => {
+  for (const locale of ["", "/ru"]) {
+    await page.goto(`${locale}/use-cases/audiobooks`);
+    const address = await page.locator('meta[property="og:image"]').getAttribute("content");
+    const { pathname } = new URL(address!);
+    expect(pathname).toBe(`${locale}/use-cases/audiobooks/opengraph-image`);
+    const response = await request.get(pathname, { maxRedirects: 0 });
+    expect(response.status()).toBe(200);
+    expect(response.headers()["content-type"]).toBe("image/png");
+  }
+});
+
+test("the scenes can be listened to", async ({ page, request }) => {
+  await page.goto("/ru/use-cases/audiobooks");
+  await expect(page.locator("main li button")).toHaveCount(3);
+  const sources = await page.locator("main li audio").evaluateAll((all) => all.map((audio) => audio.getAttribute("src")));
+  for (const source of sources) {
+    // Safari plays only files that can be requested in parts.
+    const response = await request.get(source!, { headers: { Range: "bytes=0-99" } });
+    expect(response.status(), source!).toBe(206);
+    expect(response.headers()["content-type"]).toBe("audio/mpeg");
+  }
+});
+
+test("the About page names the author", async ({ request }) => {
+  const html = await (await request.get("/about")).text();
+  expect(html).toContain('href="https://www.linkedin.com/in/vladimirchernetsov/"');
+  expect(html).toContain('href="https://vladcher.substack.com"');
+});
+
 test("prices are in the HTML itself", async ({ request }) => {
   expect(await (await request.get("/pricing")).text()).toContain("$15");
 });

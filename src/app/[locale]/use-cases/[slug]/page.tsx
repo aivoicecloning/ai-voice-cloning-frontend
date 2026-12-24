@@ -20,7 +20,8 @@ async function getUseCase(params: Props["params"]): Promise<UseCase> {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const slug = await getUseCase(params);
   const t = await getTranslations(`useCases.items.${slug}`);
-  return pageMetadata(await getLocale(), `/use-cases/${slug}`, t("metaTitle"), t("metaDescription"));
+  const path = `/use-cases/${slug}`;
+  return pageMetadata(await getLocale(), path, t("metaTitle"), t("metaDescription"), path);
 }
 
 export default async function UseCasePage({ params }: Props) {
@@ -49,7 +50,10 @@ export default async function UseCasePage({ params }: Props) {
             {useCases.tryIt}
           </Link>
         </div>
-        <UseCaseScene lines={useCase.scene} />
+        <div>
+          <UseCaseScene slug={slug} lines={useCase.scene} />
+          <p className="mt-4 text-sm text-muted">{useCases.sceneNote}</p>
+        </div>
       </div>
 
       <div className="mt-20 grid gap-10 md:grid-cols-3">

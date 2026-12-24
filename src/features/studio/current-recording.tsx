@@ -6,7 +6,7 @@ import { Icon } from "@/components/icons";
 import { iconButton } from "@/components/styles";
 import { api, type Recording } from "@/lib/api";
 import { useErrorText } from "@/lib/use-error-text";
-import { formatTime } from "./audio";
+import { formatTime } from "@/lib/audio";
 import { Player } from "./player";
 import { SoundWave } from "./sound-wave";
 

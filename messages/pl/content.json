@@ -41,6 +41,7 @@
     "title": "Gdzie pomaga sklonowany głos",
     "lead": "Sześć rodzajów pracy, w których nagrywanie wszystkiego ręcznie trwa zbyt długo, z poradami do każdego.",
     "tryIt": "Wypróbuj ze swoim głosem",
+    "sceneNote": "Naciśnij odtwarzanie: te zdania mówią gotowe głosy serwisu.",
     "tipsTitle": "Jak uzyskać dobry efekt",
     "otherTitle": "Inne zastosowania",
     "items": {
@@ -151,6 +152,7 @@
     "metaTitle": "O serwisie",
     "metaDescription": "Dla kogo jest serwis klonowania głosu, jak obchodzi się z nagraniami i dlaczego jego kod jest otwarty.",
     "title": "Proste narzędzie do mówienia własnym głosem",
+    "authorTitle": "Kto tworzy serwis",
     "sections": [
       { "title": "Co robi", "text": "Serwis kopiuje głos z krótkiego nagrania i czyta nim dowolny tekst, w oryginalnym języku lub w tłumaczeniu. Jest jedna strona, jeden przycisk i żadnego kursu na początek." },
       { "title": "Jak traktuje Twój głos", "text": "Głos to dane osobowe, więc zasady są surowe: próbki widzi tylko ich właściciel, nie uczą one żadnego modelu, a usunięcie oznacza usunięcie. Jeśli nagranie musi wykonać serwis partnerski, najpierw prosimy o zgodę." },

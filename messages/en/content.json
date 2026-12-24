@@ -30,7 +30,7 @@
       { "question": "Can I clone a voice from an audio file?", "answer": "Yes. Upload an MP3, WAV, M4A, OGG, FLAC or WebM file with one person speaking and no music. If the voice is in a video, save the sound as an audio file first." },
       { "question": "Can I use a language I don’t speak?", "answer": "Yes. Choose a language and the service will translate your text and read it in your voice. You may hear a slight accent. The translation is done by a machine and can contain mistakes, so ask a native speaker to check any important text." },
       { "question": "Is voice cloning free here?", "answer": "You can record a sample and enter text without an account. To listen to the result, sign in with Google or Telegram. A new account gets 300 free tokens, and each character of text costs one token. If you need more, you can buy a package of tokens. There is no subscription." },
-      { "question": "How is it different from ordinary text to speech?", "answer": "Ordinary services read with a fixed set of announcer voices. Here the voice is yours, so listeners who know you will recognise you. Ready voices are available too if you do not want to use your own." },
+      { "question": "How is it different from ordinary text to speech?", "answer": "Ordinary services read with a fixed set of stock voices. Here the voice is yours, so listeners who know you will recognise you. Ready voices are available too if you do not want to use your own." },
       { "question": "What happens to my voice recording?", "answer": "Your sample stays in your account. Other users cannot access it, and it is not used to train models. It is sent to a partner service only if you give permission for faster generation. The partner then uses the sample to make your recording. You can delete a voice or your account at any time, and the files associated with it will be deleted too." },
       { "question": "May I clone someone else’s voice?", "answer": "Only with that person’s permission. Copying a voice to deceive people or to pass oneself off as someone else is forbidden, and such accounts are closed." }
     ]
@@ -41,6 +41,7 @@
     "title": "Where a cloned voice helps",
     "lead": "Six kinds of work where recording everything by hand takes too long, with advice for each.",
     "tryIt": "Try it with your voice",
+    "sceneNote": "Press play: these lines are spoken by the ready voices of the service.",
     "tipsTitle": "How to get a good result",
     "otherTitle": "Other uses",
     "items": {
@@ -63,11 +64,11 @@
         "name": "Customer support",
         "summary": "Greetings, menus and notices in one voice. Opening hours have changed? The new message is ready in minutes.",
         "metaTitle": "Voice messages for phone support and IVR",
-        "metaDescription": "Record phone menus, greetings and service notices in one consistent voice, update them in minutes and add new languages without an announcer.",
+        "metaDescription": "Record phone menus, greetings and service notices in one consistent voice, update them in minutes and add new languages without hiring a voice actor.",
         "title": "One voice for every call",
-        "intro": "Phone messages tend to be recorded by different people over the years, and it can be heard. A cloned voice keeps the menu, the greeting and an urgent notice sounding like one company.",
+        "intro": "Phone messages tend to be recorded by different people over the years, and callers notice. A cloned voice keeps the menu, the greeting and an urgent notice sounding like one company.",
         "sections": [
-          { "title": "Updates on the same day", "text": "Holidays, an outage, a new branch: type the text and upload the file to your phone system. No need to book an announcer for a single sentence." },
+          { "title": "Updates on the same day", "text": "Holidays, an outage, a new branch: type the text and upload the file to your phone system. No need to book a voice actor for a single sentence." },
           { "title": "Support in the customer’s language", "text": "The same messages can be prepared in 30 languages, and the caller hears a familiar voice whichever one they choose." },
           { "title": "The voice of a real employee", "text": "With their written consent, the voice can belong to someone customers already know. Agree in advance on where it is used and what happens when the person leaves." }
         ],
@@ -97,7 +98,7 @@
         "title": "Technology that sounds like someone close",
         "intro": "Most assistants speak with the same few voices. A prepared set of phrases in a familiar one is easier to trust, especially for children and older relatives.",
         "sections": [
-          { "title": "Reminders that get attention", "text": "“Mum, it is time for your pills” said by her daughter works better than a signal. Prepare a set of phrases and add them to a smart home or a phone." },
+          { "title": "Reminders that get attention", "text": "“Mum, it is time for your pills” said by her daughter works better than a beep. Prepare a set of phrases and add them to a smart home or a phone." },
           { "title": "Keeping a voice", "text": "Some illnesses take speech away gradually. A recording made in time lets a person go on speaking with their own voice through a device." },
           { "title": "Learning and instructions", "text": "Steps for using a device, exercises after an injury or words of a foreign language are easier to follow when a teacher you know reads them." }
         ],
@@ -151,6 +152,7 @@
     "metaTitle": "About the service",
     "metaDescription": "Who the voice cloning service is for, how it handles recordings and why its code is open.",
     "title": "A simple tool for speech in your own voice",
+    "authorTitle": "Who makes the service",
     "sections": [
       { "title": "What it does", "text": "The service copies a voice from a short recording and reads any text with it, in the original language or with a translation. There is one page, one button and no course to take first." },
       { "title": "How it treats your voice", "text": "A voice is personal data, so the rules are strict: samples are visible only to their owner, they do not train any model, and deletion means deletion. If a recording has to be made by a partner service, we ask for permission first." },

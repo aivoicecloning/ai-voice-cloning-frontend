@@ -41,6 +41,7 @@
     "title": "Giọng nhân bản giúp ích ở đâu",
     "lead": "Sáu loại công việc quá mất thời gian nếu tự thu âm tất cả, kèm lời khuyên cho từng loại.",
     "tryIt": "Thử với giọng của bạn",
+    "sceneNote": "Nhấn phát: những câu này do các giọng có sẵn của dịch vụ đọc.",
     "tipsTitle": "Cách đạt kết quả tốt",
     "otherTitle": "Ứng dụng khác",
     "items": {
@@ -151,6 +152,7 @@
     "metaTitle": "Về dịch vụ",
     "metaDescription": "Dịch vụ nhân bản giọng nói này dành cho ai, xử lý bản thu thế nào và vì sao mã nguồn được mở.",
     "title": "Công cụ đơn giản để nói bằng giọng của chính bạn",
+    "authorTitle": "Ai làm ra dịch vụ này",
     "sections": [
       { "title": "Dịch vụ làm gì", "text": "Dịch vụ sao chép giọng từ một bản thu ngắn và đọc bất kỳ văn bản nào bằng giọng đó, bằng ngôn ngữ gốc hoặc bản dịch. Chỉ có một trang, một nút và không cần học trước." },
       { "title": "Chúng tôi đối xử với giọng của bạn thế nào", "text": "Giọng nói là dữ liệu cá nhân, nên quy tắc rất chặt: chỉ chủ nhân thấy mẫu, mẫu không huấn luyện mô hình nào, và xóa nghĩa là xóa thật. Nếu bản ghi phải do dịch vụ đối tác tạo, chúng tôi xin phép trước." },

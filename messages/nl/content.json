@@ -41,6 +41,7 @@
     "title": "Waar een gekloonde stem helpt",
     "lead": "Zes soorten werk waarbij alles met de hand opnemen te lang duurt, met advies voor elk ervan.",
     "tryIt": "Probeer het met je eigen stem",
+    "sceneNote": "Druk op afspelen: deze zinnen worden gesproken door de kant-en-klare stemmen van de dienst.",
     "tipsTitle": "Zo krijg je een goed resultaat",
     "otherTitle": "Andere toepassingen",
     "items": {
@@ -151,6 +152,7 @@
     "metaTitle": "Over de dienst",
     "metaDescription": "Voor wie de dienst voor stemmen klonen bedoeld is, hoe die met opnames omgaat en waarom de code open is.",
     "title": "Een eenvoudig hulpmiddel om met je eigen stem te spreken",
+    "authorTitle": "Wie maakt deze dienst",
     "sections": [
       { "title": "Wat het doet", "text": "De dienst kopieert een stem uit een korte opname en leest er elke tekst mee voor, in de oorspronkelijke taal of vertaald. Er is één pagina, één knop en geen cursus vooraf." },
       { "title": "Hoe we met je stem omgaan", "text": "Een stem is een persoonsgegeven, dus de regels zijn streng: alleen de eigenaar ziet de fragmenten, ze trainen geen enkel model, en verwijderen is echt verwijderen. Moet een partnerdienst de opname maken, dan vragen we eerst toestemming." },

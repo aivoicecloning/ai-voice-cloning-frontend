@@ -10,7 +10,7 @@ import { useSession } from "@/features/session/session";
 import { api, type Voice } from "@/lib/api";
 import { useErrorText } from "@/lib/use-error-text";
 import { useLanguageNames } from "@/lib/use-language-names";
-import { formatTime, SAMPLE_TYPES } from "./audio";
+import { formatTime, SAMPLE_TYPES } from "@/lib/audio";
 import { MAX_SECONDS, useRecorder } from "./use-recorder";
 
 const MIN_SECONDS = 5;

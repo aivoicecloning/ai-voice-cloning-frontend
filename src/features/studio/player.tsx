@@ -3,7 +3,7 @@
 import { useTranslations } from "next-intl";
 import { useRef, useState } from "react";
 import { Icon } from "@/components/icons";
-import { formatTime, playAlone } from "./audio";
+import { formatTime, playAlone } from "@/lib/audio";
 
 export function Player({ src }: { src: string }) {
   const t = useTranslations("studio");

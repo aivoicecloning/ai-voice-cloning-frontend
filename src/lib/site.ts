@@ -8,5 +8,14 @@ export const site = {
   telegramClientId: process.env.NEXT_PUBLIC_TELEGRAM_CLIENT_ID || "",
 };
 
+/** The person behind the service: shown on the About page and described to search engines. */
+export const author = {
+  name: "Vladimir Chernetsov",
+  links: [
+    { name: "LinkedIn", url: "https://www.linkedin.com/in/vladimirchernetsov/" },
+    { name: "Substack", url: "https://vladcher.substack.com" },
+  ],
+};
+
 /** Mirrors the Billing and Speech settings of the backend. */
 export const FREE_LIMITS = { signUpTokens: 300, characters: 5000 };

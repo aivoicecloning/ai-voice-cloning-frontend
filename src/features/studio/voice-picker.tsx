@@ -8,7 +8,7 @@ import { card, iconButton, secondaryButton } from "@/components/styles";
 import { Voiceprint } from "@/components/voiceprint";
 import { api, type Voice } from "@/lib/api";
 import { useLanguageNames } from "@/lib/use-language-names";
-import { playAlone, SAMPLE_TYPES } from "./audio";
+import { playAlone, SAMPLE_TYPES } from "@/lib/audio";
 
 type Props = {
   voices: Voice[] | undefined;

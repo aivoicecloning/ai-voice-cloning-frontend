@@ -41,6 +41,7 @@
     "title": "Kung saan nakakatulong ang na-clone na boses",
     "lead": "Anim na uri ng gawain na masyadong matagal kung ikaw mismo ang magre-record ng lahat, may payo para sa bawat isa.",
     "tryIt": "Subukan sa boses mo",
+    "sceneNote": "Pindutin ang play: binigkas ang mga linyang ito ng mga handang boses ng serbisyo.",
     "tipsTitle": "Paano makakuha ng magandang resulta",
     "otherTitle": "Iba pang gamit",
     "items": {
@@ -151,6 +152,7 @@
     "metaTitle": "Tungkol sa serbisyo",
     "metaDescription": "Para kanino ang serbisyong ito ng voice cloning, paano nito inaasikaso ang mga recording, at bakit bukas ang code nito.",
     "title": "Isang simpleng tool para magsalita sa sarili mong boses",
+    "authorTitle": "Sino ang gumagawa ng serbisyo",
     "sections": [
       { "title": "Ano ang ginagawa nito", "text": "Kinokopya ng serbisyo ang boses mula sa maikling recording at binabasa rito ang anumang teksto, sa orihinal na wika o sa salin. May isang page, isang button, at walang kursong kailangang tapusin muna." },
       { "title": "Paano namin tinatrato ang boses mo", "text": "Personal na data ang boses, kaya mahigpit ang mga patakaran: ang may-ari lang ang nakakakita ng sample, hindi ito nagsasanay ng anumang model, at ang binura ay talagang binura. Kung kailangang partner na serbisyo ang gumawa ng recording, humihingi muna kami ng pahintulot." },

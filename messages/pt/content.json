@@ -41,6 +41,7 @@
     "title": "Onde uma voz clonada ajuda",
     "lead": "Seis tipos de trabalho em que gravar tudo à mão demora demais, com conselhos para cada um.",
     "tryIt": "Teste com a sua voz",
+    "sceneNote": "Aperte o play: estas frases são ditas pelas vozes prontas do serviço.",
     "tipsTitle": "Como conseguir um bom resultado",
     "otherTitle": "Outros usos",
     "items": {
@@ -151,6 +152,7 @@
     "metaTitle": "Sobre o serviço",
     "metaDescription": "Para quem é o serviço de clonagem de voz, como ele trata as gravações e por que o código é aberto.",
     "title": "Uma ferramenta simples para falar com a sua própria voz",
+    "authorTitle": "Quem está por trás do serviço",
     "sections": [
       { "title": "O que ele faz", "text": "O serviço copia uma voz a partir de uma gravação curta e lê qualquer texto com ela, no idioma original ou traduzido. Há uma página, um botão e nenhum curso para fazer antes." },
       { "title": "Como ele trata a sua voz", "text": "A voz é um dado pessoal, por isso as regras são rígidas: as amostras só são visíveis para o dono, não treinam nenhum modelo, e excluir significa excluir. Se uma gravação precisar ser feita por um serviço parceiro, pedimos permissão antes." },

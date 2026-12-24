@@ -41,12 +41,13 @@
     "title": "Quand une voix clonée est utile",
     "lead": "Six types de travaux où tout enregistrer à la main prend trop de temps, avec des conseils pour chacun.",
     "tryIt": "Essayez avec votre voix",
+    "sceneNote": "Appuyez sur lecture : ces phrases sont dites par les voix prêtes à l’emploi du service.",
     "tipsTitle": "Comment obtenir un bon résultat",
     "otherTitle": "Autres usages",
     "items": {
       "audiobooks": {
         "name": "Livres audio",
-        "summary": "Lisez un échantillon une seule fois et donnez voix à tout le livre. Corriger un paragraphe ne demande plus une journée de studio.",
+        "summary": "Lisez un échantillon une seule fois et faites lire tout le livre avec votre voix. Corriger un paragraphe ne demande plus une journée de studio.",
         "metaTitle": "Narration de livres audio avec une voix clonée",
         "metaDescription": "Faites d’un manuscrit un livre audio avec la voix de l’auteur : préparer le texte, garder un ton égal et corriger les erreurs sans réenregistrer.",
         "title": "Lisez un livre avec votre propre voix",
@@ -106,7 +107,7 @@
       },
       "content-creators": {
         "name": "Blogs et podcasts",
-        "summary": "Corrigez un lapsus sans réinstaller le micro, donnez voix à un article et publiez dans plus de langues.",
+        "summary": "Corrigez un lapsus sans réinstaller le micro, faites lire un article et publiez dans plus de langues.",
         "metaTitle": "Clonage de voix pour podcasts, blogs et vidéos",
         "metaDescription": "Corrigez les lapsus d’un épisode terminé, transformez des articles en audio et publiez des vidéos en plusieurs langues, avec la voix de l’auteur.",
         "title": "Publiez plus souvent, enregistrez moins",
@@ -151,6 +152,7 @@
     "metaTitle": "À propos du service",
     "metaDescription": "À qui s’adresse le service de clonage de voix, comment il traite les enregistrements et pourquoi son code est ouvert.",
     "title": "Un outil simple pour parler avec votre propre voix",
+    "authorTitle": "Qui est derrière le service",
     "sections": [
       { "title": "Ce qu’il fait", "text": "Le service copie une voix à partir d’un court enregistrement et lit n’importe quel texte avec elle, dans la langue d’origine ou traduit. Une page, un bouton et aucune formation à suivre avant." },
       { "title": "Comment il traite votre voix", "text": "La voix est une donnée personnelle, les règles sont donc strictes : seul leur propriétaire voit les échantillons, ils n’entraînent aucun modèle, et supprimer veut dire supprimer. Si un enregistrement doit être fait par un service partenaire, nous demandons d’abord l’autorisation." },

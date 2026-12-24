@@ -41,6 +41,7 @@
     "title": "Där en klonad röst hjälper",
     "lead": "Sex sorters arbete där det tar för lång tid att spela in allt för hand, med råd för varje.",
     "tryIt": "Prova med din egen röst",
+    "sceneNote": "Tryck på uppspelning: replikerna läses av tjänstens färdiga röster.",
     "tipsTitle": "Så får du ett bra resultat",
     "otherTitle": "Andra användningar",
     "items": {
@@ -151,6 +152,7 @@
     "metaTitle": "Om tjänsten",
     "metaDescription": "Vem röstkloningstjänsten är till för, hur den hanterar inspelningar och varför koden är öppen.",
     "title": "Ett enkelt verktyg för tal med din egen röst",
+    "authorTitle": "Vem står bakom tjänsten",
     "sections": [
       { "title": "Vad den gör", "text": "Tjänsten kopierar en röst från en kort inspelning och läser valfri text med den, på originalspråket eller översatt. Det finns en sida, en knapp och ingen kurs att gå först." },
       { "title": "Hur den behandlar din röst", "text": "En röst är en personuppgift, så reglerna är strikta: proven syns bara för ägaren, de tränar ingen modell, och raderat är raderat. Måste en inspelning göras av en partnertjänst frågar vi om lov först." },

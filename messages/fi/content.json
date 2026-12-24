@@ -41,6 +41,7 @@
     "title": "Missä kloonatusta äänestä on apua",
     "lead": "Kuusi työtä, joissa kaiken äänittäminen käsin vie liikaa aikaa, ja neuvoja jokaiseen.",
     "tryIt": "Kokeile omalla äänelläsi",
+    "sceneNote": "Paina toistoa: nämä repliikit puhuvat palvelun valmiit äänet.",
     "tipsTitle": "Näin saat hyvän tuloksen",
     "otherTitle": "Muita käyttökohteita",
     "items": {
@@ -151,6 +152,7 @@
     "metaTitle": "Tietoa palvelusta",
     "metaDescription": "Kenelle äänenkloonauspalvelu on tarkoitettu, miten se käsittelee äänityksiä ja miksi sen koodi on avointa.",
     "title": "Yksinkertainen työkalu puheeseen omalla äänelläsi",
+    "authorTitle": "Kuka palvelun tekee",
     "sections": [
       { "title": "Mitä se tekee", "text": "Palvelu kopioi äänen lyhyestä äänityksestä ja lukee sillä minkä tahansa tekstin alkuperäiskielellä tai käännettynä. On yksi sivu, yksi painike eikä kurssia ennen aloitusta." },
       { "title": "Miten se kohtelee ääntäsi", "text": "Ääni on henkilötieto, joten säännöt ovat tiukat: näytteet näkee vain omistaja, ne eivät kouluta mitään mallia, ja poistaminen on oikeasti poistamista. Jos tallenteen joutuu tekemään kumppanipalvelu, kysymme ensin luvan." },

@@ -41,6 +41,7 @@
     "title": "Der en klonet stemme hjelper",
     "lead": "Seks typer arbeid der det tar for lang tid å ta opp alt for hånd, med råd for hver av dem.",
     "tryIt": "Prøv med din egen stemme",
+    "sceneNote": "Trykk på avspilling: Replikkene er lest av tjenestens ferdige stemmer.",
     "tipsTitle": "Slik får du et godt resultat",
     "otherTitle": "Andre bruksområder",
     "items": {
@@ -151,6 +152,7 @@
     "metaTitle": "Om tjenesten",
     "metaDescription": "Hvem stemmekloningstjenesten er for, hvordan den behandler opptak, og hvorfor koden er åpen.",
     "title": "Et enkelt verktøy for tale med din egen stemme",
+    "authorTitle": "Hvem står bak tjenesten",
     "sections": [
       { "title": "Hva den gjør", "text": "Tjenesten kopierer en stemme fra et kort opptak og leser en hvilken som helst tekst med den, på originalspråket eller oversatt. Det er én side, én knapp og ikke noe kurs å ta først." },
       { "title": "Hvordan den behandler stemmen din", "text": "En stemme er en personopplysning, så reglene er strenge: prøvene er bare synlige for eieren, de trener ingen modell, og slettet betyr slettet. Må et opptak lages av en partnertjeneste, spør vi om lov først." },

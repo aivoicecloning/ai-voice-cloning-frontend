@@ -41,6 +41,7 @@
     "title": "Dove è utile una voce clonata",
     "lead": "Sei tipi di lavoro in cui registrare tutto a mano richiede troppo tempo, con consigli per ciascuno.",
     "tryIt": "Prova con la tua voce",
+    "sceneNote": "Premi play: queste frasi sono pronunciate dalle voci già pronte del servizio.",
     "tipsTitle": "Come ottenere un buon risultato",
     "otherTitle": "Altri utilizzi",
     "items": {
@@ -151,6 +152,7 @@
     "metaTitle": "Informazioni sul servizio",
     "metaDescription": "A chi è rivolto il servizio di clonazione della voce, come tratta le registrazioni e perché il suo codice è aperto.",
     "title": "Uno strumento semplice per parlare con la tua voce",
+    "authorTitle": "Chi c’è dietro il servizio",
     "sections": [
       { "title": "Che cosa fa", "text": "Il servizio copia una voce da una breve registrazione e legge con essa qualsiasi testo, nella lingua originale o tradotto. C’è una pagina, un pulsante e nessun corso da seguire prima." },
       { "title": "Come tratta la tua voce", "text": "La voce è un dato personale, quindi le regole sono severe: i campioni li vede solo il proprietario, non addestrano alcun modello, ed eliminare significa eliminare. Se una registrazione deve essere fatta da un servizio partner, prima chiediamo il permesso." },

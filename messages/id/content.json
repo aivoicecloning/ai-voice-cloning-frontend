@@ -41,6 +41,7 @@
     "title": "Di mana suara hasil kloning membantu",
     "lead": "Enam jenis pekerjaan yang terlalu lama jika semuanya direkam sendiri, dengan saran untuk masing-masing.",
     "tryIt": "Coba dengan suara Anda",
+    "sceneNote": "Tekan putar: kalimat-kalimat ini diucapkan oleh suara siap pakai dari layanan ini.",
     "tipsTitle": "Cara mendapat hasil yang baik",
     "otherTitle": "Kegunaan lain",
     "items": {
@@ -151,6 +152,7 @@
     "metaTitle": "Tentang layanan",
     "metaDescription": "Untuk siapa layanan kloning suara ini, bagaimana rekaman ditangani, dan mengapa kodenya terbuka.",
     "title": "Alat sederhana untuk berbicara dengan suara Anda sendiri",
+    "authorTitle": "Siapa pembuat layanan ini",
     "sections": [
       { "title": "Apa yang dilakukannya", "text": "Layanan ini menyalin suara dari rekaman pendek dan membaca teks apa pun dengannya, dalam bahasa asli atau terjemahan. Hanya ada satu halaman, satu tombol, dan tanpa kursus terlebih dahulu." },
       { "title": "Bagaimana suara Anda diperlakukan", "text": "Suara adalah data pribadi, jadi aturannya ketat: sampel hanya terlihat oleh pemiliknya, tidak melatih model apa pun, dan dihapus berarti benar-benar dihapus. Jika rekaman harus dibuat layanan mitra, kami meminta izin dulu." },

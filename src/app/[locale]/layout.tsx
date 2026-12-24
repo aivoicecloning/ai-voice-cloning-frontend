@@ -14,7 +14,7 @@ import { GoogleOneTap } from "@/features/session/google-one-tap";
 import { SessionProvider } from "@/features/session/session";
 import { directionOf, routing } from "@/i18n/routing";
 import { absoluteUrl } from "@/lib/seo";
-import { site } from "@/lib/site";
+import { author, site } from "@/lib/site";
 import { THEME_KEY } from "@/lib/theme";
 import "../globals.css";
 import icon from "../icon.svg";
@@ -50,7 +50,15 @@ export default async function RootLayout({ children }: LayoutProps<"/[locale]">)
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
       </head>
       <body className="font-sans antialiased">
-        <JsonLd data={{ "@type": "Organization", name: site.name, url: site.url, logo: site.url + icon.src }} />
+        <JsonLd
+          data={{
+            "@type": "Organization",
+            name: site.name,
+            url: site.url,
+            logo: site.url + icon.src,
+            founder: { "@type": "Person", name: author.name, sameAs: author.links.map(({ url }) => url) },
+          }}
+        />
         <JsonLd data={{ "@type": "WebSite", name: site.name, url: absoluteUrl(locale, ""), inLanguage: locale }} />
         <a href="#content" className="sr-only focus:not-sr-only focus:absolute focus:z-30 focus:bg-surface focus:p-3">
           {t("skip")}
