@@ -13,6 +13,7 @@ export const PUBLIC_PATHS = [
   "/about",
   "/privacy",
   "/terms",
+  "/refund",
 ];
 
 const languagePrefix = (locale: Locale) => (locale === routing.defaultLocale ? "" : `/${locale}`);

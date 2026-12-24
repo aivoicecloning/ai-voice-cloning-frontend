@@ -14,7 +14,10 @@
     "source": "Código fuente",
     "menu": "Menú",
     "language": "Idioma",
-    "theme": "Cambiar entre claro y oscuro"
+    "theme": "Cambiar entre claro y oscuro",
+    "refund": "Reembolsos",
+    "cookies": "Configuración de cookies",
+    "optOut": "No vender ni compartir mi información personal"
   },
   "dialog": {
     "close": "Cerrar",
@@ -43,7 +46,9 @@
     "renews": "Se renueva el {date}",
     "worksUntil": "Activa hasta el {date}",
     "cancelSubscription": "Cancelar suscripción",
-    "cancelConfirm": "No se harán más cobros. La suscripción sigue activa hasta el {date}. ¿Quieres cancelarla?"
+    "cancelConfirm": "No se harán más cobros. La suscripción sigue activa hasta el {date}. ¿Quieres cancelarla?",
+    "manageSubscription": "Gestionar suscripción",
+    "contact": "Contactar con soporte"
   },
   "studio": {
     "voices": "Voz",
@@ -150,7 +155,6 @@
     "month": "Mensual",
     "year": "Anual",
     "perMonth": "/ mes",
-    "perYear": "/ año",
     "tokensPerMonth": "{tokens, number} tokens al mes",
     "limitNote": "Cada mes empieza con todos los tokens y los que no uses no se acumulan. La suscripción se renueva sola y puedes cancelarla cuando quieras.",
     "promo": "Código promocional",
@@ -178,7 +182,8 @@
     "events": "Eventos",
     "pages": "Páginas",
     "referrers": "De dónde vienen los visitantes",
-    "empty": "Aún no hay datos"
+    "empty": "Aún no hay datos",
+    "messages": "Mensajes a soporte"
   },
   "errors": {
     "unknown": "Algo ha salido mal. Inténtalo de nuevo.",
@@ -211,6 +216,33 @@
     "external_required": "No se pudo hacer la grabación. Inténtalo más tarde.",
     "promo_refused": "Este código no existe, ha caducado o no sirve para este plan.",
     "promo_not_allowed": "Los códigos promocionales no sirven para este plan.",
-    "already_subscribed": "Ya tienes una suscripción. Cancélala en el menú de la cuenta para elegir otra."
+    "already_subscribed": "Ya tienes una suscripción. Cancélala en el menú de la cuenta para elegir otra.",
+    "support_limit_reached": "Hoy has enviado demasiados mensajes. Inténtalo de nuevo mañana.",
+    "image_invalid": "Adjunta hasta 5 imágenes JPEG, PNG o WebP, de 10 MB como máximo cada una."
+  },
+  "consent": {
+    "title": "Cookies",
+    "text": "Una cookie mantiene tu sesión iniciada. Si aceptas, también contamos las visitas.",
+    "accept": "Aceptar",
+    "decline": "Rechazar",
+    "optedOut": "Listo, tus visitas no se cuentan.",
+    "personalData": "Acepto el tratamiento de mis datos personales según la <link>política de privacidad</link>."
+  },
+  "portal": {
+    "subscriptions": "Suscripciones",
+    "support": "Soporte",
+    "subscriptionsTitle": "Gestión de suscripciones",
+    "none": "No hay suscripciones activas",
+    "noneText": "Cuando te suscribas, tu suscripción aparecerá aquí.",
+    "lead": "Escríbenos y te responderemos por correo.",
+    "subject": "Asunto",
+    "message": "Mensaje",
+    "email": "Correo para la respuesta",
+    "images": "Imágenes",
+    "choose": "Arrastra imágenes aquí o haz clic para elegirlas",
+    "imagesHint": "JPEG, PNG o WebP, hasta 5 archivos de 10 MB cada uno",
+    "remove": "Quitar",
+    "send": "Enviar",
+    "sent": "Gracias, hemos recibido tu mensaje. La respuesta llegará a {email}."
   }
 }

@@ -4,12 +4,12 @@
     "metaDescription": "Anong data ang itinatago ng serbisyo ng voice cloning, sino ang nagpoproseso nito, gaano ito katagal itinatago, at paano ito burahin.",
     "title": "Patakaran sa privacy",
     "sections": [
-      { "title": "Ano ang itinatago namin", "text": "Mga sample ng boses at pangalan ng mga ito, mga tekstong inilagay mo, mga natapos na recording, balanse, at mga pagbili ng token. Kung mag-sign in ka gamit ang Google, natatanggap din namin ang pangalan, email address, at identifier ng account mo. Kung mag-sign in ka gamit ang Telegram, ipinapadala sa amin ng Telegram ang pangalan, identifier ng account, username, at larawan sa profile mo. Sa mga datos na ito, pangalan at identifier ng account lamang ang itinatago namin." },
+      { "title": "Ano ang itinatago namin", "text": "Mga sample ng boses at pangalan ng mga ito, mga tekstong inilagay mo, mga natapos na recording, balanse, at mga pagbili ng token. Kung mag-sign in ka gamit ang Google, natatanggap din namin ang pangalan, email address, at identifier ng account mo. Kung mag-sign in ka gamit ang Telegram, ipinapadala sa amin ng Telegram ang pangalan, identifier ng account, username, at larawan sa profile mo. Sa mga datos na ito, pangalan at identifier ng account lamang ang itinatago namin. Kung susulat ka sa support, itinatabi namin ang mensahe, email address mo at mga naka-attach na larawan." },
       { "title": "Para saan", "text": "Para gawin ang mga recording na hinihiling mo at ipakita sa iyo ang mga ito. Hindi kami nagbebenta ng data, hindi nagpapakita ng patalastas batay dito, at hindi nagsasanay ng mga model sa boses mo." },
       { "title": "Ang boses bilang biometric data", "text": "Sa ilang bansa, itinuturing na biometric data ang sample ng boses. Pinoproseso lang namin ito nang may pahintulot mo, na ibinibigay kapag nagdaragdag ng boses, at para lang gumawa ng pagsasalita. Puwede mong bawiin ang pahintulot sa pamamagitan ng pagbura ng boses." },
       { "title": "Mga partner na serbisyo", "text": "Kung papayagan mo ito sa hiwalay na checkbox, ipinapadala ang sample ng boses at ang teksto sa serbisyo ng pagsasalita ng third party na mas mabilis gumawa ng recording. Kung wala ang pahintulot na ito, hindi ipinapadala ang mga ito, at ginagawa ang mga recording sa mga server na kontrolado namin, na maaaring inuupahan ang ilan. Payment provider ang nag-aasikaso ng mga bayad, at hindi namin nakikita ang numero ng card." },
       { "title": "Gaano katagal itinatago ang data", "text": "Itinatago ang data ng account hanggang burahin mo ito. Binubura pagkatapos ng 30 araw ang mga boses na na-save nang hindi naka-sign in." },
-      { "title": "Estadistika", "text": "Kami mismo ang nagbibilang ng mga pagbisita, nang walang pambilang ng third party. Gumagamit kami ng random na identifier sa browser mo, kasama ang address ng page at pangalan ng site na pinanggalingan mo. Hindi ito nakaugnay sa account mo." },
+      { "title": "Estadistika", "text": "Kami mismo ang nagbibilang ng mga pagbisita, nang walang pambilang ng third party. Gumagamit kami ng random na identifier sa browser mo, kasama ang address ng page at pangalan ng site na pinanggalingan mo. Hindi ito nakaugnay sa account mo. Kung saan kailangan ng batas, nagbibilang lang kami pagkatapos mong pumayag. Puwede mong baguhin ang pinili mo sa “Mga setting ng cookie” sa ibaba ng page." },
       { "title": "Cookies", "text": "Isang cookie ang nagpapanatiling naka-sign in ka, at hindi gagana ang site kung wala ito. Walang cookies para sa patalastas." },
       { "title": "Mga karapatan mo", "text": "Puwede mong pakinggan at i-download ang data mo, burahin ang anumang boses o recording, at burahin ang buong account sa mga setting ng account. Agad na binubura ang mga file." }
     ]
@@ -26,6 +26,17 @@
       { "title": "Mga token at bayad", "text": "Ginagamit ang mga token sa mga character ng teksto mo. Kung mabigo ang recording, kusang ibinabalik ang mga ito. Puwedeng i-refund ang hindi nagamit na package sa loob ng 14 na araw pagkabili. Kusang nagre-renew ang subscription hanggang kanselahin mo ito. Hindi naililipat sa susunod na buwan ang mga hindi nagamit na token nito." },
       { "title": "Kalidad", "text": "Awtomatiko ang paggawa ng pagsasalita at pagsasalin at maaaring may mga mali. Suriin ang recording bago ito ilabas. Ibinibigay ang serbisyo sa kasalukuyan nitong anyo, nang walang garantiya ng tuloy-tuloy na paggana." },
       { "title": "Mga pagbabago", "text": "Maaari naming baguhin ang mga tuntuning ito at ilalathala namin ang bagong bersiyon sa page na ito." }
+    ]
+  },
+  "refund": {
+    "metaTitle": "Patakaran sa refund",
+    "metaDescription": "Kailan mo mababawi ang pera mo, paano kanselahin ang subscription at paano humingi ng refund.",
+    "title": "Patakaran sa refund",
+    "sections": [
+      { "title": "Kailan kami nagbabalik ng pera", "text": "Sa loob ng 14 na araw pagkabayad, kung hindi pa nagamit ang mga token nito. Para ito sa mga subscription at isang beses na package. Nananatili ang mga karapatang ibinibigay sa iyo ng batas." },
+      { "title": "Kung mabigo ang recording", "text": "Kusang bumabalik sa account mo ang mga token nito, hindi mo kailangang sumulat sa amin." },
+      { "title": "Paano kanselahin ang subscription", "text": "Piliin ang “Pamahalaan ang subscription” sa menu ng account, tapos “Kanselahin ang subscription”. Wala nang sisingilin, at gagana ang subscription hanggang matapos ang bayad na panahon." },
+      { "title": "Paano humingi ng refund", "text": "Sumulat sa support mula sa account mo at ibigay ang petsa ng bayad at ang email na ginamit dito. Pagka-refund, inaalis ang mga token ng bayad na iyon at nagtatapos ang na-refund na subscription." }
     ]
   }
 }

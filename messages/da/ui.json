@@ -14,7 +14,10 @@
     "source": "Kildekode",
     "menu": "Menu",
     "language": "Sprog",
-    "theme": "Skift mellem lyst og mørkt"
+    "theme": "Skift mellem lyst og mørkt",
+    "refund": "Refusion",
+    "cookies": "Cookieindstillinger",
+    "optOut": "Sælg eller del ikke mine personoplysninger"
   },
   "dialog": {
     "close": "Luk",
@@ -43,7 +46,9 @@
     "renews": "Fornyes {date}",
     "worksUntil": "Gælder til {date}",
     "cancelSubscription": "Opsig abonnement",
-    "cancelConfirm": "Der trækkes ikke flere penge. Abonnementet gælder til {date}. Vil du opsige det?"
+    "cancelConfirm": "Der trækkes ikke flere penge. Abonnementet gælder til {date}. Vil du opsige det?",
+    "manageSubscription": "Administrer abonnement",
+    "contact": "Kontakt support"
   },
   "studio": {
     "voices": "Stemme",
@@ -150,7 +155,6 @@
     "month": "Månedligt",
     "year": "Årligt",
     "perMonth": "/ måned",
-    "perYear": "/ år",
     "tokensPerMonth": "{tokens, number} tokens om måneden",
     "limitNote": "Hver måned starter med det fulde antal tokens, og ubrugte overføres ikke. Abonnementet fornyes automatisk, og du kan opsige det når som helst.",
     "promo": "Rabatkode",
@@ -178,7 +182,8 @@
     "events": "Hændelser",
     "pages": "Sider",
     "referrers": "Hvor de besøgende kommer fra",
-    "empty": "Ingen data endnu"
+    "empty": "Ingen data endnu",
+    "messages": "Beskeder til support"
   },
   "errors": {
     "unknown": "Noget gik galt. Prøv igen.",
@@ -211,6 +216,33 @@
     "external_required": "Optagelsen kunne ikke laves. Prøv senere.",
     "promo_refused": "Rabatkoden findes ikke, er udløbet eller passer ikke til denne plan.",
     "promo_not_allowed": "Rabatkoder gælder ikke for denne plan.",
-    "already_subscribed": "Du har allerede et abonnement. Opsig det i kontomenuen for at vælge et andet."
+    "already_subscribed": "Du har allerede et abonnement. Opsig det i kontomenuen for at vælge et andet.",
+    "support_limit_reached": "Du har sendt for mange beskeder i dag. Prøv igen i morgen.",
+    "image_invalid": "Vedhæft op til 5 billeder i JPEG, PNG eller WebP på højst 10 MB hver."
+  },
+  "consent": {
+    "title": "Cookies",
+    "text": "Én cookie holder dig logget ind. Hvis du siger ja, tæller vi også besøg.",
+    "accept": "Accepter",
+    "decline": "Afvis",
+    "optedOut": "Færdig, dine besøg tælles ikke.",
+    "personalData": "Jeg accepterer, at mine personoplysninger behandles efter <link>privatlivspolitikken</link>."
+  },
+  "portal": {
+    "subscriptions": "Abonnementer",
+    "support": "Support",
+    "subscriptionsTitle": "Administration af abonnementer",
+    "none": "Ingen aktive abonnementer",
+    "noneText": "Når du tegner et abonnement, vises det her.",
+    "lead": "Skriv til os, så svarer vi på e-mail.",
+    "subject": "Emne",
+    "message": "Besked",
+    "email": "E-mail til svaret",
+    "images": "Billeder",
+    "choose": "Træk billeder hertil, eller klik for at vælge",
+    "imagesHint": "JPEG, PNG eller WebP, op til 5 filer på 10 MB hver",
+    "remove": "Fjern",
+    "send": "Send",
+    "sent": "Tak, vi har modtaget din besked. Svaret kommer til {email}."
   }
 }

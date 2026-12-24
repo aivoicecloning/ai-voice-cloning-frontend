@@ -125,7 +125,7 @@ function watchRequests(page: Page) {
   const seen: string[] = [];
   page.on("request", (request) => {
     const { pathname, search } = new URL(request.url());
-    if (/^\/api\/(?!analytics|.*\/(audio|sample)$)/.test(pathname)) seen.push(`${request.method()} ${pathname.slice(5)}${search}`);
+    if (/^\/api\/(?!analytics|region|.*\/(audio|sample)$)/.test(pathname)) seen.push(`${request.method()} ${pathname.slice(5)}${search}`);
   });
   /** Those since the last time, after the page has become quiet. */
   return async () => {

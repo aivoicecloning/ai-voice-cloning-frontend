@@ -4,12 +4,12 @@
     "metaDescription": "Data apa yang disimpan layanan kloning suara, siapa yang memprosesnya, berapa lama disimpan, dan cara menghapusnya.",
     "title": "Kebijakan privasi",
     "sections": [
-      { "title": "Yang kami simpan", "text": "Sampel suara beserta namanya, teks yang Anda masukkan, rekaman jadi, serta saldo dan pembelian token. Jika Anda masuk dengan Google, kami juga menerima nama, alamat email, dan pengenal akun Anda. Jika Anda masuk dengan Telegram, Telegram mengirimkan nama, pengenal akun, nama pengguna, dan foto profil Anda kepada kami. Dari data tersebut, kami hanya menyimpan nama dan pengenal akun Anda." },
+      { "title": "Yang kami simpan", "text": "Sampel suara beserta namanya, teks yang Anda masukkan, rekaman jadi, serta saldo dan pembelian token. Jika Anda masuk dengan Google, kami juga menerima nama, alamat email, dan pengenal akun Anda. Jika Anda masuk dengan Telegram, Telegram mengirimkan nama, pengenal akun, nama pengguna, dan foto profil Anda kepada kami. Dari data tersebut, kami hanya menyimpan nama dan pengenal akun Anda. Jika Anda menulis ke dukungan, kami menyimpan pesan, alamat email, dan gambar yang dilampirkan." },
       { "title": "Alasannya", "text": "Untuk membuat rekaman yang Anda minta dan menampilkannya kepada Anda. Kami tidak menjual data, tidak menampilkan iklan berdasarkan data itu, dan tidak melatih model dengan suara Anda." },
       { "title": "Suara sebagai data biometrik", "text": "Di beberapa negara, sampel suara dianggap data biometrik. Kami memprosesnya hanya dengan persetujuan Anda, yang diberikan saat menambah suara, dan hanya untuk membuat ucapan. Anda bisa menarik persetujuan dengan menghapus suara itu." },
       { "title": "Layanan mitra", "text": "Jika Anda mengizinkannya lewat kotak centang terpisah, sampel suara dan teks dikirim ke layanan ucapan pihak ketiga yang membuat rekaman lebih cepat. Tanpa izin ini keduanya tidak dikirim, dan rekaman dibuat di server yang kami kendalikan, sebagian mungkin disewa. Pembayaran ditangani penyedia pembayaran, dan kami tidak melihat nomor kartu." },
       { "title": "Berapa lama data disimpan", "text": "Data akun disimpan sampai Anda menghapusnya. Suara yang disimpan tanpa masuk dihapus setelah 30 hari." },
-      { "title": "Statistik", "text": "Kami menghitung kunjungan sendiri, tanpa penghitung pihak ketiga. Untuk itu dipakai pengenal acak di peramban Anda, bersama alamat halaman dan nama situs asal Anda. Pengenal ini tidak dikaitkan dengan akun Anda." },
+      { "title": "Statistik", "text": "Kami menghitung kunjungan sendiri, tanpa penghitung pihak ketiga. Untuk itu dipakai pengenal acak di peramban Anda, bersama alamat halaman dan nama situs asal Anda. Pengenal ini tidak dikaitkan dengan akun Anda. Jika diwajibkan hukum, kami menghitung kunjungan hanya setelah Anda setuju. Pilihan bisa diubah di “Pengaturan kuki” di bagian bawah halaman." },
       { "title": "Kuki", "text": "Satu kuki menjaga Anda tetap masuk, dan situs tidak berfungsi tanpanya. Tidak ada kuki iklan." },
       { "title": "Hak Anda", "text": "Anda bisa mendengarkan dan mengunduh data Anda, menghapus suara atau rekaman apa pun, dan menghapus seluruh akun di pengaturan akun. Berkasnya langsung dihapus." }
     ]
@@ -26,6 +26,17 @@
       { "title": "Token dan pembayaran", "text": "Token dipakai untuk karakter teks Anda. Jika rekaman gagal, token dikembalikan otomatis. Paket yang belum dipakai bisa dikembalikan dananya dalam 14 hari setelah pembelian. Langganan diperpanjang otomatis sampai Anda membatalkannya. Token langganan yang tidak terpakai tidak terbawa ke bulan berikutnya." },
       { "title": "Kualitas", "text": "Pembuatan ucapan dan terjemahan berjalan otomatis dan bisa mengandung kesalahan. Periksa rekaman sebelum menerbitkannya. Layanan disediakan apa adanya, tanpa jaminan berjalan tanpa gangguan." },
       { "title": "Perubahan", "text": "Kami bisa mengubah ketentuan ini dan akan menerbitkan versi barunya di halaman ini." }
+    ]
+  },
+  "refund": {
+    "metaTitle": "Kebijakan pengembalian dana",
+    "metaDescription": "Kapan uang Anda bisa kembali, cara membatalkan langganan, dan cara meminta pengembalian dana.",
+    "title": "Kebijakan pengembalian dana",
+    "sections": [
+      { "title": "Kapan kami mengembalikan uang", "text": "Dalam 14 hari setelah pembayaran, jika tokennya belum dipakai. Ini berlaku untuk langganan dan paket sekali bayar. Hak yang diberikan hukum kepada Anda tetap berlaku." },
+      { "title": "Jika rekaman gagal", "text": "Tokennya kembali ke akun Anda secara otomatis, Anda tidak perlu menulis kepada kami." },
+      { "title": "Cara membatalkan langganan", "text": "Pilih “Kelola langganan” di menu akun, lalu “Batalkan langganan”. Tidak ada lagi tagihan, dan langganan berlaku sampai akhir masa yang sudah dibayar." },
+      { "title": "Cara meminta pengembalian dana", "text": "Tulis ke dukungan dari akun Anda, sebutkan tanggal pembayaran dan alamat email yang dipakai. Setelah dana dikembalikan, token dari pembayaran itu dihapus dan langganannya berakhir." }
     ]
   }
 }

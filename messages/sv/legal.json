@@ -4,12 +4,12 @@
     "metaDescription": "Vilka data röstkloningstjänsten lagrar, vem som behandlar dem, hur länge de sparas och hur du raderar dem.",
     "title": "Integritetspolicy",
     "sections": [
-      { "title": "Vad vi lagrar", "text": "Röstprov och deras namn, texterna du skriver, färdiga inspelningar samt saldo och köp av tokens. Om du loggar in med Google får vi också ditt namn, din e-postadress och ditt konto-id. Om du loggar in med Telegram skickar Telegram ditt namn, ditt konto-id, ditt användarnamn och din profilbild till oss. Av dessa uppgifter lagrar vi bara namnet och konto-id:t." },
+      { "title": "Vad vi lagrar", "text": "Röstprov och deras namn, texterna du skriver, färdiga inspelningar samt saldo och köp av tokens. Om du loggar in med Google får vi också ditt namn, din e-postadress och ditt konto-id. Om du loggar in med Telegram skickar Telegram ditt namn, ditt konto-id, ditt användarnamn och din profilbild till oss. Av dessa uppgifter lagrar vi bara namnet och konto-id:t. Om du skriver till support sparar vi ditt meddelande, din e-postadress och de bifogade bilderna." },
       { "title": "Varför", "text": "För att göra de inspelningar du ber om och visa dem för dig. Vi säljer inte data, visar inte reklam som bygger på dem och tränar inte modeller på din röst." },
       { "title": "Röst som biometriska data", "text": "I vissa länder räknas ett röstprov som biometriska data. Vi behandlar det bara med ditt samtycke, som du ger när du lägger till en röst, och bara för syntes. Du kan återkalla samtycket genom att radera rösten." },
       { "title": "Partnertjänster", "text": "Om du tillåter det med den särskilda kryssrutan skickas röstprovet och texten till en extern taltjänst som gör inspelningen snabbare. Utan tillåtelsen skickas de inte, och inspelningen görs på servrar som vi kontrollerar, varav några kan vara hyrda. Betalningar sköts av en betalningsleverantör, och vi ser inte kortnummer." },
       { "title": "Hur länge data sparas", "text": "Kontots data sparas tills du raderar dem. En röst som sparats utan inloggning raderas efter 30 dagar." },
-      { "title": "Statistik", "text": "Vi räknar besök själva, utan räknare från tredje part. Till det används en slumpmässig identifierare i din webbläsare, sidans adress och namnet på webbplatsen du kom från. Den är inte kopplad till ditt konto." },
+      { "title": "Statistik", "text": "Vi räknar besök själva, utan räknare från tredje part. Till det används en slumpmässig identifierare i din webbläsare, sidans adress och namnet på webbplatsen du kom från. Den är inte kopplad till ditt konto. Där lagen kräver det räknar vi först när du har godkänt. Du kan ändra ditt val under ”Inställningar för kakor” längst ned på sidan." },
       { "title": "Kakor", "text": "En kaka håller dig inloggad, och webbplatsen fungerar inte utan den. Det finns inga reklamkakor." },
       { "title": "Dina rättigheter", "text": "Du kan lyssna på och ladda ner dina data, radera valfri röst eller inspelning och radera hela kontot i kontoinställningarna. Filerna raderas direkt." }
     ]
@@ -26,6 +26,17 @@
       { "title": "Tokens och betalning", "text": "Tokens används för tecknen i din text. Misslyckas en inspelning återlämnas de automatiskt. Oanvända paket kan återbetalas inom 14 dagar från köpet. Ett abonnemang förnyas automatiskt tills du säger upp det. Dess oanvända tokens följer inte med till nästa månad." },
       { "title": "Kvalitet", "text": "Syntes och översättning sker automatiskt och kan innehålla fel. Kontrollera inspelningarna innan du publicerar dem. Tjänsten tillhandahålls i befintligt skick, utan garanti för avbrottsfri drift." },
       { "title": "Ändringar", "text": "Vi kan ändra villkoren och publicerar i så fall den nya versionen på den här sidan." }
+    ]
+  },
+  "refund": {
+    "metaTitle": "Återbetalningspolicy",
+    "metaDescription": "När du kan få pengarna tillbaka, hur du säger upp ett abonnemang och hur du ber om återbetalning.",
+    "title": "Återbetalningspolicy",
+    "sections": [
+      { "title": "När vi betalar tillbaka", "text": "Inom 14 dagar från betalningen, om dess tokens inte har använts. Det gäller både abonnemang och engångspaket. Dina rättigheter enligt lag gäller fortfarande." },
+      { "title": "Om en inspelning misslyckas", "text": "Dess tokens kommer automatiskt tillbaka till ditt konto, du behöver inte skriva till oss." },
+      { "title": "Så säger du upp ett abonnemang", "text": "Välj ”Hantera abonnemang” i kontomenyn och sedan ”Säg upp abonnemang”. Inga fler betalningar dras, och abonnemanget fungerar till slutet av den betalda perioden." },
+      { "title": "Så ber du om återbetalning", "text": "Skriv till support från ditt konto och ange betalningsdatum och den e-postadress du betalade med. Efter återbetalningen tas betalningens tokens bort, och ett återbetalat abonnemang upphör." }
     ]
   }
 }

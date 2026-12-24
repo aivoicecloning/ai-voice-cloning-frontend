@@ -14,7 +14,10 @@
     "source": "Mã nguồn",
     "menu": "Menu",
     "language": "Ngôn ngữ",
-    "theme": "Đổi giao diện sáng hoặc tối"
+    "theme": "Đổi giao diện sáng hoặc tối",
+    "refund": "Hoàn tiền",
+    "cookies": "Cài đặt cookie",
+    "optOut": "Không bán hoặc chia sẻ thông tin cá nhân của tôi"
   },
   "dialog": {
     "close": "Đóng",
@@ -43,7 +46,9 @@
     "renews": "Gia hạn vào {date}",
     "worksUntil": "Dùng được đến {date}",
     "cancelSubscription": "Hủy đăng ký",
-    "cancelConfirm": "Sẽ không thu thêm tiền. Gói đăng ký dùng được đến {date}. Hủy gói này?"
+    "cancelConfirm": "Sẽ không thu thêm tiền. Gói đăng ký dùng được đến {date}. Hủy gói này?",
+    "manageSubscription": "Quản lý gói đăng ký",
+    "contact": "Liên hệ hỗ trợ"
   },
   "studio": {
     "voices": "Giọng nói",
@@ -150,7 +155,6 @@
     "month": "Hàng tháng",
     "year": "Hàng năm",
     "perMonth": "/ tháng",
-    "perYear": "/ năm",
     "tokensPerMonth": "{tokens, number} token mỗi tháng",
     "limitNote": "Mỗi tháng bắt đầu với đủ số token, phần chưa dùng không chuyển sang tháng sau. Gói đăng ký tự gia hạn và bạn có thể hủy bất cứ lúc nào.",
     "promo": "Mã khuyến mãi",
@@ -178,7 +182,8 @@
     "events": "Sự kiện",
     "pages": "Trang",
     "referrers": "Khách đến từ đâu",
-    "empty": "Chưa có dữ liệu"
+    "empty": "Chưa có dữ liệu",
+    "messages": "Tin nhắn hỗ trợ"
   },
   "errors": {
     "unknown": "Đã xảy ra lỗi. Vui lòng thử lại.",
@@ -211,6 +216,33 @@
     "external_required": "Không tạo được bản ghi. Hãy thử lại sau.",
     "promo_refused": "Mã khuyến mãi này không tồn tại, đã hết hạn hoặc không dùng được cho gói này.",
     "promo_not_allowed": "Mã khuyến mãi không áp dụng cho gói này.",
-    "already_subscribed": "Bạn đã có gói đăng ký. Hãy hủy trong menu tài khoản để chọn gói khác."
+    "already_subscribed": "Bạn đã có gói đăng ký. Hãy hủy trong menu tài khoản để chọn gói khác.",
+    "support_limit_reached": "Hôm nay bạn đã gửi quá nhiều tin nhắn. Hãy thử lại vào ngày mai.",
+    "image_invalid": "Đính kèm tối đa 5 hình JPEG, PNG hoặc WebP, mỗi hình không quá 10 MB."
+  },
+  "consent": {
+    "title": "Cookie",
+    "text": "Một cookie giúp bạn luôn đăng nhập. Nếu bạn đồng ý, chúng tôi cũng đếm lượt truy cập.",
+    "accept": "Đồng ý",
+    "decline": "Từ chối",
+    "optedOut": "Xong, lượt truy cập của bạn không được đếm.",
+    "personalData": "Tôi đồng ý cho xử lý dữ liệu cá nhân của mình theo <link>chính sách quyền riêng tư</link>."
+  },
+  "portal": {
+    "subscriptions": "Gói đăng ký",
+    "support": "Hỗ trợ",
+    "subscriptionsTitle": "Quản lý gói đăng ký",
+    "none": "Không có gói đăng ký nào đang hoạt động",
+    "noneText": "Khi bạn đăng ký, gói của bạn sẽ hiện ở đây.",
+    "lead": "Hãy viết cho chúng tôi, chúng tôi sẽ trả lời qua email.",
+    "subject": "Chủ đề",
+    "message": "Nội dung",
+    "email": "Email nhận trả lời",
+    "images": "Hình ảnh",
+    "choose": "Thả hình ảnh vào đây hoặc nhấp để chọn",
+    "imagesHint": "JPEG, PNG hoặc WebP, tối đa 5 tệp, mỗi tệp 10 MB",
+    "remove": "Bỏ",
+    "send": "Gửi",
+    "sent": "Cảm ơn bạn, chúng tôi đã nhận được tin nhắn. Câu trả lời sẽ được gửi đến {email}."
   }
 }

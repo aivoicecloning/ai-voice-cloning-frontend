@@ -4,12 +4,12 @@
     "metaDescription": "Data ambayo huduma ya kunakili sauti huhifadhi, nani huishughulikia, huhifadhiwa kwa muda gani na jinsi ya kuifuta.",
     "title": "Sera ya faragha",
     "sections": [
-      { "title": "Tunachohifadhi", "text": "Sampuli za sauti na majina yake, maandishi unayoweka, rekodi zilizokamilika, salio na manunuzi ya tokeni. Ukiingia kwa Google, pia tunapokea jina, anwani ya barua pepe na kitambulisho cha akaunti yako. Ukiingia kwa Telegram, Telegram hututumia jina lako, kitambulisho cha akaunti, jina la mtumiaji na picha ya wasifu. Kati ya taarifa hizi, tunahifadhi jina na kitambulisho cha akaunti pekee." },
+      { "title": "Tunachohifadhi", "text": "Sampuli za sauti na majina yake, maandishi unayoweka, rekodi zilizokamilika, salio na manunuzi ya tokeni. Ukiingia kwa Google, pia tunapokea jina, anwani ya barua pepe na kitambulisho cha akaunti yako. Ukiingia kwa Telegram, Telegram hututumia jina lako, kitambulisho cha akaunti, jina la mtumiaji na picha ya wasifu. Kati ya taarifa hizi, tunahifadhi jina na kitambulisho cha akaunti pekee. Ukiandikia msaada, tunahifadhi ujumbe wako, barua pepe yako na picha ulizoambatisha." },
       { "title": "Kwa nini", "text": "Ili kutengeneza rekodi unazoomba na kukuonyesha. Hatuuzi data, hatuonyeshi matangazo kulingana nayo na hatufunzi modeli kwa sauti yako." },
       { "title": "Sauti kama data ya kibayometriki", "text": "Katika baadhi ya nchi, sampuli ya sauti huchukuliwa kuwa data ya kibayometriki. Tunaishughulikia kwa idhini yako tu, unayoitoa unapoongeza sauti, na kwa ajili ya kutengeneza usemi tu. Unaweza kuondoa idhini kwa kufuta sauti hiyo." },
       { "title": "Huduma washirika", "text": "Ukiruhusu kwa kisanduku tofauti cha kuteua, sampuli ya sauti na maandishi hutumwa kwa huduma ya usemi ya mtu wa tatu inayotengeneza rekodi haraka zaidi. Bila ruhusa hii hazitumwi, na rekodi hutengenezwa kwenye seva tunazozidhibiti, ambazo baadhi zinaweza kuwa za kukodi. Malipo hushughulikiwa na mtoa huduma wa malipo, na hatuoni namba ya kadi." },
       { "title": "Data huhifadhiwa kwa muda gani", "text": "Data ya akaunti huhifadhiwa hadi utakapoifuta. Sauti zilizohifadhiwa bila kuingia hufutwa baada ya siku 30." },
-      { "title": "Takwimu", "text": "Tunahesabu ziara wenyewe, bila vihesabu vya watu wengine. Kwa hilo tunatumia kitambulisho cha nasibu kwenye kivinjari chako, pamoja na anwani ya ukurasa na jina la tovuti uliyotoka. Hakihusishwi na akaunti yako." },
+      { "title": "Takwimu", "text": "Tunahesabu ziara wenyewe, bila vihesabu vya watu wengine. Kwa hilo tunatumia kitambulisho cha nasibu kwenye kivinjari chako, pamoja na anwani ya ukurasa na jina la tovuti uliyotoka. Hakihusishwi na akaunti yako. Pale sheria inapotaka, tunahesabu baada ya wewe kukubali tu. Unaweza kubadilisha chaguo lako kwenye “Mipangilio ya vidakuzi” chini ya ukurasa." },
       { "title": "Vidakuzi", "text": "Kidakuzi kimoja hukuweka ukiwa umeingia, na tovuti haifanyi kazi bila hicho. Hakuna vidakuzi vya matangazo." },
       { "title": "Haki zako", "text": "Unaweza kusikiliza na kupakua data yako, kufuta sauti au rekodi yoyote na kufuta akaunti nzima kwenye mipangilio ya akaunti. Faili hufutwa mara moja." }
     ]
@@ -26,6 +26,17 @@
       { "title": "Tokeni na malipo", "text": "Tokeni hutumika kwa herufi za maandishi yako. Rekodi ikishindikana, hurudishwa zenyewe. Kifurushi ambacho hakijatumika kinaweza kurudishiwa pesa ndani ya siku 14 baada ya kununua. Usajili hujirudia wenyewe hadi uusitishe. Tokeni za usajili ambazo hazikutumika haziendi mwezi unaofuata." },
       { "title": "Ubora", "text": "Utengenezaji wa usemi na tafsiri hufanyika kiotomatiki na unaweza kuwa na makosa. Kagua rekodi kabla ya kuichapisha. Huduma hutolewa kama ilivyo, bila dhamana ya kufanya kazi bila kukatizwa." },
       { "title": "Mabadiliko", "text": "Tunaweza kubadilisha masharti haya na tutachapisha toleo jipya kwenye ukurasa huu." }
+    ]
+  },
+  "refund": {
+    "metaTitle": "Sera ya kurudisha pesa",
+    "metaDescription": "Wakati unaweza kurudishiwa pesa, jinsi ya kusitisha usajili na jinsi ya kuomba kurudishiwa.",
+    "title": "Sera ya kurudisha pesa",
+    "sections": [
+      { "title": "Wakati tunarudisha pesa", "text": "Ndani ya siku 14 baada ya malipo, ikiwa tokeni zake hazijatumika. Hii inahusu usajili na vifurushi vya malipo ya mara moja. Haki unazopewa na sheria zinabaki." },
+      { "title": "Rekodi ikishindikana", "text": "Tokeni zake hurudi kwenye akaunti yako zenyewe, huhitaji kutuandikia." },
+      { "title": "Jinsi ya kusitisha usajili", "text": "Chagua “Dhibiti usajili” kwenye menyu ya akaunti, kisha “Sitisha usajili”. Hakuna malipo mengine yatakayokatwa, na usajili utafanya kazi hadi mwisho wa muda uliolipiwa." },
+      { "title": "Jinsi ya kuomba kurudishiwa pesa", "text": "Andikia msaada kutoka kwenye akaunti yako, utaje tarehe ya malipo na barua pepe uliyotumia. Baada ya kurudishiwa, tokeni za malipo hayo huondolewa na usajili uliorudishiwa pesa huisha." }
     ]
   }
 }

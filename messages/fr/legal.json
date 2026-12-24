@@ -4,12 +4,12 @@
     "metaDescription": "Quelles données le service de clonage de voix conserve, qui les traite, combien de temps elles sont gardées et comment les supprimer.",
     "title": "Politique de confidentialité",
     "sections": [
-      { "title": "Ce que nous conservons", "text": "Les échantillons de voix et leurs noms, les textes que vous saisissez, les enregistrements terminés, ainsi que le solde et les achats de jetons. Si vous vous connectez avec Google, nous recevons aussi votre nom, votre adresse e-mail et l’identifiant de votre compte. Si vous vous connectez avec Telegram, Telegram nous transmet votre nom, l’identifiant de votre compte, votre nom d’utilisateur et votre photo de profil. Parmi ces données, nous ne conservons que votre nom et l’identifiant de votre compte." },
+      { "title": "Ce que nous conservons", "text": "Les échantillons de voix et leurs noms, les textes que vous saisissez, les enregistrements terminés, ainsi que le solde et les achats de jetons. Si vous vous connectez avec Google, nous recevons aussi votre nom, votre adresse e-mail et l’identifiant de votre compte. Si vous vous connectez avec Telegram, Telegram nous transmet votre nom, l’identifiant de votre compte, votre nom d’utilisateur et votre photo de profil. Parmi ces données, nous ne conservons que votre nom et l’identifiant de votre compte. Si vous écrivez à l’assistance, nous conservons votre message, votre adresse e-mail et les images jointes." },
       { "title": "Pourquoi", "text": "Pour faire les enregistrements que vous demandez et vous les montrer. Nous ne vendons pas de données, n’affichons pas de publicité fondée sur elles et n’entraînons pas de modèles sur votre voix." },
       { "title": "La voix comme donnée biométrique", "text": "Dans certains pays, un échantillon de voix est considéré comme une donnée biométrique. Nous ne le traitons qu’avec votre consentement, donné lors de l’ajout d’une voix, et uniquement pour la synthèse. Vous pouvez retirer ce consentement en supprimant la voix." },
       { "title": "Services partenaires", "text": "Si vous l’autorisez avec la case prévue à cet effet, l’échantillon de voix et le texte sont envoyés à un service vocal tiers, qui fait l’enregistrement plus vite. Sans cette autorisation, ils ne sont pas envoyés, et l’enregistrement est fait sur des serveurs que nous contrôlons, dont certains peuvent être loués. Les paiements sont traités par un prestataire de paiement, et nous ne voyons pas les numéros de carte." },
       { "title": "Durée de conservation", "text": "Les données d’un compte sont conservées jusqu’à ce que vous les supprimiez. Une voix enregistrée sans connexion est supprimée au bout de 30 jours." },
-      { "title": "Statistiques", "text": "Nous comptons les visites nous-mêmes, sans compteur tiers. Nous utilisons pour cela un identifiant aléatoire dans votre navigateur, l’adresse de la page et le nom du site d’où vous venez. Il n’est pas lié à votre compte." },
+      { "title": "Statistiques", "text": "Nous comptons les visites nous-mêmes, sans compteur tiers. Nous utilisons pour cela un identifiant aléatoire dans votre navigateur, l’adresse de la page et le nom du site d’où vous venez. Il n’est pas lié à votre compte. Là où la loi l’exige, nous ne comptons les visites qu’après votre accord. Vous pouvez changer d’avis dans « Paramètres des cookies », en bas de la page." },
       { "title": "Cookies", "text": "Un cookie vous garde connecté, et le site ne fonctionne pas sans lui. Il n’y a pas de cookies publicitaires." },
       { "title": "Vos droits", "text": "Vous pouvez écouter et télécharger vos données, supprimer toute voix ou tout enregistrement, et supprimer le compte entier dans les paramètres du compte. Les fichiers sont supprimés immédiatement." }
     ]
@@ -26,6 +26,17 @@
       { "title": "Jetons et paiement", "text": "Les jetons sont dépensés pour les caractères de votre texte. Si un enregistrement échoue, ils sont rendus automatiquement. Les forfaits non utilisés peuvent être remboursés dans les 14 jours suivant l’achat. L’abonnement se renouvelle automatiquement jusqu’à sa résiliation. Ses jetons non utilisés ne sont pas reportés au mois suivant." },
       { "title": "Qualité", "text": "La synthèse et la traduction sont automatiques et peuvent contenir des erreurs. Vérifiez les enregistrements avant de les publier. Le service est fourni tel quel, sans garantie de fonctionnement ininterrompu." },
       { "title": "Modifications", "text": "Nous pouvons modifier ces conditions et publierons la nouvelle version sur cette page." }
+    ]
+  },
+  "refund": {
+    "metaTitle": "Politique de remboursement",
+    "metaDescription": "Quand vous pouvez être remboursé, comment résilier un abonnement et comment demander un remboursement.",
+    "title": "Politique de remboursement",
+    "sections": [
+      { "title": "Quand nous remboursons", "text": "Dans les 14 jours suivant le paiement, si ses jetons n’ont pas été utilisés. Cela vaut pour les abonnements et les forfaits à paiement unique. Les droits que la loi vous accorde restent valables." },
+      { "title": "Si un enregistrement échoue", "text": "Ses jetons reviennent automatiquement sur votre compte, vous n’avez pas à nous écrire." },
+      { "title": "Comment résilier un abonnement", "text": "Choisissez « Gérer l’abonnement » dans le menu du compte, puis « Résilier l’abonnement ». Plus rien ne sera prélevé et l’abonnement reste valable jusqu’à la fin de la période payée." },
+      { "title": "Comment demander un remboursement", "text": "Écrivez à l’assistance depuis votre compte en indiquant la date du paiement et l’adresse e-mail utilisée. Après le remboursement, les jetons de ce paiement sont retirés et l’abonnement remboursé prend fin." }
     ]
   }
 }

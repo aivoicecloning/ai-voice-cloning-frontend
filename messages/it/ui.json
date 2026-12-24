@@ -14,7 +14,10 @@
     "source": "Codice sorgente",
     "menu": "Menu",
     "language": "Lingua",
-    "theme": "Passa dal chiaro allo scuro"
+    "theme": "Passa dal chiaro allo scuro",
+    "refund": "Rimborsi",
+    "cookies": "Impostazioni cookie",
+    "optOut": "Non vendere né condividere le mie informazioni personali"
   },
   "dialog": {
     "close": "Chiudi",
@@ -43,7 +46,9 @@
     "renews": "Si rinnova il {date}",
     "worksUntil": "Attivo fino al {date}",
     "cancelSubscription": "Disdici abbonamento",
-    "cancelConfirm": "Non ci saranno altri addebiti. L’abbonamento resta attivo fino al {date}. Vuoi disdirlo?"
+    "cancelConfirm": "Non ci saranno altri addebiti. L’abbonamento resta attivo fino al {date}. Vuoi disdirlo?",
+    "manageSubscription": "Gestisci abbonamento",
+    "contact": "Contatta l’assistenza"
   },
   "studio": {
     "voices": "Voce",
@@ -150,7 +155,6 @@
     "month": "Mensile",
     "year": "Annuale",
     "perMonth": "/ mese",
-    "perYear": "/ anno",
     "tokensPerMonth": "{tokens, number} token al mese",
     "limitNote": "Ogni mese inizia con tutti i token, quelli non usati non si accumulano. L’abbonamento si rinnova da solo e puoi disdirlo in qualsiasi momento.",
     "promo": "Codice promozionale",
@@ -178,7 +182,8 @@
     "events": "Eventi",
     "pages": "Pagine",
     "referrers": "Da dove arrivano i visitatori",
-    "empty": "Ancora nessun dato"
+    "empty": "Ancora nessun dato",
+    "messages": "Messaggi all’assistenza"
   },
   "errors": {
     "unknown": "Qualcosa è andato storto. Riprova.",
@@ -211,6 +216,33 @@
     "external_required": "Impossibile creare la registrazione. Riprova più tardi.",
     "promo_refused": "Questo codice non esiste, è scaduto o non vale per questo piano.",
     "promo_not_allowed": "I codici promozionali non valgono per questo piano.",
-    "already_subscribed": "Hai già un abbonamento. Disdicilo nel menu dell’account per sceglierne un altro."
+    "already_subscribed": "Hai già un abbonamento. Disdicilo nel menu dell’account per sceglierne un altro.",
+    "support_limit_reached": "Oggi hai inviato troppi messaggi. Riprova domani.",
+    "image_invalid": "Allega fino a 5 immagini JPEG, PNG o WebP, di massimo 10 MB ciascuna."
+  },
+  "consent": {
+    "title": "Cookie",
+    "text": "Un cookie ti mantiene connesso. Se accetti, contiamo anche le visite.",
+    "accept": "Accetta",
+    "decline": "Rifiuta",
+    "optedOut": "Fatto, le tue visite non vengono contate.",
+    "personalData": "Acconsento al trattamento dei miei dati personali secondo l’<link>informativa sulla privacy</link>."
+  },
+  "portal": {
+    "subscriptions": "Abbonamenti",
+    "support": "Assistenza",
+    "subscriptionsTitle": "Gestione abbonamenti",
+    "none": "Nessun abbonamento attivo",
+    "noneText": "Quando ti abboni, il tuo abbonamento compare qui.",
+    "lead": "Scrivici, ti risponderemo via email.",
+    "subject": "Oggetto",
+    "message": "Messaggio",
+    "email": "Email per la risposta",
+    "images": "Immagini",
+    "choose": "Trascina qui le immagini o fai clic per sceglierle",
+    "imagesHint": "JPEG, PNG o WebP, fino a 5 file da 10 MB ciascuno",
+    "remove": "Rimuovi",
+    "send": "Invia",
+    "sent": "Grazie, abbiamo ricevuto il tuo messaggio. La risposta arriverà a {email}."
   }
 }

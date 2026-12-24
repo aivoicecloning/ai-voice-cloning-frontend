@@ -14,7 +14,10 @@
     "source": "Kildekode",
     "menu": "Meny",
     "language": "Språk",
-    "theme": "Bytt mellom lyst og mørkt"
+    "theme": "Bytt mellom lyst og mørkt",
+    "refund": "Refusjon",
+    "cookies": "Innstillinger for informasjonskapsler",
+    "optOut": "Ikke selg eller del personopplysningene mine"
   },
   "dialog": {
     "close": "Lukk",
@@ -43,7 +46,9 @@
     "renews": "Fornyes {date}",
     "worksUntil": "Gjelder til {date}",
     "cancelSubscription": "Si opp abonnement",
-    "cancelConfirm": "Det trekkes ikke flere betalinger. Abonnementet gjelder til {date}. Vil du si det opp?"
+    "cancelConfirm": "Det trekkes ikke flere betalinger. Abonnementet gjelder til {date}. Vil du si det opp?",
+    "manageSubscription": "Administrer abonnement",
+    "contact": "Kontakt support"
   },
   "studio": {
     "voices": "Stemme",
@@ -150,7 +155,6 @@
     "month": "Månedlig",
     "year": "Årlig",
     "perMonth": "/ måned",
-    "perYear": "/ år",
     "tokensPerMonth": "{tokens, number} tokens i måneden",
     "limitNote": "Hver måned starter med fullt antall tokens, og ubrukte overføres ikke. Abonnementet fornyes automatisk, og du kan si det opp når som helst.",
     "promo": "Rabattkode",
@@ -178,7 +182,8 @@
     "events": "Hendelser",
     "pages": "Sider",
     "referrers": "Hvor de besøkende kommer fra",
-    "empty": "Ingen data ennå"
+    "empty": "Ingen data ennå",
+    "messages": "Meldinger til support"
   },
   "errors": {
     "unknown": "Noe gikk galt. Prøv igjen.",
@@ -211,6 +216,33 @@
     "external_required": "Opptaket kunne ikke lages. Prøv senere.",
     "promo_refused": "Rabattkoden finnes ikke, er utløpt eller passer ikke til denne planen.",
     "promo_not_allowed": "Rabattkoder gjelder ikke for denne planen.",
-    "already_subscribed": "Du har allerede et abonnement. Si det opp i kontomenyen for å velge et annet."
+    "already_subscribed": "Du har allerede et abonnement. Si det opp i kontomenyen for å velge et annet.",
+    "support_limit_reached": "Du har sendt for mange meldinger i dag. Prøv igjen i morgen.",
+    "image_invalid": "Legg ved opptil 5 bilder i JPEG, PNG eller WebP på høyst 10 MB hver."
+  },
+  "consent": {
+    "title": "Informasjonskapsler",
+    "text": "Én informasjonskapsel holder deg innlogget. Hvis du godtar, teller vi også besøk.",
+    "accept": "Godta",
+    "decline": "Avslå",
+    "optedOut": "Ferdig, besøkene dine telles ikke.",
+    "personalData": "Jeg godtar at personopplysningene mine behandles etter <link>personvernerklæringen</link>."
+  },
+  "portal": {
+    "subscriptions": "Abonnementer",
+    "support": "Support",
+    "subscriptionsTitle": "Administrasjon av abonnementer",
+    "none": "Ingen aktive abonnementer",
+    "noneText": "Når du tegner et abonnement, vises det her.",
+    "lead": "Skriv til oss, så svarer vi på e-post.",
+    "subject": "Emne",
+    "message": "Melding",
+    "email": "E-post for svaret",
+    "images": "Bilder",
+    "choose": "Slipp bilder her eller klikk for å velge",
+    "imagesHint": "JPEG, PNG eller WebP, opptil 5 filer på 10 MB hver",
+    "remove": "Fjern",
+    "send": "Send",
+    "sent": "Takk, vi har mottatt meldingen din. Svaret kommer til {email}."
   }
 }

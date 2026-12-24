@@ -142,6 +142,16 @@ export type AnalyticsSummary = {
   referrers: NamedCount[];
 };
 
+export type SupportMessage = {
+  id: string;
+  email: string;
+  subject: string;
+  text: string;
+  /** How many there are. */
+  images: number;
+  createdAt: string;
+};
+
 export class ApiError extends Error {
   /** The code selects the text in messages/<locale>/ui.json, section "errors". */
   constructor(readonly code: string) {
@@ -239,6 +249,14 @@ export const api = {
   confirmTestPayment: (orderId: string) => request<null>("POST", `billing/orders/${orderId}/test-payment`),
   /** Stops the payments. The tokens stay until the end of the paid time. */
   cancelSubscription: () => request<null>("DELETE", "billing/subscription"),
+
+  /** With "subject", "message", "images" and, when the account has no address, "email". */
+  sendSupportMessage: (form: FormData) => request<null>("POST", "support", form),
+  getSupportMessages: () => request<SupportMessage[]>("GET", "support"),
+  supportImageUrl: (id: string, index: number) => `/api/support/${id}/images/${index}`,
+
+  /** Two letters, or null when it is not known. */
+  getRegion: () => request<{ country: string | null }>("GET", "region"),
 
   getAnalytics: (days: number) => request<AnalyticsSummary>("GET", `analytics/summary?days=${days}`),
 };

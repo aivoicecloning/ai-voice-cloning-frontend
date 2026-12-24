@@ -8,6 +8,7 @@ import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
 import { JsonLd } from "@/components/json-ld";
 
+import { ConsentBar } from "@/features/consent/consent-bar";
 import { PageViews } from "@/features/analytics/page-views";
 import { PaymentReturn } from "@/features/pricing/payment-return";
 import { PaywallProvider } from "@/features/pricing/paywall-provider";
@@ -47,7 +48,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[locale]">)
   const locale = await getLocale();
   const t = await getTranslations("nav");
   // Only the texts of interactive parts are sent to the browser.
-  const { account, admin, dialog, errors, nav, newVoice, pricing, projects, signIn, studio } = await getMessages();
+  const { account, admin, consent, dialog, errors, nav, newVoice, portal, pricing, projects, signIn, studio } = await getMessages();
 
   return (
     <html lang={locale} dir={directionOf(locale)} className={onest.variable} suppressHydrationWarning>
@@ -69,7 +70,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[locale]">)
         <a href="#content" className="sr-only focus:not-sr-only focus:absolute focus:z-30 focus:bg-surface focus:p-3">
           {t("skip")}
         </a>
-        <NextIntlClientProvider messages={{ account, admin, dialog, errors, nav, newVoice, pricing, projects, signIn, studio }}>
+        <NextIntlClientProvider messages={{ account, admin, consent, dialog, errors, nav, newVoice, portal, pricing, projects, signIn, studio }}>
           <QueryProvider>
             <SessionProvider>
               <PaywallProvider>
@@ -84,6 +85,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[locale]">)
           </QueryProvider>
           <Footer />
           <PageViews />
+          <ConsentBar />
           <EarlyPress />
         </NextIntlClientProvider>
       </body>

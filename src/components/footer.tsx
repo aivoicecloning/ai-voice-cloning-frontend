@@ -1,4 +1,5 @@
 import { useTranslations } from "next-intl";
+import { ConsentLinks } from "@/features/consent/consent-links";
 import { Link } from "@/i18n/navigation";
 import { site } from "@/lib/site";
 import { USE_CASES } from "@/lib/use-cases";
@@ -10,6 +11,7 @@ const PAGES = [
   { key: "about", href: "/about" },
   { key: "privacy", href: "/privacy" },
   { key: "terms", href: "/terms" },
+  { key: "refund", href: "/refund" },
 ] as const;
 
 export function Footer() {
@@ -52,6 +54,7 @@ export function Footer() {
               </Link>
             </li>
           ))}
+          <ConsentLinks className={text} />
         </ul>
       </div>
     </footer>

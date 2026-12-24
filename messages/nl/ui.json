@@ -14,7 +14,10 @@
     "source": "Broncode",
     "menu": "Menu",
     "language": "Taal",
-    "theme": "Wisselen tussen licht en donker"
+    "theme": "Wisselen tussen licht en donker",
+    "refund": "Terugbetaling",
+    "cookies": "Cookie-instellingen",
+    "optOut": "Mijn persoonsgegevens niet verkopen of delen"
   },
   "dialog": {
     "close": "Sluiten",
@@ -43,7 +46,9 @@
     "renews": "Verlengt op {date}",
     "worksUntil": "Geldig tot {date}",
     "cancelSubscription": "Abonnement opzeggen",
-    "cancelConfirm": "Er wordt niets meer afgeschreven. Het abonnement is geldig tot {date}. Opzeggen?"
+    "cancelConfirm": "Er wordt niets meer afgeschreven. Het abonnement is geldig tot {date}. Opzeggen?",
+    "manageSubscription": "Abonnement beheren",
+    "contact": "Contact met support"
   },
   "studio": {
     "voices": "Stem",
@@ -150,7 +155,6 @@
     "month": "Maandelijks",
     "year": "Jaarlijks",
     "perMonth": "/ maand",
-    "perYear": "/ jaar",
     "tokensPerMonth": "{tokens, number} tokens per maand",
     "limitNote": "Elke maand begint met het volledige aantal tokens, ongebruikte gaan niet mee. Het abonnement wordt vanzelf verlengd en je kunt het altijd opzeggen.",
     "promo": "Kortingscode",
@@ -178,7 +182,8 @@
     "events": "Gebeurtenissen",
     "pages": "Pagina’s",
     "referrers": "Waar bezoekers vandaan komen",
-    "empty": "Nog geen gegevens"
+    "empty": "Nog geen gegevens",
+    "messages": "Berichten aan support"
   },
   "errors": {
     "unknown": "Er ging iets mis. Probeer het opnieuw.",
@@ -211,6 +216,33 @@
     "external_required": "De opname kon niet worden gemaakt. Probeer het later opnieuw.",
     "promo_refused": "Deze kortingscode bestaat niet, is verlopen of past niet bij dit abonnement.",
     "promo_not_allowed": "Kortingscodes werken niet voor deze keuze.",
-    "already_subscribed": "Je hebt al een abonnement. Zeg het op in het accountmenu om een ander te kiezen."
+    "already_subscribed": "Je hebt al een abonnement. Zeg het op in het accountmenu om een ander te kiezen.",
+    "support_limit_reached": "Je hebt vandaag te veel berichten gestuurd. Probeer het morgen opnieuw.",
+    "image_invalid": "Voeg maximaal 5 afbeeldingen toe in JPEG, PNG of WebP, elk hooguit 10 MB."
+  },
+  "consent": {
+    "title": "Cookies",
+    "text": "Eén cookie houdt je ingelogd. Als je akkoord gaat, tellen we ook bezoeken.",
+    "accept": "Accepteren",
+    "decline": "Weigeren",
+    "optedOut": "Klaar, je bezoeken worden niet geteld.",
+    "personalData": "Ik ga akkoord met de verwerking van mijn persoonsgegevens volgens het <link>privacybeleid</link>."
+  },
+  "portal": {
+    "subscriptions": "Abonnementen",
+    "support": "Support",
+    "subscriptionsTitle": "Abonnementen beheren",
+    "none": "Geen actieve abonnementen",
+    "noneText": "Zodra je een abonnement neemt, verschijnt het hier.",
+    "lead": "Schrijf ons, we antwoorden per e-mail.",
+    "subject": "Onderwerp",
+    "message": "Bericht",
+    "email": "E-mail voor het antwoord",
+    "images": "Afbeeldingen",
+    "choose": "Sleep afbeeldingen hierheen of klik om te kiezen",
+    "imagesHint": "JPEG, PNG of WebP, maximaal 5 bestanden van 10 MB",
+    "remove": "Verwijderen",
+    "send": "Versturen",
+    "sent": "Bedankt, we hebben je bericht ontvangen. Het antwoord komt op {email}."
   }
 }

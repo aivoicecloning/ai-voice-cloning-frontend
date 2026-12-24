@@ -2,6 +2,7 @@
 
 import { useLocale, useTranslations } from "next-intl";
 import { useState } from "react";
+import { secondaryButton } from "@/components/styles";
 import { planNameOf } from "@/features/pricing/plans";
 import { isKnownToBrowsers } from "@/i18n/browser-support";
 import { api, type Subscription as Details } from "@/lib/api";
@@ -10,8 +11,8 @@ import { useSession } from "./session";
 
 type PlanName = Parameters<ReturnType<typeof useTranslations<"pricing.packages">>>[0];
 
-/** What the person is subscribed to, until when, and how to stop paying. */
-export function Subscription({ packageId, monthlyTokens, paidUntil, isCanceled }: Details) {
+/** What the person is subscribed to and until when. In the personal account also how to stop paying. */
+export function Subscription({ packageId, monthlyTokens, paidUntil, isCanceled, canCancel }: Details & { canCancel?: boolean }) {
   const t = useTranslations("account");
   const tPricing = useTranslations("pricing");
   const tPlan = useTranslations("pricing.packages");
@@ -39,16 +40,16 @@ export function Subscription({ packageId, monthlyTokens, paidUntil, isCanceled }
   }
 
   return (
-    <div className="border-t border-line pt-3 text-[15px]">
+    <div className="text-[15px]">
       <p className="font-medium">{tPlan.has(name) ? tPlan(name) : name}</p>
       <p>{tPricing("tokensPerMonth", { tokens: monthlyTokens })}</p>
       <p className="text-sm text-muted">{t(isCanceled ? "worksUntil" : "renews", { date })}</p>
-      {!isCanceled && (
+      {canCancel && !isCanceled && (
         <button
           type="button"
           onClick={() => void cancel()}
           disabled={isBusy}
-          className="mt-1 text-sm text-muted underline underline-offset-2 hover:text-ink disabled:opacity-50"
+          className={`${secondaryButton} mt-4`}
         >
           {t("cancelSubscription")}
         </button>

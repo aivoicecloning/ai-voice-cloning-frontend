@@ -4,12 +4,12 @@
     "metaDescription": "Dịch vụ nhân bản giọng nói lưu dữ liệu gì, ai xử lý, lưu trong bao lâu và cách xóa dữ liệu.",
     "title": "Chính sách quyền riêng tư",
     "sections": [
-      { "title": "Chúng tôi lưu gì", "text": "Mẫu giọng và tên của chúng, văn bản bạn nhập, bản ghi hoàn thành, số dư và các lần mua token. Nếu bạn đăng nhập bằng Google, chúng tôi còn nhận tên, địa chỉ email và mã định danh tài khoản của bạn. Nếu bạn đăng nhập bằng Telegram, Telegram gửi cho chúng tôi tên, mã định danh tài khoản, tên người dùng và ảnh hồ sơ của bạn. Trong số những dữ liệu này, chúng tôi chỉ lưu tên và mã định danh tài khoản." },
+      { "title": "Chúng tôi lưu gì", "text": "Mẫu giọng và tên của chúng, văn bản bạn nhập, bản ghi hoàn thành, số dư và các lần mua token. Nếu bạn đăng nhập bằng Google, chúng tôi còn nhận tên, địa chỉ email và mã định danh tài khoản của bạn. Nếu bạn đăng nhập bằng Telegram, Telegram gửi cho chúng tôi tên, mã định danh tài khoản, tên người dùng và ảnh hồ sơ của bạn. Trong số những dữ liệu này, chúng tôi chỉ lưu tên và mã định danh tài khoản. Nếu bạn viết cho bộ phận hỗ trợ, chúng tôi lưu tin nhắn, địa chỉ email và hình ảnh đính kèm." },
       { "title": "Để làm gì", "text": "Để tạo các bản ghi bạn yêu cầu và hiển thị chúng cho bạn. Chúng tôi không bán dữ liệu, không hiển thị quảng cáo dựa trên dữ liệu và không huấn luyện mô hình bằng giọng của bạn." },
       { "title": "Giọng nói là dữ liệu sinh trắc học", "text": "Ở một số nước, mẫu giọng được coi là dữ liệu sinh trắc học. Chúng tôi chỉ xử lý khi có sự đồng ý của bạn, được đưa ra khi thêm giọng, và chỉ để tạo giọng đọc. Bạn có thể rút lại sự đồng ý bằng cách xóa giọng đó." },
       { "title": "Dịch vụ đối tác", "text": "Nếu bạn cho phép bằng một ô đánh dấu riêng, mẫu giọng và văn bản sẽ được gửi đến dịch vụ giọng nói của bên thứ ba, nơi tạo bản ghi nhanh hơn. Không có sự cho phép này, chúng không được gửi đi và bản ghi được tạo trên các máy chủ do chúng tôi kiểm soát, một phần có thể là máy thuê. Thanh toán do nhà cung cấp thanh toán xử lý, và chúng tôi không thấy số thẻ." },
       { "title": "Lưu trong bao lâu", "text": "Dữ liệu tài khoản được lưu đến khi bạn xóa. Giọng nói lưu khi chưa đăng nhập bị xóa sau 30 ngày." },
-      { "title": "Thống kê", "text": "Chúng tôi tự đếm lượt truy cập, không dùng bộ đếm bên thứ ba. Để làm vậy, chúng tôi dùng một mã ngẫu nhiên trong trình duyệt của bạn, cùng với địa chỉ trang và tên trang web bạn đến từ đó. Mã này không gắn với tài khoản của bạn." },
+      { "title": "Thống kê", "text": "Chúng tôi tự đếm lượt truy cập, không dùng bộ đếm bên thứ ba. Để làm vậy, chúng tôi dùng một mã ngẫu nhiên trong trình duyệt của bạn, cùng với địa chỉ trang và tên trang web bạn đến từ đó. Mã này không gắn với tài khoản của bạn. Ở nơi luật yêu cầu, chúng tôi chỉ đếm sau khi bạn đồng ý. Bạn có thể đổi lựa chọn tại “Cài đặt cookie” ở cuối trang." },
       { "title": "Cookie", "text": "Một cookie giữ trạng thái đăng nhập của bạn, và trang không hoạt động nếu thiếu nó. Không có cookie quảng cáo." },
       { "title": "Quyền của bạn", "text": "Bạn có thể nghe và tải dữ liệu của mình, xóa bất kỳ giọng nói hay bản ghi nào và xóa toàn bộ tài khoản trong cài đặt tài khoản. Các tệp bị xóa ngay lập tức." }
     ]
@@ -26,6 +26,17 @@
       { "title": "Token và thanh toán", "text": "Token được dùng cho số ký tự văn bản của bạn. Nếu tạo bản ghi thất bại, token được hoàn tự động. Gói chưa dùng có thể được hoàn tiền trong vòng 14 ngày sau khi mua. Gói đăng ký tự động gia hạn cho đến khi bạn hủy. Token chưa dùng của gói đăng ký không chuyển sang tháng sau." },
       { "title": "Chất lượng", "text": "Việc tạo giọng đọc và dịch là tự động và có thể có lỗi. Hãy kiểm tra bản ghi trước khi xuất bản. Dịch vụ được cung cấp nguyên trạng, không bảo đảm hoạt động liên tục." },
       { "title": "Thay đổi", "text": "Chúng tôi có thể thay đổi các điều khoản này và sẽ đăng phiên bản mới trên trang này." }
+    ]
+  },
+  "refund": {
+    "metaTitle": "Chính sách hoàn tiền",
+    "metaDescription": "Khi nào bạn được hoàn tiền, cách hủy gói đăng ký và cách yêu cầu hoàn tiền.",
+    "title": "Chính sách hoàn tiền",
+    "sections": [
+      { "title": "Khi nào chúng tôi hoàn tiền", "text": "Trong vòng 14 ngày sau khi thanh toán, nếu token của lần thanh toán đó chưa được dùng. Điều này áp dụng cho gói đăng ký và gói mua một lần. Các quyền mà pháp luật trao cho bạn vẫn có hiệu lực." },
+      { "title": "Nếu tạo bản ghi thất bại", "text": "Token của bản ghi tự động trở lại tài khoản, bạn không cần viết cho chúng tôi." },
+      { "title": "Cách hủy gói đăng ký", "text": "Chọn “Quản lý gói đăng ký” trong menu tài khoản, rồi “Hủy đăng ký”. Sẽ không thu thêm tiền, và gói vẫn dùng được đến hết thời hạn đã trả." },
+      { "title": "Cách yêu cầu hoàn tiền", "text": "Viết cho bộ phận hỗ trợ từ tài khoản của bạn, ghi ngày thanh toán và email đã dùng. Sau khi hoàn tiền, token của lần thanh toán đó bị thu hồi và gói đăng ký được hoàn tiền sẽ kết thúc." }
     ]
   }
 }

@@ -7,6 +7,7 @@ import { Dialog } from "@/components/dialog";
 import { Icon } from "@/components/icons";
 import { field, primaryButton, secondaryButton } from "@/components/styles";
 import { useTrack } from "@/features/analytics/track";
+import { PersonalDataCheckbox } from "@/features/consent/personal-data";
 import { useSession } from "@/features/session/session";
 import type { Voice } from "@/lib/api";
 import { formatTime, SAMPLE_TYPES } from "@/lib/audio";
@@ -192,6 +193,7 @@ export function NewVoiceDialog({ sample, onCreated, onClose }: Props) {
           <input name="consent" type="checkbox" required className="mt-1 size-4 shrink-0 accent-accent" />
           {t("consent")}
         </label>
+        <PersonalDataCheckbox />
 
         <p role="alert" className="text-record empty:hidden">
           {recorder.status === "denied" ? t("microphoneDenied") : isTooLarge ? t("fileTooLarge") : error}

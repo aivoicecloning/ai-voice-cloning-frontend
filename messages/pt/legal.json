@@ -4,12 +4,12 @@
     "metaDescription": "Quais dados o serviço de clonagem de voz guarda, quem os trata, por quanto tempo ficam guardados e como excluí-los.",
     "title": "Política de privacidade",
     "sections": [
-      { "title": "O que guardamos", "text": "Amostras de voz e seus nomes, os textos que você digita, as gravações prontas, e o saldo e as compras de tokens. Se você entra com o Google, também recebemos seu nome, seu e-mail e o identificador da sua conta. Se você entra com o Telegram, o Telegram nos envia seu nome, o identificador da sua conta, seu nome de usuário e sua foto de perfil. Desses dados, guardamos apenas seu nome e o identificador da sua conta." },
+      { "title": "O que guardamos", "text": "Amostras de voz e seus nomes, os textos que você digita, as gravações prontas, e o saldo e as compras de tokens. Se você entra com o Google, também recebemos seu nome, seu e-mail e o identificador da sua conta. Se você entra com o Telegram, o Telegram nos envia seu nome, o identificador da sua conta, seu nome de usuário e sua foto de perfil. Desses dados, guardamos apenas seu nome e o identificador da sua conta. Se você escrever ao suporte, guardamos sua mensagem, seu e-mail e as imagens anexadas." },
       { "title": "Para quê", "text": "Para fazer as gravações que você pede e mostrá-las a você. Não vendemos dados, não exibimos publicidade com base neles e não treinamos modelos com a sua voz." },
       { "title": "A voz como dado biométrico", "text": "Em alguns países, uma amostra de voz é considerada um dado biométrico. Nós a tratamos somente com o seu consentimento, dado ao adicionar uma voz, e somente para a síntese. Você pode retirar o consentimento excluindo a voz." },
       { "title": "Serviços parceiros", "text": "Se você permitir na caixa de seleção própria, a amostra de voz e o texto são enviados a um serviço de fala de terceiros, que faz a gravação mais rápido. Sem essa permissão eles não são enviados, e a gravação é feita em servidores que controlamos, alguns dos quais podem ser alugados. Os pagamentos são processados por um provedor de pagamentos, e nós não vemos os números dos cartões." },
       { "title": "Por quanto tempo os dados são guardados", "text": "Os dados de uma conta são guardados até você excluí-los. Uma voz salva sem entrar na conta é excluída após 30 dias." },
-      { "title": "Estatísticas", "text": "Contamos as visitas nós mesmos, sem contadores de terceiros. Para isso é usado um identificador aleatório no seu navegador, junto com o endereço da página e o nome do site de onde você veio. Ele não é vinculado à sua conta." },
+      { "title": "Estatísticas", "text": "Contamos as visitas nós mesmos, sem contadores de terceiros. Para isso é usado um identificador aleatório no seu navegador, junto com o endereço da página e o nome do site de onde você veio. Ele não é vinculado à sua conta. Onde a lei exige, só contamos as visitas depois que você aceita. Você pode mudar sua escolha em “Configurações de cookies”, no fim da página." },
       { "title": "Cookies", "text": "Um cookie mantém você conectado, e o site não funciona sem ele. Não há cookies de publicidade." },
       { "title": "Seus direitos", "text": "Você pode ouvir e baixar seus dados, excluir qualquer voz ou gravação e excluir a conta inteira nas configurações da conta. Os arquivos são excluídos imediatamente." }
     ]
@@ -26,6 +26,17 @@
       { "title": "Tokens e pagamento", "text": "Os tokens são gastos nos caracteres do seu texto. Se uma gravação falhar, eles são devolvidos automaticamente. Pacotes não usados podem ser reembolsados em até 14 dias após a compra. A assinatura é renovada automaticamente até você cancelá-la. Os tokens não usados dela não passam para o mês seguinte." },
       { "title": "Qualidade", "text": "A síntese e a tradução são automáticas e podem conter erros. Confira as gravações antes de publicá-las. O serviço é oferecido como está, sem garantia de funcionamento ininterrupto." },
       { "title": "Mudanças", "text": "Podemos alterar estes termos e publicaremos a nova versão nesta página." }
+    ]
+  },
+  "refund": {
+    "metaTitle": "Política de reembolso",
+    "metaDescription": "Quando você pode receber seu dinheiro de volta, como cancelar uma assinatura e como pedir reembolso.",
+    "title": "Política de reembolso",
+    "sections": [
+      { "title": "Quando devolvemos o dinheiro", "text": "Em até 14 dias após o pagamento, se os tokens dele não foram usados. Isso vale para assinaturas e pacotes avulsos. Os direitos que a lei garante a você continuam valendo." },
+      { "title": "Se uma gravação falhar", "text": "Os tokens dela voltam para sua conta automaticamente, você não precisa nos escrever." },
+      { "title": "Como cancelar uma assinatura", "text": "Escolha “Gerenciar assinatura” no menu da conta e depois “Cancelar assinatura”. Não haverá mais cobranças, e a assinatura funciona até o fim do período pago." },
+      { "title": "Como pedir reembolso", "text": "Escreva ao suporte pela sua conta e informe a data do pagamento e o e-mail usado nele. Após o reembolso, os tokens desse pagamento são removidos e a assinatura reembolsada termina." }
     ]
   }
 }

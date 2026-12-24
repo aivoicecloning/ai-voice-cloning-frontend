@@ -4,12 +4,12 @@
     "metaDescription": "Welke gegevens de dienst voor stemmen klonen bewaart, wie ze verwerkt, hoe lang ze blijven staan en hoe je ze verwijdert.",
     "title": "Privacybeleid",
     "sections": [
-      { "title": "Wat we bewaren", "text": "Stemfragmenten en hun namen, de teksten die je invoert, voltooide opnames, en het saldo en de aankopen van tokens. Als je met Google inlogt, krijgen we ook je naam, e-mailadres en accountkenmerk. Als je met Telegram inlogt, geeft Telegram ons je naam, accountkenmerk, gebruikersnaam en profielfoto. Van deze gegevens bewaren we alleen je naam en accountkenmerk." },
+      { "title": "Wat we bewaren", "text": "Stemfragmenten en hun namen, de teksten die je invoert, voltooide opnames, en het saldo en de aankopen van tokens. Als je met Google inlogt, krijgen we ook je naam, e-mailadres en accountkenmerk. Als je met Telegram inlogt, geeft Telegram ons je naam, accountkenmerk, gebruikersnaam en profielfoto. Van deze gegevens bewaren we alleen je naam en accountkenmerk. Als je support schrijft, bewaren we je bericht, je e-mailadres en de bijgevoegde afbeeldingen." },
       { "title": "Waarom", "text": "Om de opnames te maken waar je om vraagt en ze aan je te tonen. We verkopen geen gegevens, tonen geen advertenties op basis ervan en trainen geen modellen op je stem." },
       { "title": "Stem als biometrisch gegeven", "text": "In sommige landen geldt een stemfragment als biometrisch gegeven. We verwerken het alleen met jouw toestemming, die je geeft bij het toevoegen van een stem, en alleen voor synthese. Je trekt de toestemming in door de stem te verwijderen." },
       { "title": "Partnerdiensten", "text": "Als je dit met het aparte selectievakje toestaat, worden het stemfragment en de tekst naar een externe spraakdienst gestuurd, die de opname sneller maakt. Zonder die toestemming worden ze niet verstuurd en wordt de opname gemaakt op servers die wij beheren, waarvan sommige gehuurd kunnen zijn. Betalingen lopen via een betaalprovider, en wij zien geen kaartnummers." },
       { "title": "Hoe lang gegevens worden bewaard", "text": "Gegevens van een account blijven bewaard tot je ze verwijdert. Een stem die zonder inloggen is opgeslagen, wordt na 30 dagen verwijderd." },
-      { "title": "Statistieken", "text": "We tellen bezoeken zelf, zonder tellers van derden. Daarvoor gebruiken we een willekeurig kenmerk in je browser, het adres van de pagina en de naam van de site waar je vandaan komt. Het is niet aan je account gekoppeld." },
+      { "title": "Statistieken", "text": "We tellen bezoeken zelf, zonder tellers van derden. Daarvoor gebruiken we een willekeurig kenmerk in je browser, het adres van de pagina en de naam van de site waar je vandaan komt. Het is niet aan je account gekoppeld. Waar de wet het vereist, tellen we pas nadat je akkoord bent gegaan. Je keuze wijzig je onderaan de pagina bij ‘Cookie-instellingen’." },
       { "title": "Cookies", "text": "Eén cookie houdt je ingelogd; zonder die cookie werkt de site niet. Er zijn geen advertentiecookies." },
       { "title": "Je rechten", "text": "Je kunt je gegevens beluisteren en downloaden, elke stem of opname verwijderen, en het hele account verwijderen in de accountinstellingen. De bestanden worden meteen verwijderd." }
     ]
@@ -26,6 +26,17 @@
       { "title": "Tokens en betaling", "text": "Tokens worden besteed aan de tekens van je tekst. Mislukt een opname, dan worden ze automatisch teruggegeven. Ongebruikte pakketten kunnen binnen 14 dagen na aankoop worden terugbetaald. Een abonnement wordt automatisch verlengd tot je het opzegt. Ongebruikte tokens van het abonnement gaan niet mee naar de volgende maand." },
       { "title": "Kwaliteit", "text": "Synthese en vertaling gebeuren automatisch en kunnen fouten bevatten. Controleer opnames voordat je ze publiceert. De dienst wordt geleverd zoals die is, zonder garantie op ononderbroken werking." },
       { "title": "Wijzigingen", "text": "We kunnen deze voorwaarden wijzigen en plaatsen de nieuwe versie op deze pagina." }
+    ]
+  },
+  "refund": {
+    "metaTitle": "Terugbetalingsbeleid",
+    "metaDescription": "Wanneer je je geld terugkrijgt, hoe je een abonnement opzegt en hoe je om terugbetaling vraagt.",
+    "title": "Terugbetalingsbeleid",
+    "sections": [
+      { "title": "Wanneer we geld teruggeven", "text": "Binnen 14 dagen na de betaling, als de tokens ervan niet zijn gebruikt. Dit geldt voor abonnementen en eenmalige pakketten. Je wettelijke rechten blijven gelden." },
+      { "title": "Als een opname mislukt", "text": "De tokens komen automatisch terug op je account, je hoeft ons niet te schrijven." },
+      { "title": "Hoe je een abonnement opzegt", "text": "Kies ‘Abonnement beheren’ in het accountmenu en daarna ‘Abonnement opzeggen’. Er wordt niets meer afgeschreven en het abonnement werkt tot het einde van de betaalde periode." },
+      { "title": "Hoe je om terugbetaling vraagt", "text": "Schrijf support vanuit je account en vermeld de betaaldatum en het gebruikte e-mailadres. Na de terugbetaling worden de tokens van die betaling verwijderd en eindigt het terugbetaalde abonnement." }
     ]
   }
 }

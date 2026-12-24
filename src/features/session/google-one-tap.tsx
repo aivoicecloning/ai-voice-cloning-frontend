@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { useConsent } from "@/features/consent/consent";
 import { site } from "@/lib/site";
 import { useScript } from "@/lib/use-script";
 import { GOOGLE_SCRIPT } from "./google";
@@ -34,7 +35,9 @@ function getOneTap() {
 
 /** Offers visitors to sign in with one click. After a refusal Google itself decides when to offer again. */
 export function GoogleOneTap() {
-  return site.googleClientId ? <Prompt /> : null;
+  const { isCountryKnown, isRussia } = useConsent();
+  // In Russia the person has to agree in the form first, and this offer has no form.
+  return site.googleClientId && isCountryKnown && !isRussia ? <Prompt /> : null;
 }
 
 function Prompt() {

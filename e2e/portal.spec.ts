@@ -1,0 +1,109 @@
+import { expect, test, type Page } from "@playwright/test";
+
+const person = { isGuest: false, email: "maria@example.com" as string | null, displayName: "Maria", balance: 300, maxCharacters: 5000, isAdmin: false };
+const png = (name: string, size = 10, mimeType = "image/png") => ({ name, mimeType, buffer: Buffer.alloc(size) });
+
+const signIn = (page: Page, account: object | null = person) =>
+  page.route("**/api/session", (route) => (account ? route.fulfill({ json: account }) : route.fulfill({ status: 204 })));
+
+test("the account menu leads to the support and the documents", async ({ page }) => {
+  await signIn(page);
+  await page.goto("/about");
+  const account = page.locator("header summary[title=Account]");
+  await account.click();
+  const menu = page.locator("header details[open]");
+  for (const [name, href] of [["Terms", "/terms"], ["Privacy", "/privacy"], ["Refunds", "/refund"]]) {
+    await expect(menu.getByRole("link", { name, exact: true })).toHaveAttribute("href", href);
+  }
+  await expect(menu.getByRole("link", { name: "Manage subscription" })).toHaveCount(0);
+  await menu.getByRole("link", { name: "Contact support" }).click();
+  await expect(page.getByRole("heading", { name: "Support", exact: true })).toBeVisible();
+  await expect(menu).toHaveCount(0);
+
+  await page.getByRole("complementary").getByRole("link", { name: "Subscriptions" }).click();
+  await expect(page.getByText("No active subscriptions")).toBeVisible();
+});
+
+test("a message with images is sent to the support", async ({ page }) => {
+  await signIn(page);
+  let body = "";
+  await page.route("**/api/support", (route) => {
+    body = route.request().postDataBuffer()!.toString("latin1");
+    return route.fulfill({ status: 204 });
+  });
+  await page.goto("/account/support");
+  await page.getByLabel("Subject").fill("Payment");
+  await page.getByLabel("Message").fill("It did not work");
+  const files = page.locator("input[type=file]");
+  await files.setInputFiles([png("one.png"), png("two.png")]);
+  await page.getByRole("button", { name: "Remove: one.png" }).click();
+
+  await files.setInputFiles(png("text.gif", 10, "image/gif"));
+  await expect(page.getByRole("main").getByRole("alert")).toContainText("up to 5 images");
+  await files.setInputFiles(png("huge.png", 10 * 1024 * 1024 + 1));
+  await expect(page.getByRole("main").getByRole("alert")).toContainText("up to 5 images");
+  await files.setInputFiles(Array.from({ length: 5 }, (_, index) => png(`${index}.png`)));
+  await expect(page.getByRole("button", { name: /^Remove/ })).toHaveCount(1);
+
+  // A file can also be dropped.
+  const dropped = await page.evaluateHandle(() => {
+    const data = new DataTransfer();
+    data.items.add(new File(["x"], "dropped.webp", { type: "image/webp" }));
+    return data;
+  });
+  await page.getByText("Drop images here").dispatchEvent("drop", { dataTransfer: dropped });
+  await expect(page.getByText("dropped.webp")).toBeVisible();
+
+  await page.getByRole("button", { name: "Send" }).click();
+  await expect(page.getByRole("status").filter({ hasText: "maria@example.com" })).toBeVisible();
+  for (const part of ["Payment", "It did not work", "two.png", "dropped.webp"]) expect(body).toContain(part);
+  expect(body).not.toContain("one.png");
+});
+
+test("a person without an address is asked for one, and a refusal keeps the text", async ({ page }) => {
+  await signIn(page, { ...person, email: null });
+  await page.route("**/api/support", (route) => route.fulfill({ status: 409, json: { code: "support_limit_reached" } }));
+  await page.goto("/account/support");
+  await page.getByLabel("Email for the answer").fill("maria@example.com");
+  await page.getByLabel("Subject").fill("Question");
+  await page.getByLabel("Message").fill("Text");
+  await page.getByRole("button", { name: "Send" }).click();
+  await expect(page.getByRole("main").getByRole("alert")).toContainText("too many messages");
+  await expect(page.getByLabel("Message")).toHaveValue("Text");
+});
+
+test("the personal account asks to sign in first", async ({ page }) => {
+  await signIn(page, null);
+  await page.goto("/account/subscriptions");
+  await expect(page.getByRole("main").getByText("You are not signed in")).toBeVisible();
+  await expect(page.getByRole("main").getByRole("button", { name: "Sign in with Google" })).toBeVisible();
+});
+
+test("the administrator reads the messages to the support", async ({ page }) => {
+  await signIn(page, { ...person, isAdmin: true });
+  await page.route("**/api/support", (route) =>
+    route.fulfill({ json: [{ id: "7", email: "ivan@example.com", subject: "Payment", text: "Help", images: 2, createdAt: "2026-12-24T10:00:00Z" }] }),
+  );
+  await page.route("**/api/support/7/images/*", (route) => route.fulfill({ contentType: "image/png", body: "" }));
+  await page.goto("/admin");
+  await expect(page.getByRole("link", { name: "ivan@example.com" })).toHaveAttribute("href", "mailto:ivan@example.com?subject=Re%3A%20Payment");
+  await expect(page.locator('a[href^="/api/support/7/images/"]')).toHaveCount(2);
+});
+
+test("choosing the language does not move the page", async ({ page, isMobile }) => {
+  test.skip(isMobile, "the list is in the menu there");
+  await page.goto("/pricing");
+  await page.locator("main input[name=plan]").first().waitFor({ state: "attached" });
+  await page.evaluate(() => scrollTo({ top: 190, behavior: "instant" }));
+  const position = () => page.evaluate(() => Math.round(scrollY));
+  const list = page.locator("header select:visible");
+  await list.click();
+  await page.waitForTimeout(300);
+  expect(await position()).toBe(190);
+  await page.keyboard.press("Escape");
+  await list.selectOption("de");
+  await expect(page).toHaveURL(/\/de\/pricing/);
+  await expect(page.locator("html")).toHaveAttribute("lang", "de");
+  await page.waitForTimeout(500);
+  expect(await position()).toBe(190);
+});

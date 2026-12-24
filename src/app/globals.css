@@ -64,6 +64,11 @@
     scroll-padding-top: 5rem;
   }
 
+  /* It stays where it is, so nothing in it has to be scrolled into view. */
+  body > header * {
+    scroll-margin-top: -5rem;
+  }
+
   body {
     background: var(--bg);
     color: var(--ink);

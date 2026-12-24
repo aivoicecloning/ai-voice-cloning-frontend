@@ -6,7 +6,7 @@ import { field, primaryButton } from "@/components/styles";
 import type { TokenPackage } from "@/lib/api";
 import { CurrencySwitch } from "./currency-switch";
 import { Features } from "./features";
-import { describePrice, findBestValue, findCurrencies, findYearDiscount, groupPlans, inCurrency, isSubscription, offerOf, planNameOf, type Choice, type Period } from "./plans";
+import { findBestValue, findCurrencies, findYearDiscount, groupPlans, inCurrency, isSubscription, offerOf, planNameOf, type Choice, type Period } from "./plans";
 import { useOfferTexts } from "./use-offer-texts";
 
 type Props = {
@@ -89,7 +89,7 @@ export function PlanPicker({ packages, initial, hasFeatures, onBuy }: Props) {
       <ul className="mt-7 grid gap-4 sm:grid-cols-3">
         {plans.map((one) => {
           const offered = offerOf(one, period);
-          const { amount, per } = describePrice(offered);
+          const { price, months } = offered;
           return (
             <li key={one.name} className="grid min-w-0">
               <label className="relative flex cursor-pointer flex-col rounded-2xl border border-line bg-surface p-4 transition-colors hover:border-accent has-checked:border-accent has-checked:bg-accent-soft has-focus-visible:outline-2 has-focus-visible:outline-accent max-sm:grid max-sm:grid-cols-[minmax(min-content,1fr)_auto] max-sm:gap-x-3 sm:p-5">
@@ -108,10 +108,15 @@ export function PlanPicker({ packages, initial, hasFeatures, onBuy }: Props) {
                 )}
                 <span className="text-lg font-medium">{describeName(one.name)}</span>
                 <span className="max-sm:text-end sm:mt-2">
-                  <span className="text-2xl font-semibold tabular-nums max-[359px]:text-xl sm:text-xl lg:text-2xl xl:text-3xl">
-                    {formatPrice(amount, offered.currency)}
-                  </span>
-                  {per && <span className="inline-block text-sm text-muted">&nbsp;{t(per)}</span>}
+                  <span className="text-2xl font-semibold tabular-nums max-[359px]:text-xl sm:text-xl xl:text-2xl">
+                    {formatPrice(price / Math.max(months, 1), offered.currency)}
+                  </span>{" "}
+                  {/* Where a long price would push it to the next line, it is always there, so that nothing jumps. */}
+                  {months > 0 && (
+                    <span className="inline-block text-sm text-muted max-[359px]:block sm:max-xl:block">
+                      {t("perMonth")}
+                    </span>
+                  )}
                 </span>
                 <span className="max-sm:col-span-full max-sm:text-sm sm:mt-3">{describeTokens(offered)}</span>
                 {/* Prices loaded just before an update of the server do not have it. */}

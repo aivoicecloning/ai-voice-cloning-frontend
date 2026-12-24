@@ -14,7 +14,10 @@
     "source": "Kod sumber",
     "menu": "Menu",
     "language": "Bahasa",
-    "theme": "Tukar antara cerah dan gelap"
+    "theme": "Tukar antara cerah dan gelap",
+    "refund": "Bayaran balik",
+    "cookies": "Tetapan kuki",
+    "optOut": "Jangan jual atau kongsi maklumat peribadi saya"
   },
   "dialog": {
     "close": "Tutup",
@@ -43,7 +46,9 @@
     "renews": "Diperbaharui pada {date}",
     "worksUntil": "Sah hingga {date}",
     "cancelSubscription": "Batalkan langganan",
-    "cancelConfirm": "Tiada lagi bayaran akan dikenakan. Langganan sah hingga {date}. Batalkan?"
+    "cancelConfirm": "Tiada lagi bayaran akan dikenakan. Langganan sah hingga {date}. Batalkan?",
+    "manageSubscription": "Urus langganan",
+    "contact": "Hubungi sokongan"
   },
   "studio": {
     "voices": "Suara",
@@ -150,7 +155,6 @@
     "month": "Bulanan",
     "year": "Tahunan",
     "perMonth": "/ bulan",
-    "perYear": "/ tahun",
     "tokensPerMonth": "{tokens, number} token sebulan",
     "limitNote": "Setiap bulan bermula dengan jumlah token penuh, baki tidak dibawa ke hadapan. Langganan diperbaharui sendiri dan boleh dibatalkan pada bila-bila masa.",
     "promo": "Kod promosi",
@@ -178,7 +182,8 @@
     "events": "Peristiwa",
     "pages": "Halaman",
     "referrers": "Dari mana pelawat datang",
-    "empty": "Belum ada data"
+    "empty": "Belum ada data",
+    "messages": "Mesej sokongan"
   },
   "errors": {
     "unknown": "Ada sesuatu yang tidak kena. Sila cuba lagi.",
@@ -211,6 +216,33 @@
     "external_required": "Rakaman tidak dapat dibuat. Cuba lagi nanti.",
     "promo_refused": "Kod promosi ini tidak wujud, telah tamat tempoh atau tidak sesuai untuk pelan ini.",
     "promo_not_allowed": "Kod promosi tidak boleh digunakan untuk pelan ini.",
-    "already_subscribed": "Anda sudah melanggan. Batalkannya dalam menu akaun untuk memilih yang lain."
+    "already_subscribed": "Anda sudah melanggan. Batalkannya dalam menu akaun untuk memilih yang lain.",
+    "support_limit_reached": "Anda telah menghantar terlalu banyak mesej hari ini. Cuba lagi esok.",
+    "image_invalid": "Lampirkan sehingga 5 imej JPEG, PNG atau WebP, maksimum 10 MB setiap satu."
+  },
+  "consent": {
+    "title": "Kuki",
+    "text": "Satu kuki mengekalkan log masuk anda. Jika anda bersetuju, kami juga mengira lawatan.",
+    "accept": "Terima",
+    "decline": "Tolak",
+    "optedOut": "Selesai, lawatan anda tidak dikira.",
+    "personalData": "Saya bersetuju dengan pemprosesan data peribadi saya mengikut <link>dasar privasi</link>."
+  },
+  "portal": {
+    "subscriptions": "Langganan",
+    "support": "Sokongan",
+    "subscriptionsTitle": "Pengurusan langganan",
+    "none": "Tiada langganan aktif",
+    "noneText": "Selepas anda melanggan, langganan anda akan muncul di sini.",
+    "lead": "Tulis kepada kami dan kami akan menjawab melalui e-mel.",
+    "subject": "Subjek",
+    "message": "Mesej",
+    "email": "E-mel untuk jawapan",
+    "images": "Imej",
+    "choose": "Lepaskan imej di sini atau klik untuk memilih",
+    "imagesHint": "JPEG, PNG atau WebP, sehingga 5 fail 10 MB setiap satu",
+    "remove": "Buang",
+    "send": "Hantar",
+    "sent": "Terima kasih, kami telah menerima mesej anda. Jawapan akan dihantar ke {email}."
   }
 }

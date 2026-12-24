@@ -14,7 +14,10 @@
     "source": "Kaynak kodu",
     "menu": "Menü",
     "language": "Dil",
-    "theme": "Açık ve koyu tema arasında geçiş yap"
+    "theme": "Açık ve koyu tema arasında geçiş yap",
+    "refund": "İadeler",
+    "cookies": "Çerez ayarları",
+    "optOut": "Kişisel bilgilerimi satmayın veya paylaşmayın"
   },
   "dialog": {
     "close": "Kapat",
@@ -43,7 +46,9 @@
     "renews": "{date} tarihinde yenilenir",
     "worksUntil": "{date} tarihine kadar geçerli",
     "cancelSubscription": "Aboneliği iptal et",
-    "cancelConfirm": "Başka ödeme alınmayacak. Abonelik {date} tarihine kadar geçerli. İptal edilsin mi?"
+    "cancelConfirm": "Başka ödeme alınmayacak. Abonelik {date} tarihine kadar geçerli. İptal edilsin mi?",
+    "manageSubscription": "Aboneliği yönet",
+    "contact": "Desteğe yaz"
   },
   "studio": {
     "voices": "Ses",
@@ -150,7 +155,6 @@
     "month": "Aylık",
     "year": "Yıllık",
     "perMonth": "/ ay",
-    "perYear": "/ yıl",
     "tokensPerMonth": "Ayda {tokens, number} token",
     "limitNote": "Her ay tam token sayısıyla başlar, kullanılmayanlar devretmez. Abonelik kendiliğinden yenilenir, istediğiniz zaman iptal edebilirsiniz.",
     "promo": "Promosyon kodu",
@@ -178,7 +182,8 @@
     "events": "Olaylar",
     "pages": "Sayfalar",
     "referrers": "Ziyaretçiler nereden geliyor",
-    "empty": "Henüz veri yok"
+    "empty": "Henüz veri yok",
+    "messages": "Destek mesajları"
   },
   "errors": {
     "unknown": "Bir şeyler ters gitti. Lütfen tekrar deneyin.",
@@ -211,6 +216,33 @@
     "external_required": "Kayıt yapılamadı. Lütfen daha sonra deneyin.",
     "promo_refused": "Bu promosyon kodu yok, süresi dolmuş ya da bu plana uygun değil.",
     "promo_not_allowed": "Promosyon kodları bu planda geçerli değil.",
-    "already_subscribed": "Zaten bir aboneliğiniz var. Başka birini seçmek için hesap menüsünden iptal edin."
+    "already_subscribed": "Zaten bir aboneliğiniz var. Başka birini seçmek için hesap menüsünden iptal edin.",
+    "support_limit_reached": "Bugün çok fazla mesaj gönderdiniz. Yarın tekrar deneyin.",
+    "image_invalid": "Her biri en fazla 10 MB olan 5 adede kadar JPEG, PNG veya WebP görseli ekleyin."
+  },
+  "consent": {
+    "title": "Çerezler",
+    "text": "Bir çerez oturumunuzu açık tutar. Kabul ederseniz ziyaretleri de sayarız.",
+    "accept": "Kabul et",
+    "decline": "Reddet",
+    "optedOut": "Tamam, ziyaretleriniz sayılmıyor.",
+    "personalData": "Kişisel verilerimin <link>gizlilik politikasına</link> göre işlenmesini kabul ediyorum."
+  },
+  "portal": {
+    "subscriptions": "Abonelikler",
+    "support": "Destek",
+    "subscriptionsTitle": "Abonelik yönetimi",
+    "none": "Etkin abonelik yok",
+    "noneText": "Abone olduğunuzda aboneliğiniz burada görünür.",
+    "lead": "Bize yazın, e-postayla yanıt verelim.",
+    "subject": "Konu",
+    "message": "Mesaj",
+    "email": "Yanıt için e-posta",
+    "images": "Görseller",
+    "choose": "Görselleri buraya bırakın veya seçmek için tıklayın",
+    "imagesHint": "JPEG, PNG veya WebP, her biri 10 MB olan en fazla 5 dosya",
+    "remove": "Kaldır",
+    "send": "Gönder",
+    "sent": "Teşekkürler, mesajınızı aldık. Yanıt {email} adresine gelecek."
   }
 }

@@ -4,12 +4,12 @@
     "metaDescription": "Welche Daten der Dienst zum Stimmenklonen speichert, wer sie verarbeitet, wie lange sie bleiben und wie man sie löscht.",
     "title": "Datenschutzerklärung",
     "sections": [
-      { "title": "Was wir speichern", "text": "Stimmproben und ihre Namen, die eingegebenen Texte, fertige Aufnahmen sowie Guthaben und Käufe von Token. Wenn Sie sich mit Google anmelden, erhalten wir auch Ihren Namen, Ihre E-Mail-Adresse und die Kennung Ihres Kontos. Wenn Sie sich mit Telegram anmelden, übermittelt Telegram Ihren Namen, Ihre Kontokennung, Ihren Benutzernamen und Ihr Profilfoto. Von diesen Daten speichern wir nur den Namen und die Kontokennung." },
+      { "title": "Was wir speichern", "text": "Stimmproben und ihre Namen, die eingegebenen Texte, fertige Aufnahmen sowie Guthaben und Käufe von Token. Wenn Sie sich mit Google anmelden, erhalten wir auch Ihren Namen, Ihre E-Mail-Adresse und die Kennung Ihres Kontos. Wenn Sie sich mit Telegram anmelden, übermittelt Telegram Ihren Namen, Ihre Kontokennung, Ihren Benutzernamen und Ihr Profilfoto. Von diesen Daten speichern wir nur den Namen und die Kontokennung. Wenn Sie dem Support schreiben, speichern wir Ihre Nachricht, Ihre E-Mail-Adresse und die angehängten Bilder." },
       { "title": "Wozu", "text": "Um die gewünschten Aufnahmen zu erstellen und Ihnen zu zeigen. Wir verkaufen keine Daten, zeigen keine darauf beruhende Werbung und trainieren keine Modelle mit Ihrer Stimme." },
       { "title": "Stimme als biometrisches Merkmal", "text": "In manchen Ländern gilt eine Stimmprobe als biometrisches Datum. Wir verarbeiten sie nur mit Ihrer Einwilligung, die Sie beim Hinzufügen einer Stimme geben, und nur für die Synthese. Sie können die Einwilligung widerrufen, indem Sie die Stimme löschen." },
       { "title": "Partnerdienste", "text": "Wenn Sie es mit dem gesonderten Kontrollkästchen erlauben, werden Stimmprobe und Text an einen externen Sprachdienst gesendet, der die Aufnahme schneller erstellt. Ohne diese Erlaubnis werden sie nicht gesendet, und die Aufnahme entsteht auf Servern, die wir kontrollieren und von denen einige gemietet sein können. Zahlungen wickelt ein Zahlungsanbieter ab, Kartennummern sehen wir nicht." },
       { "title": "Wie lange Daten gespeichert werden", "text": "Daten eines Kontos bleiben gespeichert, bis Sie sie löschen. Eine ohne Anmeldung gespeicherte Stimme wird nach 30 Tagen gelöscht." },
-      { "title": "Statistik", "text": "Wir zählen Besuche selbst, ohne Zähler von Dritten. Dafür dienen eine zufällige Kennung in Ihrem Browser, die Adresse der Seite und der Name der Website, von der Sie kommen. Sie ist nicht mit Ihrem Konto verknüpft." },
+      { "title": "Statistik", "text": "Wir zählen Besuche selbst, ohne Zähler von Dritten. Dafür dienen eine zufällige Kennung in Ihrem Browser, die Adresse der Seite und der Name der Website, von der Sie kommen. Sie ist nicht mit Ihrem Konto verknüpft. Wo das Gesetz es verlangt, zählen wir erst nach Ihrer Zustimmung. Ihre Wahl können Sie unten auf der Seite unter „Cookie-Einstellungen“ ändern." },
       { "title": "Cookies", "text": "Ein Cookie hält Sie angemeldet, ohne ihn funktioniert die Website nicht. Werbe-Cookies gibt es nicht." },
       { "title": "Ihre Rechte", "text": "Sie können Ihre Daten anhören und herunterladen, jede Stimme oder Aufnahme löschen und das ganze Konto in den Kontoeinstellungen löschen. Die Dateien werden sofort gelöscht." }
     ]
@@ -26,6 +26,17 @@
       { "title": "Token und Zahlung", "text": "Token werden für die Zeichen Ihres Textes verbraucht. Schlägt eine Aufnahme fehl, werden sie automatisch erstattet. Nicht genutzte Pakete können innerhalb von 14 Tagen nach dem Kauf erstattet werden. Ein Abo verlängert sich automatisch, bis Sie es kündigen. Nicht genutzte Token des Abos werden nicht in den nächsten Monat übernommen." },
       { "title": "Qualität", "text": "Synthese und Übersetzung erfolgen automatisch und können Fehler enthalten. Prüfen Sie Aufnahmen vor der Veröffentlichung. Der Dienst wird ohne Mängelgewähr und ohne Garantie für einen unterbrechungsfreien Betrieb angeboten." },
       { "title": "Änderungen", "text": "Wir können diese Bedingungen ändern und veröffentlichen die neue Fassung auf dieser Seite." }
+    ]
+  },
+  "refund": {
+    "metaTitle": "Rückerstattungsrichtlinie",
+    "metaDescription": "Wann Sie Ihr Geld zurückbekommen, wie Sie ein Abo kündigen und wie Sie eine Rückerstattung beantragen.",
+    "title": "Rückerstattungsrichtlinie",
+    "sections": [
+      { "title": "Wann wir Geld erstatten", "text": "Innerhalb von 14 Tagen nach der Zahlung, wenn die Token daraus nicht genutzt wurden. Das gilt für Abos und einmalige Pakete. Ihre gesetzlichen Rechte bleiben bestehen." },
+      { "title": "Wenn eine Aufnahme fehlschlägt", "text": "Die Token dafür kommen automatisch auf Ihr Konto zurück, Sie müssen uns nicht schreiben." },
+      { "title": "So kündigen Sie ein Abo", "text": "Wählen Sie im Kontomenü „Abo verwalten“ und dann „Abo kündigen“. Es wird nichts mehr abgebucht, und das Abo läuft bis zum Ende des bezahlten Zeitraums." },
+      { "title": "So beantragen Sie eine Rückerstattung", "text": "Schreiben Sie dem Support aus Ihrem Konto und nennen Sie das Datum der Zahlung und die dabei verwendete E-Mail-Adresse. Nach der Erstattung werden die Token dieser Zahlung entfernt, ein erstattetes Abo endet." }
     ]
   }
 }

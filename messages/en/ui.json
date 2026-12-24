@@ -14,7 +14,10 @@
     "source": "Source code",
     "menu": "Menu",
     "language": "Language",
-    "theme": "Switch between light and dark"
+    "theme": "Switch between light and dark",
+    "refund": "Refunds",
+    "cookies": "Cookie settings",
+    "optOut": "Do Not Sell or Share My Personal Information"
   },
   "dialog": {
     "close": "Close",
@@ -43,7 +46,9 @@
     "renews": "Renews on {date}",
     "worksUntil": "Works until {date}",
     "cancelSubscription": "Cancel subscription",
-    "cancelConfirm": "No more payments will be taken. The subscription works until {date}. Cancel it?"
+    "cancelConfirm": "No more payments will be taken. The subscription works until {date}. Cancel it?",
+    "manageSubscription": "Manage subscription",
+    "contact": "Contact support"
   },
   "studio": {
     "voices": "Voice",
@@ -150,7 +155,6 @@
     "month": "Monthly",
     "year": "Yearly",
     "perMonth": "/ month",
-    "perYear": "/ year",
     "tokensPerMonth": "{tokens, number} tokens a month",
     "limitNote": "Every month starts with the full number of tokens, unused ones do not carry over. The subscription renews by itself, you can cancel it at any time.",
     "promo": "Promo code",
@@ -178,7 +182,8 @@
     "events": "Events",
     "pages": "Pages",
     "referrers": "Where visitors come from",
-    "empty": "No data yet"
+    "empty": "No data yet",
+    "messages": "Support messages"
   },
   "errors": {
     "unknown": "Something went wrong. Please try again.",
@@ -211,6 +216,33 @@
     "external_required": "The recording could not be made. Please try again later.",
     "promo_refused": "This promo code does not exist, has expired or does not fit this plan.",
     "promo_not_allowed": "Promo codes do not work for this plan.",
-    "already_subscribed": "You already have a subscription. Cancel it in the account menu to choose another one."
+    "already_subscribed": "You already have a subscription. Cancel it in the account menu to choose another one.",
+    "support_limit_reached": "You have sent too many messages today. Please try again tomorrow.",
+    "image_invalid": "Attach up to 5 images in JPEG, PNG or WebP, 10 MB each at most."
+  },
+  "consent": {
+    "title": "Cookies",
+    "text": "One cookie keeps you signed in. If you agree, we also count visits.",
+    "accept": "Accept",
+    "decline": "Decline",
+    "optedOut": "Done, your visits are not counted.",
+    "personalData": "I agree to the processing of my personal data under the <link>privacy policy</link>."
+  },
+  "portal": {
+    "subscriptions": "Subscriptions",
+    "support": "Support",
+    "subscriptionsTitle": "Subscription management",
+    "none": "No active subscriptions",
+    "noneText": "After you subscribe, your subscription will appear here.",
+    "lead": "Write to us, and we will answer by email.",
+    "subject": "Subject",
+    "message": "Message",
+    "email": "Email for the answer",
+    "images": "Images",
+    "choose": "Drop images here or click to choose",
+    "imagesHint": "JPEG, PNG or WebP, up to 5 files of 10 MB each",
+    "remove": "Remove",
+    "send": "Send",
+    "sent": "Thank you, we have received your message. The answer will come to {email}."
   }
 }

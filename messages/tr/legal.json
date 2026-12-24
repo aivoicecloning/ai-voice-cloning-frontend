@@ -4,12 +4,12 @@
     "metaDescription": "Ses klonlama hizmeti hangi verileri saklar, bunları kim işler, ne kadar tutulur ve nasıl silinir.",
     "title": "Gizlilik politikası",
     "sections": [
-      { "title": "Neleri saklıyoruz", "text": "Ses örnekleri ve adları, girdiğiniz metinler, tamamlanan kayıtlar, token bakiyesi ve satın alımları. Google ile giriş yaparsanız adınızı, e-posta adresinizi ve hesap kimliğinizi de alırız. Telegram ile giriş yaparsanız Telegram bize adınızı, hesap kimliğinizi, kullanıcı adınızı ve profil fotoğrafınızı iletir. Bu verilerden yalnızca adınızı ve hesap kimliğinizi saklarız." },
+      { "title": "Neleri saklıyoruz", "text": "Ses örnekleri ve adları, girdiğiniz metinler, tamamlanan kayıtlar, token bakiyesi ve satın alımları. Google ile giriş yaparsanız adınızı, e-posta adresinizi ve hesap kimliğinizi de alırız. Telegram ile giriş yaparsanız Telegram bize adınızı, hesap kimliğinizi, kullanıcı adınızı ve profil fotoğrafınızı iletir. Bu verilerden yalnızca adınızı ve hesap kimliğinizi saklarız. Desteğe yazarsanız mesajınızı, e-posta adresinizi ve eklediğiniz görselleri saklarız." },
       { "title": "Neden", "text": "İstediğiniz kayıtları yapmak ve size göstermek için. Verileri satmayız, onlara dayalı reklam göstermeyiz ve sesinizle model eğitmeyiz." },
       { "title": "Biyometrik veri olarak ses", "text": "Bazı ülkelerde ses örneği biyometrik veri sayılır. Onu yalnızca ses eklerken verdiğiniz onayla ve yalnızca sentez için işleriz. Sesi silerek onayınızı geri çekebilirsiniz." },
       { "title": "İş ortağı hizmetler", "text": "Ayrı onay kutusuyla izin verirseniz ses örneği ve metin, kaydı daha hızlı yapan üçüncü taraf bir ses hizmetine gönderilir. Bu izin olmadan gönderilmezler ve kayıt, bazıları kiralık olabilen, bizim denetlediğimiz sunucularda yapılır. Ödemeleri bir ödeme sağlayıcısı işler ve biz kart numaralarını görmeyiz." },
       { "title": "Veriler ne kadar saklanır", "text": "Hesap verileri siz silene kadar saklanır. Giriş yapmadan kaydedilen ses 30 gün sonra silinir." },
-      { "title": "İstatistikler", "text": "Ziyaretleri üçüncü taraf sayaçlar olmadan kendimiz sayarız. Bunun için tarayıcınızdaki rastgele bir kimlik, sayfanın adresi ve geldiğiniz sitenin adı kullanılır. Bu kimlik hesabınızla ilişkilendirilmez." },
+      { "title": "İstatistikler", "text": "Ziyaretleri üçüncü taraf sayaçlar olmadan kendimiz sayarız. Bunun için tarayıcınızdaki rastgele bir kimlik, sayfanın adresi ve geldiğiniz sitenin adı kullanılır. Bu kimlik hesabınızla ilişkilendirilmez. Yasanın gerektirdiği yerlerde yalnızca siz kabul ettikten sonra sayarız. Seçiminizi sayfanın altındaki “Çerez ayarları” bölümünden değiştirebilirsiniz." },
       { "title": "Çerezler", "text": "Bir çerez oturumunuzu açık tutar ve site onsuz çalışmaz. Reklam çerezi yoktur." },
       { "title": "Haklarınız", "text": "Verilerinizi dinleyip indirebilir, herhangi bir sesi veya kaydı silebilir ve hesap ayarlarından tüm hesabı silebilirsiniz. Dosyalar hemen silinir." }
     ]
@@ -26,6 +26,17 @@
       { "title": "Tokenlar ve ödeme", "text": "Tokenlar metninizin karakterlerine harcanır. Bir kayıt başarısız olursa otomatik olarak iade edilir. Kullanılmayan paketler satın alımdan sonraki 14 gün içinde iade edilebilir. Abonelik, siz iptal edene kadar otomatik olarak yenilenir. Aboneliğin kullanılmayan tokenları sonraki aya devretmez." },
       { "title": "Kalite", "text": "Sentez ve çeviri otomatiktir ve hata içerebilir. Yayımlamadan önce kayıtları kontrol edin. Hizmet, kesintisiz çalışma garantisi olmadan olduğu gibi sunulur." },
       { "title": "Değişiklikler", "text": "Bu koşulları değiştirebiliriz; yeni sürümü bu sayfada yayımlarız." }
+    ]
+  },
+  "refund": {
+    "metaTitle": "İade politikası",
+    "metaDescription": "Paranızı ne zaman geri alabileceğiniz, aboneliği nasıl iptal edeceğiniz ve iadeyi nasıl isteyeceğiniz.",
+    "title": "İade politikası",
+    "sections": [
+      { "title": "Parayı ne zaman iade ederiz", "text": "Ödemeden sonraki 14 gün içinde, o ödemenin tokenları kullanılmadıysa. Bu, abonelikler ve tek seferlik paketler için geçerlidir. Yasanın size tanıdığı haklar saklıdır." },
+      { "title": "Kayıt başarısız olursa", "text": "Tokenları hesabınıza otomatik olarak döner, bize yazmanız gerekmez." },
+      { "title": "Abonelik nasıl iptal edilir", "text": "Hesap menüsünde “Aboneliği yönet”, ardından “Aboneliği iptal et” seçeneğini seçin. Başka ödeme alınmaz ve abonelik ödenen dönemin sonuna kadar çalışır." },
+      { "title": "İade nasıl istenir", "text": "Hesabınızdan desteğe yazın, ödeme tarihini ve ödemede kullandığınız e-posta adresini belirtin. İadeden sonra o ödemenin tokenları silinir ve iade edilen abonelik sona erer." }
     ]
   }
 }

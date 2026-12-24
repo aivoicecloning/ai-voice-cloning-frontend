@@ -4,12 +4,12 @@
     "metaDescription": "Which data the voice cloning service stores, who processes it, how long it is kept and how to delete it.",
     "title": "Privacy policy",
     "sections": [
-      { "title": "What we store", "text": "Voice samples and their names, the texts you enter, finished recordings, and the balance and purchases of tokens. If you sign in with Google, we also receive your name, email address and account identifier. If you sign in with Telegram, Telegram sends us your name, account identifier, username and profile photo. Of these, we store only your name and account identifier." },
+      { "title": "What we store", "text": "Voice samples and their names, the texts you enter, finished recordings, and the balance and purchases of tokens. If you sign in with Google, we also receive your name, email address and account identifier. If you sign in with Telegram, Telegram sends us your name, account identifier, username and profile photo. Of these, we store only your name and account identifier. If you write to support, we store your message, your email address and the attached images." },
       { "title": "Why", "text": "To make the recordings you ask for and show them to you. We do not sell data, do not show advertising based on it and do not train models on your voice." },
       { "title": "Voice as biometric data", "text": "In some countries a voice sample is considered biometric data. We process it only with your consent, which you give when adding a voice, and only for synthesis. You can withdraw consent by deleting the voice." },
       { "title": "Partner services", "text": "If you allow it with the separate checkbox, the voice sample and the text are sent to a third-party speech service, which makes the recording faster. Without this permission they are not sent, and the recording is made on servers that we control, some of which may be rented. Payments are handled by a payment provider, and we do not see card numbers." },
       { "title": "How long data is kept", "text": "Data of an account is kept until you delete it. A voice saved without signing in is deleted after 30 days." },
-      { "title": "Statistics", "text": "We count visits ourselves, without third-party counters. A random identifier in your browser is used for this, together with the page address and the name of the site you came from. It is not linked to your account." },
+      { "title": "Statistics", "text": "We count visits ourselves, without third-party counters. A random identifier in your browser is used for this, together with the page address and the name of the site you came from. It is not linked to your account. Where the law requires it, we count only after you agree. You can change your choice under “Cookie settings” at the bottom of the page." },
       { "title": "Cookies", "text": "One cookie keeps you signed in, and the site does not work without it. There are no advertising cookies." },
       { "title": "Your rights", "text": "You can listen to and download your data, delete any voice or recording, and delete the whole account in the account settings. The files are deleted at once." }
     ]
@@ -26,6 +26,17 @@
       { "title": "Tokens and payment", "text": "Tokens are spent on the characters of your text. If a recording fails, they are returned automatically. Unused packages can be refunded within 14 days of purchase. A subscription renews automatically until you cancel it. Its unused tokens do not carry over to the next month." },
       { "title": "Quality", "text": "Synthesis and translation are automatic and can contain mistakes. Check recordings before publishing them. The service is provided as is, without a guarantee of uninterrupted operation." },
       { "title": "Changes", "text": "We may change these terms and will publish the new version on this page." }
+    ]
+  },
+  "refund": {
+    "metaTitle": "Refund policy",
+    "metaDescription": "When you can get your money back, how to cancel a subscription and how to ask for a refund.",
+    "title": "Refund policy",
+    "sections": [
+      { "title": "When we return money", "text": "Within 14 days of the payment, if its tokens have not been used. This applies to subscriptions and one-time packages. The rights the law gives you remain in force." },
+      { "title": "If a recording fails", "text": "Its tokens return to your account automatically, you do not have to write to us." },
+      { "title": "How to cancel a subscription", "text": "Choose “Manage subscription” in the account menu, then “Cancel subscription”. No more payments will be taken, and the subscription works until the end of the paid period." },
+      { "title": "How to ask for a refund", "text": "Write to support from your account and give the date of the payment and the email address used for it. After the refund the tokens of that payment are removed, and a refunded subscription ends." }
     ]
   }
 }

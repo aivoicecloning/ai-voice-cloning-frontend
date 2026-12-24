@@ -4,12 +4,12 @@
     "metaDescription": "Data yang disimpan oleh perkhidmatan klon suara, siapa memprosesnya, berapa lama ia disimpan dan cara memadamnya.",
     "title": "Dasar privasi",
     "sections": [
-      { "title": "Apa yang kami simpan", "text": "Sampel suara dan namanya, teks yang anda masukkan, rakaman siap, serta baki dan pembelian token. Jika anda log masuk dengan Google, kami juga menerima nama, alamat e-mel dan pengecam akaun anda. Jika anda log masuk dengan Telegram, Telegram menghantar nama, pengecam akaun, nama pengguna dan foto profil anda kepada kami. Daripada data ini, kami hanya menyimpan nama dan pengecam akaun anda." },
+      { "title": "Apa yang kami simpan", "text": "Sampel suara dan namanya, teks yang anda masukkan, rakaman siap, serta baki dan pembelian token. Jika anda log masuk dengan Google, kami juga menerima nama, alamat e-mel dan pengecam akaun anda. Jika anda log masuk dengan Telegram, Telegram menghantar nama, pengecam akaun, nama pengguna dan foto profil anda kepada kami. Daripada data ini, kami hanya menyimpan nama dan pengecam akaun anda. Jika anda menulis kepada sokongan, kami menyimpan mesej, alamat e-mel dan imej yang dilampirkan." },
       { "title": "Sebabnya", "text": "Untuk membuat rakaman yang anda minta dan menunjukkannya kepada anda. Kami tidak menjual data, tidak memaparkan iklan berdasarkannya dan tidak melatih model dengan suara anda." },
       { "title": "Suara sebagai data biometrik", "text": "Di sesetengah negara, sampel suara dianggap data biometrik. Kami memprosesnya hanya dengan persetujuan anda, yang diberikan semasa menambah suara, dan hanya untuk menjana pertuturan. Anda boleh menarik balik persetujuan dengan memadam suara itu." },
       { "title": "Perkhidmatan rakan kongsi", "text": "Jika anda membenarkannya melalui kotak pilihan yang berasingan, sampel suara dan teks dihantar kepada perkhidmatan pertuturan pihak ketiga yang membuat rakaman dengan lebih pantas. Tanpa kebenaran ini ia tidak dihantar, dan rakaman dibuat pada pelayan yang kami kawal, yang sebahagiannya mungkin disewa. Bayaran dikendalikan oleh penyedia pembayaran, dan kami tidak melihat nombor kad." },
       { "title": "Berapa lama data disimpan", "text": "Data akaun disimpan sehingga anda memadamnya. Suara yang disimpan tanpa log masuk dipadam selepas 30 hari." },
-      { "title": "Statistik", "text": "Kami mengira lawatan sendiri, tanpa pembilang pihak ketiga. Untuk itu, pengecam rawak dalam pelayar anda digunakan, bersama alamat halaman dan nama laman asal anda. Ia tidak dikaitkan dengan akaun anda." },
+      { "title": "Statistik", "text": "Kami mengira lawatan sendiri, tanpa pembilang pihak ketiga. Untuk itu, pengecam rawak dalam pelayar anda digunakan, bersama alamat halaman dan nama laman asal anda. Ia tidak dikaitkan dengan akaun anda. Jika dikehendaki undang-undang, kami mengira lawatan hanya selepas anda bersetuju. Pilihan boleh ditukar di “Tetapan kuki” di bahagian bawah halaman." },
       { "title": "Kuki", "text": "Satu kuki mengekalkan log masuk anda, dan laman tidak berfungsi tanpanya. Tiada kuki pengiklanan." },
       { "title": "Hak anda", "text": "Anda boleh mendengar dan memuat turun data anda, memadam apa-apa suara atau rakaman, dan memadam seluruh akaun dalam tetapan akaun. Fail dipadam serta-merta." }
     ]
@@ -26,6 +26,17 @@
       { "title": "Token dan bayaran", "text": "Token digunakan untuk aksara teks anda. Jika rakaman gagal, token dipulangkan secara automatik. Pakej yang belum digunakan boleh dibayar balik dalam tempoh 14 hari selepas pembelian. Langganan diperbaharui secara automatik sehingga anda membatalkannya. Token langganan yang tidak digunakan tidak dibawa ke bulan berikutnya." },
       { "title": "Kualiti", "text": "Penjanaan pertuturan dan terjemahan adalah automatik dan mungkin mengandungi kesilapan. Semak rakaman sebelum menerbitkannya. Perkhidmatan disediakan seadanya, tanpa jaminan beroperasi tanpa gangguan." },
       { "title": "Perubahan", "text": "Kami mungkin mengubah terma ini dan akan menerbitkan versi baharu di halaman ini." }
+    ]
+  },
+  "refund": {
+    "metaTitle": "Dasar bayaran balik",
+    "metaDescription": "Bila wang anda boleh dikembalikan, cara membatalkan langganan dan cara meminta bayaran balik.",
+    "title": "Dasar bayaran balik",
+    "sections": [
+      { "title": "Bila kami memulangkan wang", "text": "Dalam tempoh 14 hari selepas pembayaran, jika tokennya belum digunakan. Ini terpakai untuk langganan dan pakej sekali bayar. Hak anda di sisi undang-undang kekal berkuat kuasa." },
+      { "title": "Jika rakaman gagal", "text": "Tokennya kembali ke akaun anda secara automatik, anda tidak perlu menulis kepada kami." },
+      { "title": "Cara membatalkan langganan", "text": "Pilih “Urus langganan” dalam menu akaun, kemudian “Batalkan langganan”. Tiada bayaran lagi akan ditolak, dan langganan berfungsi hingga akhir tempoh yang dibayar." },
+      { "title": "Cara meminta bayaran balik", "text": "Tulis kepada sokongan dari akaun anda dan nyatakan tarikh pembayaran serta e-mel yang digunakan. Selepas bayaran balik, token pembayaran itu dibuang dan langganan yang dibayar balik tamat." }
     ]
   }
 }

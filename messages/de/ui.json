@@ -14,7 +14,10 @@
     "source": "Quellcode",
     "menu": "Menü",
     "language": "Sprache",
-    "theme": "Zwischen hell und dunkel wechseln"
+    "theme": "Zwischen hell und dunkel wechseln",
+    "refund": "Rückerstattung",
+    "cookies": "Cookie-Einstellungen",
+    "optOut": "Meine personenbezogenen Daten nicht verkaufen oder weitergeben"
   },
   "dialog": {
     "close": "Schließen",
@@ -43,7 +46,9 @@
     "renews": "Verlängert sich am {date}",
     "worksUntil": "Gültig bis {date}",
     "cancelSubscription": "Abo kündigen",
-    "cancelConfirm": "Es wird nichts mehr abgebucht. Das Abo gilt bis {date}. Möchten Sie es kündigen?"
+    "cancelConfirm": "Es wird nichts mehr abgebucht. Das Abo gilt bis {date}. Möchten Sie es kündigen?",
+    "manageSubscription": "Abo verwalten",
+    "contact": "Support kontaktieren"
   },
   "studio": {
     "voices": "Stimme",
@@ -150,7 +155,6 @@
     "month": "Monatlich",
     "year": "Jährlich",
     "perMonth": "/ Monat",
-    "perYear": "/ Jahr",
     "tokensPerMonth": "{tokens, number} Token im Monat",
     "limitNote": "Jeder Monat beginnt mit der vollen Zahl an Token, nicht genutzte verfallen. Das Abo verlängert sich automatisch und ist jederzeit kündbar.",
     "promo": "Gutscheincode",
@@ -178,7 +182,8 @@
     "events": "Ereignisse",
     "pages": "Seiten",
     "referrers": "Woher die Besucher kommen",
-    "empty": "Noch keine Daten"
+    "empty": "Noch keine Daten",
+    "messages": "Nachrichten an den Support"
   },
   "errors": {
     "unknown": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
@@ -211,6 +216,33 @@
     "external_required": "Die Aufnahme konnte nicht erstellt werden. Bitte versuchen Sie es später.",
     "promo_refused": "Dieser Gutscheincode existiert nicht, ist abgelaufen oder gilt nicht für diesen Tarif.",
     "promo_not_allowed": "Für diesen Tarif gelten keine Gutscheincodes.",
-    "already_subscribed": "Sie haben bereits ein Abo. Kündigen Sie es im Kontomenü, um ein anderes zu wählen."
+    "already_subscribed": "Sie haben bereits ein Abo. Kündigen Sie es im Kontomenü, um ein anderes zu wählen.",
+    "support_limit_reached": "Sie haben heute zu viele Nachrichten gesendet. Versuchen Sie es morgen erneut.",
+    "image_invalid": "Fügen Sie bis zu 5 Bilder als JPEG, PNG oder WebP mit höchstens je 10 MB an."
+  },
+  "consent": {
+    "title": "Cookies",
+    "text": "Ein Cookie hält Sie angemeldet. Wenn Sie zustimmen, zählen wir auch Besuche.",
+    "accept": "Akzeptieren",
+    "decline": "Ablehnen",
+    "optedOut": "Erledigt, Ihre Besuche werden nicht gezählt.",
+    "personalData": "Ich stimme der Verarbeitung meiner personenbezogenen Daten gemäß der <link>Datenschutzerklärung</link> zu."
+  },
+  "portal": {
+    "subscriptions": "Abos",
+    "support": "Support",
+    "subscriptionsTitle": "Aboverwaltung",
+    "none": "Keine aktiven Abos",
+    "noneText": "Sobald Sie ein Abo abschließen, erscheint es hier.",
+    "lead": "Schreiben Sie uns, wir antworten per E-Mail.",
+    "subject": "Betreff",
+    "message": "Nachricht",
+    "email": "E-Mail für die Antwort",
+    "images": "Bilder",
+    "choose": "Bilder hierher ziehen oder zum Auswählen klicken",
+    "imagesHint": "JPEG, PNG oder WebP, bis zu 5 Dateien mit je 10 MB",
+    "remove": "Entfernen",
+    "send": "Senden",
+    "sent": "Danke, wir haben Ihre Nachricht erhalten. Die Antwort kommt an {email}."
   }
 }

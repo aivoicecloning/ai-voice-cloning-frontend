@@ -1,11 +1,16 @@
 import { defineConfig, devices } from "@playwright/test";
 
+const baseURL = process.env.SITE_URL ?? "http://localhost:3000";
+/** The question about cookies is answered already, so that it does not cover the page. */
+const consent = { name: "consent", value: JSON.stringify({ analytics: true, at: Date.now() }) };
+
 /** Needs a built site and a running backend, see README.md. */
 export default defineConfig({
   testDir: "e2e",
   fullyParallel: true,
   use: {
-    baseURL: process.env.SITE_URL ?? "http://localhost:3000",
+    baseURL,
+    storageState: { cookies: [], origins: [{ origin: new URL(baseURL).origin, localStorage: [consent] }] },
     channel: "chrome",
     launchOptions: { args: ["--use-fake-device-for-media-stream", "--use-fake-ui-for-media-stream"] },
   },

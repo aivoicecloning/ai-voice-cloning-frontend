@@ -14,7 +14,10 @@
     "source": "Código-fonte",
     "menu": "Menu",
     "language": "Idioma",
-    "theme": "Alternar entre claro e escuro"
+    "theme": "Alternar entre claro e escuro",
+    "refund": "Reembolsos",
+    "cookies": "Configurações de cookies",
+    "optOut": "Não vender nem compartilhar minhas informações pessoais"
   },
   "dialog": {
     "close": "Fechar",
@@ -43,7 +46,9 @@
     "renews": "Renova em {date}",
     "worksUntil": "Válida até {date}",
     "cancelSubscription": "Cancelar assinatura",
-    "cancelConfirm": "Não haverá mais cobranças. A assinatura vale até {date}. Cancelar?"
+    "cancelConfirm": "Não haverá mais cobranças. A assinatura vale até {date}. Cancelar?",
+    "manageSubscription": "Gerenciar assinatura",
+    "contact": "Falar com o suporte"
   },
   "studio": {
     "voices": "Voz",
@@ -150,7 +155,6 @@
     "month": "Mensal",
     "year": "Anual",
     "perMonth": "/ mês",
-    "perYear": "/ ano",
     "tokensPerMonth": "{tokens, number} tokens por mês",
     "limitNote": "Cada mês começa com todos os tokens, e os não usados não se acumulam. A assinatura se renova sozinha e você pode cancelá-la quando quiser.",
     "promo": "Código promocional",
@@ -178,7 +182,8 @@
     "events": "Eventos",
     "pages": "Páginas",
     "referrers": "De onde vêm os visitantes",
-    "empty": "Ainda não há dados"
+    "empty": "Ainda não há dados",
+    "messages": "Mensagens ao suporte"
   },
   "errors": {
     "unknown": "Algo deu errado. Tente novamente.",
@@ -211,6 +216,33 @@
     "external_required": "Não foi possível fazer a gravação. Tente mais tarde.",
     "promo_refused": "Este código não existe, expirou ou não serve para este plano.",
     "promo_not_allowed": "Códigos promocionais não valem para este plano.",
-    "already_subscribed": "Você já tem uma assinatura. Cancele-a no menu da conta para escolher outra."
+    "already_subscribed": "Você já tem uma assinatura. Cancele-a no menu da conta para escolher outra.",
+    "support_limit_reached": "Você enviou mensagens demais hoje. Tente novamente amanhã.",
+    "image_invalid": "Anexe até 5 imagens JPEG, PNG ou WebP, de no máximo 10 MB cada."
+  },
+  "consent": {
+    "title": "Cookies",
+    "text": "Um cookie mantém você conectado. Se você aceitar, também contamos as visitas.",
+    "accept": "Aceitar",
+    "decline": "Recusar",
+    "optedOut": "Pronto, suas visitas não são contadas.",
+    "personalData": "Concordo com o tratamento dos meus dados pessoais conforme a <link>política de privacidade</link>."
+  },
+  "portal": {
+    "subscriptions": "Assinaturas",
+    "support": "Suporte",
+    "subscriptionsTitle": "Gerenciamento de assinaturas",
+    "none": "Nenhuma assinatura ativa",
+    "noneText": "Quando você assinar, sua assinatura aparecerá aqui.",
+    "lead": "Escreva para nós e responderemos por e-mail.",
+    "subject": "Assunto",
+    "message": "Mensagem",
+    "email": "E-mail para a resposta",
+    "images": "Imagens",
+    "choose": "Solte imagens aqui ou clique para escolher",
+    "imagesHint": "JPEG, PNG ou WebP, até 5 arquivos de 10 MB cada",
+    "remove": "Remover",
+    "send": "Enviar",
+    "sent": "Obrigado, recebemos sua mensagem. A resposta chegará em {email}."
   }
 }

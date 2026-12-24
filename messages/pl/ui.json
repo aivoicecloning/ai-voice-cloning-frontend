@@ -14,7 +14,10 @@
     "source": "Kod źródłowy",
     "menu": "Menu",
     "language": "Język",
-    "theme": "Przełącz jasny i ciemny motyw"
+    "theme": "Przełącz jasny i ciemny motyw",
+    "refund": "Zwroty",
+    "cookies": "Ustawienia cookie",
+    "optOut": "Nie sprzedawaj ani nie udostępniaj moich danych osobowych"
   },
   "dialog": {
     "close": "Zamknij",
@@ -43,7 +46,9 @@
     "renews": "Odnowi się {date}",
     "worksUntil": "Działa do {date}",
     "cancelSubscription": "Anuluj subskrypcję",
-    "cancelConfirm": "Nie będzie kolejnych opłat. Subskrypcja działa do {date}. Anulować ją?"
+    "cancelConfirm": "Nie będzie kolejnych opłat. Subskrypcja działa do {date}. Anulować ją?",
+    "manageSubscription": "Zarządzaj subskrypcją",
+    "contact": "Napisz do pomocy"
   },
   "studio": {
     "voices": "Głos",
@@ -150,7 +155,6 @@
     "month": "Miesięcznie",
     "year": "Rocznie",
     "perMonth": "/ mies.",
-    "perYear": "/ rok",
     "tokensPerMonth": "{tokens, number} tokenów miesięcznie",
     "limitNote": "Każdy miesiąc zaczyna się z pełną liczbą tokenów, niewykorzystane nie przechodzą dalej. Subskrypcja odnawia się sama i możesz ją anulować w każdej chwili.",
     "promo": "Kod promocyjny",
@@ -178,7 +182,8 @@
     "events": "Zdarzenia",
     "pages": "Strony",
     "referrers": "Skąd przychodzą odwiedzający",
-    "empty": "Brak danych"
+    "empty": "Brak danych",
+    "messages": "Wiadomości do pomocy"
   },
   "errors": {
     "unknown": "Coś poszło nie tak. Spróbuj ponownie.",
@@ -211,6 +216,33 @@
     "external_required": "Nie udało się wykonać nagrania. Spróbuj później.",
     "promo_refused": "Taki kod nie istnieje, wygasł lub nie pasuje do tego planu.",
     "promo_not_allowed": "Kody promocyjne nie działają w tym planie.",
-    "already_subscribed": "Masz już subskrypcję. Aby wybrać inną, anuluj ją w menu konta."
+    "already_subscribed": "Masz już subskrypcję. Aby wybrać inną, anuluj ją w menu konta.",
+    "support_limit_reached": "Wysłano dziś zbyt wiele wiadomości. Spróbuj ponownie jutro.",
+    "image_invalid": "Dołącz do 5 obrazów JPEG, PNG lub WebP, każdy do 10 MB."
+  },
+  "consent": {
+    "title": "Pliki cookie",
+    "text": "Jeden plik cookie utrzymuje Cię na koncie. Jeśli się zgodzisz, będziemy też liczyć odwiedziny.",
+    "accept": "Akceptuję",
+    "decline": "Odrzucam",
+    "optedOut": "Gotowe, Twoje odwiedziny nie są liczone.",
+    "personalData": "Zgadzam się na przetwarzanie moich danych osobowych zgodnie z <link>polityką prywatności</link>."
+  },
+  "portal": {
+    "subscriptions": "Subskrypcje",
+    "support": "Pomoc",
+    "subscriptionsTitle": "Zarządzanie subskrypcjami",
+    "none": "Brak aktywnych subskrypcji",
+    "noneText": "Gdy kupisz subskrypcję, pojawi się tutaj.",
+    "lead": "Napisz do nas, odpowiemy e-mailem.",
+    "subject": "Temat",
+    "message": "Wiadomość",
+    "email": "E-mail do odpowiedzi",
+    "images": "Obrazy",
+    "choose": "Upuść obrazy tutaj lub kliknij, aby wybrać",
+    "imagesHint": "JPEG, PNG lub WebP, do 5 plików po 10 MB",
+    "remove": "Usuń",
+    "send": "Wyślij",
+    "sent": "Dziękujemy, otrzymaliśmy Twoją wiadomość. Odpowiedź przyjdzie na {email}."
   }
 }

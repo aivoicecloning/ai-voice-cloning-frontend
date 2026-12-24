@@ -204,7 +204,7 @@ test("prices are shown and paid in the chosen currency", async ({ page }) => {
   await page.locator("[data-closes]").filter({ hasText: "RUB" }).click();
   await expect(currencies(page)).toHaveText("RUB");
   await expect(page.locator("[data-closes]").filter({ hasText: "EUR" })).toBeHidden();
-  await expect(plans(page)).toContainText([/₽5,500\s\/ year/, /₽39,990\s\/ year/, /₽7,690/]);
+  await expect(plans(page)).toContainText([/₽458\.33\s\/ month/, /₽3,332\.50\s\/ month/, /₽7,690/]);
   await expect(page.locator("form").filter({ has: plans(page) })).not.toContainText("$");
 
   // By keyboard: the arrows choose, Enter closes the list and buys nothing.
@@ -510,13 +510,15 @@ test("a subscription is shown in the account and can be canceled", async ({ page
   await page.goto("/pricing");
   await page.getByLabel("Account", { exact: true }).click();
   await expect(page.getByText("Renews on Jan 24, 2027")).toBeVisible();
+  await page.getByRole("link", { name: "Manage subscription" }).click();
+  await expect(page.getByRole("heading", { name: "Subscription management" })).toBeVisible();
 
   page.once("dialog", (dialog) => void dialog.dismiss());
   await page.getByRole("button", { name: "Cancel subscription" }).click();
   expect(isCanceled).toBe(false);
   page.once("dialog", (dialog) => void dialog.accept());
   await page.getByRole("button", { name: "Cancel subscription" }).click();
-  await expect(page.getByText("Works until Jan 24, 2027")).toBeVisible();
+  await expect(page.getByRole("main").getByText("Works until Jan 24, 2027")).toBeVisible();
   await expect(page.getByRole("button", { name: "Cancel subscription" })).toHaveCount(0);
 });
 

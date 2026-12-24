@@ -14,7 +14,10 @@
     "source": "ソースコード",
     "menu": "メニュー",
     "language": "言語",
-    "theme": "ライトとダークを切り替え"
+    "theme": "ライトとダークを切り替え",
+    "refund": "返金",
+    "cookies": "Cookie の設定",
+    "optOut": "個人情報を販売・共有しない"
   },
   "dialog": {
     "close": "閉じる",
@@ -43,7 +46,9 @@
     "renews": "{date} に更新",
     "worksUntil": "{date} まで有効",
     "cancelSubscription": "定期購入を解約",
-    "cancelConfirm": "今後の支払いはなくなります。定期購入は {date} まで有効です。解約しますか？"
+    "cancelConfirm": "今後の支払いはなくなります。定期購入は {date} まで有効です。解約しますか？",
+    "manageSubscription": "定期購入を管理",
+    "contact": "サポートに連絡"
   },
   "studio": {
     "voices": "声",
@@ -150,7 +155,6 @@
     "month": "月払い",
     "year": "年払い",
     "perMonth": "/ 月",
-    "perYear": "/ 年",
     "tokensPerMonth": "毎月 {tokens, number} トークン",
     "limitNote": "毎月、すべてのトークンが新しく付与されます。使わなかった分は繰り越されません。自動で更新され、いつでも解約できます。",
     "promo": "プロモコード",
@@ -178,7 +182,8 @@
     "events": "イベント",
     "pages": "ページ",
     "referrers": "訪問元",
-    "empty": "データはまだありません"
+    "empty": "データはまだありません",
+    "messages": "サポートへのメッセージ"
   },
   "errors": {
     "unknown": "問題が発生しました。もう一度お試しください。",
@@ -211,6 +216,33 @@
     "external_required": "音声を作成できませんでした。後でもう一度お試しください。",
     "promo_refused": "このプロモコードは存在しないか、期限切れか、このプランでは使えません。",
     "promo_not_allowed": "このプランではプロモコードを使えません。",
-    "already_subscribed": "すでに定期購入中です。別のプランを選ぶには、アカウントメニューで解約してください。"
+    "already_subscribed": "すでに定期購入中です。別のプランを選ぶには、アカウントメニューで解約してください。",
+    "support_limit_reached": "今日は送信できる件数を超えました。明日もう一度お試しください。",
+    "image_invalid": "JPEG、PNG、WebP の画像を 5 枚まで、1 枚 10 MB 以内で添付してください。"
+  },
+  "consent": {
+    "title": "Cookie",
+    "text": "ログイン状態を保つために Cookie を 1 つ使います。同意いただいた場合は、訪問数も数えます。",
+    "accept": "同意する",
+    "decline": "拒否する",
+    "optedOut": "完了しました。あなたの訪問は数えられません。",
+    "personalData": "<link>プライバシーポリシー</link>に基づく個人データの取り扱いに同意します。"
+  },
+  "portal": {
+    "subscriptions": "定期購入",
+    "support": "サポート",
+    "subscriptionsTitle": "定期購入の管理",
+    "none": "有効な定期購入はありません",
+    "noneText": "定期購入を始めると、ここに表示されます。",
+    "lead": "お問い合わせにはメールでお答えします。",
+    "subject": "件名",
+    "message": "メッセージ",
+    "email": "返信先のメールアドレス",
+    "images": "画像",
+    "choose": "画像をここにドロップするか、クリックして選択",
+    "imagesHint": "JPEG、PNG、WebP、1 ファイル 10 MB まで、最大 5 個",
+    "remove": "取り除く",
+    "send": "送信",
+    "sent": "ありがとうございます。メッセージを受け取りました。返信は {email} に届きます。"
   }
 }

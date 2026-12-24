@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { Dropdown } from "@/components/dropdown";
 import { Icon } from "@/components/icons";
+import { secondaryButton } from "@/components/styles";
 import { usePaywall } from "@/features/pricing/paywall-provider";
 import { Link } from "@/i18n/navigation";
 import { FREE_LIMITS } from "@/lib/site";
@@ -11,14 +12,20 @@ import { SignInButtons } from "./sign-in-buttons";
 import { Subscription } from "./subscription";
 
 const item = "rounded-lg px-2 py-2 text-start transition-colors hover:bg-accent-soft";
+const DOCUMENTS = ["terms", "privacy", "refund"] as const;
 
 export function AccountMenu() {
   const t = useTranslations("account");
+  const tNav = useTranslations("nav");
   const { session, isSignedIn, isLoaded, signOut } = useSession();
   const openPaywall = usePaywall();
 
   return (
-    <Dropdown label={t("title")} trigger={<Icon name="user" />}>
+    <Dropdown
+      label={t("title")}
+      trigger={<Icon name="user" />}
+      panelClassName="end-0 max-h-[calc(100dvh-5rem)] w-[min(18rem,calc(100vw-4.5rem))] overflow-y-auto p-4"
+    >
       <div className="grid grid-cols-[minmax(0,1fr)] gap-3">
         {session && isSignedIn ? (
           <div>
@@ -33,7 +40,19 @@ export function AccountMenu() {
             <p className="text-sm text-muted">{t("retention")}</p>
           </>
         ) : null}
-        {session?.subscription && <Subscription {...session.subscription} />}
+        {session?.subscription && (
+          <div className="grid gap-3 border-t border-line pt-3">
+            <Subscription {...session.subscription} />
+            <Link href="/account/subscriptions" className={secondaryButton}>
+              {t("manageSubscription")}
+            </Link>
+          </div>
+        )}
+        {isLoaded && (
+          <Link href="/account/support" className={secondaryButton}>
+            {t("contact")}
+          </Link>
+        )}
         {session && (
           <div className="-mx-2 flex flex-col border-t border-line pt-3 text-[15px]">
             {isSignedIn && (
@@ -50,13 +69,20 @@ export function AccountMenu() {
             <Link href="/settings" className={item}>
               {t("settings")}
             </Link>
-            {isSignedIn && (
-              <button type="button" onClick={() => void signOut()} className={item}>
-                {t("signOut")}
-              </button>
-            )}
           </div>
         )}
+        <div className="-mx-2 flex flex-col border-t border-line pt-3 text-[15px]">
+          {DOCUMENTS.map((page) => (
+            <Link key={page} href={`/${page}`} prefetch={false} className={item}>
+              {tNav(page)}
+            </Link>
+          ))}
+          {isSignedIn && (
+            <button type="button" onClick={() => void signOut()} className={item}>
+              {t("signOut")}
+            </button>
+          )}
+        </div>
       </div>
     </Dropdown>
   );

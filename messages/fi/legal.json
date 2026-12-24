@@ -4,12 +4,12 @@
     "metaDescription": "Mitä tietoja äänenkloonauspalvelu tallentaa, kuka niitä käsittelee, kuinka kauan niitä säilytetään ja miten ne poistetaan.",
     "title": "Tietosuojakäytäntö",
     "sections": [
-      { "title": "Mitä tallennamme", "text": "Ääninäytteet ja niiden nimet, kirjoittamasi tekstit, valmiit tallenteet sekä tokenien saldon ja ostot. Jos kirjaudut Googlella, saamme myös nimesi, sähköpostiosoitteesi ja tilisi tunnisteen. Jos kirjaudut Telegramilla, Telegram välittää meille nimesi, tilisi tunnisteen, käyttäjänimesi ja profiilikuvasi. Näistä tiedoista tallennamme vain nimesi ja tilisi tunnisteen." },
+      { "title": "Mitä tallennamme", "text": "Ääninäytteet ja niiden nimet, kirjoittamasi tekstit, valmiit tallenteet sekä tokenien saldon ja ostot. Jos kirjaudut Googlella, saamme myös nimesi, sähköpostiosoitteesi ja tilisi tunnisteen. Jos kirjaudut Telegramilla, Telegram välittää meille nimesi, tilisi tunnisteen, käyttäjänimesi ja profiilikuvasi. Näistä tiedoista tallennamme vain nimesi ja tilisi tunnisteen. Jos kirjoitat tukeen, tallennamme viestisi, sähköpostiosoitteesi ja liitetyt kuvat." },
       { "title": "Miksi", "text": "Tehdäksemme pyytämäsi tallenteet ja näyttääksemme ne sinulle. Emme myy tietoja, emme näytä niihin perustuvaa mainontaa emmekä kouluta malleja äänelläsi." },
       { "title": "Ääni biometrisenä tietona", "text": "Joissakin maissa ääninäyte katsotaan biometriseksi tiedoksi. Käsittelemme sitä vain suostumuksellasi, jonka annat ääntä lisätessäsi, ja vain puheen luomiseen. Voit perua suostumuksen poistamalla äänen." },
       { "title": "Kumppanipalvelut", "text": "Jos sallit sen erillisellä valintaruudulla, ääninäyte ja teksti lähetetään ulkopuoliseen puhepalveluun, joka tekee tallenteen nopeammin. Ilman lupaa niitä ei lähetetä, ja tallenne tehdään hallitsemillamme palvelimilla, joista osa voi olla vuokrattuja. Maksut hoitaa maksupalvelu, emmekä näe korttinumeroita." },
       { "title": "Kuinka kauan tietoja säilytetään", "text": "Tilin tietoja säilytetään, kunnes poistat ne. Ilman kirjautumista tallennettu ääni poistetaan 30 päivän kuluttua." },
-      { "title": "Tilastot", "text": "Laskemme käynnit itse ilman ulkopuolisia laskureita. Siihen käytetään selaimesi satunnaista tunnistetta, sivun osoitetta ja sen sivuston nimeä, jolta tulit. Tunnistetta ei yhdistetä tiliisi." },
+      { "title": "Tilastot", "text": "Laskemme käynnit itse ilman ulkopuolisia laskureita. Siihen käytetään selaimesi satunnaista tunnistetta, sivun osoitetta ja sen sivuston nimeä, jolta tulit. Tunnistetta ei yhdistetä tiliisi. Jos laki niin vaatii, laskemme käynnit vasta suostumuksesi jälkeen. Voit muuttaa valintaasi sivun alareunan kohdassa ”Evästeasetukset”." },
       { "title": "Evästeet", "text": "Yksi eväste pitää sinut kirjautuneena, eikä sivusto toimi ilman sitä. Mainosevästeitä ei ole." },
       { "title": "Oikeutesi", "text": "Voit kuunnella ja ladata tietosi, poistaa minkä tahansa äänen tai tallenteen ja poistaa koko tilin tilin asetuksista. Tiedostot poistetaan heti." }
     ]
@@ -26,6 +26,17 @@
       { "title": "Tokenit ja maksaminen", "text": "Tokeneita kuluu tekstisi merkkeihin. Jos tallennus epäonnistuu, ne palautetaan automaattisesti. Käyttämättömät paketit voi palauttaa 14 päivän kuluessa ostosta. Tilaus uusiutuu automaattisesti, kunnes perut sen. Tilauksen käyttämättömät tokenit eivät siirry seuraavalle kuukaudelle." },
       { "title": "Laatu", "text": "Puhesynteesi ja käännös ovat automaattisia ja voivat sisältää virheitä. Tarkista tallenteet ennen julkaisua. Palvelu tarjotaan sellaisenaan ilman takuuta keskeytyksettömästä toiminnasta." },
       { "title": "Muutokset", "text": "Voimme muuttaa näitä ehtoja ja julkaisemme uuden version tällä sivulla." }
+    ]
+  },
+  "refund": {
+    "metaTitle": "Palautuskäytäntö",
+    "metaDescription": "Milloin saat rahasi takaisin, miten perut tilauksen ja miten pyydät palautusta.",
+    "title": "Palautuskäytäntö",
+    "sections": [
+      { "title": "Milloin palautamme rahat", "text": "14 päivän kuluessa maksusta, jos sen tokeneita ei ole käytetty. Tämä koskee tilauksia ja kertapaketteja. Lain antamat oikeutesi pysyvät voimassa." },
+      { "title": "Jos tallennus epäonnistuu", "text": "Sen tokenit palaavat tilillesi automaattisesti, sinun ei tarvitse kirjoittaa meille." },
+      { "title": "Miten perut tilauksen", "text": "Valitse tilivalikosta ”Hallitse tilausta” ja sitten ”Peru tilaus”. Maksuja ei enää veloiteta, ja tilaus toimii maksetun kauden loppuun." },
+      { "title": "Miten pyydät palautusta", "text": "Kirjoita tukeen tililtäsi ja kerro maksupäivä ja maksussa käytetty sähköpostiosoite. Palautuksen jälkeen maksun tokenit poistetaan ja palautettu tilaus päättyy." }
     ]
   }
 }

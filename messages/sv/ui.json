@@ -14,7 +14,10 @@
     "source": "Källkod",
     "menu": "Meny",
     "language": "Språk",
-    "theme": "Växla mellan ljust och mörkt"
+    "theme": "Växla mellan ljust och mörkt",
+    "refund": "Återbetalning",
+    "cookies": "Inställningar för kakor",
+    "optOut": "Sälj eller dela inte mina personuppgifter"
   },
   "dialog": {
     "close": "Stäng",
@@ -43,7 +46,9 @@
     "renews": "Förnyas {date}",
     "worksUntil": "Gäller till {date}",
     "cancelSubscription": "Säg upp abonnemang",
-    "cancelConfirm": "Inga fler betalningar dras. Abonnemanget gäller till {date}. Vill du säga upp det?"
+    "cancelConfirm": "Inga fler betalningar dras. Abonnemanget gäller till {date}. Vill du säga upp det?",
+    "manageSubscription": "Hantera abonnemang",
+    "contact": "Kontakta support"
   },
   "studio": {
     "voices": "Röst",
@@ -150,7 +155,6 @@
     "month": "Månadsvis",
     "year": "Årsvis",
     "perMonth": "/ månad",
-    "perYear": "/ år",
     "tokensPerMonth": "{tokens, number} tokens i månaden",
     "limitNote": "Varje månad börjar med alla tokens, och oanvända följer inte med. Abonnemanget förnyas av sig självt och du kan säga upp det när som helst.",
     "promo": "Rabattkod",
@@ -178,7 +182,8 @@
     "events": "Händelser",
     "pages": "Sidor",
     "referrers": "Varifrån besökarna kommer",
-    "empty": "Inga data än"
+    "empty": "Inga data än",
+    "messages": "Meddelanden till support"
   },
   "errors": {
     "unknown": "Något gick fel. Försök igen.",
@@ -211,6 +216,33 @@
     "external_required": "Inspelningen kunde inte göras. Försök senare.",
     "promo_refused": "Rabattkoden finns inte, har gått ut eller passar inte den här planen.",
     "promo_not_allowed": "Rabattkoder gäller inte för den här planen.",
-    "already_subscribed": "Du har redan ett abonnemang. Säg upp det i kontomenyn för att välja ett annat."
+    "already_subscribed": "Du har redan ett abonnemang. Säg upp det i kontomenyn för att välja ett annat.",
+    "support_limit_reached": "Du har skickat för många meddelanden i dag. Försök igen i morgon.",
+    "image_invalid": "Bifoga upp till 5 bilder i JPEG, PNG eller WebP på högst 10 MB vardera."
+  },
+  "consent": {
+    "title": "Kakor",
+    "text": "En kaka håller dig inloggad. Om du godkänner räknar vi även besök.",
+    "accept": "Godkänn",
+    "decline": "Avvisa",
+    "optedOut": "Klart, dina besök räknas inte.",
+    "personalData": "Jag godkänner att mina personuppgifter behandlas enligt <link>integritetspolicyn</link>."
+  },
+  "portal": {
+    "subscriptions": "Abonnemang",
+    "support": "Support",
+    "subscriptionsTitle": "Hantering av abonnemang",
+    "none": "Inga aktiva abonnemang",
+    "noneText": "När du tecknar ett abonnemang visas det här.",
+    "lead": "Skriv till oss så svarar vi via e-post.",
+    "subject": "Ämne",
+    "message": "Meddelande",
+    "email": "E-post för svaret",
+    "images": "Bilder",
+    "choose": "Släpp bilder här eller klicka för att välja",
+    "imagesHint": "JPEG, PNG eller WebP, upp till 5 filer på 10 MB vardera",
+    "remove": "Ta bort",
+    "send": "Skicka",
+    "sent": "Tack, vi har fått ditt meddelande. Svaret kommer till {email}."
   }
 }

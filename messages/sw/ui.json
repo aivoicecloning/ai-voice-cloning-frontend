@@ -14,7 +14,10 @@
     "source": "Msimbo chanzo",
     "menu": "Menyu",
     "language": "Lugha",
-    "theme": "Badilisha mwanga au giza"
+    "theme": "Badilisha mwanga au giza",
+    "refund": "Kurudishiwa pesa",
+    "cookies": "Mipangilio ya vidakuzi",
+    "optOut": "Usiuze wala kushiriki taarifa zangu binafsi"
   },
   "dialog": {
     "close": "Funga",
@@ -43,7 +46,9 @@
     "renews": "Utajirudia {date}",
     "worksUntil": "Unatumika hadi {date}",
     "cancelSubscription": "Sitisha usajili",
-    "cancelConfirm": "Hakuna malipo mengine yatakayochukuliwa. Usajili unatumika hadi {date}. Uusitishe?"
+    "cancelConfirm": "Hakuna malipo mengine yatakayochukuliwa. Usajili unatumika hadi {date}. Uusitishe?",
+    "manageSubscription": "Dhibiti usajili",
+    "contact": "Wasiliana na msaada"
   },
   "studio": {
     "voices": "Sauti",
@@ -150,7 +155,6 @@
     "month": "Kila mwezi",
     "year": "Kila mwaka",
     "perMonth": "/ mwezi",
-    "perYear": "/ mwaka",
     "tokensPerMonth": "Tokeni {tokens, number} kwa mwezi",
     "limitNote": "Kila mwezi huanza na tokeni zote, na ambazo hazikutumika haziendi mwezi ujao. Usajili hujirudia wenyewe na unaweza kuusitisha wakati wowote.",
     "promo": "Msimbo wa ofa",
@@ -178,7 +182,8 @@
     "events": "Matukio",
     "pages": "Kurasa",
     "referrers": "Wageni wanatoka wapi",
-    "empty": "Bado hakuna data"
+    "empty": "Bado hakuna data",
+    "messages": "Ujumbe kwa msaada"
   },
   "errors": {
     "unknown": "Hitilafu imetokea. Tafadhali jaribu tena.",
@@ -211,6 +216,33 @@
     "external_required": "Rekodi haikuweza kutengenezwa. Jaribu tena baadaye.",
     "promo_refused": "Msimbo huu wa ofa haupo, umeisha muda au haufai kwa mpango huu.",
     "promo_not_allowed": "Misimbo ya ofa haitumiki kwa mpango huu.",
-    "already_subscribed": "Tayari una usajili. Usitishe kwenye menyu ya akaunti ili uchague mwingine."
+    "already_subscribed": "Tayari una usajili. Usitishe kwenye menyu ya akaunti ili uchague mwingine.",
+    "support_limit_reached": "Umetuma ujumbe mwingi mno leo. Jaribu tena kesho.",
+    "image_invalid": "Ambatisha hadi picha 5 za JPEG, PNG au WebP, kila moja isizidi MB 10."
+  },
+  "consent": {
+    "title": "Vidakuzi",
+    "text": "Kidakuzi kimoja hukuweka umeingia. Ukikubali, tunahesabu pia matembezi.",
+    "accept": "Kubali",
+    "decline": "Kataa",
+    "optedOut": "Tayari, matembezi yako hayahesabiwi.",
+    "personalData": "Ninakubali data yangu binafsi ishughulikiwe kulingana na <link>sera ya faragha</link>."
+  },
+  "portal": {
+    "subscriptions": "Usajili",
+    "support": "Msaada",
+    "subscriptionsTitle": "Usimamizi wa usajili",
+    "none": "Hakuna usajili unaotumika",
+    "noneText": "Ukijisajili, usajili wako utaonekana hapa.",
+    "lead": "Tuandikie, tutakujibu kwa barua pepe.",
+    "subject": "Mada",
+    "message": "Ujumbe",
+    "email": "Barua pepe ya kupokea jibu",
+    "images": "Picha",
+    "choose": "Dondosha picha hapa au bofya ili kuchagua",
+    "imagesHint": "JPEG, PNG au WebP, hadi faili 5 za MB 10 kila moja",
+    "remove": "Ondoa",
+    "send": "Tuma",
+    "sent": "Asante, tumepokea ujumbe wako. Jibu litatumwa kwa {email}."
   }
 }

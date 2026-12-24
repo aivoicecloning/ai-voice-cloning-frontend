@@ -14,7 +14,10 @@
     "source": "源代码",
     "menu": "菜单",
     "language": "语言",
-    "theme": "切换浅色或深色"
+    "theme": "切换浅色或深色",
+    "refund": "退款",
+    "cookies": "Cookie 设置",
+    "optOut": "不要出售或共享我的个人信息"
   },
   "dialog": {
     "close": "关闭",
@@ -43,7 +46,9 @@
     "renews": "{date} 续订",
     "worksUntil": "有效期至 {date}",
     "cancelSubscription": "取消订阅",
-    "cancelConfirm": "不会再扣款。订阅有效期至 {date}。确定取消吗？"
+    "cancelConfirm": "不会再扣款。订阅有效期至 {date}。确定取消吗？",
+    "manageSubscription": "管理订阅",
+    "contact": "联系客服"
   },
   "studio": {
     "voices": "声音",
@@ -150,7 +155,6 @@
     "month": "按月",
     "year": "按年",
     "perMonth": "/ 月",
-    "perYear": "/ 年",
     "tokensPerMonth": "每月 {tokens, number} 个代币",
     "limitNote": "每月都会重新获得全部代币，未用完的不会累积。订阅自动续订，可随时取消。",
     "promo": "优惠码",
@@ -178,7 +182,8 @@
     "events": "事件",
     "pages": "页面",
     "referrers": "访客来源",
-    "empty": "暂无数据"
+    "empty": "暂无数据",
+    "messages": "客服留言"
   },
   "errors": {
     "unknown": "出了点问题，请重试。",
@@ -211,6 +216,33 @@
     "external_required": "录音生成失败，请稍后再试。",
     "promo_refused": "该优惠码不存在、已过期或不适用于此方案。",
     "promo_not_allowed": "此方案不能使用优惠码。",
-    "already_subscribed": "您已有订阅。如需更换，请先在账户菜单中取消。"
+    "already_subscribed": "您已有订阅。如需更换，请先在账户菜单中取消。",
+    "support_limit_reached": "您今天发送的留言过多，请明天再试。",
+    "image_invalid": "最多添加 5 张 JPEG、PNG 或 WebP 图片，每张不超过 10 MB。"
+  },
+  "consent": {
+    "title": "Cookie",
+    "text": "我们用一个 Cookie 保持您的登录状态。如果您同意，我们还会统计访问次数。",
+    "accept": "接受",
+    "decline": "拒绝",
+    "optedOut": "已完成，不再统计您的访问。",
+    "personalData": "我同意按照<link>隐私政策</link>处理我的个人数据。"
+  },
+  "portal": {
+    "subscriptions": "订阅",
+    "support": "客服",
+    "subscriptionsTitle": "订阅管理",
+    "none": "没有有效的订阅",
+    "noneText": "订阅后，您的订阅会显示在这里。",
+    "lead": "请给我们留言，我们会通过邮件回复。",
+    "subject": "主题",
+    "message": "留言",
+    "email": "接收回复的邮箱",
+    "images": "图片",
+    "choose": "将图片拖到此处或点击选择",
+    "imagesHint": "JPEG、PNG 或 WebP，最多 5 个文件，每个 10 MB",
+    "remove": "移除",
+    "send": "发送",
+    "sent": "谢谢，我们已收到您的留言。回复将发送至 {email}。"
   }
 }

@@ -14,7 +14,10 @@
     "source": "Kode sumber",
     "menu": "Menu",
     "language": "Bahasa",
-    "theme": "Beralih antara terang dan gelap"
+    "theme": "Beralih antara terang dan gelap",
+    "refund": "Pengembalian dana",
+    "cookies": "Pengaturan kuki",
+    "optOut": "Jangan jual atau bagikan informasi pribadi saya"
   },
   "dialog": {
     "close": "Tutup",
@@ -43,7 +46,9 @@
     "renews": "Diperpanjang {date}",
     "worksUntil": "Berlaku hingga {date}",
     "cancelSubscription": "Batalkan langganan",
-    "cancelConfirm": "Tidak akan ada penagihan lagi. Langganan berlaku hingga {date}. Batalkan?"
+    "cancelConfirm": "Tidak akan ada penagihan lagi. Langganan berlaku hingga {date}. Batalkan?",
+    "manageSubscription": "Kelola langganan",
+    "contact": "Hubungi dukungan"
   },
   "studio": {
     "voices": "Suara",
@@ -150,7 +155,6 @@
     "month": "Bulanan",
     "year": "Tahunan",
     "perMonth": "/ bulan",
-    "perYear": "/ tahun",
     "tokensPerMonth": "{tokens, number} token per bulan",
     "limitNote": "Setiap bulan dimulai dengan jumlah token penuh, sisanya tidak terbawa. Langganan diperpanjang otomatis dan bisa dibatalkan kapan saja.",
     "promo": "Kode promo",
@@ -178,7 +182,8 @@
     "events": "Peristiwa",
     "pages": "Halaman",
     "referrers": "Asal pengunjung",
-    "empty": "Belum ada data"
+    "empty": "Belum ada data",
+    "messages": "Pesan dukungan"
   },
   "errors": {
     "unknown": "Terjadi kesalahan. Silakan coba lagi.",
@@ -211,6 +216,33 @@
     "external_required": "Rekaman tidak bisa dibuat. Coba lagi nanti.",
     "promo_refused": "Kode promo ini tidak ada, sudah kedaluwarsa, atau tidak cocok untuk paket ini.",
     "promo_not_allowed": "Kode promo tidak berlaku untuk paket ini.",
-    "already_subscribed": "Anda sudah berlangganan. Batalkan di menu akun untuk memilih yang lain."
+    "already_subscribed": "Anda sudah berlangganan. Batalkan di menu akun untuk memilih yang lain.",
+    "support_limit_reached": "Anda sudah mengirim terlalu banyak pesan hari ini. Coba lagi besok.",
+    "image_invalid": "Lampirkan hingga 5 gambar JPEG, PNG, atau WebP, masing-masing maksimal 10 MB."
+  },
+  "consent": {
+    "title": "Kuki",
+    "text": "Satu kuki membuat Anda tetap masuk. Jika Anda setuju, kami juga menghitung kunjungan.",
+    "accept": "Terima",
+    "decline": "Tolak",
+    "optedOut": "Selesai, kunjungan Anda tidak dihitung.",
+    "personalData": "Saya menyetujui pemrosesan data pribadi saya sesuai <link>kebijakan privasi</link>."
+  },
+  "portal": {
+    "subscriptions": "Langganan",
+    "support": "Dukungan",
+    "subscriptionsTitle": "Pengelolaan langganan",
+    "none": "Tidak ada langganan aktif",
+    "noneText": "Setelah Anda berlangganan, langganan Anda muncul di sini.",
+    "lead": "Tulis kepada kami, kami akan membalas lewat email.",
+    "subject": "Subjek",
+    "message": "Pesan",
+    "email": "Email untuk balasan",
+    "images": "Gambar",
+    "choose": "Seret gambar ke sini atau klik untuk memilih",
+    "imagesHint": "JPEG, PNG, atau WebP, hingga 5 file masing-masing 10 MB",
+    "remove": "Hapus",
+    "send": "Kirim",
+    "sent": "Terima kasih, pesan Anda sudah kami terima. Balasan akan dikirim ke {email}."
   }
 }

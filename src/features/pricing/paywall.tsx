@@ -6,6 +6,7 @@ import { useEffect, useEffectEvent, useRef, useState, type FormEvent } from "rea
 import { Dialog } from "@/components/dialog";
 import { field, primaryButton } from "@/components/styles";
 import { useTrack } from "@/features/analytics/track";
+import { PersonalDataCheckbox } from "@/features/consent/personal-data";
 import { useSession } from "@/features/session/session";
 import { SignInButtons } from "@/features/session/sign-in-buttons";
 import { getPathname } from "@/i18n/navigation";
@@ -167,6 +168,7 @@ export function Paywall({ choice, onClose }: Props) {
                 className={field}
               />
             </label>
+            <PersonalDataCheckbox />
             <button type="submit" disabled={isSending} className={primaryButton}>
               {action}
             </button>

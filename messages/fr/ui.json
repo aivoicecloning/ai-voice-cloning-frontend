@@ -14,7 +14,10 @@
     "source": "Code source",
     "menu": "Menu",
     "language": "Langue",
-    "theme": "Basculer entre clair et sombre"
+    "theme": "Basculer entre clair et sombre",
+    "refund": "Remboursements",
+    "cookies": "Paramètres des cookies",
+    "optOut": "Ne pas vendre ni partager mes informations personnelles"
   },
   "dialog": {
     "close": "Fermer",
@@ -43,7 +46,9 @@
     "renews": "Renouvellement le {date}",
     "worksUntil": "Valable jusqu’au {date}",
     "cancelSubscription": "Résilier l’abonnement",
-    "cancelConfirm": "Aucun autre paiement ne sera prélevé. L’abonnement reste valable jusqu’au {date}. Le résilier ?"
+    "cancelConfirm": "Aucun autre paiement ne sera prélevé. L’abonnement reste valable jusqu’au {date}. Le résilier ?",
+    "manageSubscription": "Gérer l’abonnement",
+    "contact": "Contacter l’assistance"
   },
   "studio": {
     "voices": "Voix",
@@ -150,7 +155,6 @@
     "month": "Mensuel",
     "year": "Annuel",
     "perMonth": "/ mois",
-    "perYear": "/ an",
     "tokensPerMonth": "{tokens, number} jetons par mois",
     "limitNote": "Chaque mois commence avec tous les jetons, ceux qui restent ne sont pas reportés. L’abonnement se renouvelle tout seul et peut être résilié à tout moment.",
     "promo": "Code promo",
@@ -178,7 +182,8 @@
     "events": "Événements",
     "pages": "Pages",
     "referrers": "Provenance des visiteurs",
-    "empty": "Pas encore de données"
+    "empty": "Pas encore de données",
+    "messages": "Messages à l’assistance"
   },
   "errors": {
     "unknown": "Une erreur s’est produite. Veuillez réessayer.",
@@ -211,6 +216,33 @@
     "external_required": "L’enregistrement n’a pas pu être fait. Réessayez plus tard.",
     "promo_refused": "Ce code promo n’existe pas, a expiré ou ne convient pas à cette offre.",
     "promo_not_allowed": "Les codes promo ne s’appliquent pas à cette offre.",
-    "already_subscribed": "Vous avez déjà un abonnement. Résiliez-le dans le menu du compte pour en choisir un autre."
+    "already_subscribed": "Vous avez déjà un abonnement. Résiliez-le dans le menu du compte pour en choisir un autre.",
+    "support_limit_reached": "Vous avez envoyé trop de messages aujourd’hui. Réessayez demain.",
+    "image_invalid": "Joignez jusqu’à 5 images JPEG, PNG ou WebP de 10 Mo maximum chacune."
+  },
+  "consent": {
+    "title": "Cookies",
+    "text": "Un cookie vous garde connecté. Si vous acceptez, nous comptons aussi les visites.",
+    "accept": "Accepter",
+    "decline": "Refuser",
+    "optedOut": "C’est fait, vos visites ne sont pas comptées.",
+    "personalData": "J’accepte le traitement de mes données personnelles selon la <link>politique de confidentialité</link>."
+  },
+  "portal": {
+    "subscriptions": "Abonnements",
+    "support": "Assistance",
+    "subscriptionsTitle": "Gestion des abonnements",
+    "none": "Aucun abonnement actif",
+    "noneText": "Dès que vous vous abonnerez, votre abonnement apparaîtra ici.",
+    "lead": "Écrivez-nous, nous répondrons par e-mail.",
+    "subject": "Objet",
+    "message": "Message",
+    "email": "E-mail pour la réponse",
+    "images": "Images",
+    "choose": "Déposez des images ici ou cliquez pour choisir",
+    "imagesHint": "JPEG, PNG ou WebP, jusqu’à 5 fichiers de 10 Mo chacun",
+    "remove": "Retirer",
+    "send": "Envoyer",
+    "sent": "Merci, nous avons bien reçu votre message. La réponse arrivera à {email}."
   }
 }
