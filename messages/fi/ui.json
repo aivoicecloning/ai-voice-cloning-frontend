@@ -146,6 +146,7 @@
     "checking": "Tarkistetaan maksua…",
     "late": "Maksua käsitellään vielä. Tokenit ilmestyvät tilillesi itsestään.",
     "unpaid": "Maksua ei suoritettu loppuun.",
+    "currency": "Valuutta",
     "month": "Kuukausi",
     "year": "Vuosi",
     "perMonth": "/ kk",

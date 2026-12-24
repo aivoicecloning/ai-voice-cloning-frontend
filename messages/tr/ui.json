@@ -146,6 +146,7 @@
     "checking": "Ödeme kontrol ediliyor…",
     "late": "Ödeme hâlâ işleniyor. Tokenlar hesabınıza kendiliğinden eklenecek.",
     "unpaid": "Ödeme tamamlanmadı.",
+    "currency": "Para birimi",
     "month": "Aylık",
     "year": "Yıllık",
     "perMonth": "/ ay",

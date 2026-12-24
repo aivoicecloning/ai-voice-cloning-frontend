@@ -4,8 +4,9 @@ import { useTranslations } from "next-intl";
 import { useState } from "react";
 import { field, primaryButton } from "@/components/styles";
 import type { TokenPackage } from "@/lib/api";
+import { CurrencySwitch } from "./currency-switch";
 import { Features } from "./features";
-import { findBestValue, findYearDiscount, groupPlans, isSubscription, offerOf, planNameOf, type Choice, type Period } from "./plans";
+import { findBestValue, findCurrencies, findYearDiscount, groupPlans, inCurrency, isSubscription, offerOf, planNameOf, type Choice, type Currency, type Period } from "./plans";
 import { useOfferTexts } from "./use-offer-texts";
 
 type Props = {
@@ -24,7 +25,10 @@ export function PlanPicker({ packages, initial, hasFeatures, onBuy }: Props) {
   const t = useTranslations("pricing");
   const tErrors = useTranslations("errors");
   const { numbers, describeName, describeTokens, formatPrice } = useOfferTexts();
-  const plans = groupPlans(packages);
+  const currencies = findCurrencies(packages);
+  const mainCurrency = packages[0]?.currency;
+  const [currency, setCurrency] = useState(initial?.currency ?? currencies.find((one) => one === mainCurrency));
+  const plans = groupPlans(inCurrency(packages, currency));
   const [period, setPeriod] = useState<Period>(initial?.packageId.endsWith("-month") ? "month" : "year");
   const [name, setName] = useState(() => (initial ? planNameOf(initial.packageId) : findBestValue(plans, "year")));
   const [promoCode, setPromoCode] = useState(initial?.promoCode ?? "");
@@ -43,41 +47,49 @@ export function PlanPicker({ packages, initial, hasFeatures, onBuy }: Props) {
     const chosen = plans.find((one) => one.name === form.get("plan")) ?? plan!;
     const { id, acceptsPromo } = offerOf(chosen, form.get("period") === "month" ? "month" : "year");
     const code = String(form.get("promo") ?? "").trim();
-    if (!code || acceptsPromo) onBuy({ packageId: id, promoCode: code || undefined });
+    const paidIn = currencies.find((one) => one === form.get("currency"));
+    if (!code || acceptsPromo) {
+      onBuy({ packageId: id, currency: paidIn === mainCurrency ? undefined : paidIn, promoCode: code || undefined });
+    }
   }
 
   return (
     // React remembers a form sent before the scripts have loaded and handles it as soon as it can.
     <form action={submit}>
-      {hasPeriods && (
-        <div role="radiogroup" className="mx-auto flex w-fit max-w-full rounded-full border border-line p-1">
-          {PERIODS.map((one) => (
-            <label
-              key={one}
-              className="flex min-h-10 cursor-pointer items-center gap-x-1.5 rounded-full px-3 font-medium max-sm:text-sm sm:px-5 transition-colors has-checked:bg-accent has-checked:text-on-accent has-focus-visible:outline-2 has-focus-visible:outline-accent"
-            >
-              <input
-                type="radio"
-                name="period"
-                value={one}
-                checked={one === period}
-                onChange={() => setPeriod(one)}
-                className="sr-only"
-              />
-              {t(one)}
-              {one === "year" && discount > 0 && (
-                <span dir="ltr" className="text-sm tabular-nums">
-                  {new Intl.NumberFormat(numbers, { style: "percent" }).format(-discount)}
-                </span>
-              )}
-            </label>
-          ))}
-        </div>
-      )}
+      <div className="flex flex-wrap items-center justify-center gap-3">
+        {hasPeriods && (
+          <div role="radiogroup" className="flex w-fit max-w-full rounded-full border border-line p-1">
+            {PERIODS.map((one) => (
+              <label
+                key={one}
+                className="flex min-h-10 cursor-pointer items-center gap-x-1.5 rounded-full px-3 font-medium max-sm:text-sm sm:px-5 transition-colors has-checked:bg-accent has-checked:text-on-accent has-focus-visible:outline-2 has-focus-visible:outline-accent"
+              >
+                <input
+                  type="radio"
+                  name="period"
+                  value={one}
+                  checked={one === period}
+                  onChange={() => setPeriod(one)}
+                  className="sr-only"
+                />
+                {t(one)}
+                {one === "year" && discount > 0 && (
+                  <span dir="ltr" className="text-sm tabular-nums">
+                    {new Intl.NumberFormat(numbers, { style: "percent" }).format(-discount)}
+                  </span>
+                )}
+              </label>
+            ))}
+          </div>
+        )}
+        {currency && currencies.length > 1 && (
+          <CurrencySwitch currencies={currencies} value={currency} onChange={setCurrency} />
+        )}
+      </div>
       <ul className="mt-7 grid gap-4 sm:grid-cols-3">
         {plans.map((one) => {
           const offered = offerOf(one, period);
-          const { price, currency, months } = offered;
+          const { price, months } = offered;
           return (
             <li key={one.name} className="grid min-w-0">
               <label className="relative flex cursor-pointer flex-col rounded-2xl border border-line bg-surface p-4 transition-colors hover:border-accent has-checked:border-accent has-checked:bg-accent-soft has-focus-visible:outline-2 has-focus-visible:outline-accent max-sm:grid max-sm:grid-cols-[minmax(min-content,1fr)_auto] max-sm:gap-x-3 sm:p-5">
@@ -97,7 +109,7 @@ export function PlanPicker({ packages, initial, hasFeatures, onBuy }: Props) {
                 <span className="text-lg font-medium">{describeName(one.name)}</span>
                 <span className="max-sm:text-end sm:mt-2">
                   <span className="text-2xl font-semibold tabular-nums max-[359px]:text-xl lg:text-3xl">
-                    {formatPrice(price / Math.max(months, 1), currency)}
+                    {formatPrice(price / Math.max(months, 1), offered.currency)}
                   </span>
                   {months > 0 && <span className="inline-block text-sm text-muted">&nbsp;{t("perMonth")}</span>}
                 </span>

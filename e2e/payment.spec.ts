@@ -2,11 +2,11 @@ import { expect, test, type Page } from "@playwright/test";
 
 const person = { isGuest: false, email: "maria@example.com", displayName: "Maria", balance: 10, maxCharacters: 5000, isAdmin: false, subscription: null };
 const packages = [
-  { id: "start-month", tokens: 50_000, months: 1, price: 5.99, currency: "USD", acceptsPromo: false, limits: { voices: 10, projects: 20, activeJobs: 2, severalTexts: true } },
-  { id: "start-year", tokens: 50_000, months: 12, price: 50.32, currency: "USD", acceptsPromo: true, limits: { voices: 10, projects: 20, activeJobs: 2, severalTexts: true } },
-  { id: "studio-month", tokens: 700_000, months: 1, price: 39.99, currency: "USD", acceptsPromo: true, limits: { voices: 20, projects: 100, activeJobs: 3, severalTexts: true } },
-  { id: "studio-year", tokens: 700_000, months: 12, price: 335.92, currency: "USD", acceptsPromo: true, limits: { voices: 20, projects: 100, activeJobs: 3, severalTexts: true } },
-  { id: "payg", tokens: 1_000_000, months: 0, price: 69.99, currency: "USD", acceptsPromo: false, limits: { voices: 20, projects: 100, activeJobs: 3, severalTexts: true } },
+  { id: "start-month", tokens: 50_000, months: 1, price: 5.99, currency: "USD", prices: { USD: 5.99, EUR: 5.69, RUB: 600 }, acceptsPromo: false, limits: { voices: 10, projects: 20, activeJobs: 2, severalTexts: true } },
+  { id: "start-year", tokens: 50_000, months: 12, price: 49.99, currency: "USD", prices: { USD: 49.99, EUR: 46.99, RUB: 5500 }, acceptsPromo: true, limits: { voices: 10, projects: 20, activeJobs: 2, severalTexts: true } },
+  { id: "studio-month", tokens: 700_000, months: 1, price: 39.99, currency: "USD", prices: { USD: 39.99, EUR: 36.99, RUB: 4390 }, acceptsPromo: true, limits: { voices: 20, projects: 100, activeJobs: 3, severalTexts: true } },
+  { id: "studio-year", tokens: 700_000, months: 12, price: 335.92, currency: "USD", prices: { USD: 335.92, EUR: 329.99, RUB: 39_990 }, acceptsPromo: true, limits: { voices: 20, projects: 100, activeJobs: 3, severalTexts: true } },
+  { id: "payg", tokens: 1_000_000, months: 0, price: 69.99, currency: "USD", prices: { USD: 69.99, EUR: 64.99, RUB: 7690 }, acceptsPromo: false, limits: { voices: 20, projects: 100, activeJobs: 3, severalTexts: true } },
 ];
 const TEXT = "This text costs more than there is";
 
@@ -191,6 +191,53 @@ test("an account without an email address is asked for one", async ({ page }) =>
   await paywall(page).getByRole("button", { name: "Subscribe" }).click();
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
   expect(orders.at(-1)).toEqual({ packageId: "studio-year", returnPath: "/app", locale: "en", email: "maria@example.com" });
+});
+
+const currencies = (page: Page) => page.locator("summary").filter({ hasText: /^(USD|EUR|RUB)$/ });
+
+test("prices are shown and paid in the chosen currency", async ({ page }) => {
+  const orders = await replacePayments(page, { account: person });
+  await page.goto("/pricing");
+  await expect(plans(page)).toContainText([/\$4\.17/, /\$27\.99/, /\$69\.99/]);
+
+  await currencies(page).click();
+  await page.locator("[data-closes]").filter({ hasText: "RUB" }).click();
+  await expect(currencies(page)).toHaveText("RUB");
+  await expect(page.locator("[data-closes]").filter({ hasText: "EUR" })).toBeHidden();
+  await expect(plans(page)).toContainText([/₽459/, /₽3,333/, /₽7,690/]);
+  await expect(page.locator("form").filter({ has: plans(page) })).not.toContainText("$");
+
+  // By keyboard: the arrows choose, Enter closes the list and buys nothing.
+  await currencies(page).press("Enter");
+  await page.getByRole("radio", { name: "RUB" }).press("ArrowUp");
+  await expect(plans(page)).toContainText([/€3\.92/, /€27\.50/, /€64\.99/]);
+  await page.getByRole("radio", { name: "EUR" }).press("Enter");
+  await expect(currencies(page)).toBeFocused();
+  expect(orders).toEqual([]);
+
+  await buy(page).click();
+  await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
+  expect(orders).toEqual([{ packageId: "studio-year", currency: "EUR", returnPath: "/app", locale: "en" }]);
+});
+
+test("the window keeps the currency after cancelling, and Escape closes only the list", async ({ page }) => {
+  const orders = await replacePayments(page, { account: person });
+  const answer = await holdAnswer(page, "**/api/billing/orders");
+  await page.goto("/");
+  await page.getByRole("button", { name: "10 left" }).click();
+  await currencies(page).click();
+  await page.keyboard.press("Escape");
+  await expect(page.locator("[data-closes]").filter({ hasText: "EUR" })).toBeHidden();
+  await expect(paywall(page)).toBeVisible();
+  await currencies(page).click();
+  await page.locator("[data-closes]").filter({ hasText: "RUB" }).click();
+  await buy(page).click();
+  await cancel(page);
+  await expect(currencies(page)).toHaveText("RUB");
+  answer();
+  await buy(page).click();
+  await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
+  expect(orders.at(-1)).toMatchObject({ packageId: "studio-year", currency: "RUB" });
 });
 
 /** The payment system takes its time. Returns what lets it answer. */

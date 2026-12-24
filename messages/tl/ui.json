@@ -146,6 +146,7 @@
     "checking": "Sinusuri ang bayad…",
     "late": "Pinoproseso pa ang bayad. Kusang lalabas ang mga token sa account mo.",
     "unpaid": "Hindi natapos ang pagbabayad.",
+    "currency": "Salapi",
     "month": "Buwanan",
     "year": "Taunan",
     "perMonth": "/ buwan",

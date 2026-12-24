@@ -146,6 +146,7 @@
     "checking": "Kontrollerar betalningen…",
     "late": "Betalningen behandlas fortfarande. Dina tokens dyker upp på kontot av sig själva.",
     "unpaid": "Betalningen slutfördes inte.",
+    "currency": "Valuta",
     "month": "Månadsvis",
     "year": "Årsvis",
     "perMonth": "/ månad",

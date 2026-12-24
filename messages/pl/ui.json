@@ -146,6 +146,7 @@
     "checking": "Sprawdzamy płatność…",
     "late": "Płatność jest jeszcze przetwarzana. Tokeny same pojawią się na Twoim koncie.",
     "unpaid": "Płatność nie została dokończona.",
+    "currency": "Waluta",
     "month": "Miesięcznie",
     "year": "Rocznie",
     "perMonth": "/ mies.",

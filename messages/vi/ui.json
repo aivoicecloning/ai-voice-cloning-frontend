@@ -146,6 +146,7 @@
     "checking": "Đang kiểm tra thanh toán…",
     "late": "Khoản thanh toán vẫn đang được xử lý. Token sẽ tự xuất hiện trong tài khoản của bạn.",
     "unpaid": "Thanh toán chưa hoàn tất.",
+    "currency": "Tiền tệ",
     "month": "Hàng tháng",
     "year": "Hàng năm",
     "perMonth": "/ tháng",

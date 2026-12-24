@@ -146,6 +146,7 @@
     "checking": "Sjekker betalingen…",
     "late": "Betalingen behandles fortsatt. Tokens kommer automatisk inn på kontoen din.",
     "unpaid": "Betalingen ble ikke fullført.",
+    "currency": "Valuta",
     "month": "Månedlig",
     "year": "Årlig",
     "perMonth": "/ måned",

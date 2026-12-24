@@ -146,6 +146,7 @@
     "checking": "Comprobando el pago…",
     "late": "El pago aún se está procesando. Los tokens aparecerán solos en tu cuenta.",
     "unpaid": "El pago no se ha completado.",
+    "currency": "Moneda",
     "month": "Mensual",
     "year": "Anual",
     "perMonth": "/ mes",

@@ -146,6 +146,7 @@
     "checking": "Vérification du paiement…",
     "late": "Le paiement est encore en cours de traitement. Les jetons apparaîtront automatiquement sur votre compte.",
     "unpaid": "Le paiement n’a pas abouti.",
+    "currency": "Devise",
     "month": "Mensuel",
     "year": "Annuel",
     "perMonth": "/ mois",

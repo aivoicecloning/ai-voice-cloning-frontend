@@ -95,13 +95,18 @@ export type TokenPackage = {
   /** For how many months one payment pays, 0 for a single purchase. */
   months: number;
   price: number;
+  /** The main currency, in which the price is. */
   currency: string;
+  /** By currency. An answer kept from before an update of the server does not have it. */
+  prices?: Partial<Record<string, number>>;
   acceptsPromo: boolean;
   limits: PlanLimits;
 };
 
 export type NewOrder = {
   packageId: string;
+  /** The main one when missing. */
+  currency?: string;
   promoCode?: string;
   /** Where the person comes back to after the payment. */
   returnPath: string;
