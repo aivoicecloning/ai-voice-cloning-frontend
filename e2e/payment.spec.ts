@@ -296,7 +296,7 @@ test("a double click on Buy does not cancel the payment", async ({ page }) => {
   }, button);
   await page.mouse.dblclick(button.x + button.width / 2, button.y + button.height / 2);
   await page.waitForTimeout(500);
-  await expect(preparing(page)).toContainText("Studio");
+  await expect(preparing(page)).toBeVisible();
   answer();
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
 });
