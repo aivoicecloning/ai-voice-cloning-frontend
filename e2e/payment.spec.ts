@@ -118,6 +118,21 @@ test("whoever runs out of tokens pays and continues with the same text, voice an
   expect(orders).toEqual([{ packageId: "creator", returnPath: "/app?project=book", locale: "en" }]);
 });
 
+test("a package chosen before the scripts have loaded is not forgotten", async ({ page }) => {
+  await replacePayments(page);
+  let release = () => {};
+  const isReleased = new Promise<void>((resolve) => (release = resolve));
+  await page.route("**/_next/static/**/*.js", async (route) => {
+    await isReleased;
+    await route.continue();
+  });
+  await page.goto("/pricing", { waitUntil: "commit" });
+  await page.getByRole("button", { name: /Buy.*Creator/ }).click();
+  release();
+  await expect(page.getByRole("dialog", { name: "Sign in to buy tokens" })).toBeVisible();
+  await expect(page).toHaveURL(/\/pricing$/);
+});
+
 test("a visitor signs in inside the window and gets to the card without choosing again", async ({ page }) => {
   const orders = await replacePayments(page);
   await page.goto("/ru/pricing");

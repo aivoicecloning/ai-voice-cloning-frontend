@@ -54,16 +54,18 @@ export function PackageCard({ offer, isBestValue, isCompact, isBusy, isDisabled,
         <p>{t("tokens", { tokens })}</p>
         <p className="mt-1 text-muted">{t("perThousand", { price: format((price / tokens) * 1000) })}</p>
       </div>
-      <button
-        type="button"
-        onClick={onBuy}
-        disabled={isDisabled}
-        aria-busy={isBusy}
-        className={`${isBestValue ? primaryButton : secondaryButton} mt-auto aria-busy:cursor-progress aria-busy:opacity-100 ${isBusy ? "animate-pulse" : ""}`}
-      >
-        {t("buy")}
-        <span className="sr-only">: {name}</span>
-      </button>
+      {/* React remembers a form sent before the scripts have loaded and opens the window as soon as it can. */}
+      <form action={onBuy} className="mt-auto grid">
+        <button
+          type="submit"
+          disabled={isDisabled}
+          aria-busy={isBusy}
+          className={`${isBestValue ? primaryButton : secondaryButton} aria-busy:cursor-progress aria-busy:opacity-100 ${isBusy ? "animate-pulse" : ""}`}
+        >
+          {t("buy")}
+          <span className="sr-only">: {name}</span>
+        </button>
+      </form>
     </li>
   );
 }
