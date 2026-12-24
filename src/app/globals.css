@@ -112,3 +112,56 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* The guide comes as ready HTML, so its elements cannot carry class names. */
+@layer components {
+  .guide {
+    @apply text-lg leading-relaxed;
+
+    & > * + * {
+      @apply mt-4;
+    }
+    & > h2 {
+      @apply mt-14 scroll-mt-32 text-2xl font-semibold sm:text-3xl;
+    }
+    & > h3 {
+      @apply mt-8 scroll-mt-32 text-xl font-semibold;
+    }
+    a {
+      @apply text-accent underline-offset-4 hover:underline;
+    }
+    ul,
+    ol {
+      @apply grid gap-2 ps-6;
+    }
+    ul {
+      @apply list-disc;
+    }
+    ol {
+      @apply list-decimal;
+    }
+    li::marker {
+      @apply text-accent;
+    }
+    blockquote {
+      @apply border-s-2 border-accent ps-4 text-muted;
+    }
+    pre {
+      direction: ltr;
+      @apply overflow-x-auto rounded-xl border border-line bg-surface p-4 text-left text-sm;
+    }
+    .scrollable {
+      @apply block overflow-x-auto rounded-xl border border-line bg-surface;
+    }
+    table {
+      @apply w-full min-w-xl text-start text-base;
+    }
+    th,
+    td {
+      @apply border-line p-3 text-start align-top;
+    }
+    tbody tr {
+      @apply border-t border-line;
+    }
+  }
+}

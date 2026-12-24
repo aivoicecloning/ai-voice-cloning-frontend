@@ -1,25 +1,37 @@
 {
   "home": {
     "metaTitle": "Kloning suara AI online: suara Anda dalam 30 bahasa",
-    "metaDescription": "Rekam 10 detik, ketik teks, dan dengarkan dengan suara yang sama, dalam bahasa asli atau 30 bahasa lain. Ada token gratis untuk memulai.",
+    "metaDescription": "Kloning suara dengan AI dari audio 10 detik: rekam online atau unggah file, ketik teks, lalu dengarkan dalam 30 bahasa. Ada token gratis untuk mencoba.",
+    "keyword": "Kloning suara AI online",
     "title": "Ubah teks menjadi ucapan dengan suara apa pun",
     "lead": "Mulailah dengan rekaman singkat suara Anda, unggah sampel suara, atau pilih salah satu suara siap pakai, lalu ketik apa yang harus diucapkan. Layanan ini dapat membacakannya dalam salah satu dari 30 bahasa.",
-    "howTitle": "Dari rekaman pendek menjadi ucapan jadi",
+    "howTitle": "Cara kloning suara dengan AI",
     "steps": [
       { "title": "Beri sampel", "text": "Baca beberapa baris ke mikrofon atau unggah rekaman yang bersih. Sepuluh detik cukup, tiga puluh lebih baik." },
       { "title": "Tulis teksnya", "text": "Ketik, tempel, atau buka berkas. Jika memilih bahasa lain, teks diterjemahkan dulu sebelum dibacakan." },
       { "title": "Ambil audionya", "text": "Dalam satu atau dua menit rekaman ada di daftar Anda. Dengarkan, unduh MP3-nya, dan pakai di mana saja." }
     ],
-    "useCasesTitle": "Apa yang dibuat orang dengan suara hasil kloning",
+    "useCasesTitle": "Kegunaan kloning suara AI",
     "useCaseMore": "Selengkapnya",
+    "detailsTitle": "Cara kerja layanan",
+    "details": [
+      { "title": "Yang diperlukan untuk kloning suara", "text": "Ponsel atau komputer dengan mikrofon dan sekitar 10 detik suasana tenang. Layanan ini dipakai langsung di browser, jadi tidak ada yang perlu diinstal. Suara juga bisa dikloning dari file yang sudah Anda punya, misalnya potongan podcast atau kuliah. Bicaralah seperti biasa dengan kalimat utuh: suara hasil kloning meniru semua yang terdengar dalam sampel, termasuk gema dan derau." },
+      { "title": "Kloning suara dalam 30 bahasa", "text": "Suara hasil kloning tidak terikat pada bahasa sampelnya. Rekam dalam bahasa Indonesia, lalu suara itu bisa membaca dalam bahasa Inggris, Arab, Jepang, Spanyol, atau bahasa lain dari 30 pilihan. Layanan menerjemahkan teksnya dulu, baru membacakannya. Satu suara cukup untuk video, kursus, atau sapaan di beberapa negara." },
+      { "title": "Suara hasil kloning atau suara siap pakai?", "text": "Gunakan suara Anda sendiri jika pendengar mengenal Anda atau perlu mengenal Anda: di blog, kursus, atau buku Anda sendiri. Suara siap pakai sudah cukup untuk draf atau pengumuman yang tidak mementingkan siapa pembicaranya. Setiap bahasa punya setidaknya dua, perempuan dan laki-laki." },
+      { "title": "Kloning suara gratis: apa yang didapat", "text": "Akun baru mendapat 300 token, sekitar 20 detik ucapan. Itu cukup untuk mendengar suara Anda sebelum membayar. Proses kloningnya tidak dikenai biaya: yang dihitung hanya karakter teks, dan terjemahan sudah termasuk. Jika rekaman gagal, token dikembalikan." },
+      { "title": "Kloning suara yang aman", "text": "Kloning hanya suara Anda sendiri atau suara orang yang sudah setuju. Layanan meminta Anda mengonfirmasi hal ini sebelum menyimpan suara. Sampel tidak diperlihatkan kepada pengguna lain dan tidak dipakai untuk melatih model. Jika diwajibkan hukum atau platform, beri tahu pendengar bahwa suara itu dibuat dengan AI." },
+      { "title": "Kloning suara sumber terbuka", "text": "Kode situs dan server diterbitkan dengan lisensi AGPL. Anda bisa melihat cara kerjanya, memeriksa apa yang terjadi pada data Anda, atau menjalankan salinan sendiri. Model ucapan tidak termasuk dalam kode: server bekerja dengan mesin apa pun yang mengikuti spesifikasi API terbuka." }
+    ],
     "faqTitle": "Tanya jawab",
     "faq": [
+      { "question": "Apa itu kloning suara AI?", "answer": "Kloning suara AI (voice cloning) meniru suara seseorang dengan model ucapan. Model menerima rekaman pendek, lalu membacakan teks baru apa pun dengan suara yang mirip. Di sini sampel 5 sampai 30 detik sudah cukup, tanpa menunggu pelatihan." },
       { "question": "Bagaimana cara kerja kloning suara?", "answer": "Model ucapan mendengarkan sampel Anda dan menangkap ciri yang membuat suara dikenali: warna suara, tempo, dan gaya bicara. Lalu model membaca teks baru dengan gaya itu. Model tidak dilatih dengan suara Anda; sampel hanya dipakai saat ucapan dibuat." },
-      { "question": "Rekaman seperti apa yang hasilnya paling baik?", "answer": "Satu orang, ruangan tenang, jarak tetap dari mikrofon, dan tanpa musik. Bicaralah seperti hasil yang Anda inginkan: sampel yang tenang menghasilkan ucapan yang tenang. MP3, WAV, M4A, OGG, FLAC, dan WebM bisa dipakai, dan yang digunakan antara 5 dan 30 detik." },
+      { "question": "Rekaman seperti apa yang hasilnya paling baik?", "answer": "Satu orang, ruangan tenang, jarak tetap dari mikrofon, dan tanpa musik. Bicaralah seperti hasil yang Anda inginkan: sampel yang tenang menghasilkan ucapan yang tenang. MP3, WAV, M4A, OGG, FLAC, dan WebM bisa dipakai, dan rekaman yang digunakan berdurasi antara 5 dan 30 detik." },
+      { "question": "Bisakah mengkloning suara dari file audio?", "answer": "Bisa. Unggah file MP3, WAV, M4A, OGG, FLAC, atau WebM yang berisi satu orang berbicara tanpa musik. Jika suaranya ada di video, simpan dulu suaranya sebagai file audio." },
       { "question": "Bisakah suara itu berbicara dalam bahasa yang tidak saya kuasai?", "answer": "Bisa. Pilih bahasanya, dan teks Anda diterjemahkan lalu dibacakan dengan suara Anda. Sedikit logat mungkin tersisa. Mintalah penutur asli memeriksa teks penting, karena terjemahan mesin bisa salah." },
-      { "question": "Apakah gratis?", "answer": "Anda bisa merekam suara dan menulis teks tanpa akun. Untuk mendengar hasilnya, masuk dengan Google atau Telegram: akun baru mendapat 300 token gratis. Satu token adalah satu karakter teks. Jika habis, Anda bisa membeli paket; tidak ada langganan." },
+      { "question": "Apakah kloning suara di sini gratis?", "answer": "Anda bisa merekam suara dan menulis teks tanpa akun. Untuk mendengar hasilnya, masuk dengan Google atau Telegram: akun baru mendapat 300 token gratis. Satu token adalah satu karakter teks. Jika habis, Anda bisa membeli paket; tidak ada langganan." },
       { "question": "Apa bedanya dengan pembaca teks biasa?", "answer": "Layanan biasa membaca dengan sejumlah suara penyiar yang tetap. Di sini suaranya milik Anda, dan orang yang mengenal Anda akan mengenalinya. Jika tidak ingin memakai suara sendiri, tersedia juga suara siap pakai." },
-      { "question": "Siapa yang bisa mendengar sampel suara saya?", "answer": "Hanya Anda. Sampel disimpan di akun Anda, tidak ditampilkan ke pengguna lain, dan tidak dipakai untuk melatih model. Anda bisa menghapus suara atau seluruh akun kapan saja, dan berkasnya ikut terhapus." },
+      { "question": "Siapa yang bisa mendengar sampel suara saya?", "answer": "Hanya Anda. Sampel disimpan di akun Anda, tidak ditampilkan ke pengguna lain, dan tidak dipakai untuk melatih model. Sampel dikirim ke layanan mitra hanya jika Anda mengizinkannya agar pembuatan lebih cepat. Anda bisa menghapus suara atau seluruh akun kapan saja, dan berkasnya ikut terhapus." },
       { "question": "Bolehkah saya mengkloning suara orang lain?", "answer": "Hanya dengan izin orang itu. Menyalin suara untuk menipu orang atau menyamar sebagai orang lain dilarang, dan akun seperti itu ditutup." }
     ]
   },

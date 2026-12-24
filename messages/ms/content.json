@@ -1,25 +1,37 @@
 {
   "home": {
     "metaTitle": "Klon suara AI dalam talian: suara anda dalam 30 bahasa",
-    "metaDescription": "Rakam 10 saat, taip teks dan dengar dengan suara yang sama, dalam bahasa asal atau 30 bahasa lain. Token percuma untuk bermula.",
+    "metaDescription": "Klon suara dengan AI daripada audio 10 saat: rakam atau muat naik fail, taip teks dan dengar dalam 30 bahasa. Ada token percuma untuk mencuba.",
+    "keyword": "Klon suara AI dalam talian",
     "title": "Tukar teks kepada pertuturan dengan mana-mana suara",
-    "lead": "Mulakan dengan rakaman pendek suara anda, muat naik sampel suara atau pilih mana-mana suara sedia guna, kemudian taip apa yang perlu disebut. Perkhidmatan ini boleh membacanya dalam mana-mana daripada 30 bahasa.",
-    "howTitle": "Daripada rakaman pendek kepada pertuturan siap",
+    "lead": "Mulakan dengan rakaman pendek suara anda, muat naik sampel suara atau pilih mana-mana suara sedia guna, kemudian taip apa yang perlu diucapkan. Perkhidmatan ini boleh membacanya dalam mana-mana daripada 30 bahasa.",
+    "howTitle": "Cara klon suara dengan AI",
     "steps": [
       { "title": "Beri sampel", "text": "Baca beberapa baris ke mikrofon atau muat naik rakaman yang jelas. Sepuluh saat sudah cukup, tiga puluh lebih baik." },
       { "title": "Tulis teks", "text": "Taip, tampal atau buka fail. Jika anda memilih bahasa lain, teks diterjemahkan sebelum dibaca." },
       { "title": "Ambil audio", "text": "Dalam seminit dua rakaman ada dalam senarai anda. Dengar, muat turun MP3 dan gunakannya di mana-mana." }
     ],
-    "useCasesTitle": "Apa yang orang buat dengan suara klon",
+    "useCasesTitle": "Kegunaan klon suara AI",
     "useCaseMore": "Baca lagi",
+    "detailsTitle": "Lebih lanjut tentang klon suara AI",
+    "details": [
+      { "title": "Apa yang diperlukan untuk mengklon suara", "text": "Telefon atau komputer dengan mikrofon dan kira-kira 10 saat suasana senyap. Perkhidmatan ini digunakan terus dalam pelayar, jadi tiada apa-apa yang perlu dipasang. Anda juga boleh menggunakan fail sedia ada, misalnya sebahagian podcast atau kuliah. Bercakaplah seperti biasa dalam ayat penuh: suara klon mengulang semua yang didengar dalam sampel, termasuk gema dan bunyi bising." },
+      { "title": "Klon suara dalam 30 bahasa", "text": "Suara klon tidak terikat pada bahasa sampel. Rakam dalam bahasa Melayu, dan suara itu boleh membaca dalam bahasa Inggeris, Arab, Jepun, Sepanyol atau mana-mana daripada 30 bahasa. Perkhidmatan ini menterjemah teks dahulu, kemudian membacanya. Satu suara sudah cukup untuk video, kursus atau ucapan di beberapa negara." },
+      { "title": "Suara klon atau suara sedia guna?", "text": "Pilih klon suara apabila pendengar mengenali anda atau patut mengenali anda: dalam blog, kursus atau buku anda sendiri. Suara sedia guna memadai untuk draf atau pengumuman yang tidak mementingkan siapa yang bercakap. Setiap bahasa ada sekurang-kurangnya dua, wanita dan lelaki." },
+      { "title": "Klon suara percuma: apa yang anda dapat", "text": "Akaun baharu menerima 300 token, kira-kira 20 saat pertuturan. Itu cukup untuk mendengar hasilnya sebelum membayar. Proses klon suara itu sendiri tidak dikenakan bayaran: hanya aksara teks yang dikira, dan terjemahan sudah termasuk. Jika rakaman gagal, token dikembalikan." },
+      { "title": "Klon suara yang selamat", "text": "Klon hanya suara anda sendiri atau suara orang yang telah bersetuju. Perkhidmatan ini meminta anda mengesahkannya sebelum menyimpan suara. Sampel tidak ditunjukkan kepada pengguna lain dan tidak digunakan untuk melatih model. Jika undang-undang atau platform memerlukannya, beritahu pendengar bahawa suara itu dijana oleh AI." },
+      { "title": "Perkhidmatan sumber terbuka", "text": "Kod laman web dan pelayan diterbitkan di bawah lesen AGPL. Anda boleh melihat cara ia berfungsi, menyemak apa yang berlaku pada data anda atau menjalankan salinan sendiri. Model pertuturan bukan sebahagian daripada kod: pelayan berfungsi dengan mana-mana enjin yang mematuhi spesifikasi API terbuka." }
+    ],
     "faqTitle": "Soalan dan jawapan",
     "faq": [
+      { "question": "Apakah itu klon suara AI?", "answer": "Klon suara AI (voice cloning) mencipta semula suara seseorang dengan model pertuturan. Model menerima rakaman pendek, kemudian membaca apa-apa teks baharu dengan suara yang serupa. Di sini sampel 5 hingga 30 saat sudah memadai, tanpa perlu menunggu latihan." },
       { "question": "Bagaimanakah klon suara berfungsi?", "answer": "Model pertuturan mendengar sampel anda dan menangkap ciri yang menjadikan suara itu dikenali: warna suara, rentak dan cara bertutur. Kemudian ia membaca teks baharu dengan cara itu. Model tidak dilatih dengan suara anda; sampel hanya digunakan semasa pertuturan dijana." },
-      { "question": "Rakaman yang bagaimana memberi hasil terbaik?", "answer": "Seorang sahaja, bilik yang sunyi, jarak tetap dari mikrofon dan tanpa muzik. Bercakaplah seperti hasil yang anda mahukan: sampel yang tenang memberi pertuturan yang tenang. MP3, WAV, M4A, OGG, FLAC dan WebM diterima, dan antara 5 hingga 30 saat digunakan." },
+      { "question": "Rakaman yang bagaimana memberi hasil terbaik?", "answer": "Seorang sahaja, bilik yang sunyi, jarak tetap dari mikrofon dan tanpa muzik. Bercakaplah seperti hasil yang anda mahukan: sampel yang tenang memberi pertuturan yang tenang. MP3, WAV, M4A, OGG, FLAC dan WebM diterima, dan rakaman yang digunakan berdurasi antara 5 hingga 30 saat." },
+      { "question": "Bolehkah saya mengklon suara daripada fail audio?", "answer": "Boleh. Muat naik fail MP3, WAV, M4A, OGG, FLAC atau WebM dengan seorang sahaja yang bercakap dan tanpa muzik. Jika suara itu ada dalam video, simpan bunyinya sebagai fail audio dahulu." },
       { "question": "Bolehkah suara itu bertutur dalam bahasa yang saya tidak tahu?", "answer": "Boleh. Pilih bahasa, dan teks anda akan diterjemahkan serta dibaca dengan suara anda. Sedikit loghat mungkin kekal. Minta penutur asli menyemak teks penting kerana terjemahan mesin boleh tersilap." },
-      { "question": "Adakah ia percuma?", "answer": "Anda boleh merakam suara dan menulis teks tanpa akaun. Untuk mendengar hasilnya, log masuk dengan Google atau Telegram: akaun baharu mendapat 300 token percuma. Satu token ialah satu aksara teks. Apabila habis, anda boleh membeli pakej; tiada langganan." },
+      { "question": "Adakah klon suara di sini percuma?", "answer": "Anda boleh merakam suara dan menulis teks tanpa akaun. Untuk mendengar hasilnya, log masuk dengan Google atau Telegram: akaun baharu mendapat 300 token percuma. Satu token ialah satu aksara teks. Apabila habis, anda boleh membeli pakej; tiada langganan." },
       { "question": "Apakah bezanya dengan pembaca teks biasa?", "answer": "Perkhidmatan biasa membaca dengan set suara juruhebah yang tetap. Di sini suara itu milik anda, dan orang yang mengenali anda akan mengecamnya. Suara sedia guna juga ada jika anda tidak mahu menggunakan suara sendiri." },
-      { "question": "Siapa boleh mendengar sampel suara saya?", "answer": "Hanya anda. Sampel disimpan dalam akaun anda, tidak ditunjukkan kepada pengguna lain dan tidak digunakan untuk melatih model. Anda boleh memadam suara atau seluruh akaun pada bila-bila masa, dan failnya turut dipadam." },
+      { "question": "Siapa boleh mendengar sampel suara saya?", "answer": "Hanya anda. Sampel disimpan dalam akaun anda, tidak ditunjukkan kepada pengguna lain dan tidak digunakan untuk melatih model. Sampel dihantar kepada perkhidmatan rakan kongsi hanya jika anda membenarkannya untuk penjanaan yang lebih pantas. Anda boleh memadam suara atau seluruh akaun pada bila-bila masa, dan failnya turut dipadam." },
       { "question": "Bolehkah saya mengklon suara orang lain?", "answer": "Hanya dengan kebenaran orang itu. Menyalin suara untuk menipu orang atau menyamar sebagai orang lain dilarang, dan akaun sedemikian ditutup." }
     ]
   },

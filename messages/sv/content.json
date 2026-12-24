@@ -1,25 +1,37 @@
 {
   "home": {
     "metaTitle": "Klona röst med AI online: din röst på 30 språk",
-    "metaDescription": "Spela in 10 sekunder, skriv en text och hör den med samma röst, på originalspråket eller på 30 andra. Gratis tokens att börja med.",
+    "metaDescription": "AI-röstkloning från 10 sekunders ljud: spela in online eller ladda upp en fil, skriv en text och hör den på 30 språk. Gratis tokens för att prova.",
+    "keyword": "Klona röst med AI online",
     "title": "Gör text till tal med vilken röst som helst",
     "lead": "Börja med en kort inspelning av din röst, ladda upp ett röstprov eller välj en av de färdiga rösterna och skriv sedan vad den ska säga. Tjänsten kan läsa upp texten på något av 30 språk.",
-    "howTitle": "Från kort inspelning till färdigt tal",
+    "howTitle": "Så klonar du en röst med AI",
     "steps": [
       { "title": "Ge ett prov", "text": "Läs några rader i mikrofonen eller ladda upp en ren inspelning. Tio sekunder räcker, trettio är bättre." },
       { "title": "Skriv texten", "text": "Skriv, klistra in eller öppna en fil. Väljer du ett annat språk översätts texten innan den läses upp." },
       { "title": "Ta med dig ljudet", "text": "Efter en minut eller två finns inspelningen i din lista. Lyssna, ladda ner MP3-filen och använd den var du vill." }
     ],
-    "useCasesTitle": "Vad man gör med en klonad röst",
+    "useCasesTitle": "Vad röstkloning används till",
     "useCaseMore": "Läs mer",
+    "detailsTitle": "Mer om röstkloning med AI",
+    "details": [
+      { "title": "Vad du behöver för att klona en röst", "text": "En telefon eller dator med mikrofon och ungefär 10 sekunders lugn. Tjänsten fungerar i webbläsaren, så du behöver inte installera något. Du kan också klona en röst från en fil du redan har, till exempel en bit av en podd eller föreläsning. Tala som vanligt, i hela meningar: den klonade rösten upprepar allt den hör i provet, även eko och brus." },
+      { "title": "Röstkloning på 30 språk", "text": "En klonad röst är inte bunden till provets språk. Spela in den på svenska så kan den läsa på engelska, spanska, tyska, arabiska, japanska eller något annat av de 30 språken. Tjänsten översätter texten först och läser sedan upp den. Du kan använda samma röst på flera språk." },
+      { "title": "Klonad röst eller färdig röst?", "text": "Klona din röst när lyssnarna känner dig eller bör lära känna dig: i en blogg, en kurs eller din egen bok. En färdig röst räcker för ett utkast eller ett meddelande där det inte spelar någon roll vem som talar. Varje språk har minst två, en kvinnlig och en manlig." },
+      { "title": "Gratis röstkloning: det här får du", "text": "Ett nytt konto får 300 tokens, ungefär 20 sekunders tal. Det räcker för att höra din klonade röst innan du betalar. Själva röstkloningen kostar ingenting: bara textens tecken räknas, och översättningen ingår. Om en inspelning misslyckas får du tillbaka dina tokens." },
+      { "title": "Säker röstkloning", "text": "Klona bara din egen röst eller någon annans röst om personen har sagt ja. Tjänsten ber dig bekräfta det innan den sparar rösten. Proven visas inte för andra användare och används inte för att träna modeller. Om lagen eller plattformen kräver det ska du berätta för lyssnarna att du har använt röstkloning." },
+      { "title": "Röstkloning med öppen källkod", "text": "Koden till webbplatsen och servern är publicerad under AGPL-licensen. Du kan se hur tjänsten är uppbyggd, kontrollera vad som händer med dina data eller köra en egen kopia. Talmodellen ingår inte i koden: servern fungerar med alla motorer som följer den öppna API-specifikationen." }
+    ],
     "faqTitle": "Frågor och svar",
     "faq": [
+      { "question": "Vad är röstkloning med AI?", "answer": "Röstkloning med AI återskapar en människas röst med en talmodell. Den får en kort inspelning och läser sedan upp vilken ny text som helst med en liknande röst. Här räcker ett prov på 5 till 30 sekunder, och du behöver inte vänta på någon träning." },
       { "question": "Hur fungerar röstkloning?", "answer": "En talmodell lyssnar på ditt prov och fångar det som gör rösten igenkännlig: klang, tempo och sätt att tala. Sedan läser den en ny text på samma sätt. Modellen tränas inte på din röst; provet används bara under själva syntesen." },
       { "question": "Vilken inspelning ger bäst resultat?", "answer": "En person, ett tyst rum, jämnt avstånd till mikrofonen och ingen musik. Tala så som resultatet ska låta: ett lugnt prov ger lugnt tal. MP3, WAV, M4A, OGG, FLAC och WebM går bra, och 5 till 30 sekunder används." },
+      { "question": "Kan jag klona en röst från en ljudfil?", "answer": "Ja. Ladda upp en MP3-, WAV-, M4A-, OGG-, FLAC- eller WebM-fil där en person talar utan musik. Finns rösten i en video sparar du först ljudet som en ljudfil." },
       { "question": "Kan rösten tala ett språk som jag inte kan?", "answer": "Ja. Välj språk, så översätts texten och läses med din röst. En lätt brytning kan finnas kvar. Låt en modersmålstalare granska viktiga texter, för maskinöversättning gör fel." },
-      { "question": "Är det gratis?", "answer": "Du kan spela in en röst och skriva en text utan konto. För att höra resultatet loggar du in med Google eller Telegram: ett nytt konto får 300 gratis tokens. En token är ett tecken. När de är slut kan du köpa ett paket; det finns inget abonnemang." },
+      { "question": "Är röstkloning gratis här?", "answer": "Du kan spela in en röst och skriva en text utan konto. För att höra resultatet loggar du in med Google eller Telegram: ett nytt konto får 300 gratis tokens. En token är ett tecken. När de är slut kan du köpa ett paket; det finns inget abonnemang." },
       { "question": "Hur skiljer det sig från vanlig talsyntes?", "answer": "Vanliga tjänster läser med en fast uppsättning speakerröster. Här är rösten din egen, och de som känner dig känner igen dig. Vill du inte använda din egen finns det även färdiga röster." },
-      { "question": "Vem kan höra mitt röstprov?", "answer": "Bara du. Provet ligger på ditt konto, visas inte för andra användare och används inte för att träna modeller. Du kan radera en röst eller hela kontot när som helst, och filerna raderas samtidigt." },
+      { "question": "Vem kan höra mitt röstprov?", "answer": "Bara du. Provet ligger på ditt konto, visas inte för andra användare och används inte för att träna modeller. Det skickas till en partnertjänst bara om du tillåter det för snabbare generering. Du kan radera en röst eller hela kontot när som helst, och filerna raderas samtidigt." },
       { "question": "Får jag klona någon annans röst?", "answer": "Bara med personens tillåtelse. Det är förbjudet att kopiera en röst för att lura människor eller utge sig för att vara någon annan, och sådana konton stängs." }
     ]
   },

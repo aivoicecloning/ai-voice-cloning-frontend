@@ -1,25 +1,37 @@
 {
   "home": {
     "metaTitle": "Clonare la voce con l’IA online: la tua voce in 30 lingue",
-    "metaDescription": "Registra 10 secondi, scrivi un testo e ascoltalo con la stessa voce, nella lingua originale o in altre 30. Con token gratuiti per iniziare.",
+    "metaDescription": "Clonazione vocale IA da 10 secondi di audio: registra online o carica un file, scrivi un testo e ascoltalo in 30 lingue. Con token gratuiti per provare.",
+    "keyword": "Clonare la voce con l’IA online",
     "title": "Trasforma il testo in parlato con qualsiasi voce",
     "lead": "Inizia con una breve registrazione della tua voce, carica un campione vocale o scegli una delle voci pronte, poi scrivi quello che deve dire. Il servizio può leggerlo in una qualsiasi delle 30 lingue.",
-    "howTitle": "Da una breve registrazione all’audio finito",
+    "howTitle": "Come clonare una voce con l’IA",
     "steps": [
       { "title": "Dai un campione", "text": "Leggi qualche riga al microfono o carica una registrazione pulita. Bastano dieci secondi, trenta sono ancora meglio." },
       { "title": "Scrivi il testo", "text": "Scrivilo, incollalo o apri un file. Se scegli un’altra lingua, il testo viene tradotto prima di essere letto." },
       { "title": "Prendi l’audio", "text": "Dopo uno o due minuti la registrazione è nel tuo elenco. Ascoltala, scarica l’MP3 e usala dove vuoi." }
     ],
-    "useCasesTitle": "Che cosa si fa con una voce clonata",
+    "useCasesTitle": "A che cosa serve la clonazione vocale",
     "useCaseMore": "Leggi di più",
+    "detailsTitle": "Clonazione vocale con l’IA: i dettagli",
+    "details": [
+      { "title": "Che cosa serve per clonare una voce", "text": "Un telefono o un computer con microfono e una decina di secondi di silenzio. La clonazione vocale funziona nel browser, senza installare nulla. Puoi anche clonare una voce da un file che hai già, per esempio un brano di un podcast o di una lezione. Parla come al solito, con frasi intere: la voce clonata ripete tutto ciò che sente nel campione, eco e rumore compresi." },
+      { "title": "Clonazione vocale in 30 lingue", "text": "Una voce clonata non è legata alla lingua del campione. Registrala in italiano e potrà leggere in inglese, spagnolo, arabo, giapponese o in un’altra delle 30 lingue. Il servizio prima traduce il testo, poi lo legge. Puoi riutilizzare la stessa voce in più lingue." },
+      { "title": "Voce clonata o voce già pronta?", "text": "Conviene clonare la tua voce quando chi ascolta ti conosce o dovrebbe conoscerti: in un blog, in un corso, nel tuo libro. Una voce già pronta basta per una bozza o un avviso in cui non importa chi parla. Ogni lingua ne ha almeno due, una femminile e una maschile." },
+      { "title": "Clonare la voce gratis: che cosa è incluso", "text": "Un nuovo account riceve 300 token, circa 20 secondi di parlato. Bastano per ascoltare la tua voce clonata prima di pagare. La clonazione vocale in sé non costa nulla: contano solo i caratteri del testo, traduzione compresa. Se una registrazione non riesce, i token ti vengono restituiti." },
+      { "title": "Clonazione vocale sicura", "text": "Clona solo la tua voce o quella di chi ha dato il consenso. Il servizio ti chiede di confermarlo prima di salvarla. I campioni non vengono mostrati ad altri utenti e non vengono usati per addestrare modelli. Se la legge o la piattaforma lo richiede, avvisa chi ascolta che hai usato la clonazione vocale." },
+      { "title": "Clonazione vocale open source", "text": "Il codice del sito e del server è pubblicato con licenza AGPL. Puoi vedere come funziona il servizio, controllare che cosa succede ai tuoi dati o avviare una copia tua. Il modello vocale non fa parte del codice: il server funziona con qualsiasi motore che rispetti la specifica API aperta." }
+    ],
     "faqTitle": "Domande e risposte",
     "faq": [
-      { "question": "Come funziona la clonazione della voce?", "answer": "Un modello vocale ascolta il tuo campione e coglie ciò che rende riconoscibile la voce: il timbro, il ritmo e il modo di parlare. Poi legge un nuovo testo allo stesso modo. Il modello non viene addestrato sulla tua voce; il campione serve solo al momento della sintesi." },
+      { "question": "Che cos’è la clonazione vocale con l’IA?", "answer": "La clonazione vocale con l’IA ricrea la voce di una persona con un modello vocale. Il modello riceve una breve registrazione e legge qualsiasi nuovo testo con una voce simile. Qui basta un campione da 5 a 30 secondi, senza dover attendere l’addestramento di un modello." },
+      { "question": "Come funziona la clonazione vocale?", "answer": "Un modello vocale ascolta il tuo campione e coglie ciò che rende riconoscibile la voce: il timbro, il ritmo e il modo di parlare. Poi legge un nuovo testo allo stesso modo. Il modello non viene addestrato sulla tua voce; il campione serve solo al momento della sintesi." },
       { "question": "Quale registrazione dà il risultato migliore?", "answer": "Una sola persona, una stanza silenziosa, distanza costante dal microfono e niente musica. Parla come deve suonare il risultato: un campione calmo dà un parlato calmo. Sono accettati MP3, WAV, M4A, OGG, FLAC e WebM, e si usano da 5 a 30 secondi." },
+      { "question": "Posso clonare una voce da un file audio?", "answer": "Sì. Carica un file MP3, WAV, M4A, OGG, FLAC o WebM in cui parla una sola persona, senza musica. Se la voce è in un video, salva prima l’audio in un file separato." },
       { "question": "La voce può parlare una lingua che non conosco?", "answer": "Sì. Scegli la lingua e il tuo testo verrà tradotto e letto con la tua voce. Può restare un leggero accento. Fai controllare i testi importanti a un madrelingua, perché la traduzione automatica commette errori." },
-      { "question": "È gratis?", "answer": "Puoi registrare una voce e scrivere un testo senza account. Per ascoltare il risultato, accedi con Google o Telegram: un nuovo account riceve 300 token gratuiti. Un token è un carattere di testo. Quando finiscono, puoi acquistare un pacchetto; non c’è abbonamento." },
+      { "question": "Si può clonare la voce gratis?", "answer": "Puoi registrare una voce e scrivere un testo senza account. Per ascoltare il risultato, accedi con Google o Telegram: un nuovo account riceve 300 token gratuiti. Un token è un carattere di testo. Quando finiscono, puoi acquistare un pacchetto; non c’è abbonamento." },
       { "question": "In che cosa è diverso da una normale sintesi vocale?", "answer": "I servizi comuni leggono con un insieme fisso di voci di speaker. Qui la voce è la tua, e chi ti conosce ti riconoscerà. Se non vuoi usare la tua, ci sono anche voci pronte." },
-      { "question": "Chi può ascoltare il mio campione di voce?", "answer": "Solo tu. Il campione è conservato nel tuo account, non viene mostrato ad altri utenti e non serve ad addestrare modelli. Puoi eliminare una voce o l’intero account in qualsiasi momento, e i file vengono eliminati insieme." },
+      { "question": "Chi può ascoltare il mio campione di voce?", "answer": "Solo tu. Il campione è conservato nel tuo account, non viene mostrato ad altri utenti e non serve ad addestrare modelli. Viene inviato a un servizio partner solo se lo autorizzi per una generazione più veloce. Puoi eliminare una voce o l’intero account in qualsiasi momento, e i file vengono eliminati insieme." },
       { "question": "Posso clonare la voce di un’altra persona?", "answer": "Solo con il suo permesso. È vietato copiare una voce per ingannare le persone o spacciarsi per qualcun altro, e questi account vengono chiusi." }
     ]
   },

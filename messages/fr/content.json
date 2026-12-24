@@ -1,25 +1,37 @@
 {
   "home": {
-    "metaTitle": "Clonage de voix par IA en ligne : votre voix en 30 langues",
-    "metaDescription": "Enregistrez 10 secondes, saisissez un texte et écoutez-le avec la même voix, dans la langue d’origine ou dans 30 autres. Jetons gratuits pour commencer.",
+    "metaTitle": "Clonage de voix IA en ligne : votre voix en 30 langues",
+    "metaDescription": "Clonez votre voix par IA à partir de 10 secondes d’audio, saisissez un texte et écoutez-le en 30 langues. En ligne, avec des jetons gratuits pour essayer.",
+    "keyword": "Clonage de voix par IA en ligne",
     "title": "Faites lire vos textes par la voix de votre choix",
     "lead": "Commencez par un court enregistrement de votre voix, envoyez un échantillon de voix ou choisissez l’une des voix prêtes à l’emploi, puis saisissez ce qu’elle doit dire. Le service peut lire le texte dans l’une des 30 langues.",
-    "howTitle": "D’un court enregistrement à l’audio terminé",
+    "howTitle": "Comment cloner une voix avec l’IA",
     "steps": [
-      { "title": "Donnez un échantillon", "text": "Lisez quelques lignes au micro ou envoyez un enregistrement propre. Dix secondes suffisent, trente donnent encore mieux." },
+      { "title": "Donnez un échantillon", "text": "Lisez quelques lignes au micro ou envoyez un enregistrement propre. Dix secondes suffisent, trente donnent un résultat encore meilleur." },
       { "title": "Écrivez le texte", "text": "Saisissez-le, collez-le ou ouvrez un fichier. Si vous choisissez une autre langue, le texte est traduit avant d’être lu." },
       { "title": "Récupérez l’audio", "text": "Une ou deux minutes plus tard, l’enregistrement est dans votre liste. Écoutez-le, téléchargez le MP3 et utilisez-le où vous voulez." }
     ],
-    "useCasesTitle": "Ce que l’on fait avec une voix clonée",
+    "useCasesTitle": "À quoi sert le clonage de voix",
     "useCaseMore": "En savoir plus",
+    "detailsTitle": "Le clonage de voix par IA en détail",
+    "details": [
+      { "title": "Ce qu’il faut pour cloner une voix", "text": "Un téléphone ou un ordinateur avec un micro et une dizaine de secondes de calme. Le clonage de voix se fait dans le navigateur, sans rien installer. Vous pouvez aussi cloner une voix à partir d’un fichier existant, par exemple un extrait de podcast ou de conférence. Parlez comme d’habitude, avec des phrases entières : la voix clonée reproduit tout ce qu’elle entend dans l’échantillon, y compris l’écho et le bruit." },
+      { "title": "Clonage de voix en 30 langues", "text": "Une voix clonée n’est pas liée à la langue de l’échantillon. Enregistrez-la en français et elle pourra lire en anglais, en espagnol, en arabe, en japonais ou dans une autre des 30 langues. Le service traduit d’abord le texte, puis le lit. Une seule voix clonée suffit pour une vidéo, un cours ou un message d’accueil dans plusieurs pays." },
+      { "title": "Voix clonée ou voix prête à l’emploi ?", "text": "Mieux vaut cloner votre voix quand vos auditeurs vous connaissent ou doivent vous connaître : dans un blog, un cours, votre propre livre. Une voix prête à l’emploi suffit pour un brouillon ou une annonce où peu importe qui parle. Chaque langue en compte au moins deux, une féminine et une masculine." },
+      { "title": "Clonage de voix gratuit : ce qui est inclus", "text": "Un nouveau compte reçoit 300 jetons, soit environ 20 secondes de parole. C’est assez pour entendre votre voix clonée avant de payer. Le clonage de voix en lui-même ne coûte rien : seuls les caractères du texte sont comptés, traduction comprise. Si un enregistrement échoue, les jetons vous sont rendus." },
+      { "title": "Cloner une voix de manière responsable", "text": "Ne clonez que votre voix ou celle d’une personne qui a donné son accord. Le service vous demande de le confirmer avant d’enregistrer la voix. Les échantillons ne sont pas montrés aux autres utilisateurs et ne servent à entraîner aucun modèle. Si la loi ou la plateforme l’exige, prévenez vos auditeurs que vous avez utilisé le clonage de voix." },
+      { "title": "Clonage de voix open source", "text": "Le code du site et du serveur est publié sous licence AGPL. Vous pouvez voir comment fonctionne le service, vérifier ce que deviennent vos données ou faire tourner votre propre copie. Le modèle vocal ne fait pas partie du code : le serveur fonctionne avec tout moteur qui respecte la spécification d’API ouverte." }
+    ],
     "faqTitle": "Questions et réponses",
     "faq": [
+      { "question": "Qu’est-ce que le clonage de voix par IA ?", "answer": "Le clonage de voix par IA, ou clonage vocal, recrée la voix d’une personne avec un modèle vocal. Ce modèle reçoit un court enregistrement, puis lit n’importe quel nouveau texte avec une voix semblable. Ici, un échantillon de 5 à 30 secondes suffit, sans attendre l’entraînement d’un modèle." },
       { "question": "Comment fonctionne le clonage de voix ?", "answer": "Un modèle vocal écoute votre échantillon et saisit ce qui rend la voix reconnaissable : son timbre, son rythme, sa façon de parler. Il lit ensuite un nouveau texte de cette manière. Le modèle n’est pas entraîné sur votre voix ; l’échantillon ne sert qu’au moment de la synthèse." },
       { "question": "Quel enregistrement donne le meilleur résultat ?", "answer": "Une seule personne, une pièce calme, une distance constante au micro et pas de musique. Parlez comme le résultat doit sonner : un échantillon calme donne une parole calme. Les formats MP3, WAV, M4A, OGG, FLAC et WebM sont acceptés, et 5 à 30 secondes sont utilisées." },
+      { "question": "Peut-on cloner une voix à partir d’un audio ?", "answer": "Oui. Importez un fichier MP3, WAV, M4A, OGG, FLAC ou WebM où une seule personne parle, sans musique. Si la voix se trouve dans une vidéo, enregistrez d’abord le son dans un fichier audio." },
       { "question": "La voix peut-elle parler une langue que je ne connais pas ?", "answer": "Oui. Choisissez la langue : votre texte sera traduit et lu avec votre voix. Un léger accent peut rester. Faites relire les textes importants par un locuteur natif, car la traduction automatique fait des erreurs." },
-      { "question": "Est-ce gratuit ?", "answer": "Vous pouvez enregistrer une voix et écrire un texte sans compte. Pour entendre le résultat, connectez-vous avec Google ou Telegram : un nouveau compte reçoit 300 jetons gratuits. Un jeton correspond à un caractère de texte. Quand il n’y en a plus, vous pouvez acheter un forfait ; il n’y a pas d’abonnement." },
-      { "question": "Quelle différence avec une synthèse vocale ordinaire ?", "answer": "Les services ordinaires lisent avec un choix fixe de voix de comédiens. Ici, la voix est la vôtre, et ceux qui vous connaissent vous reconnaîtront. Des voix prêtes sont aussi disponibles si vous ne voulez pas utiliser la vôtre." },
-      { "question": "Qui peut entendre mon échantillon de voix ?", "answer": "Vous seul. L’échantillon est conservé dans votre compte, n’est pas montré aux autres utilisateurs et ne sert pas à entraîner des modèles. Vous pouvez supprimer une voix ou tout le compte à tout moment, et les fichiers disparaissent avec." },
+      { "question": "Le clonage de voix est-il gratuit ici ?", "answer": "Vous pouvez enregistrer une voix et écrire un texte sans compte. Pour entendre le résultat, connectez-vous avec Google ou Telegram : un nouveau compte reçoit 300 jetons gratuits. Un jeton correspond à un caractère de texte. Quand il n’y en a plus, vous pouvez acheter un pack de jetons ; il n’y a pas d’abonnement." },
+      { "question": "Quelle différence avec une synthèse vocale ordinaire ?", "answer": "Les services ordinaires lisent avec un choix fixe de voix de comédiens. Ici, la voix est la vôtre, et ceux qui vous connaissent vous reconnaîtront. Des voix prêtes à l’emploi sont aussi disponibles si vous ne voulez pas utiliser la vôtre." },
+      { "question": "Qui peut entendre mon échantillon de voix ?", "answer": "Vous seul. L’échantillon est conservé dans votre compte, n’est pas montré aux autres utilisateurs et ne sert pas à entraîner des modèles. Il n’est transmis à un service partenaire que si vous l’autorisez, pour une génération plus rapide. Vous pouvez supprimer une voix ou tout le compte à tout moment, et les fichiers disparaissent avec." },
       { "question": "Puis-je cloner la voix de quelqu’un d’autre ?", "answer": "Uniquement avec son autorisation. Il est interdit de copier une voix pour tromper les gens ou se faire passer pour quelqu’un d’autre, et ces comptes sont fermés." }
     ]
   },

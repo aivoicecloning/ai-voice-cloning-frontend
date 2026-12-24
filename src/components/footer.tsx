@@ -6,6 +6,7 @@ import { container } from "./styles";
 
 const PAGES = [
   { key: "pricing", href: "/pricing" },
+  { key: "guide", href: "/guide" },
   { key: "about", href: "/about" },
   { key: "privacy", href: "/privacy" },
   { key: "terms", href: "/terms" },

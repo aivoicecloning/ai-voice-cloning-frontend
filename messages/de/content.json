@@ -1,25 +1,37 @@
 {
   "home": {
-    "metaTitle": "Stimme klonen mit KI online: Ihre Stimme in 30 Sprachen",
-    "metaDescription": "10 Sekunden aufnehmen, Text eingeben und in derselben Stimme anhören, in der Originalsprache oder in 30 weiteren. Mit kostenlosen Token zum Start.",
+    "metaTitle": "Stimme online mit KI klonen: Ihre Stimme in 30 Sprachen",
+    "metaDescription": "Stimme klonen mit KI aus 10 Sekunden Audio: online aufnehmen oder Datei hochladen, Text eingeben und in 30 Sprachen anhören. Mit kostenlosen Token zum Testen.",
+    "keyword": "Stimme klonen mit KI",
     "title": "Lassen Sie Texte mit jeder Stimme vorlesen",
     "lead": "Nehmen Sie kurz Ihre Stimme auf, laden Sie eine Stimmprobe hoch oder wählen Sie eine der fertigen Stimmen und geben Sie dann ein, was sie sagen soll. Der Dienst liest den Text in einer von 30 Sprachen vor.",
-    "howTitle": "Von der kurzen Aufnahme zum fertigen Ton",
+    "howTitle": "So klonen Sie eine Stimme mit KI",
     "steps": [
       { "title": "Probe geben", "text": "Lesen Sie ein paar Zeilen ins Mikrofon oder laden Sie eine saubere Aufnahme hoch. Zehn Sekunden genügen, dreißig sind besser." },
       { "title": "Text schreiben", "text": "Tippen, einfügen oder eine Datei öffnen. Wählen Sie eine andere Sprache, wird der Text vor dem Sprechen übersetzt." },
       { "title": "Aufnahme mitnehmen", "text": "Nach ein bis zwei Minuten steht die Aufnahme in Ihrer Liste. Anhören, als MP3 herunterladen und verwenden, wo Sie möchten." }
     ],
-    "useCasesTitle": "Was man mit einer geklonten Stimme macht",
+    "useCasesTitle": "Wofür man Stimmen klont",
     "useCaseMore": "Mehr erfahren",
+    "detailsTitle": "Stimme klonen mit KI: die Details",
+    "details": [
+      { "title": "Was Sie brauchen, um eine Stimme zu klonen", "text": "Ein Handy oder einen Computer mit Mikrofon und etwa 10 Sekunden Ruhe. Das Stimmenklonen funktioniert direkt im Browser, installieren müssen Sie nichts. Sie können auch eine Stimme klonen, die schon als Datei vorliegt, etwa aus einem Podcast oder Vortrag. Sprechen Sie wie gewohnt und in ganzen Sätzen: Die geklonte Stimme übernimmt alles aus der Probe, auch Hall und Rauschen." },
+      { "title": "Stimmen klonen in 30 Sprachen", "text": "Eine geklonte Stimme ist nicht an die Sprache der Probe gebunden. Nehmen Sie sie auf Deutsch auf, und sie liest auf Englisch, Spanisch, Arabisch, Japanisch oder in einer anderen der 30 Sprachen vor. Der Dienst übersetzt den Text zuerst und spricht ihn dann. Eine geklonte Stimme genügt für ein Video, einen Kurs oder eine Begrüßung in mehreren Ländern." },
+      { "title": "Geklonte Stimme oder fertige Stimme?", "text": "Klonen Sie Ihre Stimme, wenn die Hörer Sie kennen oder kennenlernen sollen: im Blog, im Kurs, im eigenen Buch. Eine fertige Stimme reicht für einen Entwurf oder eine Durchsage, bei der es egal ist, wer spricht. Für jede Sprache gibt es mindestens zwei, eine weibliche und eine männliche." },
+      { "title": "Stimme kostenlos klonen: was enthalten ist", "text": "Ein neues Konto erhält 300 Token, das sind rund 20 Sekunden Sprache. Das genügt, um Ihre geklonte Stimme zu hören, bevor Sie bezahlen. Das Stimmenklonen selbst kostet nichts: Gezählt werden nur die Zeichen des Textes, die Übersetzung ist inbegriffen. Misslingt eine Aufnahme, bekommen Sie die Token zurück." },
+      { "title": "Stimmen sicher klonen", "text": "Klonen Sie nur die eigene Stimme oder die einer Person, die zugestimmt hat. Der Dienst lässt sich das vor dem Speichern bestätigen. Stimmproben sind für andere Nutzer nicht sichtbar und werden nicht zum Trainieren von Modellen verwendet. Wo Gesetz oder Plattform es verlangen, sagen Sie den Hörern, dass sie eine geklonte Stimme hören." },
+      { "title": "Stimmenklonen mit offenem Quellcode", "text": "Der Code der Website und des Servers steht unter der AGPL-Lizenz offen. Sie können nachsehen, wie das Stimmenklonen hier aufgebaut ist, prüfen, was mit Ihren Daten geschieht, oder eine eigene Kopie betreiben. Das Modell für die Sprachsynthese gehört nicht dazu: Der Server arbeitet mit jeder Engine, die die offene API-Spezifikation erfüllt." }
+    ],
     "faqTitle": "Fragen und Antworten",
     "faq": [
+      { "question": "Was bedeutet Stimmenklonen mit KI?", "answer": "Beim Stimmenklonen bildet ein KI-Modell für Sprachsynthese die Stimme eines Menschen nach. Es bekommt eine kurze Aufnahme und liest danach jeden neuen Text mit einer ähnlichen Stimme vor. Um eine Stimme zu klonen, genügt hier eine Probe von 5 bis 30 Sekunden, ein Training ist nicht nötig." },
       { "question": "Wie funktioniert das Klonen einer Stimme?", "answer": "Ein Sprachmodell hört sich Ihre Probe an und erfasst, was die Stimme erkennbar macht: Klang, Tempo und Sprechweise. Dann liest es einen neuen Text auf dieselbe Art. Das Modell wird nicht mit Ihrer Stimme trainiert, die Probe wird nur im Moment der Synthese verwendet." },
       { "question": "Welche Aufnahme liefert das beste Ergebnis?", "answer": "Eine Person, ein ruhiger Raum, gleichbleibender Abstand zum Mikrofon und keine Musik. Sprechen Sie so, wie das Ergebnis klingen soll: Eine ruhige Probe ergibt ruhige Sprache. Möglich sind MP3, WAV, M4A, OGG, FLAC und WebM; verwendet werden 5 bis 30 Sekunden." },
-      { "question": "Kann die Stimme eine Sprache sprechen, die ich nicht kann?", "answer": "Ja. Wählen Sie die Sprache, und Ihr Text wird übersetzt und mit Ihrer Stimme gesprochen. Ein leichter Akzent kann bleiben. Lassen Sie wichtige Texte von Muttersprachlern prüfen, denn maschinelle Übersetzung macht Fehler." },
-      { "question": "Ist es kostenlos?", "answer": "Eine Stimme aufnehmen und einen Text schreiben können Sie ohne Konto. Um das Ergebnis zu hören, melden Sie sich mit Google oder Telegram an: Ein neues Konto erhält 300 kostenlose Token. Ein Token entspricht einem Zeichen. Sind sie aufgebraucht, können Sie ein Paket kaufen; ein Abo gibt es nicht." },
+      { "question": "Kann ich eine Stimme aus einer Audiodatei klonen?", "answer": "Ja. Laden Sie eine MP3-, WAV-, M4A-, OGG-, FLAC- oder WebM-Datei hoch, in der eine Person ohne Musik spricht. Steckt die Stimme in einem Video, speichern Sie den Ton zuerst als Audiodatei." },
+      { "question": "Kann die Stimme eine Sprache sprechen, die ich nicht kann?", "answer": "Ja. Wählen Sie die Sprache, und Ihr Text wird übersetzt und mit Ihrer geklonten Stimme gesprochen. Ein leichter Akzent kann bleiben. Lassen Sie wichtige Texte von Muttersprachlern prüfen, denn maschinelle Übersetzung macht Fehler." },
+      { "question": "Kann ich hier eine Stimme kostenlos klonen?", "answer": "Eine Stimme aufnehmen und einen Text schreiben können Sie ohne Konto. Um das Ergebnis zu hören, melden Sie sich mit Google oder Telegram an: Ein neues Konto erhält 300 kostenlose Token. Ein Token entspricht einem Zeichen. Sind sie aufgebraucht, können Sie ein Paket kaufen; ein Abo gibt es nicht." },
       { "question": "Was ist der Unterschied zu gewöhnlicher Sprachausgabe?", "answer": "Gewöhnliche Dienste lesen mit einer festen Auswahl an Sprecherstimmen. Hier ist es Ihre Stimme, und wer Sie kennt, erkennt Sie. Wenn Sie Ihre eigene nicht verwenden möchten, gibt es auch fertige Stimmen." },
-      { "question": "Wer kann meine Stimmprobe hören?", "answer": "Nur Sie. Die Probe liegt in Ihrem Konto, wird anderen Nutzern nicht gezeigt und nicht zum Trainieren von Modellen verwendet. Sie können eine Stimme oder das ganze Konto jederzeit löschen, die Dateien werden mitgelöscht." },
+      { "question": "Wer kann meine Stimmprobe hören?", "answer": "Nur Sie. Die Probe liegt in Ihrem Konto, wird anderen Nutzern nicht gezeigt und nicht zum Trainieren von Modellen verwendet. An einen Partnerdienst geht sie nur, wenn Sie das für eine schnellere Erstellung erlauben. Sie können eine Stimme oder das ganze Konto jederzeit löschen, die Dateien werden mitgelöscht." },
       { "question": "Darf ich die Stimme einer anderen Person klonen?", "answer": "Nur mit deren Erlaubnis. Eine Stimme zu kopieren, um Menschen zu täuschen oder sich als jemand anderes auszugeben, ist verboten, und solche Konten werden geschlossen." }
     ]
   },

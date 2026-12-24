@@ -1,25 +1,37 @@
 {
   "home": {
-    "metaTitle": "Nhân bản giọng nói AI: giọng của bạn bằng 30 ngôn ngữ",
-    "metaDescription": "Thu 10 giây, nhập văn bản và nghe bằng chính giọng đó, bằng ngôn ngữ gốc hoặc 30 ngôn ngữ khác. Có token miễn phí để bắt đầu.",
+    "metaTitle": "Clone giọng nói AI online: giọng của bạn bằng 30 ngôn ngữ",
+    "metaDescription": "Nhân bản giọng nói bằng AI từ 10 giây âm thanh: thu trực tuyến hoặc tải tệp lên, nhập văn bản và nghe bằng 30 ngôn ngữ. Có token miễn phí để dùng thử.",
+    "keyword": "Nhân bản giọng nói AI online",
     "title": "Biến văn bản thành lời nói bằng bất kỳ giọng nào",
     "lead": "Bắt đầu bằng một bản thu ngắn giọng của bạn, tải lên một mẫu giọng nói hoặc chọn một giọng có sẵn, rồi nhập điều bạn muốn giọng đó nói. Dịch vụ có thể đọc bằng bất kỳ ngôn ngữ nào trong 30 ngôn ngữ.",
-    "howTitle": "Từ bản thu ngắn đến giọng đọc hoàn chỉnh",
+    "howTitle": "Cách clone giọng nói bằng AI",
     "steps": [
       { "title": "Cung cấp mẫu", "text": "Đọc vài dòng vào micrô hoặc tải lên một bản thu rõ. Mười giây là đủ, ba mươi giây thì tốt hơn." },
       { "title": "Viết văn bản", "text": "Nhập, dán hoặc mở tệp. Nếu bạn chọn ngôn ngữ khác, văn bản sẽ được dịch trước khi đọc." },
       { "title": "Nhận âm thanh", "text": "Sau một hai phút, bản ghi sẽ có trong danh sách. Hãy nghe, tải MP3 và dùng ở bất cứ đâu." }
     ],
-    "useCasesTitle": "Mọi người làm gì với giọng nhân bản",
+    "useCasesTitle": "Nhân bản giọng nói dùng để làm gì",
     "useCaseMore": "Đọc thêm",
+    "detailsTitle": "Tìm hiểu thêm về nhân bản giọng nói AI",
+    "details": [
+      { "title": "Cần gì để clone giọng nói", "text": "Một chiếc điện thoại hoặc máy tính có micrô và khoảng 10 giây yên tĩnh. Bạn nhân bản giọng nói ngay trên trình duyệt, không phải cài đặt gì. Bạn cũng có thể dùng tệp có sẵn, chẳng hạn một đoạn podcast hoặc bài giảng. Hãy nói như bình thường, trọn câu: giọng nhân bản lặp lại mọi thứ nghe được trong mẫu, kể cả tiếng vang và tiếng ồn." },
+      { "title": "Nhân bản giọng nói bằng 30 ngôn ngữ", "text": "Giọng nhân bản không bị gắn với ngôn ngữ của mẫu. Hãy thu bằng tiếng Việt, và giọng đó có thể đọc tiếng Anh, tiếng Nhật, tiếng Hàn, tiếng Tây Ban Nha hoặc bất kỳ ngôn ngữ nào trong 30 ngôn ngữ. Dịch vụ dịch văn bản trước rồi mới đọc. Một giọng là đủ cho video, khóa học hoặc lời chào ở nhiều nước." },
+      { "title": "Giọng nhân bản hay giọng có sẵn?", "text": "Hãy nhân bản giọng nói của bạn khi người nghe đã biết hoặc nên biết bạn: trên blog, trong khóa học hay cuốn sách của chính bạn. Giọng có sẵn là đủ cho bản nháp hoặc thông báo mà ai đọc cũng được. Mỗi ngôn ngữ có ít nhất hai giọng, một nữ và một nam." },
+      { "title": "Clone giọng nói miễn phí: bạn nhận được gì", "text": "Tài khoản mới nhận 300 token, khoảng 20 giây lời nói. Chừng đó đủ để nghe thử kết quả trước khi trả tiền. Bản thân việc nhân bản giọng nói không mất phí: chỉ tính số ký tự của văn bản, đã gồm cả phần dịch. Nếu bản thu bị lỗi, token sẽ được hoàn lại." },
+      { "title": "Nhân bản giọng nói an toàn", "text": "Chỉ nhân bản giọng của chính bạn hoặc của người đã đồng ý. Dịch vụ sẽ yêu cầu bạn xác nhận điều này trước khi lưu giọng. Mẫu không hiển thị cho người dùng khác và không dùng để huấn luyện mô hình. Nếu luật hoặc nền tảng yêu cầu, hãy cho người nghe biết bạn đã dùng công nghệ nhân bản giọng nói." },
+      { "title": "Nhân bản giọng nói mã nguồn mở", "text": "Mã của trang web và máy chủ được công bố theo giấy phép AGPL. Bạn có thể xem dịch vụ được xây dựng ra sao, kiểm tra dữ liệu của mình được xử lý thế nào hoặc tự chạy một bản riêng. Mô hình tiếng nói không nằm trong mã: máy chủ làm việc với mọi công cụ tuân theo đặc tả API mở." }
+    ],
     "faqTitle": "Hỏi và đáp",
     "faq": [
-      { "question": "Nhân bản giọng nói hoạt động thế nào?", "answer": "Mô hình giọng nói nghe mẫu của bạn và nắm bắt những gì khiến giọng dễ nhận ra: âm sắc, nhịp điệu và cách nói. Sau đó nó đọc văn bản mới theo cách ấy. Mô hình không được huấn luyện bằng giọng của bạn; mẫu chỉ dùng khi tạo giọng đọc." },
+      { "question": "Nhân bản giọng nói AI (voice cloning) là gì?", "answer": "Nhân bản giọng nói AI, còn gọi là clone giọng nói, là tái tạo giọng của một người bằng mô hình tiếng nói. Mô hình nhận một bản thu ngắn rồi đọc bất kỳ văn bản mới nào bằng giọng tương tự. Ở đây chỉ cần mẫu dài 5 đến 30 giây, không phải chờ huấn luyện." },
+      { "question": "Nhân bản giọng nói hoạt động thế nào?", "answer": "Mô hình tiếng nói nghe mẫu của bạn và nắm bắt những gì khiến giọng dễ nhận ra: âm sắc, nhịp điệu và cách nói. Sau đó nó đọc văn bản mới theo cách ấy. Mô hình không được huấn luyện bằng giọng của bạn; mẫu chỉ dùng khi tạo giọng đọc." },
       { "question": "Bản thu thế nào cho kết quả tốt nhất?", "answer": "Một người, phòng yên tĩnh, khoảng cách đều với micrô và không có nhạc. Hãy nói theo cách bạn muốn nghe ở kết quả: mẫu bình tĩnh cho giọng đọc bình tĩnh. Chấp nhận MP3, WAV, M4A, OGG, FLAC và WebM, dùng từ 5 đến 30 giây." },
-      { "question": "Giọng nói có nói được ngôn ngữ tôi không biết không?", "answer": "Có. Hãy chọn ngôn ngữ, văn bản sẽ được dịch và đọc bằng giọng của bạn. Có thể còn chút giọng địa phương. Hãy nhờ người bản ngữ kiểm tra văn bản quan trọng, vì bản dịch máy có thể sai." },
-      { "question": "Có miễn phí không?", "answer": "Bạn có thể thu giọng và viết văn bản mà không cần tài khoản. Để nghe kết quả, hãy đăng nhập bằng Google hoặc Telegram: tài khoản mới nhận 300 token miễn phí. Một token là một ký tự văn bản. Khi hết, bạn có thể mua gói; không có thuê bao." },
+      { "question": "Tôi có thể clone giọng nói từ tệp âm thanh không?", "answer": "Có. Hãy tải lên tệp MP3, WAV, M4A, OGG, FLAC hoặc WebM có một người nói và không có nhạc. Nếu giọng nằm trong video, trước tiên hãy lưu phần tiếng thành tệp âm thanh." },
+      { "question": "Giọng nói có nói được ngôn ngữ tôi không biết không?", "answer": "Có. Hãy chọn ngôn ngữ, văn bản sẽ được dịch và đọc bằng giọng của bạn. Giọng đọc có thể hơi lơ lớ một chút. Hãy nhờ người bản ngữ kiểm tra văn bản quan trọng, vì bản dịch máy có thể sai." },
+      { "question": "Clone giọng nói ở đây có miễn phí không?", "answer": "Bạn có thể thu giọng và viết văn bản mà không cần tài khoản. Để nghe kết quả, hãy đăng nhập bằng Google hoặc Telegram: tài khoản mới nhận 300 token miễn phí. Một token là một ký tự văn bản. Khi hết, bạn có thể mua gói; không cần đăng ký trả phí định kỳ." },
       { "question": "Khác gì so với công cụ đọc văn bản thông thường?", "answer": "Dịch vụ thông thường đọc bằng một số giọng phát thanh viên cố định. Ở đây giọng là của bạn, và người quen sẽ nhận ra. Nếu không muốn dùng giọng mình, cũng có sẵn các giọng khác." },
-      { "question": "Ai nghe được mẫu giọng của tôi?", "answer": "Chỉ mình bạn. Mẫu được lưu trong tài khoản của bạn, không hiển thị cho người dùng khác và không dùng để huấn luyện mô hình. Bạn có thể xóa giọng nói hoặc cả tài khoản bất cứ lúc nào, các tệp cũng bị xóa theo." },
+      { "question": "Ai nghe được mẫu giọng của tôi?", "answer": "Chỉ mình bạn. Mẫu được lưu trong tài khoản của bạn, không hiển thị cho người dùng khác và không dùng để huấn luyện mô hình. Mẫu chỉ được gửi cho dịch vụ đối tác nếu bạn cho phép để tạo giọng nhanh hơn. Bạn có thể xóa giọng nói hoặc cả tài khoản bất cứ lúc nào, các tệp cũng bị xóa theo." },
       { "question": "Tôi có được nhân bản giọng của người khác không?", "answer": "Chỉ khi người đó cho phép. Cấm sao chép giọng để lừa đảo hoặc mạo danh, và những tài khoản như vậy sẽ bị đóng." }
     ]
   },

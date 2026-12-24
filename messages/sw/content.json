@@ -1,25 +1,37 @@
 {
   "home": {
-    "metaTitle": "Kunakili sauti kwa AI: sauti yako katika lugha 30",
-    "metaDescription": "Rekodi sekunde 10, andika maandishi na uyasikie kwa sauti ileile, katika lugha ya asili au lugha nyingine 30. Kuna tokeni za bure za kuanzia.",
+    "metaTitle": "AI voice cloning: kunakili sauti kwa AI katika lugha 30",
+    "metaDescription": "Nakili sauti yako kwa AI kutoka sauti ya sekunde 10, andika maandishi na uyasikie katika lugha 30. Rekodi mtandaoni au pakia faili. Kuna tokeni za bure.",
+    "keyword": "Kunakili sauti kwa AI",
     "title": "Sikiliza maandishi yako kwa sauti yoyote",
     "lead": "Anza kwa kurekodi sauti yako kwa muda mfupi, pakia sampuli ya sauti au chagua mojawapo ya sauti zilizo tayari, kisha andika unachotaka iseme. Huduma inaweza kukusomea katika lugha yoyote kati ya 30.",
-    "howTitle": "Kutoka rekodi fupi hadi usemi uliokamilika",
+    "howTitle": "Jinsi ya kunakili sauti kwa AI",
     "steps": [
       { "title": "Toa sampuli", "text": "Soma mistari michache kwenye maikrofoni au pakia rekodi safi. Sekunde kumi zinatosha, thelathini ni bora zaidi." },
       { "title": "Andika maandishi", "text": "Andika, bandika au fungua faili. Ukichagua lugha nyingine, maandishi hutafsiriwa kabla ya kusomwa." },
       { "title": "Chukua sauti", "text": "Baada ya dakika moja au mbili rekodi iko kwenye orodha yako. Isikilize, pakua MP3 na uitumie popote." }
     ],
-    "useCasesTitle": "Watu wanatengeneza nini kwa sauti iliyonakiliwa",
+    "useCasesTitle": "Matumizi ya kunakili sauti kwa AI",
     "useCaseMore": "Soma zaidi",
+    "detailsTitle": "Zaidi kuhusu kunakili sauti kwa AI",
+    "details": [
+      { "title": "Unachohitaji ili kunakili sauti", "text": "Simu au kompyuta yenye maikrofoni na utulivu wa takriban sekunde 10. Huduma hutumika moja kwa moja kwenye kivinjari, kwa hiyo huhitaji kusakinisha chochote. Unaweza pia kutumia faili uliyonayo tayari, kwa mfano kipande cha podikasti au mhadhara. Zungumza kama kawaida, kwa sentensi kamili: sauti iliyonakiliwa hurudia kila inachosikia kwenye sampuli, pamoja na mwangwi na kelele." },
+      { "title": "Lugha 30 zinazotumika", "text": "Sauti iliyonakiliwa haifungwi na lugha ya sampuli. Irekodi kwa Kiswahili, nayo inaweza kusoma kwa Kiingereza, Kiarabu, Kifaransa, Kijapani au lugha nyingine yoyote kati ya 30. Huduma hutafsiri maandishi kwanza, kisha huyasoma. Sauti moja inatosha kwa video, kozi au salamu katika nchi kadhaa." },
+      { "title": "Sauti iliyonakiliwa au sauti iliyo tayari?", "text": "Nakili sauti yako wakati wasikilizaji wanakujua au wanapaswa kukujua: kwenye blogu, kozi au kitabu chako. Sauti iliyo tayari inatosha kwa rasimu au tangazo ambalo msemaji si muhimu. Kila lugha ina angalau mbili, ya mwanamke na ya mwanamume." },
+      { "title": "Kunakili sauti bure: unachopata", "text": "Akaunti mpya hupata tokeni 300, takriban sekunde 20 za usemi. Zinatosha kusikia matokeo kabla ya kulipa. Kunakili kwenyewe hakulipishwi: ni herufi za maandishi pekee zinazohesabiwa, na tafsiri imejumuishwa. Rekodi ikishindikana, tokeni hurudishwa." },
+      { "title": "Matumizi salama", "text": "Nakili sauti yako mwenyewe tu au ya mtu aliyekubali. Huduma hukuomba uthibitishe hili kabla ya kuhifadhi sauti. Sampuli hazionyeshwi kwa watumiaji wengine na hazitumiki kufunza modeli yoyote. Sheria au jukwaa likihitaji, waambie wasikilizaji kwamba sauti imetengenezwa kwa AI." },
+      { "title": "Huduma ya chanzo huria", "text": "Msimbo wa tovuti na seva umechapishwa chini ya leseni ya AGPL. Unaweza kuona jinsi huduma inavyofanya kazi, kukagua kinachotokea kwa data yako au kuendesha nakala yako mwenyewe. Modeli ya usemi si sehemu ya msimbo: seva hufanya kazi na injini yoyote inayofuata maelezo ya wazi ya API." }
+    ],
     "faqTitle": "Maswali na majibu",
     "faq": [
+      { "question": "Kunakili sauti kwa AI ni nini?", "answer": "Kunakili sauti kwa AI ni kuunda upya sauti ya mtu kwa modeli ya usemi. Modeli hupewa rekodi fupi, kisha husoma maandishi yoyote mapya kwa sauti inayofanana. Hapa sampuli ya sekunde 5 hadi 30 inatosha, na hakuna mafunzo ya kusubiri." },
       { "question": "Kunakili sauti hufanyaje kazi?", "answer": "Modeli ya usemi husikiliza sampuli yako na kunasa kinachofanya sauti itambulike: rangi ya sauti, kasi na namna ya kuzungumza. Kisha husoma maandishi mapya kwa namna hiyo. Modeli haifunzwi kwa sauti yako; sampuli hutumika tu wakati usemi unatengenezwa." },
       { "question": "Ni rekodi gani hutoa matokeo bora?", "answer": "Mtu mmoja, chumba tulivu, umbali uleule kutoka kwa maikrofoni na bila muziki. Zungumza kama unavyotaka matokeo yasikike: sampuli tulivu hutoa usemi tulivu. MP3, WAV, M4A, OGG, FLAC na WebM zinakubalika, na kati ya sekunde 5 na 30 hutumika." },
+      { "question": "Naweza kunakili sauti kutoka faili la sauti?", "answer": "Ndiyo. Pakia faili la MP3, WAV, M4A, OGG, FLAC au WebM lenye mtu mmoja anayezungumza bila muziki. Ikiwa sauti iko kwenye video, kwanza hifadhi sauti hiyo kama faili la sauti." },
       { "question": "Je, sauti inaweza kuzungumza lugha nisiyoijua?", "answer": "Ndiyo. Chagua lugha, na maandishi yako yatatafsiriwa na kusomwa kwa sauti yako. Lafudhi kidogo inaweza kubaki. Mwombe mzungumzaji asilia akague maandishi muhimu, kwa sababu tafsiri ya mashine inaweza kukosea." },
-      { "question": "Je, ni bure?", "answer": "Unaweza kurekodi sauti na kuandika maandishi bila akaunti. Ili kusikia matokeo, ingia kwa Google au Telegram: akaunti mpya hupata tokeni 300 za bure. Tokeni moja ni herufi moja ya maandishi. Zikiisha, unaweza kununua kifurushi; hakuna usajili wa kila mwezi." },
+      { "question": "Je, kunakili sauti hapa ni bure?", "answer": "Unaweza kurekodi sauti na kuandika maandishi bila akaunti. Ili kusikia matokeo, ingia kwa Google au Telegram: akaunti mpya hupata tokeni 300 za bure. Tokeni moja ni herufi moja ya maandishi. Zikiisha, unaweza kununua kifurushi kwa malipo ya mara moja; hakuna malipo ya kujirudia." },
       { "question": "Inatofautianaje na kisoma maandishi cha kawaida?", "answer": "Huduma ya kawaida husoma kwa sauti chache maalum za watangazaji. Hapa sauti ni yako, na watu wanaokujua wataitambua. Pia kuna sauti zilizo tayari ikiwa hutaki kutumia yako." },
-      { "question": "Nani anaweza kusikia sampuli ya sauti yangu?", "answer": "Wewe tu. Sampuli iko kwenye akaunti yako, haionyeshwi kwa watumiaji wengine na haitumiki kufunza modeli. Unaweza kufuta sauti au akaunti nzima wakati wowote, na faili hufutwa pamoja nayo." },
+      { "question": "Nani anaweza kusikia sampuli ya sauti yangu?", "answer": "Wewe tu. Sampuli iko kwenye akaunti yako, haionyeshwi kwa watumiaji wengine na haitumiki kufunza modeli. Hutumwa kwa huduma mshirika ikiwa tu utaruhusu, ili sauti itengenezwe haraka zaidi. Unaweza kufuta sauti au akaunti nzima wakati wowote, na faili hufutwa pamoja nayo." },
       { "question": "Naweza kunakili sauti ya mtu mwingine?", "answer": "Kwa ruhusa ya mtu huyo tu. Ni marufuku kunakili sauti ili kudanganya watu au kujifanya mtu mwingine, na akaunti za aina hiyo hufungwa." }
     ]
   },

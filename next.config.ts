@@ -15,6 +15,8 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   cacheComponents: true,
   partialPrefetching: true,
+  // The guide is read from the disk, the build does not notice such files by itself.
+  outputFileTracingIncludes: { "/[locale]/guide": ["./content/guide/*.md"] },
   turbopack: {
     rules: {
       "*.css": {

@@ -1,25 +1,37 @@
 {
   "home": {
-    "metaTitle": "Stemmekloning med KI på nett: stemmen din på 30 språk",
-    "metaDescription": "Ta opp 10 sekunder, skriv en tekst og hør den med samme stemme, på originalspråket eller på 30 andre. Gratis tokens å begynne med.",
+    "metaTitle": "AI-stemmekloning på nett: klon stemmen din på 30 språk",
+    "metaDescription": "Klon stemmen din med AI fra 10 sekunder med lyd: ta opp på nett eller last opp en fil, skriv en tekst og hør den på 30 språk. Gratis tokens så du kan prøve.",
+    "keyword": "AI-stemmekloning på nett",
     "title": "Gjør tekst om til tale med hvilken som helst stemme",
     "lead": "Start med et kort opptak av stemmen din, last opp en stemmeprøve eller velg en av de ferdige stemmene, og skriv så hva den skal si. Tjenesten kan lese teksten opp på et av 30 språk.",
-    "howTitle": "Fra kort opptak til ferdig tale",
+    "howTitle": "Slik kloner du en stemme med AI",
     "steps": [
       { "title": "Gi en prøve", "text": "Les noen linjer i mikrofonen eller last opp et rent opptak. Ti sekunder er nok, tretti er bedre." },
       { "title": "Skriv teksten", "text": "Skriv, lim inn eller åpne en fil. Velger du et annet språk, blir teksten oversatt før den leses opp." },
       { "title": "Ta med deg lyden", "text": "Etter et minutt eller to ligger opptaket i listen din. Lytt, last ned MP3-filen og bruk den hvor du vil." }
     ],
-    "useCasesTitle": "Hva folk bruker en klonet stemme til",
+    "useCasesTitle": "Hva stemmekloning brukes til",
     "useCaseMore": "Les mer",
+    "detailsTitle": "Mer om AI-stemmekloning",
+    "details": [
+      { "title": "Dette trenger du for å klone en stemme", "text": "En telefon eller datamaskin med mikrofon og rundt 10 sekunder med ro. Tjenesten fungerer i nettleseren, så du trenger ikke å installere noe. Du kan også klone en stemme fra en fil du allerede har, for eksempel en del av en podkast eller et foredrag. Snakk som vanlig, i hele setninger: Den klonede stemmen gjentar alt den hører i prøven, også ekko og støy." },
+      { "title": "Stemmekloning på 30 språk", "text": "En klonet stemme er ikke bundet til språket i prøven. Ta den opp på norsk, så kan den lese på engelsk, spansk, tysk, arabisk, japansk eller et annet av de 30 språkene. Tjenesten oversetter teksten først og leser den deretter opp. Du kan bruke den samme stemmen på flere språk." },
+      { "title": "Klonet stemme eller ferdig stemme?", "text": "Klon stemmen din når lytterne kjenner deg eller bør bli kjent med deg: i en blogg, et kurs eller din egen bok. En ferdig stemme holder til et utkast eller en beskjed der det ikke spiller noen rolle hvem som snakker. Hvert språk har minst to stemmer, en kvinnestemme og en mannsstemme." },
+      { "title": "Gratis stemmekloning: dette får du", "text": "En ny konto får 300 tokens, rundt 20 sekunder tale. Det er nok til å høre den klonede stemmen din før du betaler. Selve stemmekloningen koster ingenting: Bare tegnene i teksten telles, og oversettelsen er inkludert. Hvis et opptak mislykkes, får du tilbake tokenene." },
+      { "title": "Trygg stemmekloning", "text": "Klon bare din egen stemme eller stemmen til noen som har sagt ja. Tjenesten ber deg bekrefte dette før den lagrer stemmen. Prøvene vises ikke til andre brukere og brukes ikke til å trene modeller. Hvis loven eller plattformen krever det, må du fortelle lytterne at du har brukt stemmekloning." },
+      { "title": "Stemmekloning med åpen kildekode", "text": "Koden til nettstedet og serveren er publisert under AGPL-lisensen. Du kan se hvordan tjenesten er bygget opp, sjekke hva som skjer med dataene dine, eller kjøre din egen kopi. Talemodellen er ikke en del av koden: Serveren fungerer med enhver motor som følger den åpne API-spesifikasjonen." }
+    ],
     "faqTitle": "Spørsmål og svar",
     "faq": [
+      { "question": "Hva er stemmekloning med AI?", "answer": "Stemmekloning med AI gjenskaper stemmen til et menneske med en talemodell. Den får et kort opptak og leser deretter opp enhver ny tekst med en lignende stemme. Her holder det med en prøve på 5 til 30 sekunder, og du slipper å vente på trening." },
       { "question": "Hvordan fungerer stemmekloning?", "answer": "En talemodell lytter til prøven din og fanger opp det som gjør stemmen gjenkjennelig: klang, tempo og måte å snakke på. Så leser den en ny tekst på samme måte. Modellen trenes ikke på stemmen din; prøven brukes bare mens talen lages." },
       { "question": "Hvilket opptak gir best resultat?", "answer": "Én person, et stille rom, jevn avstand til mikrofonen og ingen musikk. Snakk slik resultatet skal høres ut: en rolig prøve gir rolig tale. MP3, WAV, M4A, OGG, FLAC og WebM godtas, og 5 til 30 sekunder brukes." },
+      { "question": "Kan jeg klone en stemme fra en lydfil?", "answer": "Ja. Last opp en MP3-, WAV-, M4A-, OGG-, FLAC- eller WebM-fil der én person snakker uten musikk. Er stemmen i en video, lagrer du først lyden som en lydfil." },
       { "question": "Kan stemmen snakke et språk jeg ikke kan?", "answer": "Ja. Velg språket, så blir teksten oversatt og lest med stemmen din. En lett aksent kan henge igjen. La en morsmålsbruker sjekke viktige tekster, for maskinoversettelse gjør feil." },
-      { "question": "Er det gratis?", "answer": "Du kan ta opp en stemme og skrive en tekst uten konto. For å høre resultatet logger du inn med Google eller Telegram: en ny konto får 300 gratis tokens. Én token er ett tegn. Når de er brukt opp, kan du kjøpe en pakke; det finnes ikke noe abonnement." },
+      { "question": "Er stemmekloning gratis her?", "answer": "Du kan ta opp en stemme og skrive en tekst uten konto. For å høre resultatet logger du inn med Google eller Telegram: en ny konto får 300 gratis tokens. Én token er ett tegn. Når de er brukt opp, kan du kjøpe en pakke; det finnes ikke noe abonnement." },
       { "question": "Hvordan skiller det seg fra vanlig opplesning?", "answer": "Vanlige tjenester leser med et fast utvalg av opplesere. Her er stemmen din egen, og de som kjenner deg, kjenner deg igjen. Vil du ikke bruke din egen, finnes det også ferdige stemmer." },
-      { "question": "Hvem kan høre stemmeprøven min?", "answer": "Bare du. Prøven ligger på kontoen din, vises ikke til andre brukere og brukes ikke til å trene modeller. Du kan slette en stemme eller hele kontoen når som helst, og filene slettes samtidig." },
+      { "question": "Hvem kan høre stemmeprøven min?", "answer": "Bare du. Prøven ligger på kontoen din, vises ikke til andre brukere og brukes ikke til å trene modeller. Den sendes til en partnertjeneste bare hvis du tillater det for raskere generering. Du kan slette en stemme eller hele kontoen når som helst, og filene slettes samtidig." },
       { "question": "Kan jeg klone stemmen til noen andre?", "answer": "Bare med tillatelse fra personen. Det er forbudt å kopiere en stemme for å lure folk eller utgi seg for å være en annen, og slike kontoer stenges." }
     ]
   },

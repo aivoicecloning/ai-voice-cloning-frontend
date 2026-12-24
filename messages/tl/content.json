@@ -1,25 +1,37 @@
 {
   "home": {
-    "metaTitle": "AI voice cloning online: boses mo sa 30 wika",
-    "metaDescription": "Mag-record ng 10 segundo, mag-type ng teksto, at pakinggan ito sa parehong boses, sa orihinal o sa 30 pang wika. May libreng token sa simula.",
+    "metaTitle": "AI voice cloning online: i-clone ang boses mo sa 30 wika",
+    "metaDescription": "I-clone ang boses mo gamit ang AI mula sa 10 segundong audio, mag-type ng teksto, at pakinggan ito sa 30 wika. May libreng token para masubukan.",
+    "keyword": "AI voice cloning online",
     "title": "Gawing pananalita ang teksto sa anumang boses",
     "lead": "Magsimula sa maikling recording ng boses mo, mag-upload ng sample ng boses, o pumili ng isa sa mga handang boses, saka i-type ang gusto mong sabihin nito. Kayang basahin ito ng serbisyo sa alinman sa 30 wika.",
-    "howTitle": "Mula maikling recording hanggang tapos na audio",
+    "howTitle": "Paano mag-clone ng boses gamit ang AI",
     "steps": [
       { "title": "Magbigay ng sample", "text": "Magbasa ng ilang linya sa mikropono o mag-upload ng malinaw na recording. Sapat na ang sampung segundo, mas mabuti ang tatlumpu." },
       { "title": "Isulat ang teksto", "text": "I-type, i-paste, o magbukas ng file. Kung pipili ka ng ibang wika, isasalin muna ang teksto bago basahin." },
       { "title": "Kunin ang audio", "text": "Sa loob ng isa o dalawang minuto, nasa listahan mo na ang recording. Pakinggan, i-download ang MP3, at gamitin kahit saan." }
     ],
-    "useCasesTitle": "Ano ang ginagawa ng mga tao sa na-clone na boses",
+    "useCasesTitle": "Saan ginagamit ang AI voice cloning",
     "useCaseMore": "Magbasa pa",
+    "detailsTitle": "Higit pa tungkol sa AI voice cloning",
+    "details": [
+      { "title": "Ano ang kailangan para mag-clone ng boses", "text": "Phone o computer na may mikropono at mga 10 segundong katahimikan. Sa browser gumagana ang voice cloning, kaya walang kailangang i-install. Puwede ring mag-clone ng boses mula sa file na mayroon ka na, gaya ng bahagi ng podcast o lecture. Magsalita nang gaya ng dati at sa buong pangungusap: inuulit ng na-clone na boses ang lahat ng naririnig sa sample, pati echo at ingay." },
+      { "title": "Voice cloning sa 30 wika", "text": "Hindi nakatali sa wika ng sample ang na-clone na boses. I-record ito sa Filipino, at makababasa ito sa English, Spanish, Arabic, Japanese, o alinman sa 30 wika. Isinasalin muna ng serbisyo ang teksto, saka binabasa. Puwedeng gamitin ang parehong boses sa iba’t ibang wika." },
+      { "title": "Na-clone na boses o handa nang boses?", "text": "I-clone ang boses mo kung kilala ka ng mga nakikinig o dapat ka nilang makilala: sa blog, kurso, o sarili mong libro. Sapat ang handa nang boses para sa draft o paunawa kung saan hindi mahalaga kung sino ang nagsasalita. May hindi bababa sa dalawa ang bawat wika, isang babae at isang lalaki." },
+      { "title": "Libreng voice cloning: ano ang kasama", "text": "May 300 token ang bagong account, mga 20 segundong pananalita. Sapat na ito para marinig ang na-clone na boses bago magbayad. Walang bayad ang mismong voice cloning: mga character lang ng teksto ang binibilang, at kasama na ang pagsasalin. Kung pumalya ang recording, ibinabalik ang mga token." },
+      { "title": "Ligtas na voice cloning", "text": "I-clone lang ang sarili mong boses o ang boses ng taong pumayag. Hihilingin ng serbisyo na kumpirmahin mo ito bago i-save ang boses. Hindi ipinapakita ang mga sample sa ibang user at hindi ginagamit sa pag-train ng model. Kung hinihingi ng batas o platform, sabihin sa mga nakikinig na gawa ng AI ang boses." },
+      { "title": "Open-source na voice cloning", "text": "Nakalathala ang code ng website at server sa ilalim ng lisensyang AGPL. Makikita mo kung paano gumagana ang serbisyo, masusuri kung ano ang nangyayari sa data mo, o makapagpapatakbo ng sarili mong kopya. Hindi kasama sa code ang speech model: gumagana ang server sa anumang engine na sumusunod sa bukas na API specification." }
+    ],
     "faqTitle": "Mga tanong at sagot",
     "faq": [
+      { "question": "Ano ang AI voice cloning?", "answer": "Ang AI voice cloning ay paggaya sa boses ng isang tao gamit ang speech model. Binibigyan ito ng maikling recording, at binabasa nito ang anumang bagong teksto sa katulad na boses. Dito, sapat na ang sample na 5 hanggang 30 segundo at walang hihintaying training." },
       { "question": "Paano gumagana ang voice cloning?", "answer": "Pinapakinggan ng speech model ang sample mo at kinukuha ang mga nagpapakilala sa boses: tunog, bilis, at paraan ng pagsasalita. Pagkatapos, binabasa nito ang bagong teksto sa ganoong paraan. Hindi sinasanay ang model sa boses mo; ginagamit lang ang sample habang gumagawa ng pagsasalita." },
       { "question": "Anong recording ang may pinakamagandang resulta?", "answer": "Isang tao, tahimik na silid, pantay na layo sa mikropono, at walang musika. Magsalita sa paraang gusto mong marinig sa resulta: kalmado ang kalalabasan ng kalmadong sample. Puwede ang MP3, WAV, M4A, OGG, FLAC, at WebM, at 5 hanggang 30 segundo ang ginagamit." },
-      { "question": "Kaya bang magsalita ng boses sa wikang hindi ko alam?", "answer": "Oo. Pumili ng wika, at isasalin ang teksto mo at babasahin sa boses mo. Maaaring may kaunting punto. Ipasuri sa katutubong nagsasalita ang mahahalagang teksto, dahil puwedeng magkamali ang machine translation." },
-      { "question": "Libre ba ito?", "answer": "Puwede kang mag-record ng boses at magsulat ng teksto nang walang account. Para marinig ang resulta, mag-sign in gamit ang Google o Telegram: may 300 libreng token ang bagong account. Ang isang token ay isang character ng teksto. Kapag naubos, puwede kang bumili ng package; walang subscription." },
+      { "question": "Puwede ba akong mag-clone ng boses mula sa audio file?", "answer": "Oo. Mag-upload ng MP3, WAV, M4A, OGG, FLAC, o WebM na iisang tao ang nagsasalita at walang musika. Kung nasa video ang boses, i-save muna ang tunog bilang audio file." },
+      { "question": "Kaya bang magsalita ang boses sa wikang hindi ko alam?", "answer": "Oo. Pumili ng wika, at isasalin ang teksto mo at babasahin sa boses mo. Maaaring may kaunting punto. Ipasuri sa katutubong nagsasalita ang mahahalagang teksto, dahil puwedeng magkamali ang machine translation." },
+      { "question": "Libre ba ang voice cloning dito?", "answer": "Puwede kang mag-record ng boses at magsulat ng teksto nang walang account. Para marinig ang resulta, mag-sign in gamit ang Google o Telegram: may 300 libreng token ang bagong account. Ang isang token ay isang character ng teksto. Kapag naubos, puwede kang bumili ng package; walang subscription." },
       { "question": "Ano ang kaibahan nito sa karaniwang text to speech?", "answer": "Nagbabasa ang karaniwang serbisyo gamit ang iilang nakatakdang boses ng tagapagbalita. Dito, sa iyo ang boses, at makikilala ito ng mga kakilala mo. May mga handang boses din kung ayaw mong gamitin ang sa iyo." },
-      { "question": "Sino ang makakarinig ng sample ng boses ko?", "answer": "Ikaw lang. Nasa account mo ang sample, hindi ito ipinapakita sa ibang user, at hindi ginagamit sa pagsasanay ng mga model. Puwede mong burahin ang boses o ang buong account anumang oras, at kasamang mabubura ang mga file." },
+      { "question": "Sino ang makakarinig ng sample ng boses ko?", "answer": "Ikaw lang. Nasa account mo ang sample, hindi ito ipinapakita sa ibang user, at hindi ginagamit sa pagsasanay ng mga model. Ipinapadala lang ito sa partner na serbisyo kung papayag ka para sa mas mabilis na paggawa. Puwede mong burahin ang boses o ang buong account anumang oras, at kasamang mabubura ang mga file." },
       { "question": "Puwede ko bang i-clone ang boses ng ibang tao?", "answer": "Kung may pahintulot lang ng taong iyon. Bawal kumopya ng boses para manlinlang o magpanggap na ibang tao, at isinasara ang ganoong mga account." }
     ]
   },

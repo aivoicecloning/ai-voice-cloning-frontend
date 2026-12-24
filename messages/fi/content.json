@@ -1,25 +1,37 @@
 {
   "home": {
     "metaTitle": "Äänen kloonaus tekoälyllä verkossa: äänesi 30 kielellä",
-    "metaDescription": "Äänitä 10 sekuntia, kirjoita teksti ja kuule se samalla äänellä, alkuperäiskielellä tai 30 muulla kielellä. Alkuun saat ilmaisia tokeneita.",
+    "metaDescription": "Kloonaa äänesi tekoälyllä 10 sekunnin näytteestä: äänitä verkossa tai lataa tiedosto, kirjoita teksti ja kuuntele se 30 kielellä. Ilmaisia tokeneita kokeiluun.",
+    "keyword": "Äänen kloonaus tekoälyllä",
     "title": "Muuta teksti puheeksi millä tahansa äänellä",
     "lead": "Aloita lyhyellä äänityksellä omasta äänestäsi, lataa ääninäyte tai valitse jokin valmiista äänistä ja kirjoita sitten, mitä sen pitää sanoa. Palvelu lukee tekstin ääneen millä tahansa 30 kielestä.",
-    "howTitle": "Lyhyestä äänityksestä valmiiksi puheeksi",
+    "howTitle": "Näin kloonaat äänen tekoälyllä",
     "steps": [
       { "title": "Anna näyte", "text": "Lue muutama rivi mikrofoniin tai lataa puhdas äänitys. Kymmenen sekuntia riittää, kolmekymmentä on parempi." },
       { "title": "Kirjoita teksti", "text": "Kirjoita, liitä tai avaa tiedosto. Jos valitset toisen kielen, teksti käännetään ennen lukemista." },
       { "title": "Ota ääni mukaan", "text": "Minuutin tai kahden kuluttua tallenne on luettelossasi. Kuuntele, lataa MP3 ja käytä sitä missä haluat." }
     ],
-    "useCasesTitle": "Mitä kloonatulla äänellä tehdään",
+    "useCasesTitle": "Mihin äänen kloonausta käytetään",
     "useCaseMore": "Lue lisää",
+    "detailsTitle": "Näin palvelu toimii",
+    "details": [
+      { "title": "Mitä tarvitset", "text": "Puhelimen tai tietokoneen, jossa on mikrofoni, ja noin 10 sekuntia hiljaisuutta. Palvelu toimii selaimessa, joten mitään ei tarvitse asentaa. Voit käyttää myös valmista tiedostoa, esimerkiksi podcastin tai luennon pätkää. Puhu kuten tavallisesti, kokonaisin lausein: kloonattu ääni toistaa kaiken, mitä näytteessä kuuluu, myös kaiun ja kohinan." },
+      { "title": "Äänen kloonaus 30 kielellä", "text": "Kloonattu ääni ei ole sidottu näytteen kieleen. Äänitä se suomeksi, niin se voi lukea englanniksi, espanjaksi, saksaksi, arabiaksi, japaniksi tai jollakin muulla tuetuista kielistä. Palvelu kääntää tekstin ensin ja lukee sen sitten. Voit käyttää samaa ääntä eri kielillä." },
+      { "title": "Kloonattu ääni vai valmis ääni?", "text": "Kloonaa äänesi, kun kuulijat tuntevat sinut tai heidän pitäisi oppia tuntemaan sinut: blogissa, kurssilla tai omassa kirjassa. Valmis ääni riittää luonnokseen tai tiedotteeseen, jossa puhujalla ei ole väliä. Joka kielellä niitä on vähintään kaksi, naisen ja miehen." },
+      { "title": "Ilmainen äänen kloonaus: mitä saat", "text": "Uusi tili saa 300 tokenia eli noin 20 sekuntia puhetta. Se riittää tuloksen kuuntelemiseen ennen maksamista. Itse äänen kloonaus ei maksa mitään: vain tekstin merkit lasketaan, ja käännös sisältyy hintaan. Jos äänite epäonnistuu, tokenit palautetaan." },
+      { "title": "Turvallinen äänen kloonaus", "text": "Kloonaa vain oma äänesi tai sellaisen ihmisen ääni, joka on suostunut siihen. Palvelu pyytää vahvistamaan tämän ennen tallennusta. Näytteitä ei näytetä muille käyttäjille, eikä niillä kouluteta malleja. Kerro kuulijoille, että ääni on tuotettu tekoälyllä, jos laki tai alusta sitä vaatii." },
+      { "title": "Äänen kloonaus avoimella lähdekoodilla", "text": "Sivuston ja palvelimen koodi on julkaistu AGPL-lisenssillä. Voit katsoa, miten palvelu on toteutettu, tarkistaa, mitä tiedoillesi tapahtuu, tai ajaa omaa kopiotasi. Puhemalli ei kuulu koodiin: palvelin toimii minkä tahansa moottorin kanssa, joka noudattaa avointa rajapintasopimusta." }
+    ],
     "faqTitle": "Kysymyksiä ja vastauksia",
     "faq": [
+      { "question": "Mitä on äänen kloonaus tekoälyllä?", "answer": "Äänen kloonaus tekoälyllä tarkoittaa, että puhemalli jäljittelee ihmisen ääntä. Se saa lyhyen äänitteen ja lukee sitten minkä tahansa uuden tekstin samankaltaisella äänellä. Täällä riittää 5–30 sekunnin näyte, eikä koulutusta tarvitse odottaa." },
       { "question": "Miten äänen kloonaus toimii?", "answer": "Puhemalli kuuntelee näytteesi ja poimii sen, mistä äänen tunnistaa: sävyn, rytmin ja puhetavan. Sitten se lukee uuden tekstin samalla tavalla. Mallia ei kouluteta äänelläsi; näytettä käytetään vain puhetta luotaessa." },
       { "question": "Millainen äänitys antaa parhaan tuloksen?", "answer": "Yksi ihminen, hiljainen huone, tasainen etäisyys mikrofoniin eikä musiikkia. Puhu niin kuin tuloksen pitää kuulostaa: rauhallinen näyte tuottaa rauhallista puhetta. MP3, WAV, M4A, OGG, FLAC ja WebM käyvät, ja niistä käytetään 5–30 sekuntia." },
-      { "question": "Voiko ääni puhua kieltä, jota en osaa?", "answer": "Kyllä. Valitse kieli, niin tekstisi käännetään ja luetaan äänelläsi. Lievä korostus voi jäädä. Pyydä äidinkielistä puhujaa tarkistamaan tärkeät tekstit, sillä konekäännös tekee virheitä." },
-      { "question": "Onko se ilmaista?", "answer": "Voit äänittää äänen ja kirjoittaa tekstin ilman tiliä. Kuullaksesi tuloksen kirjaudu Googlella tai Telegramilla: uusi tili saa 300 ilmaista tokenia. Yksi token on yksi merkki. Kun ne loppuvat, voit ostaa paketin; tilausta ei ole." },
+      { "question": "Voinko kloonata äänen äänitiedostosta?", "answer": "Kyllä. Lataa MP3-, WAV-, M4A-, OGG-, FLAC- tai WebM-tiedosto, jossa puhuu yksi ihminen ilman musiikkia. Jos ääni on videossa, tallenna ääniraita ensin äänitiedostoksi." },
+      { "question": "Voiko ääni puhua kieltä, jota en osaa?", "answer": "Kyllä. Valitse kieli, niin tekstisi käännetään ja luetaan äänelläsi. Puheessa voi kuulua lievä aksentti. Pyydä äidinkielistä puhujaa tarkistamaan tärkeät tekstit, sillä konekäännös tekee virheitä." },
+      { "question": "Onko äänen kloonaus täällä ilmaista?", "answer": "Voit äänittää äänen ja kirjoittaa tekstin ilman tiliä. Kuullaksesi tuloksen kirjaudu Googlella tai Telegramilla: uusi tili saa 300 ilmaista tokenia. Yksi token on yksi merkki. Kun ne loppuvat, voit ostaa paketin; tilausta ei ole." },
       { "question": "Miten tämä eroaa tavallisesta puhesynteesistä?", "answer": "Tavalliset palvelut lukevat valikoiduilla kuuluttajien äänillä. Täällä ääni on sinun, ja tuttusi tunnistavat sinut. Jos et halua käyttää omaasi, tarjolla on myös valmiita ääniä." },
-      { "question": "Kuka voi kuulla ääninäytteeni?", "answer": "Vain sinä. Näyte säilyy tililläsi, sitä ei näytetä muille käyttäjille eikä käytetä mallien kouluttamiseen. Voit poistaa äänen tai koko tilin milloin tahansa, ja tiedostot poistuvat samalla." },
+      { "question": "Kuka voi kuulla ääninäytteeni?", "answer": "Vain sinä. Näyte säilyy tililläsi, sitä ei näytetä muille käyttäjille eikä käytetä mallien kouluttamiseen. Se lähetetään kumppanipalveluun vain, jos annat siihen luvan nopeampaa luontia varten. Voit poistaa äänen tai koko tilin milloin tahansa, ja tiedostot poistuvat samalla." },
       { "question": "Saanko kloonata jonkun toisen äänen?", "answer": "Vain hänen luvallaan. Äänen kopioiminen ihmisten huijaamiseksi tai toisena esiintymiseksi on kielletty, ja sellaiset tilit suljetaan." }
     ]
   },

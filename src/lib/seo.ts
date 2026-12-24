@@ -9,6 +9,7 @@ export const PUBLIC_PATHS = [
   "/pricing",
   "/use-cases",
   ...USE_CASES.map((slug) => `/use-cases/${slug}`),
+  "/guide",
   "/about",
   "/privacy",
   "/terms",

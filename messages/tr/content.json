@@ -1,25 +1,37 @@
 {
   "home": {
-    "metaTitle": "Yapay zekâ ile ses klonlama: 30 dilde sizin sesiniz",
-    "metaDescription": "10 saniye konuşun, bir metin yazın ve aynı sesle dinleyin; özgün dilde ya da 30 başka dilde. Başlangıç için ücretsiz token.",
+    "metaTitle": "Yapay zeka ile ses klonlama: 30 dilde sizin sesiniz",
+    "metaDescription": "Sesinizi yapay zeka ile 10 saniyelik kayıttan klonlayın: çevrim içi kaydedin ya da dosya yükleyin, metni yazın, 30 dilde dinleyin. Denemek için ücretsiz token.",
+    "keyword": "Yapay zeka ile ses klonlama",
     "title": "Metni istediğiniz sesle konuşmaya dönüştürün",
     "lead": "Sesinizin kısa bir kaydıyla başlayın, bir ses örneği yükleyin veya hazır seslerden birini seçin, ardından ne söylemesini istediğinizi yazın. Hizmet, metni 30 dilden herhangi birinde sesli okuyabilir.",
-    "howTitle": "Kısa bir kayıttan hazır konuşmaya",
+    "howTitle": "Yapay zeka ile ses nasıl klonlanır",
     "steps": [
       { "title": "Örnek verin", "text": "Mikrofona birkaç satır okuyun veya temiz bir kayıt yükleyin. On saniye yeterli, otuz saniye daha iyidir." },
       { "title": "Metni yazın", "text": "Yazın, yapıştırın veya bir dosya açın. Başka bir dil seçerseniz metin okunmadan önce çevrilir." },
       { "title": "Sesi alın", "text": "Bir iki dakika içinde kayıt listenizde olur. Dinleyin, MP3 olarak indirin ve istediğiniz yerde kullanın." }
     ],
-    "useCasesTitle": "Klonlanmış sesle neler yapılıyor",
-    "useCaseMore": "Devamını oku",
+    "useCasesTitle": "Ses klonlama ne işe yarar",
+    "useCaseMore": "Devamını okuyun",
+    "detailsTitle": "Hizmet nasıl çalışır",
+    "details": [
+      { "title": "Ses klonlamak için ne gerekir", "text": "Mikrofonlu bir telefon ya da bilgisayar ve yaklaşık 10 saniyelik sessizlik. Hizmet tarayıcıda çalışır, hiçbir şey kurmanız gerekmez. Elinizdeki bir dosyayı da kullanabilirsiniz, örneğin bir podcast ya da ders kaydından bir bölümü. Her zamanki gibi, tam cümlelerle konuşun: klonlanmış ses, örnekte duyduğu her şeyi tekrarlar, yankı ve gürültü dahil." },
+      { "title": "30 dilde ses klonlama", "text": "Klonlanmış ses, kaydettiğiniz örneğin diline bağlı değildir. Türkçe kaydedin; klonlanmış ses İngilizce, Almanca, Arapça, Japonca ya da 30 dilden herhangi birinde okuyabilir. Hizmet önce metni çevirir, sonra seslendirir. Aynı sesi farklı dillerde kullanabilirsiniz." },
+      { "title": "Klonlanmış ses mi, hazır ses mi?", "text": "Dinleyiciler sizi tanıyorsa ya da tanıması gerekiyorsa kendi sesiniz daha uygundur: blogda, kursta, kendi kitabınızda. Kimin konuştuğunun önemli olmadığı bir taslak ya da duyuru için hazır ses yeterlidir. Her dilde en az iki hazır ses vardır, bir kadın ve bir erkek." },
+      { "title": "Ücretsiz ses klonlama: neler dahil", "text": "Yeni hesaba 300 token verilir, bu yaklaşık 20 saniyelik konuşmadır. Ödeme yapmadan önce sonucu dinlemeye yeter. Ses klonlama işleminin kendisi ücretsizdir: yalnızca metnin karakterleri sayılır, çeviri de dahildir. Kayıt başarısız olursa token’lar geri verilir." },
+      { "title": "Güvenli ses klonlama", "text": "Yalnızca kendi sesinizi ya da izin vermiş birinin sesini klonlayın. Hizmet, sesi kaydetmeden önce bunu onaylamanızı ister. Örnekler başka kullanıcılara gösterilmez ve model eğitiminde kullanılmaz. Yasa ya da platform gerektiriyorsa dinleyicilere sesin yapay zeka ile üretildiğini söyleyin." },
+      { "title": "Açık kaynaklı ses klonlama", "text": "Sitenin ve sunucunun kodu AGPL lisansıyla yayımlanır. Hizmetin nasıl çalıştığını görebilir, verilerinize ne olduğunu denetleyebilir ya da kendi kopyanızı çalıştırabilirsiniz. Konuşma modeli koda dahil değildir: sunucu, açık API belirtimine uyan her motorla çalışır." }
+    ],
     "faqTitle": "Sorular ve yanıtlar",
     "faq": [
+      { "question": "Yapay zeka ile ses klonlama nedir?", "answer": "Yapay zeka ile ses klonlama, bir kişinin sesini konuşma modeliyle yeniden oluşturmaktır. Model kısa bir kayıt alır ve her yeni metni benzer bir sesle okur. Burada 5 ila 30 saniyelik bir örnek yeterlidir, bir eğitim sürecini beklemeniz gerekmez." },
       { "question": "Ses klonlama nasıl çalışır?", "answer": "Bir konuşma modeli örneğinizi dinler ve sesi tanınır kılan özellikleri yakalar: tını, tempo ve konuşma biçimi. Ardından yeni bir metni aynı biçimde okur. Model sizin sesinizle eğitilmez; örnek yalnızca sentez sırasında kullanılır." },
       { "question": "En iyi sonucu hangi kayıt verir?", "answer": "Tek kişi, sessiz bir oda, mikrofona sabit uzaklık ve müzik olmadan. Sonucun nasıl duyulmasını istiyorsanız öyle konuşun: sakin bir örnek sakin bir konuşma verir. MP3, WAV, M4A, OGG, FLAC ve WebM kabul edilir; 5 ile 30 saniye arası kullanılır." },
+      { "question": "Bir ses dosyasından ses klonlayabilir miyim?", "answer": "Evet. Tek bir kişinin konuştuğu, müziksiz bir MP3, WAV, M4A, OGG, FLAC veya WebM dosyası yükleyin. Ses bir videodaysa önce sesi ayrı bir ses dosyası olarak kaydedin." },
       { "question": "Ses, bilmediğim bir dili konuşabilir mi?", "answer": "Evet. Dili seçin; metniniz çevrilir ve sizin sesinizle okunur. Hafif bir aksan kalabilir. Önemli metinleri ana dili o dil olan birine kontrol ettirin, çünkü makine çevirisi hata yapar." },
-      { "question": "Ücretsiz mi?", "answer": "Hesap açmadan ses kaydedebilir ve metin yazabilirsiniz. Sonucu dinlemek için Google veya Telegram ile giriş yapın: yeni hesap 300 ücretsiz token alır. Bir token bir karakterdir. Bitince paket satın alabilirsiniz; abonelik yoktur." },
+      { "question": "Burada ses klonlama ücretsiz mi?", "answer": "Hesap açmadan ses kaydedebilir ve metin yazabilirsiniz. Sonucu dinlemek için Google veya Telegram ile giriş yapın: yeni hesaba 300 ücretsiz token verilir. Bir token bir karakterdir. Bitince paket satın alabilirsiniz; abonelik yoktur." },
       { "question": "Sıradan metin okuma hizmetlerinden farkı ne?", "answer": "Sıradan hizmetler sabit bir spiker sesi listesiyle okur. Burada ses sizindir ve sizi tanıyanlar sesinizi tanır. Kendi sesinizi kullanmak istemezseniz hazır sesler de var." },
-      { "question": "Ses örneğimi kim dinleyebilir?", "answer": "Yalnızca siz. Örnek hesabınızda saklanır, diğer kullanıcılara gösterilmez ve model eğitiminde kullanılmaz. Bir sesi veya tüm hesabı istediğiniz zaman silebilirsiniz; dosyalar da birlikte silinir." },
+      { "question": "Ses örneğimi kim dinleyebilir?", "answer": "Yalnızca siz. Örnek hesabınızda saklanır, diğer kullanıcılara gösterilmez ve model eğitiminde kullanılmaz. Yalnızca daha hızlı oluşturma için izin verirseniz bir iş ortağı hizmetine gönderilir. Bir sesi veya tüm hesabı istediğiniz zaman silebilirsiniz; dosyalar da birlikte silinir." },
       { "question": "Başkasının sesini klonlayabilir miyim?", "answer": "Yalnızca o kişinin izniyle. İnsanları aldatmak veya başkası gibi davranmak için ses kopyalamak yasaktır ve böyle hesaplar kapatılır." }
     ]
   },

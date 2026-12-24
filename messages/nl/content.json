@@ -1,25 +1,37 @@
 {
   "home": {
     "metaTitle": "Stem klonen met AI online: jouw stem in 30 talen",
-    "metaDescription": "Neem 10 seconden op, typ een tekst en hoor die in dezelfde stem, in de oorspronkelijke taal of in 30 andere. Met gratis tokens om te beginnen.",
+    "metaDescription": "Kloon je stem met AI uit 10 seconden audio: neem online op of upload een bestand, typ een tekst en hoor die in 30 talen. Met gratis tokens om te proberen.",
+    "keyword": "Stem klonen met AI",
     "title": "Zet tekst om in spraak met elke stem die je wilt",
     "lead": "Begin met een korte opname van je stem, upload een stemfragment of kies een van de kant-en-klare stemmen, en typ daarna wat die moet zeggen. De dienst kan de tekst voorlezen in een van de 30 talen.",
-    "howTitle": "Van korte opname tot kant-en-klare audio",
+    "howTitle": "Zo kloon je een stem met AI",
     "steps": [
       { "title": "Geef een voorbeeld", "text": "Lees een paar regels voor in de microfoon of upload een schone opname. Tien seconden is genoeg, dertig is beter." },
       { "title": "Schrijf de tekst", "text": "Typ, plak of open een bestand. Kies je een andere taal, dan wordt de tekst vertaald voordat die wordt voorgelezen." },
       { "title": "Neem de audio mee", "text": "Na een of twee minuten staat de opname in je lijst. Luister, download de MP3 en gebruik die waar je wilt." }
     ],
-    "useCasesTitle": "Wat mensen met een gekloonde stem doen",
+    "useCasesTitle": "Waarvoor je een stem kunt klonen",
     "useCaseMore": "Meer lezen",
+    "detailsTitle": "Meer over stem klonen met AI",
+    "details": [
+      { "title": "Wat je nodig hebt om een stem te klonen", "text": "Een telefoon of computer met microfoon en zo’n 10 seconden stilte. Stemmen klonen werkt in de browser, je hoeft niets te installeren. Je kunt ook een stem klonen uit een bestand dat je al hebt, zoals een stuk van een podcast of een college. Praat zoals altijd, in hele zinnen: de gekloonde stem herhaalt alles wat in het fragment te horen is, ook echo en ruis." },
+      { "title": "Stemmen klonen in 30 talen", "text": "Een gekloonde stem zit niet vast aan de taal van het fragment. Neem hem op in het Nederlands en hij leest voor in het Engels, Spaans, Arabisch, Japans of een andere van de 30 talen. De dienst vertaalt de tekst eerst en leest hem daarna voor. Eén gekloonde stem is genoeg voor een video, een cursus of een begroeting in meerdere landen." },
+      { "title": "Gekloonde stem of kant-en-klare stem?", "text": "Kloon je stem als luisteraars je kennen of moeten leren kennen: in een blog, een cursus of je eigen boek. Een kant-en-klare stem is genoeg voor een kladversie of een mededeling waarbij het niet uitmaakt wie er praat. Voor elke taal zijn er minstens twee stemmen: een vrouwenstem en een mannenstem." },
+      { "title": "Gratis stem klonen: wat krijg je", "text": "Een nieuw account krijgt 300 tokens, ongeveer 20 seconden spraak. Genoeg om je gekloonde stem te horen voordat je betaalt. Het klonen zelf kost niets: alleen de tekens van je tekst tellen, en de vertaling is inbegrepen. Mislukt een opname, dan krijg je de tokens terug." },
+      { "title": "Veilig stemmen klonen", "text": "Kloon alleen je eigen stem of die van iemand die toestemming heeft gegeven. De dienst vraagt je dat te bevestigen voordat de stem wordt bewaard. Andere gebruikers krijgen je fragmenten niet te zien en er wordt geen model mee getraind. Vertel luisteraars dat ze een gekloonde stem horen als de wet of het platform dat vraagt." },
+      { "title": "Stemmen klonen met open source", "text": "De code van de website en de server is gepubliceerd onder de AGPL-licentie. Je kunt bekijken hoe stemmen klonen hier is opgezet, nagaan wat er met je gegevens gebeurt of een eigen kopie draaien. Het spraakmodel hoort niet bij de code: de server werkt met elke engine die de open API-specificatie volgt." }
+    ],
     "faqTitle": "Vragen en antwoorden",
     "faq": [
+      { "question": "Wat is stemmen klonen met AI?", "answer": "Bij stemmen klonen met AI (voice cloning) bootst een spraakmodel de stem van een persoon na. Het krijgt een korte opname en leest daarna elke nieuwe tekst voor met een vergelijkbare stem. Hier is een fragment van 5 tot 30 seconden genoeg, zonder dat een model eerst getraind hoeft te worden." },
       { "question": "Hoe werkt stemmen klonen?", "answer": "Een spraakmodel luistert naar je voorbeeld en pikt op waaraan je de stem herkent: klankkleur, tempo en manier van praten. Daarna leest het een nieuwe tekst op die manier voor. Het model wordt niet op je stem getraind; het voorbeeld wordt alleen tijdens de synthese gebruikt." },
-      { "question": "Welke opname geeft het beste resultaat?", "answer": "Eén persoon, een stille kamer, een gelijke afstand tot de microfoon en geen muziek. Praat zoals het resultaat moet klinken: een rustig voorbeeld geeft rustige spraak. MP3, WAV, M4A, OGG, FLAC en WebM zijn mogelijk; er wordt 5 tot 30 seconden gebruikt." },
-      { "question": "Kan de stem een taal spreken die ik niet ken?", "answer": "Ja. Kies de taal en je tekst wordt vertaald en in jouw stem voorgelezen. Er kan een licht accent overblijven. Laat belangrijke teksten nakijken door een moedertaalspreker, want automatische vertaling maakt fouten." },
-      { "question": "Is het gratis?", "answer": "Een stem opnemen en een tekst schrijven kan zonder account. Om het resultaat te horen, log je in met Google of Telegram: een nieuw account krijgt 300 gratis tokens. Eén token is één teken. Zijn ze op, dan kun je een pakket kopen; er is geen abonnement." },
+      { "question": "Welke opname geeft het beste resultaat?", "answer": "Eén persoon, een stille kamer, een gelijke afstand tot de microfoon en geen muziek. Praat zoals het resultaat moet klinken: een rustig voorbeeld geeft rustige spraak. MP3, WAV, M4A, OGG, FLAC en WebM zijn mogelijk; er worden 5 tot 30 seconden gebruikt." },
+      { "question": "Kan ik een stem klonen uit een audiobestand?", "answer": "Ja. Upload een MP3-, WAV-, M4A-, OGG-, FLAC- of WebM-bestand waarin één persoon spreekt, zonder muziek. Zit de stem in een video, sla het geluid dan eerst op als audiobestand." },
+      { "question": "Kan de stem een taal spreken die ik niet ken?", "answer": "Ja. Kies de taal en je tekst wordt vertaald en met jouw stem voorgelezen. Er kan een licht accent overblijven. Laat belangrijke teksten nakijken door een moedertaalspreker, want automatische vertaling maakt fouten." },
+      { "question": "Kan ik hier gratis een stem klonen?", "answer": "Een stem opnemen en een tekst schrijven kan zonder account. Om het resultaat te horen, log je in met Google of Telegram: een nieuw account krijgt 300 gratis tokens. Eén token is één teken. Zijn ze op, dan kun je een pakket kopen; er is geen abonnement." },
       { "question": "Wat is het verschil met gewone tekst-naar-spraak?", "answer": "Gewone diensten lezen voor met een vaste set omroepstemmen. Hier is het jouw stem, en wie je kent, herkent je. Wil je je eigen stem niet gebruiken, dan zijn er ook kant-en-klare stemmen." },
-      { "question": "Wie kan mijn stemfragment horen?", "answer": "Alleen jij. Het fragment staat in je account, wordt niet aan andere gebruikers getoond en niet gebruikt om modellen te trainen. Je kunt een stem of het hele account op elk moment verwijderen, en de bestanden gaan mee." },
+      { "question": "Wie kan mijn stemfragment horen?", "answer": "Alleen jij. Het fragment staat in je account, wordt niet aan andere gebruikers getoond en niet gebruikt om modellen te trainen. Het gaat alleen naar een partnerdienst als je daar toestemming voor geeft, voor snellere verwerking. Je kunt een stem of het hele account op elk moment verwijderen, en de bestanden worden dan ook verwijderd." },
       { "question": "Mag ik de stem van iemand anders klonen?", "answer": "Alleen met toestemming van die persoon. Een stem kopiëren om mensen te misleiden of je als een ander voor te doen is verboden, en zulke accounts worden gesloten." }
     ]
   },

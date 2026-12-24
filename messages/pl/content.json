@@ -1,25 +1,37 @@
 {
   "home": {
     "metaTitle": "Klonowanie głosu AI online: Twój głos w 30 językach",
-    "metaDescription": "Nagraj 10 sekund, wpisz tekst i posłuchaj go tym samym głosem, w oryginalnym języku lub w 30 innych. Na start darmowe tokeny.",
+    "metaDescription": "Sklonuj swój głos za pomocą AI z 10 sekund nagrania: nagraj online lub prześlij plik, wpisz tekst i posłuchaj go w 30 językach. Darmowe tokeny na próbę.",
+    "keyword": "Klonowanie głosu AI online",
     "title": "Zamień tekst na mowę dowolnym głosem",
     "lead": "Zacznij od krótkiego nagrania swojego głosu, prześlij próbkę głosu lub wybierz jeden z gotowych głosów, a potem wpisz, co ma powiedzieć. Serwis przeczyta tekst w dowolnym z 30 języków.",
-    "howTitle": "Od krótkiego nagrania do gotowej mowy",
+    "howTitle": "Jak sklonować głos za pomocą AI",
     "steps": [
       { "title": "Daj próbkę", "text": "Przeczytaj kilka zdań do mikrofonu lub prześlij czyste nagranie. Dziesięć sekund wystarczy, trzydzieści da lepszy efekt." },
       { "title": "Napisz tekst", "text": "Wpisz go, wklej lub otwórz plik. Jeśli wybierzesz inny język, tekst zostanie najpierw przetłumaczony, a potem przeczytany." },
       { "title": "Odbierz nagranie", "text": "Po minucie lub dwóch nagranie będzie na liście. Posłuchaj, pobierz MP3 i użyj go, gdzie chcesz." }
     ],
-    "useCasesTitle": "Do czego służy sklonowany głos",
+    "useCasesTitle": "Do czego służy klonowanie głosu",
     "useCaseMore": "Czytaj więcej",
+    "detailsTitle": "Jak działa serwis",
+    "details": [
+      { "title": "Czego potrzeba, żeby sklonować głos", "text": "Telefonu lub komputera z mikrofonem i około 10 sekund ciszy. Serwis działa w przeglądarce, niczego nie trzeba instalować. Można też sklonować głos z gotowego pliku, na przykład z fragmentu podcastu lub wykładu. Mów jak zwykle, pełnymi zdaniami: sklonowany głos powtarza wszystko, co słyszy w próbce, także echo i szum." },
+      { "title": "Klonowanie głosu w 30 językach", "text": "Sklonowany głos nie jest przywiązany do języka próbki. Nagraj go po polsku, a przeczyta tekst po angielsku, hiszpańsku, niemiecku, arabsku, japońsku lub w innym z 30 języków. Serwis najpierw tłumaczy tekst, potem go czyta. Tego samego głosu możesz używać w różnych językach." },
+      { "title": "Sklonowany głos czy gotowy?", "text": "Warto sklonować swój głos, gdy słuchacze Cię znają lub powinni Cię poznać: na blogu, w kursie, we własnej książce. Gotowy głos wystarczy do szkicu lub komunikatu, w którym nie ma znaczenia, kto mówi. Każdy język ma co najmniej dwa, kobiecy i męski." },
+      { "title": "Klonowanie głosu za darmo: co dostajesz", "text": "Nowe konto otrzymuje 300 tokenów, czyli około 20 sekund mowy. To wystarczy, żeby posłuchać efektu przed zapłaceniem. Samo klonowanie głosu nic nie kosztuje: liczą się tylko znaki tekstu, a tłumaczenie jest w cenie. Jeśli nagranie się nie uda, tokeny wracają na konto." },
+      { "title": "Zgoda i bezpieczeństwo", "text": "Klonuj tylko własny głos albo głos osoby, która się na to zgodziła. Serwis poprosi o potwierdzenie przed zapisaniem głosu. Próbek nie widzą inni użytkownicy i nie służą one do trenowania modeli. Jeśli wymaga tego prawo lub platforma, uprzedź słuchaczy, że głos wygenerowała AI." },
+      { "title": "Klonowanie głosu z otwartym kodem", "text": "Kod strony i serwera jest opublikowany na licencji AGPL. Możesz zobaczyć, jak działa serwis, sprawdzić, co dzieje się z Twoimi danymi, albo uruchomić własną kopię. Model mowy nie jest częścią kodu: serwer współpracuje z każdym silnikiem, który jest zgodny z otwartą specyfikacją API." }
+    ],
     "faqTitle": "Pytania i odpowiedzi",
     "faq": [
+      { "question": "Czym jest klonowanie głosu za pomocą AI?", "answer": "Klonowanie głosu za pomocą AI to odtworzenie głosu człowieka przez model mowy. Model dostaje krótkie nagranie, a potem czyta podobnym głosem dowolny nowy tekst. Tutaj wystarczy próbka od 5 do 30 sekund, a model nie wymaga trenowania." },
       { "question": "Jak działa klonowanie głosu?", "answer": "Model mowy słucha próbki i wychwytuje to, po czym rozpoznaje się głos: barwę, tempo i sposób mówienia. Potem czyta nowy tekst w ten sam sposób. Model nie uczy się na Twoim głosie; próbka jest potrzebna tylko w chwili syntezy." },
-      { "question": "Jakie nagranie da najlepszy efekt?", "answer": "Jedna osoba, cichy pokój, stała odległość od mikrofonu i żadnej muzyki. Mów tak, jak ma brzmieć wynik: spokojna próbka da spokojną mowę. Przyjmujemy MP3, WAV, M4A, OGG, FLAC i WebM, a używamy od 5 do 30 sekund." },
+      { "question": "Jakie nagranie da najlepszy efekt?", "answer": "Jedna osoba, cichy pokój, stała odległość od mikrofonu i żadnej muzyki. Mów tak, jak ma brzmieć wynik: spokojna próbka da spokojną mowę. Przyjmujemy MP3, WAV, M4A, OGG, FLAC i WebM, a wykorzystujemy od 5 do 30 sekund nagrania." },
+      { "question": "Czy mogę sklonować głos z pliku audio?", "answer": "Tak. Prześlij plik MP3, WAV, M4A, OGG, FLAC lub WebM, w którym mówi jedna osoba, bez muzyki. Jeśli głos jest w filmie, najpierw zapisz dźwięk jako plik audio." },
       { "question": "Czy głos może mówić w języku, którego nie znam?", "answer": "Tak. Wybierz język, a tekst zostanie przetłumaczony i przeczytany Twoim głosem. Może pozostać lekki akcent. Ważne teksty daj do sprawdzenia rodzimemu użytkownikowi języka, bo tłumaczenie maszynowe popełnia błędy." },
-      { "question": "Czy to jest darmowe?", "answer": "Głos możesz nagrać, a tekst napisać bez konta. Aby usłyszeć wynik, zaloguj się przez Google lub Telegram: nowe konto otrzymuje 300 darmowych tokenów. Jeden token to jeden znak tekstu. Gdy się skończą, możesz kupić pakiet; abonamentu nie ma." },
+      { "question": "Czy klonowanie głosu jest tu za darmo?", "answer": "Głos możesz nagrać, a tekst napisać bez konta. Aby usłyszeć wynik, zaloguj się przez Google lub Telegram: nowe konto otrzymuje 300 darmowych tokenów. Jeden token to jeden znak tekstu. Gdy się skończą, możesz kupić pakiet; abonamentu nie ma." },
       { "question": "Czym to się różni od zwykłej syntezy mowy?", "answer": "Zwykłe serwisy czytają stałym zestawem głosów lektorów. Tutaj głos jest Twój i znajomi go rozpoznają. Jeśli nie chcesz używać własnego, są też głosy gotowe." },
-      { "question": "Kto może usłyszeć próbkę mojego głosu?", "answer": "Tylko Ty. Próbka jest na Twoim koncie, nie jest pokazywana innym i nie służy do uczenia modeli. Głos lub całe konto możesz usunąć w każdej chwili, a pliki znikną razem z nimi." },
+      { "question": "Kto może usłyszeć próbkę mojego głosu?", "answer": "Tylko Ty. Próbka jest na Twoim koncie, nie jest pokazywana innym i nie służy do uczenia modeli. Do serwisu partnerskiego trafia tylko wtedy, gdy zgodzisz się na to, aby przyspieszyć generowanie. Głos lub całe konto możesz usunąć w każdej chwili, a pliki znikną razem z nimi." },
       { "question": "Czy mogę sklonować cudzy głos?", "answer": "Tylko za zgodą tej osoby. Kopiowanie głosu, aby oszukiwać ludzi lub podszywać się pod kogoś, jest zabronione, a takie konta zamykamy." }
     ]
   },

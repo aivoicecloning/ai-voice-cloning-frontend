@@ -8,6 +8,7 @@ import { container } from "@/components/styles";
 import { UseCaseScene } from "@/components/use-case-scene";
 import { QuickStudio } from "@/features/studio/quick-studio";
 import { Link } from "@/i18n/navigation";
+import { loadGuide } from "@/lib/guide";
 import { absoluteUrl, pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
 import { USE_CASES } from "@/lib/use-cases";
@@ -38,7 +39,9 @@ export default function HomePage() {
 
       <div className={`${container} pt-6`}>
         <QuickStudio>
-          <h1 className="text-center text-4xl font-semibold sm:text-6xl">{t("title")}</h1>
+          <h1 className="text-center text-4xl font-semibold sm:text-6xl">
+            <span className="mb-3 block text-lg font-medium text-accent sm:text-xl">{t("keyword")}</span> {t("title")}
+          </h1>
           <p className="mx-auto mt-4 max-w-5xl text-center text-lg text-balance text-muted sm:text-xl">{t("lead")}</p>
         </QuickStudio>
       </div>
@@ -54,6 +57,10 @@ export default function HomePage() {
             </li>
           ))}
         </ol>
+        <Link href="/guide" className="mt-10 inline-flex items-center gap-2 font-medium text-accent hover:underline">
+          {loadGuide(locale).title}
+          <Icon name="arrow" className="size-4 shrink-0 rtl:-scale-x-100" />
+        </Link>
       </section>
 
       <section className={`${container} pt-28`}>
@@ -81,6 +88,18 @@ export default function HomePage() {
               </article>
             );
           })}
+        </div>
+      </section>
+
+      <section className={`${container} pt-28`}>
+        <h2 className="text-3xl font-semibold sm:text-4xl">{t("detailsTitle")}</h2>
+        <div className="mt-10 grid gap-10 md:grid-cols-2 lg:grid-cols-3">
+          {home.details.map(({ title, text }) => (
+            <div key={title}>
+              <h3 className="text-xl font-semibold">{title}</h3>
+              <p className="mt-2 leading-relaxed text-muted">{text}</p>
+            </div>
+          ))}
         </div>
       </section>
 
