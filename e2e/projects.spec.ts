@@ -303,6 +303,29 @@ test("texts stand under the name of their project", async ({ page, isMobile }) =
   expect(await leftOf(panelOf(page).getByRole("button", { name: "New text" }))).toBeGreaterThan(project + nameIndent);
 });
 
+test("only the project of the opened text has a background", async ({ page, isMobile }) => {
+  test.skip(isMobile, "There the project is chosen in the menu.");
+  await replaceAccount(page);
+  await page.route("**/api/projects", (route) =>
+    route.fulfill({ json: [{ id: "default", name: "Default", isDefault: true }, { id: "new", name: "Book", isDefault: false }] }),
+  );
+  await page.route(/\/api\/projects\/new\/texts(\?|$)/, (route) =>
+    route.fulfill({ json: [{ id: "Chapter", name: null, text: "Chapter", createdAt: new Date().toISOString(), recordings: [] }] }),
+  );
+  await page.goto("/app");
+  const panel = panelOf(page);
+  const marked = () =>
+    panel.locator("> ul > li > div:first-child").evaluateAll((rows) =>
+      rows.filter((row) => getComputedStyle(row).backgroundColor !== "rgba(0, 0, 0, 0)").map((row) => row.textContent),
+    );
+  await panel.getByRole("button", { name: "Third", exact: true }).click();
+  await expect.poll(marked).toEqual(["Default Project"]);
+
+  await panel.getByRole("button", { name: "Texts of the project “Book”" }).click();
+  await panel.getByRole("button", { name: "Chapter", exact: true }).click();
+  await expect.poll(marked).toEqual(["Book"]);
+});
+
 test("the panel ends together with the list of recordings", async ({ page, isMobile }) => {
   test.skip(isMobile, "There is only one column.");
   await replaceAccount(page);
