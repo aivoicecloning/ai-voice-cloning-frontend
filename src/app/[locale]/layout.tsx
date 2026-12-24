@@ -3,6 +3,7 @@ import { NextIntlClientProvider } from "next-intl";
 import { getLocale, getMessages, getTranslations } from "next-intl/server";
 import { Onest } from "next/font/google";
 import { Suspense } from "react";
+import { EarlyPress } from "@/components/early-press";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
 import { JsonLd } from "@/components/json-ld";
@@ -38,6 +39,9 @@ export const generateStaticParams = () => routing.locales.map((locale) => ({ loc
 /** Runs before the first paint, otherwise the dark theme would flash white. */
 const THEME_SCRIPT = `document.documentElement.dataset.theme=localStorage.getItem("${THEME_KEY}")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")`;
 
+/** Notes a press on a button that does not react yet, see EarlyPress. Any later press takes its place. */
+const PRESS_SCRIPT = `addEventListener("click",e=>{window.earlyPress=e.target.closest("button[type=button]")},true)`;
+
 export default async function RootLayout({ children }: LayoutProps<"/[locale]">) {
   const locale = await getLocale();
   const t = await getTranslations("nav");
@@ -48,6 +52,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[locale]">)
     <html lang={locale} dir={directionOf(locale)} className={onest.variable} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+        <script dangerouslySetInnerHTML={{ __html: PRESS_SCRIPT }} />
       </head>
       <body className="font-sans antialiased">
         <JsonLd
@@ -76,6 +81,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[locale]">)
           </SessionProvider>
           <Footer />
           <PageViews />
+          <EarlyPress />
         </NextIntlClientProvider>
       </body>
     </html>
