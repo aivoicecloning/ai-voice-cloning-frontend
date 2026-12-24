@@ -8,6 +8,7 @@ import { api, type Recording } from "@/lib/api";
 import { useErrorText } from "@/lib/use-error-text";
 import { formatTime } from "@/lib/audio";
 import { Player } from "./player";
+import { fileNameOf } from "./recording-name";
 
 type Props = {
   /** Missing while the request is on its way to the server. */
@@ -48,7 +49,7 @@ export function CurrentRecording({ recording }: Props) {
             <Player src={api.audioUrl(recording.id)} />
             <a
               href={api.audioUrl(recording.id)}
-              download={`${recording.id}.mp3`}
+              download={fileNameOf(recording)}
               aria-label={t("download")}
               className={iconButton}
             >

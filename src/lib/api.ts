@@ -55,6 +55,10 @@ export type Recording = {
   id: string;
   projectId: string;
   textId: string;
+  /** What the text is called now. */
+  title: string;
+  /** Counts the recordings of the text in this language. */
+  number: number;
   voiceName: string;
   text: string;
   translatedText: string | null;
@@ -103,7 +107,7 @@ export type Order = { state: "pending" | "paid" | "refused"; tokens: number; isT
 export type RecordingFilter = {
   projectId?: string;
   textId?: string;
-  /** Part of the text, of its translation or of the name of the voice. */
+  /** Part of the text, of its name, of its translation or of the name of the voice. */
   search?: string;
 };
 

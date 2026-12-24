@@ -88,7 +88,9 @@ async function replaceAccount(page: Page) {
       const words = searchParams.get("search") ?? "";
       const items = texts
         .filter(({ id }) => !textId || id === textId)
-        .flatMap(({ text, recordings }) => recordings.map((recording) => ({ ...recording, text })))
+        .flatMap(({ name, text, recordings }) =>
+          recordings.map((recording, index) => ({ ...recording, text, title: name ?? text, number: index + 1 })),
+        )
         .filter(({ text, voiceName }) => `${text} ${voiceName}`.toLowerCase().includes(words.toLowerCase()));
       return route.fulfill({ json: { items, total: items.length } });
     }
@@ -97,7 +99,7 @@ async function replaceAccount(page: Page) {
     const text = texts.find(({ id }) => id === order.textId) ?? texts[0];
     text.text = order.text;
     record(text.id);
-    return route.fulfill({ json: { id: "made", textId: text.id, text: order.text, status: "completed" } });
+    return route.fulfill({ json: { id: "made", textId: text.id, title: order.text, number: 1, language: "en", text: order.text, status: "completed" } });
   });
   return { orders, speech, recordingLists };
 }
@@ -446,6 +448,28 @@ test("several texts are voiced at once", async ({ page }) => {
     { textIds: ["Third", "Fourth"], language: null, allowExternal: false, again: true },
     { textIds: ["Second"] },
   ]);
+});
+
+test("recordings are called after their text, also when it gets another name", async ({ page }) => {
+  await replaceAccount(page);
+  await page.goto("/app");
+  const panel = panelOf(page);
+  const listed = page.getByRole("region", { name: "Your recordings" }).getByRole("listitem");
+  await panel.getByRole("button", { name: "First", exact: true }).click();
+  await expect(listed).toHaveCount(2);
+  await expect(listed.first()).toContainText("First-en-1");
+  await expect(listed.last()).toContainText("First-en-2");
+  await expect(listed.last().getByRole("link", { name: "Download" })).toHaveAttribute("download", "First-en-2.mp3");
+
+  const name = "A name much longer than the list of recordings is on a phone";
+  await panel.getByRole("button", { name: "First", exact: true }).hover();
+  await panel.getByRole("button", { name: "Rename: First", exact: true }).click();
+  await page.getByLabel("Text name").fill(name);
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await expect(listed.last()).toContainText(`${name}-en-2`);
+  await page.setViewportSize({ width: 320, height: 800 });
+  const ending = (await listed.last().getByText("-en-2", { exact: true }).boundingBox())!;
+  expect(ending.x + ending.width).toBeLessThanOrEqual(320);
 });
 
 test("recordings of the whole project are searched", async ({ page }) => {

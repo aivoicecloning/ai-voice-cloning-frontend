@@ -40,7 +40,7 @@ async function replaceGoogle(page: Page) {
       return route.fulfill({ json: { items: recordings, total: recordings.length } });
     const order = route.request().postDataJSON();
     const recording = {
-      id: "1", textId: "text", voiceName: "Test voice", text: order.text, translatedText: null, language: "en", status: "completed",
+      id: "1", textId: "text", title: order.text, number: 1, voiceName: "Test voice", text: order.text, translatedText: null, language: "en", status: "completed",
       cost: order.text.length, usedFallback: false, errorCode: null, createdAt: new Date().toISOString(),
     };
     orders.push(order);

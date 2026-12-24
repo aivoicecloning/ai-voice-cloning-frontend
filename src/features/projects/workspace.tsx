@@ -197,7 +197,9 @@ export function Workspace({ projects, onProjectsChange }: Props) {
           id: project.id,
           // The opened text may have been deleted in another tab.
           textId: stored?.id,
-          contents: ownTexts.map(({ id, recordings }) => [id, ...recordings.map(({ id }) => id)].join()).join(";"),
+          contents: ownTexts
+            .map((text) => [text.id, titleOf(text), ...text.recordings.map(({ id }) => id)].join())
+            .join(";"),
           selected,
           // Until the texts are loaded it is not known whether this one is among them.
           onSave: isUnsaved && texts[project.id] ? () => run(saveDraft) : undefined,

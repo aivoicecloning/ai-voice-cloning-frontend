@@ -8,6 +8,7 @@ import { api, type Recording } from "@/lib/api";
 import { useErrorText } from "@/lib/use-error-text";
 import { useLanguageNames } from "@/lib/use-language-names";
 import { Player } from "./player";
+import { endingOf, fileNameOf } from "./recording-name";
 
 type Props = { recording: Recording; onDelete: (id: string) => void };
 
@@ -24,7 +25,11 @@ export function RecordingItem({ recording, onDelete }: Props) {
         <p className="text-sm text-muted">
           {recording.voiceName} · {nameOf(recording.language)}
         </p>
-        <p dir="auto" className="mt-1 line-clamp-2">{recording.text}</p>
+        {/* A long title is cut, and the end of the name stays. */}
+        <p dir="ltr" className="mt-1 flex w-fit max-w-full">
+          <bdi className="truncate">{recording.title}</bdi>
+          <span className="shrink-0">{endingOf(recording)}</span>
+        </p>
         {recording.translatedText && (
           <p className="mt-1 line-clamp-2 text-muted">
             <span className="sr-only">{t("translation")}: </span>
@@ -54,7 +59,7 @@ export function RecordingItem({ recording, onDelete }: Props) {
           </div>
         )}
         {status === "completed" && (
-          <a href={api.audioUrl(id)} download={`${id}.mp3`} aria-label={t("download")} className={iconButton}>
+          <a href={api.audioUrl(id)} download={fileNameOf(recording)} aria-label={t("download")} className={iconButton}>
             <Icon name="download" />
           </a>
         )}
