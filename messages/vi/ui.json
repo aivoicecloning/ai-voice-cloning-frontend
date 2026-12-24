@@ -127,6 +127,7 @@
     "freeName": "Để dùng thử",
     "freeTokens": "{tokens, number} token sau khi đăng nhập",
     "buy": "Mua",
+    "subscribe": "Đăng ký",
     "signInFirst": "Đăng nhập để mua token",
     "tokens": "{tokens, number} token",
     "perThousand": "{price} cho mỗi 1.000 ký tự",

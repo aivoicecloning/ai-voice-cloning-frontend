@@ -1,7 +1,6 @@
 import { useLocale, useTranslations } from "next-intl";
 import { isKnownToBrowsers } from "@/i18n/browser-support";
 import type { TokenPackage } from "@/lib/api";
-import { planNameOf } from "./plans";
 
 type PlanName = Parameters<ReturnType<typeof useTranslations<"pricing.packages">>>[0];
 
@@ -17,9 +16,6 @@ export function useOfferTexts() {
   const describeTokens = ({ tokens, months }: TokenPackage) => t(months > 0 ? "tokensPerMonth" : "tokens", { tokens });
   const formatPrice = (value: number, currency: string) =>
     new Intl.NumberFormat(numbers, { style: "currency", currency, trailingZeroDisplay: "stripIfInteger" }).format(value);
-  /** All in one line. */
-  const describe = (offer: TokenPackage) =>
-    [describeName(planNameOf(offer.id)), describeTokens(offer), formatPrice(offer.price, offer.currency)].join(" · ");
 
-  return { numbers, describeName, describeTokens, formatPrice, describe };
+  return { numbers, describeName, describeTokens, formatPrice };
 }

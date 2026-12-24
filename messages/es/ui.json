@@ -127,6 +127,7 @@
     "freeName": "Para probar",
     "freeTokens": "{tokens, number} tokens al iniciar sesión",
     "buy": "Comprar",
+    "subscribe": "Suscribirse",
     "signInFirst": "Inicia sesión para comprar tokens",
     "tokens": "{tokens, number} tokens",
     "perThousand": "{price} por 1000 caracteres",

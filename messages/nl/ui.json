@@ -127,6 +127,7 @@
     "freeName": "Om te proberen",
     "freeTokens": "{tokens, number} tokens na het inloggen",
     "buy": "Kopen",
+    "subscribe": "Abonneren",
     "signInFirst": "Log in om tokens te kopen",
     "tokens": "{tokens, number} tokens",
     "perThousand": "{price} per 1.000 tekens",

@@ -127,6 +127,7 @@
     "freeName": "للتجربة",
     "freeTokens": "{tokens, number} رمز بعد تسجيل الدخول",
     "buy": "شراء",
+    "subscribe": "اشترك",
     "signInFirst": "سجّل الدخول لشراء الرموز",
     "tokens": "{tokens, number} رمز",
     "perThousand": "{price} لكل 1000 حرف",

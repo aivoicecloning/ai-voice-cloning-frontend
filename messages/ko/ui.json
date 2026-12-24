@@ -127,6 +127,7 @@
     "freeName": "체험용",
     "freeTokens": "로그인하면 토큰 {tokens, number}개",
     "buy": "구매",
+    "subscribe": "구독",
     "signInFirst": "로그인하고 토큰 구매",
     "tokens": "토큰 {tokens, number}개",
     "perThousand": "1,000자당 {price}",

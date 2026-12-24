@@ -13,9 +13,8 @@ import { forgetUnfinished, keepUnfinished } from "@/lib/unfinished";
 import { useErrorText } from "@/lib/use-error-text";
 import { useLoad } from "@/lib/use-load";
 import { PlanPicker } from "./plan-picker";
-import type { Choice } from "./plans";
+import { isSubscription, type Choice } from "./plans";
 import { PreparingPayment } from "./preparing-payment";
-import { useOfferTexts } from "./use-offer-texts";
 
 type Props = {
   /** Chosen before the window was opened. The prices have been seen, so they are not shown again. */
@@ -42,7 +41,6 @@ export function Paywall({ choice, onClose }: Props) {
   const tAccount = useTranslations("account");
   const locale = useLocale();
   const errorText = useErrorText();
-  const { describe } = useOfferTexts();
   const track = useTrack();
   const { session, isSignedIn, isLoaded, setSignInError, refresh } = useSession();
   const { data: packages, error: loadError } = useLoad(api.getPackages);
@@ -130,8 +128,8 @@ export function Paywall({ choice, onClose }: Props) {
     void pay(String(new FormData(event.currentTarget).get("email")).trim());
   }
 
-  const offer = packages?.find(({ id }) => id === chosen?.packageId);
-  const preparing = <PreparingPayment purchase={offer && describe(offer)} onCancel={cancel} />;
+  const action = t(last && isSubscription(last.packageId) ? "subscribe" : "buy");
+  const preparing = <PreparingPayment onCancel={cancel} />;
 
   const alert = error !== undefined && (
     <p role="alert" className="mt-4 text-record">
@@ -169,7 +167,7 @@ export function Paywall({ choice, onClose }: Props) {
               />
             </label>
             <button type="submit" disabled={isSending} className={primaryButton}>
-              {t("buy")}
+              {action}
             </button>
           </form>
           {alert}
@@ -192,7 +190,7 @@ export function Paywall({ choice, onClose }: Props) {
             </label>
           )}
           <button type="submit" className={`${primaryButton} mt-6 w-full`}>
-            {t("buy")}
+            {action}
           </button>
         </form>
       </Dialog>

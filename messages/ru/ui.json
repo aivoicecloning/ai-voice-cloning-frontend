@@ -127,6 +127,7 @@
     "freeName": "Попробовать",
     "freeTokens": "{tokens, number} токенов после входа",
     "buy": "Купить",
+    "subscribe": "Оформить подписку",
     "signInFirst": "Войдите, чтобы купить токены",
     "tokens": "{tokens, number} токенов",
     "perThousand": "{price} за 1000 символов",

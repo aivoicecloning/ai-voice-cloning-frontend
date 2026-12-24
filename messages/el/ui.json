@@ -127,6 +127,7 @@
     "freeName": "Για δοκιμή",
     "freeTokens": "{tokens, number} token μετά τη σύνδεση",
     "buy": "Αγορά",
+    "subscribe": "Συνδρομή",
     "signInFirst": "Συνδεθείτε για να αγοράσετε token",
     "tokens": "{tokens, number} token",
     "perThousand": "{price} ανά 1.000 χαρακτήρες",

@@ -127,6 +127,7 @@
     "freeName": "Kwa kujaribu",
     "freeTokens": "Tokeni {tokens, number} baada ya kuingia",
     "buy": "Nunua",
+    "subscribe": "Jisajili",
     "signInFirst": "Ingia ili kununua tokeni",
     "tokens": "Tokeni {tokens, number}",
     "perThousand": "{price} kwa kila herufi 1,000",
