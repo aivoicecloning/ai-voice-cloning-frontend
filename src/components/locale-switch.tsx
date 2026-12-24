@@ -16,21 +16,21 @@ export function LocaleSwitch({ isShort = false }: { isShort?: boolean }) {
   const list = useRef<HTMLSelectElement>(null);
 
   /** The same page opens in the other language, with everything that was typed and chosen on it. */
-  function switchTo(chosen: Locale) {
+  async function switchTo(chosen: Locale) {
+    // The header comes to life sooner than the text field of the home page, in which a text may be already.
+    if (pathname === "/") await keepable;
     keepUnfinished();
     router.replace(pathname + window.location.search, { locale: chosen, scroll: false });
   }
 
   /** The list works before the scripts are loaded. The language chosen by then is opened now. */
-  const takeChosen = useEffectEvent(async () => {
+  const takeChosen = useEffectEvent(() => {
     const chosen = list.current!.value as Locale;
     if (chosen === locale) return;
     list.current!.value = locale;
-    // So does the text field of the home page.
-    if (pathname === "/") await keepable;
     switchTo(chosen);
   });
-  useEffect(() => void takeChosen(), []);
+  useEffect(() => takeChosen(), []);
 
   return (
     <span

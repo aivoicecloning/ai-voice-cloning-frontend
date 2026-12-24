@@ -220,6 +220,30 @@ test("a language chosen before the scripts are loaded is used", async ({ page })
   await expect(page).toHaveURL(/\/de$/);
 });
 
+test("the text stays when the language changes while the page comes to life", async ({ page }) => {
+  // The page asks who the person is as soon as the header reacts. The text field reacts a moment later.
+  await page.addInitScript(() => {
+    const send = window.fetch;
+    window.fetch = (...request) => {
+      if (request[0] === "/api/session") {
+        window.fetch = send;
+        setTimeout(() => {
+          const list = document.querySelector<HTMLSelectElement>("header select")!;
+          list.value = "de";
+          list.dispatchEvent(new Event("change", { bubbles: true }));
+        });
+      }
+      return send(...request);
+    };
+  });
+  const load = await holdScripts(page);
+  await page.goto("/", { waitUntil: "commit" });
+  await textOf(page).fill("Typed early");
+  load();
+  await expect(page).toHaveURL(/\/de$/);
+  await expect(textOf(page)).toHaveValue("Typed early", { timeout: 5000 });
+});
+
 test("the text and the voice stay when the language changes", async ({ page }) => {
   await page.goto("/");
   await page.getByRole("radio").nth(1).check({ force: true });
