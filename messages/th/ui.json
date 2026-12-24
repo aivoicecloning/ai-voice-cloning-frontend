@@ -127,6 +127,7 @@
     "freeName": "สำหรับทดลองใช้",
     "freeTokens": "{tokens, number} โทเค็นหลังเข้าสู่ระบบ",
     "buy": "ซื้อ",
+    "subscribe": "สมัครสมาชิก",
     "signInFirst": "เข้าสู่ระบบเพื่อซื้อโทเค็น",
     "tokens": "{tokens, number} โทเค็น",
     "perThousand": "{price} ต่อ 1,000 ตัวอักษร",

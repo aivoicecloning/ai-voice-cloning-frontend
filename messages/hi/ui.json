@@ -127,6 +127,7 @@
     "freeName": "आज़माने के लिए",
     "freeTokens": "साइन इन करने पर {tokens, number} टोकन",
     "buy": "ख़रीदें",
+    "subscribe": "सदस्यता लें",
     "signInFirst": "टोकन ख़रीदने के लिए साइन इन करें",
     "tokens": "{tokens, number} टोकन",
     "perThousand": "{price} प्रति 1,000 अक्षर",

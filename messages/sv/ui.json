@@ -127,6 +127,7 @@
     "freeName": "För att prova",
     "freeTokens": "{tokens, number} tokens när du loggar in",
     "buy": "Köp",
+    "subscribe": "Abonnera",
     "signInFirst": "Logga in för att köpa tokens",
     "tokens": "{tokens, number} tokens",
     "perThousand": "{price} per 1 000 tecken",

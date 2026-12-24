@@ -127,6 +127,7 @@
     "freeName": "Denemek için",
     "freeTokens": "Giriş yapınca {tokens, number} token",
     "buy": "Satın al",
+    "subscribe": "Abone ol",
     "signInFirst": "Token satın almak için giriş yapın",
     "tokens": "{tokens, number} token",
     "perThousand": "1.000 karakter için {price}",

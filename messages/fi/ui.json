@@ -127,6 +127,7 @@
     "freeName": "Kokeiluun",
     "freeTokens": "{tokens, number} tokenia, kun kirjaudut sisään",
     "buy": "Osta",
+    "subscribe": "Tilaa",
     "signInFirst": "Kirjaudu sisään ostaaksesi tokeneita",
     "tokens": "{tokens, number} tokenia",
     "perThousand": "{price} / 1 000 merkkiä",

@@ -78,8 +78,8 @@ async function type(page: Page) {
 const paywall = (page: Page) => page.getByRole("dialog", { name: "Buy tokens" });
 const plans = (page: Page) => page.getByRole("listitem").filter({ has: page.locator("input[name=plan]") });
 const choose = (page: Page, name: string) => plans(page).filter({ hasText: name }).click();
-/** The button says what is going to be charged. */
-const buy = (page: Page) => page.getByRole("button", { name: /^(Buy|Купить) · / });
+/** A subscription and a single purchase have different words on the button. */
+const buy = (page: Page) => page.getByRole("button", { name: /^(Subscribe|Buy|Оформить подписку|Купить)$/ });
 const notice = (page: Page) => page.getByRole("status").filter({ has: page.getByRole("button", { name: "Close" }) });
 
 /** Pays on the replaced page of the card, which only leads back. */
@@ -175,20 +175,20 @@ test("an account without an email address is asked for one", async ({ page }) =>
   await buy(page).click();
   const email = paywall(page).getByLabel("Email for the receipt");
   await email.fill("maria@example");
-  await paywall(page).getByRole("button", { name: "Buy" }).click();
+  await paywall(page).getByRole("button", { name: "Subscribe" }).click();
   await expect(paywall(page).getByRole("alert")).toHaveText("Enter a correct email address.");
   expect(orders).toEqual([]);
 
   await expect(email).toHaveValue("maria@example");
   await email.fill("maria@example.com");
   const answer = await holdAnswer(page, "**/api/billing/orders");
-  await paywall(page).getByRole("button", { name: "Buy" }).click();
+  await paywall(page).getByRole("button", { name: "Subscribe" }).click();
   await expect(preparing(page)).toContainText("Studio · 700,000 tokens a month · $335.92");
 
   await cancel(page);
   await expect(email).toHaveValue("maria@example.com");
   answer();
-  await paywall(page).getByRole("button", { name: "Buy" }).click();
+  await paywall(page).getByRole("button", { name: "Subscribe" }).click();
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
   expect(orders.at(-1)).toEqual({ packageId: "studio-year", returnPath: "/app", locale: "en", email: "maria@example.com" });
 });
@@ -242,7 +242,7 @@ test("a click on Buy opens a window at once, and cancelling leads back to the pr
   await cancel(page);
   await expect(preparing(page)).toHaveCount(0);
   await expect(buy(page)).toBeFocused();
-  await expect(buy(page)).toHaveText("Buy · $50.32");
+  await expect(buy(page)).toHaveText("Subscribe");
   await expect(paywall(page).getByLabel("Promo code")).toHaveValue("MINUS20");
   expect(await paywall(page).boundingBox()).toEqual(place);
 
@@ -308,7 +308,7 @@ test("an order that has failed can be repeated without choosing again", async ({
   await buy(page).click();
   await expect(paywall(page).getByRole("alert")).toBeVisible();
   await expect(paywall(page)).not.toContainText("$");
-  await paywall(page).getByRole("button", { name: "Buy" }).click();
+  await paywall(page).getByRole("button", { name: "Subscribe" }).click();
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
   expect(orders).toEqual([{ packageId: "studio-year", returnPath: "/app", locale: "en" }]);
 });
@@ -324,7 +324,7 @@ test("an email address the payment system refuses can be replaced", async ({ pag
   const email = paywall(page).getByLabel("Email for the receipt");
   await expect(email).toHaveValue("maria@example.com");
   await email.fill("other@example.com");
-  await paywall(page).getByRole("button", { name: "Buy" }).click();
+  await paywall(page).getByRole("button", { name: "Subscribe" }).click();
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
   expect(orders).toEqual([{ packageId: "studio-year", returnPath: "/app", locale: "en", email: "other@example.com" }]);
 });
@@ -338,7 +338,7 @@ for (const outcome of ["refused", "canceled"] as const) {
     await expect(notice(page)).toContainText("The payment was not completed.");
     await expect(page).toHaveURL(/\/app$/);
     await notice(page).getByRole("button", { name: "Buy tokens" }).click();
-    await expect(paywall(page).getByRole("button", { name: /^Buy · / })).toBeEnabled();
+    await expect(paywall(page).getByRole("button", { name: "Subscribe" })).toBeEnabled();
   });
 }
 
@@ -359,22 +359,24 @@ test("an order cannot be created without signing in", async ({ request }) => {
   await request.delete("/api/session/account");
 });
 
-test("a year is cheaper, and its whole price is shown before paying", async ({ page }) => {
+test("a year is cheaper, and the button says only what it does", async ({ page }) => {
   const orders = await replacePayments(page, { account: person });
   await page.goto("/pricing");
   const studio = plans(page).filter({ hasText: "Studio" });
   await expect(studio).toContainText("$27.99 / month");
   await expect(studio).not.toContainText("$335.92");
   await expect(page.getByRole("radiogroup")).toContainText("-30%");
-  await expect(buy(page)).toHaveText("Buy · $335.92");
+  await expect(buy(page)).toHaveText("Subscribe");
   await expect(page.getByText("unused ones do not carry over")).toBeVisible();
 
   await page.getByRole("radiogroup").getByText("Monthly").click();
   await expect(studio).toContainText("$39.99 / month");
   await expect(studio).toContainText("700,000 tokens a month");
   await expect(plans(page).filter({ hasText: "Pay as You Go" })).toContainText("$69.99");
+  await choose(page, "Pay as You Go");
+  await expect(buy(page)).toHaveText("Buy");
   await choose(page, "Start");
-  await expect(buy(page)).toHaveText("Buy · $5.99");
+  await expect(buy(page)).toHaveText("Subscribe");
   await buy(page).click();
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
   expect(orders).toEqual([{ packageId: "start-month", returnPath: "/app", locale: "en" }]);

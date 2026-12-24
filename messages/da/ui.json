@@ -127,6 +127,7 @@
     "freeName": "For at prøve",
     "freeTokens": "{tokens, number} tokens, når du logger ind",
     "buy": "Køb",
+    "subscribe": "Abonnér",
     "signInFirst": "Log ind for at købe tokens",
     "tokens": "{tokens, number} tokens",
     "perThousand": "{price} pr. 1.000 tegn",
