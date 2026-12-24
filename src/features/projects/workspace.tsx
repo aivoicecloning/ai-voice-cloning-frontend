@@ -5,10 +5,11 @@ import { useSearchParams } from "next/navigation";
 import { useState } from "react";
 import { Studio } from "@/features/studio/studio";
 import { announceChange } from "@/lib/announce-change";
-import { api, type Project, type Recording, type SavedText, type VoiceOrder } from "@/lib/api";
+import type { Project, Recording, SavedText, VoiceOrder } from "@/lib/api";
+import { library } from "@/lib/library";
+import { titleOf } from "@/lib/title-of";
 import { useUnfinished } from "@/lib/unfinished";
 import { ProjectsPanel } from "./projects-panel";
-import { titleOf } from "./title-of";
 import { useExpanded } from "./use-expanded";
 import { useTexts } from "./use-texts";
 
@@ -20,10 +21,8 @@ type Draft = { textId?: string; text: string };
 
 const NEW_TEXT: Draft = { text: "" };
 
-type Props = { projects: Project[]; onProjectsChange: () => Promise<unknown> };
-
 /** Projects with their texts on one side, the studio for the opened text on the other. */
-export function Workspace({ projects, onProjectsChange }: Props) {
+export function Workspace({ projects }: { projects: Project[] }) {
   const t = useTranslations("projects");
   const openedId = useSearchParams().get("project");
   const project = projects.find(({ id }) => id === openedId) ?? projects[0];
@@ -41,12 +40,8 @@ export function Workspace({ projects, onProjectsChange }: Props) {
   });
 
   const { isExpanded, toggleExpanded } = useExpanded(project.id);
-  const {
-    texts,
-    error: loadError,
-    reload: reloadTexts,
-  } = useTexts(
-    projects.map(({ id }) => id).filter((id) => search.trim() !== "" || id === project.id || isExpanded(id)),
+  const { texts, error: loadError } = useTexts(
+    projects.filter(({ id }) => search.trim() !== "" || id === project.id || isExpanded(id)),
   );
 
   const ownTexts = texts[project.id] ?? [];
@@ -57,9 +52,7 @@ export function Workspace({ projects, onProjectsChange }: Props) {
 
   async function saveDraft() {
     if (!isUnsaved) return;
-    const { id } = stored
-      ? await api.changeSavedText(project.id, stored.id, words)
-      : await api.addText(project.id, words);
+    const { id } = await library.saveText(project, words, stored?.id);
     // The person may have typed more meanwhile.
     setDraft((current) => ({ ...current, textId: id }));
   }
@@ -73,7 +66,6 @@ export function Workspace({ projects, onProjectsChange }: Props) {
     } catch (reason) {
       setError(reason);
     }
-    await reloadTexts();
     setIsBusy(false);
   }
 
@@ -105,7 +97,7 @@ export function Workspace({ projects, onProjectsChange }: Props) {
   const merge = () =>
     run(async () => {
       await saveDraft();
-      const merged = await api.mergeSavedTexts(project.id, selected.map(({ id }) => id));
+      const merged = await library.mergeTexts(project, selected.map(({ id }) => id));
       setSelectedIds([]);
       setDraft({ textId: merged.id, text: merged.text });
     });
@@ -114,58 +106,43 @@ export function Workspace({ projects, onProjectsChange }: Props) {
     if (!window.confirm(t("deleteTextsConfirm", { count: selected.length }))) return;
     void run(async () => {
       for (const { id } of selected) {
-        await api.deleteSavedText(project.id, id);
+        await library.deleteText(project, id);
         if (id === draft.textId) setDraft(NEW_TEXT);
       }
     });
   }
 
-  function deleteText(projectId: string, text: SavedText) {
+  function deleteText(owner: Project, text: SavedText) {
     if (!window.confirm(t("deleteTextConfirm", { name: titleOf(text) }))) return;
     void run(async () => {
-      await api.deleteSavedText(projectId, text.id);
+      await library.deleteText(owner, text.id);
       if (text.id === draft.textId) setDraft(NEW_TEXT);
     });
   }
 
   /** The studio shows the errors of this one. */
   async function voice(order: VoiceOrder) {
-    try {
-      await saveDraft();
-      await api.voiceSavedTexts(project.id, order);
-      setSelectedIds([]);
-      setDraft(NEW_TEXT);
-    } finally {
-      await reloadTexts();
-    }
+    await saveDraft();
+    await library.voiceTexts(project, order);
+    setSelectedIds([]);
+    setDraft(NEW_TEXT);
   }
 
   /** The words that were just voiced have become a text of the project. */
-  async function openOrdered({ textId, text }: Recording) {
+  function openOrdered({ textId, text }: Recording) {
     // The person may have opened or typed something else meanwhile.
     setDraft((current) => (current.text.trim() === text ? { ...current, textId } : current));
-    await reloadTexts();
-  }
-
-  async function refreshProjects() {
-    await onProjectsChange();
-    announceChange();
-  }
-
-  async function renameText(projectId: string, textId: string, name: string) {
-    await api.renameSavedText(projectId, textId, name);
-    await reloadTexts();
   }
 
   async function renameProject({ id }: Project, name: string) {
-    await api.renameProject(id, name);
-    await refreshProjects();
+    await library.renameProject(id, name);
+    announceChange();
   }
 
   async function createProject(name: string) {
     await saveDraft();
-    const { id } = await api.createProject(name);
-    await refreshProjects();
+    const { id } = await library.createProject(name);
+    announceChange();
     setDraft(NEW_TEXT);
     setSelectedIds([]);
     remember(id);
@@ -174,12 +151,12 @@ export function Workspace({ projects, onProjectsChange }: Props) {
   function deleteProject({ id, name }: Project) {
     if (!window.confirm(t("deleteConfirm", { name }))) return;
     void run(async () => {
-      await api.deleteProject(id);
+      await library.deleteProject(id);
+      announceChange();
       if (id === project.id) {
         setDraft(NEW_TEXT);
         setSelectedIds([]);
       }
-      await refreshProjects();
     });
   }
 
@@ -190,15 +167,12 @@ export function Workspace({ projects, onProjectsChange }: Props) {
         onTextChange={(text) => setDraft((current) => ({ ...current, text }))}
         project={{
           id: project.id,
+          isDefault: project.isDefault,
           // The opened text may have been deleted in another tab.
           textId: stored?.id,
-          contents: ownTexts
-            .map((text) => [text.id, titleOf(text), ...text.recordings.map(({ id }) => id)].join())
-            .join(";"),
           selected,
           // Until the texts are loaded it is not known whether this one is among them.
           onSave: isUnsaved && texts[project.id] ? () => run(saveDraft) : undefined,
-          onRecordingDeleted: reloadTexts,
           onOrdered: openOrdered,
           onVoice: voice,
         }}
@@ -219,7 +193,7 @@ export function Workspace({ projects, onProjectsChange }: Props) {
           onExpand={toggleExpanded}
           onOpen={open}
           onToggleText={toggleText}
-          onRenameText={renameText}
+          onRenameText={library.renameText}
           onDeleteText={deleteText}
           onClearSelection={() => setSelectedIds([])}
           onMerge={merge}

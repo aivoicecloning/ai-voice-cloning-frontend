@@ -1,5 +1,6 @@
 "use client";
 
+import { useQuery } from "@tanstack/react-query";
 import { useLocale, useTranslations, type Locale } from "next-intl";
 import { useEffect, useEffectEvent, useRef, useState, type FormEvent } from "react";
 import { Dialog } from "@/components/dialog";
@@ -9,9 +10,9 @@ import { useSession } from "@/features/session/session";
 import { SignInButtons } from "@/features/session/sign-in-buttons";
 import { getPathname } from "@/i18n/navigation";
 import { api, ApiError } from "@/lib/api";
+import { packagesQuery } from "@/lib/queries";
 import { forgetUnfinished, keepUnfinished } from "@/lib/unfinished";
 import { useErrorText } from "@/lib/use-error-text";
-import { useLoad } from "@/lib/use-load";
 import { PlanPicker } from "./plan-picker";
 import { isSubscription, type Choice } from "./plans";
 import { PreparingPayment } from "./preparing-payment";
@@ -43,7 +44,7 @@ export function Paywall({ choice, onClose }: Props) {
   const errorText = useErrorText();
   const track = useTrack();
   const { session, isSignedIn, isLoaded, setSignInError, refresh } = useSession();
-  const { data: packages, error: loadError } = useLoad(api.getPackages);
+  const { data: packages, isError: isUnavailable } = useQuery({ ...packagesQuery, enabled: !choice });
   const [chosen, setChosen] = useState(choice);
   /** Stays when paying has failed, so that nothing is chosen or typed again. */
   const [last, setLast] = useState(choice);
@@ -201,7 +202,7 @@ export function Paywall({ choice, onClose }: Props) {
     <>
       <Dialog key="packages" title={tAccount("buy")} onClose={onClose} className="w-[min(50rem,calc(100vw-2rem))]">
         {alert}
-        {loadError !== undefined && !packages ? (
+        {isUnavailable && !packages ? (
           <p role="alert" className="mt-6 text-record">
             {t("loadFailed")}
           </p>

@@ -1,7 +1,8 @@
 "use client";
 
+import { useQuery } from "@tanstack/react-query";
 import { useTranslations } from "next-intl";
-import { useCallback, useEffect, useEffectEvent, useRef, useState, type ReactNode } from "react";
+import { useEffect, useEffectEvent, useRef, useState, type ReactNode } from "react";
 import { Spinner } from "@/components/spinner";
 import { card, field, primaryButton } from "@/components/styles";
 import { useTrack } from "@/features/analytics/track";
@@ -9,10 +10,11 @@ import { usePaywall } from "@/features/pricing/paywall-provider";
 import { useSession } from "@/features/session/session";
 import { SignInDialog } from "@/features/session/sign-in-dialog";
 import { useRouter } from "@/i18n/navigation";
-import { api, type NewRecording, type Recording, type SavedText, type Voice, type VoiceOrder } from "@/lib/api";
+import type { NewRecording, Project, Recording, SavedText, Voice, VoiceOrder } from "@/lib/api";
+import { library } from "@/lib/library";
+import { translationLanguagesQuery, voicesQuery } from "@/lib/queries";
 import { FREE_LIMITS } from "@/lib/site";
 import { useLanguageNames } from "@/lib/use-language-names";
-import { useLoad } from "@/lib/use-load";
 import { useUnfinished } from "@/lib/unfinished";
 import { CurrentRecording } from "./current-recording";
 import { NewVoiceDialog } from "./new-voice-dialog";
@@ -22,7 +24,7 @@ import { handOver, takeOver, type StartedRecording } from "./started-recording";
 import { isOutOfTokens, StudioError } from "./studio-error";
 import { TextPanel } from "./text-panel";
 import { TokenBadge } from "./token-badge";
-import { isActive, useRecordings } from "./use-recordings";
+import { isActive, useProgress, useRecordings } from "./use-recordings";
 import { VoicePicker } from "./voice-picker";
 
 /** The latest order. The identifier is known once the server has accepted it. */
@@ -35,18 +37,14 @@ const isSame = (a: NewRecording, b: NewRecording) =>
 const mainButton = `${primaryButton} min-h-13 min-w-48 px-8 text-lg aria-busy:cursor-progress aria-busy:opacity-100`;
 
 /** What the web app adds to the studio. */
-export type StudioProject = {
-  id: string;
+export type StudioProject = Pick<Project, "id" | "isDefault"> & {
   /** The opened text. Missing for a new one: then recordings of the whole project are shown. */
   textId?: string;
-  /** Which recordings every text has. The list below the editor is loaded again when it changes. */
-  contents: string;
   /** Texts that are voiced together instead of the opened one. */
   selected: SavedText[];
   /** Missing when there is nothing to save. */
   onSave?: () => void;
-  onRecordingDeleted: () => Promise<unknown>;
-  onOrdered: (recording: Recording) => Promise<unknown>;
+  onOrdered: (recording: Recording) => void;
   onVoice: (order: VoiceOrder) => Promise<unknown>;
 };
 
@@ -70,17 +68,13 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
   const { nameOf, sort } = useLanguageNames();
   const { session, isSignedIn, account, setSignInError, refresh } = useSession();
 
-  const voices = useLoad(api.getVoices);
-  const languages = useLoad(api.getLanguages);
-  const translations = useLoad(api.getTranslationLanguages);
-  const refreshQuietly = useCallback(() => void refresh().catch(() => {}), [refresh]);
-  const {
-    recordings,
-    hasMore,
-    showMore,
-    reload: reloadRecordings,
-    clear: clearRecordings,
-  } = useRecordings(refreshQuietly, { projectId, textId: project?.textId }, project?.contents);
+  const { data: voices, isError: haveVoicesFailed, refetch: retryVoices } = useQuery(voicesQuery);
+  const { data: translations } = useQuery(translationLanguagesQuery);
+  const { recordings, hasMore, showMore } = useRecordings(
+    project,
+    project?.textId ? { textId: project.textId } : undefined,
+  );
+  useProgress(project);
 
   const router = useRouter();
   const openPaywall = usePaywall();
@@ -103,7 +97,7 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
     onTextChange(request.text);
     setLanguage(request.language ?? "");
     setOrder({ number: (order?.number ?? 0) + 1, request: { ...request, projectId }, recordingId: recording.id });
-    void project?.onOrdered(recording);
+    project?.onOrdered(recording);
   });
   useEffect(() => {
     const started = takeOver();
@@ -111,21 +105,16 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
     if (started) continueWith(started);
   }, []);
 
-  // Another account has other voices and recordings.
-  const { reload: reloadVoices } = voices;
-  const previousAccount = useRef(account);
-
   /** The next person at this computer must not see or use what belongs to the account. */
   const forgetAccount = useEffectEvent(() => {
-    const isReadyVoice = (id: string | undefined) => voices.data?.some((voice) => voice.id === id && voice.isPreset);
+    const isReadyVoice = (id: string | undefined) => voices?.some((voice) => voice.id === id && voice.isPreset);
     if (!isReadyVoice(voiceId)) setVoiceId(undefined);
     if (!isReadyVoice(requestToSignInFor?.voiceId)) setRequestToSignInFor(undefined);
     setOrder(undefined);
     setError(undefined);
-    voices.clear();
-    clearRecordings();
   });
 
+  const previousAccount = useRef(account);
   useEffect(() => {
     const previous = previousAccount.current;
     if (previous === account) return;
@@ -133,15 +122,13 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
     // A guest who signs in keeps everything.
     const isGuestSigningIn = previous === true && account !== undefined;
     if (previous !== undefined && !isGuestSigningIn) forgetAccount();
-    void reloadVoices();
-    void reloadRecordings();
-  }, [account, reloadVoices, reloadRecordings]);
+  }, [account]);
 
-  const chosenVoice = voices.data?.find(({ id }) => id === voiceId);
+  const chosenVoice = voices?.find(({ id }) => id === voiceId);
   const spoken = language || chosenVoice?.language || "";
-  const canTranslate = !spoken || (translations.data?.includes(spoken) ?? true);
+  const canTranslate = !spoken || (translations?.includes(spoken) ?? true);
   // Nobody translates into some languages, but a voice still speaks its own.
-  const spokenLanguages = [...new Set([...(translations.data ?? []), chosenVoice?.language ?? "", spoken])].filter(Boolean);
+  const spokenLanguages = [...new Set([...(translations ?? []), chosenVoice?.language ?? "", spoken])].filter(Boolean);
 
   const maxLength = session?.maxCharacters ?? FREE_LIMITS.characters;
   const selected = project?.selected ?? [];
@@ -149,8 +136,8 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
   const request = voiceId
     ? { voiceId, text, language: language || null, projectId, textId: project?.textId }
     : undefined;
-  const ordered = recordings.find(({ id }) => id === order?.recordingId);
-  const translated = recordings.find(
+  const ordered = recordings?.find(({ id }) => id === order?.recordingId);
+  const translated = recordings?.find(
     (recording) => recording.translatedText && recording.text === text.trim() && recording.language === spoken,
   );
   // The same text cannot be ordered twice by impatient clicks, but a changed one can join the queue.
@@ -168,7 +155,8 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
     }
   }
 
-  const reloadAfterOrder = () => Promise.all([reloadRecordings(), refresh()]);
+  /** An order costs tokens. */
+  const refreshBalance = () => void refresh().catch(() => {});
 
   async function generate(request: NewRecording, hasJustSignedIn = false) {
     if (!isSignedIn) {
@@ -182,20 +170,19 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
     await attempt(async () => {
       let recording: Recording;
       try {
-        recording = await api.createRecording(request);
+        recording = await library.createRecording(project, request);
         setOrder({ ...next, recordingId: recording.id });
       } catch (reason) {
         setOrder(undefined);
         throw reason;
       }
       track("speech_created");
+      refreshBalance();
+      project?.onOrdered(recording);
       if (hasJustSignedIn && !projectId) {
         handOver({ recording, request });
-        refreshQuietly();
         router.push("/app");
-        return;
       }
-      await Promise.all([reloadAfterOrder(), project?.onOrdered(recording)]);
     });
     setIsSending(false);
   }
@@ -203,15 +190,9 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
   async function voiceTexts(texts: SavedText[]) {
     setIsSending(true);
     setOrder(undefined);
-    await attempt(async () => {
-      try {
-        const textIds = texts.map(({ id }) => id);
-        await project!.onVoice({ textIds, voiceId: voiceId!, language: language || null });
-      } finally {
-        // Some of the texts could have been voiced before the failure.
-        await reloadAfterOrder();
-      }
-    });
+    const textIds = texts.map(({ id }) => id);
+    await attempt(() => project!.onVoice({ textIds, voiceId: voiceId!, language: language || null }));
+    refreshBalance();
     setIsSending(false);
   }
 
@@ -224,35 +205,27 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
   function addVoice(voice: Voice) {
     setNewVoice(undefined);
     chooseVoice(voice);
-    void reloadVoices();
   }
 
   function deleteVoice(voice: Voice) {
     if (!window.confirm(t("deleteVoiceConfirm", { name: voice.name }))) return;
     void attempt(async () => {
-      await api.deleteVoice(voice.id);
+      await library.deleteVoice(voice.id);
       if (voice.id === voiceId) setVoiceId(undefined);
-      await reloadVoices();
     });
   }
 
   /** The field with the name shows the errors of this one. */
-  async function renameRecording(id: string, name: string) {
-    await api.renameRecording(id, name);
-    await reloadRecordings();
-  }
+  const renameRecording = (id: string, name: string) => library.renameRecording(project, id, name);
 
   function deleteRecording(id: string) {
-    if (!window.confirm(t("deleteRecordingConfirm"))) return;
-    void attempt(async () => {
-      await api.deleteRecording(id);
-      await Promise.all([reloadRecordings(), project?.onRecordingDeleted()]);
-    });
+    if (window.confirm(t("deleteRecordingConfirm"))) void attempt(() => library.deleteRecording(project, id));
   }
 
   const list = (
     <RecordingList
-      recordings={recordings}
+      // On the home page it is not known yet whether there is an account.
+      recordings={project ? recordings : (recordings ?? [])}
       emptyText={t("recordingsEmpty")}
       onShowMore={hasMore ? showMore : undefined}
       onRename={renameRecording}
@@ -267,13 +240,13 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
       <div className={project ? "min-w-0 lg:col-start-2" : "mt-8"}>
         <div className="grid grid-cols-[minmax(0,1fr)] gap-4 lg:grid-cols-2">
           <VoicePicker
-            voices={voices.data}
-            hasFailed={voices.error !== undefined}
+            voices={voices}
+            hasFailed={haveVoicesFailed}
             selectedId={voiceId}
             onSelect={chooseVoice}
             onAdd={(sample) => setNewVoice({ sample })}
             onDelete={deleteVoice}
-            onRetry={reloadVoices}
+            onRetry={() => void retryVoices()}
           />
           <TextPanel
             text={text}
@@ -340,7 +313,6 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
           // Another text has another list, so the search starts anew.
           key={`${project.id} ${project.textId}`}
           project={project}
-          onFinished={refreshQuietly}
           onRename={renameRecording}
           onDelete={deleteRecording}
         >
@@ -371,7 +343,6 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
       {newVoice && (
         <NewVoiceDialog
           sample={newVoice.sample}
-          languages={languages.data ?? []}
           onCreated={addVoice}
           onClose={() => setNewVoice(undefined)}
         />

@@ -4,7 +4,8 @@ import type { Recording } from "@/lib/api";
 import { RecordingItem } from "./recording-item";
 
 type Props = {
-  recordings: Recording[];
+  /** Missing until they are loaded. */
+  recordings: Recording[] | undefined;
   emptyText: string;
   /** Missing when everything is shown. */
   onShowMore: (() => void) | undefined;
@@ -14,6 +15,7 @@ type Props = {
 
 export function RecordingList({ recordings, emptyText, onShowMore, onRename, onDelete }: Props) {
   const t = useTranslations("studio");
+  if (!recordings) return null;
   if (recordings.length === 0) return <p className="mt-2 text-muted">{emptyText}</p>;
 
   return (

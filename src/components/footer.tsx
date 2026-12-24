@@ -15,7 +15,9 @@ const PAGES = [
 export function Footer() {
   const t = useTranslations("nav");
   const tCase = useTranslations("useCases.items");
-  const link = "text-muted transition-colors hover:text-ink";
+  const text = "text-muted transition-colors hover:text-ink";
+  // These pages are opened rarely, so they are not loaded in advance.
+  const link = { prefetch: false, className: text };
 
   return (
     <footer className="mt-24 border-t border-line py-12">
@@ -23,12 +25,12 @@ export function Footer() {
         <div>
           <p className="font-semibold">{site.name}</p>
           {site.email && (
-            <a href={`mailto:${site.email}`} className={`${link} mt-2 block`}>
+            <a href={`mailto:${site.email}`} className={`${text} mt-2 block`}>
               {site.email}
             </a>
           )}
           {site.sourceUrl && (
-            <a href={site.sourceUrl} className={`${link} mt-2 block`}>
+            <a href={site.sourceUrl} className={`${text} mt-2 block`}>
               {t("source")}
             </a>
           )}
@@ -36,7 +38,7 @@ export function Footer() {
         <ul className="grid gap-2">
           {USE_CASES.map((slug) => (
             <li key={slug}>
-              <Link href={`/use-cases/${slug}`} className={link}>
+              <Link href={`/use-cases/${slug}`} {...link}>
                 {tCase(`${slug}.name`)}
               </Link>
             </li>
@@ -45,7 +47,7 @@ export function Footer() {
         <ul className="grid content-start gap-2">
           {PAGES.map(({ key, href }) => (
             <li key={key}>
-              <Link href={href} className={link}>
+              <Link href={href} {...link}>
                 {t(key)}
               </Link>
             </li>

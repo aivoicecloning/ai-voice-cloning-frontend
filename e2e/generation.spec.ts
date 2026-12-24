@@ -3,12 +3,16 @@ import { expect, test, type Page } from "@playwright/test";
 const TEXT = "Привет, это проверка перевода";
 const TRANSLATION = "Hello, this is a translation check";
 
-type Recording = { status: string; translatedText: string | null };
+type Recording = { status: string; translatedText: string | null; errorCode?: string };
 
 /** The person has signed in, and a recording gets ready when the test says so. Voices and languages are real. */
 async function replaceSpeech(page: Page) {
   const orders: { text: string; language: string | null }[] = [];
   const recording: Recording = { status: "queued", translatedText: null };
+  /** What was asked about recordings since the first order. */
+  const questions: string[] = [];
+  // A failed recording costs nothing.
+  const cost = () => (recording.status === "failed" ? 0 : orders.reduce((sum, { text }) => sum + text.length, 0));
   const createdAt = new Date().toISOString();
   const recordings = () =>
     orders.map(({ text }) => ({
@@ -18,7 +22,7 @@ async function replaceSpeech(page: Page) {
 
   await page.route("**/api/session", (route) =>
     route.fulfill({
-      json: { isGuest: false, email: "maria@example.com", displayName: "Maria", balance: 3000, maxCharacters: 5000, isAdmin: false },
+      json: { isGuest: false, email: "maria@example.com", displayName: "Maria", balance: 3000 - cost(), maxCharacters: 5000, isAdmin: false },
     }),
   );
   await page.route("**/api/projects", (route) => route.fulfill({ json: [{ id: "default", name: "Default", isDefault: true }] }));
@@ -26,14 +30,16 @@ async function replaceSpeech(page: Page) {
     route.fulfill({ json: orders.map(({ text }) => ({ id: "text", name: null, text, createdAt, recordings: recordings() })) }),
   );
   await page.route(/\/api\/speech(\?|$)/, (route) => {
-    if (route.request().method() === "GET")
+    if (route.request().method() === "GET") {
+      if (orders.length > 0) questions.push(new URL(route.request().url()).search);
       return route.fulfill({ json: { items: recordings(), total: orders.length } });
+    }
     orders.push(route.request().postDataJSON());
     return route.fulfill({ status: 202, json: recordings()[0] });
   });
   await page.goto("/app");
   await expect(page.getByRole("radio").first()).toBeAttached();
-  return { orders, recording };
+  return { orders, recording, questions };
 }
 
 const chooseVoice = (page: Page, language: string, number = 0) =>
@@ -95,6 +101,21 @@ test("the translation is shown while the voice is still at work, and nothing jum
 
   await text.fill("Another text");
   await expect(translation).toBeHidden();
+});
+
+test("only the unfinished recording is asked about, and a failure gives the tokens back", async ({ page }) => {
+  const { recording, questions } = await replaceSpeech(page);
+  await page.getByRole("textbox", { name: "Text", exact: true }).fill(TEXT);
+  await chooseVoice(page, "English");
+  await generate(page);
+  await expect(page.getByText("2,971 left")).toBeVisible();
+  Object.assign(recording, { status: "failed", errorCode: "generation_failed" });
+  await expect(page.getByText("3,000 left")).toBeVisible();
+  expect(new Set(questions)).toEqual(new Set(["?ids=1"]));
+
+  const count = questions.length;
+  await page.waitForTimeout(2500);
+  expect(questions).toHaveLength(count);
 });
 
 for (const reducedMotion of ["reduce", "no-preference"] as const) {

@@ -3,7 +3,7 @@ import { useState } from "react";
 import { NameField } from "@/components/name-field";
 import { RowActions } from "@/components/row-actions";
 import { NAME_LENGTH, type SavedText } from "@/lib/api";
-import { titleOf } from "./title-of";
+import { titleOf } from "@/lib/title-of";
 
 type Props = {
   text: SavedText;

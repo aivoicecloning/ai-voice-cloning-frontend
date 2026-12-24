@@ -1,5 +1,6 @@
 "use client";
 
+import { useQuery } from "@tanstack/react-query";
 import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useMemo, useState, type ChangeEvent, type FormEvent } from "react";
 import { Dialog } from "@/components/dialog";
@@ -7,10 +8,12 @@ import { Icon } from "@/components/icons";
 import { field, primaryButton, secondaryButton } from "@/components/styles";
 import { useTrack } from "@/features/analytics/track";
 import { useSession } from "@/features/session/session";
-import { api, type Voice } from "@/lib/api";
+import type { Voice } from "@/lib/api";
+import { formatTime, SAMPLE_TYPES } from "@/lib/audio";
+import { library } from "@/lib/library";
+import { languagesQuery } from "@/lib/queries";
 import { useErrorText } from "@/lib/use-error-text";
 import { useLanguageNames } from "@/lib/use-language-names";
-import { formatTime, SAMPLE_TYPES } from "@/lib/audio";
 import { MAX_SECONDS, useRecorder } from "./use-recorder";
 
 const MIN_SECONDS = 5;
@@ -21,20 +24,20 @@ const SOURCES = ["record", "upload"] as const;
 type Props = {
   /** A file that has been chosen before the window was opened. */
   sample: File | undefined;
-  languages: string[];
   onCreated: (voice: Voice) => void;
   onClose: () => void;
 };
 
 const nameFrom = (file: File) => file.name.replace(/\.\w+$/, "").slice(0, NAME_LENGTH);
 
-export function NewVoiceDialog({ sample, languages, onCreated, onClose }: Props) {
+export function NewVoiceDialog({ sample, onCreated, onClose }: Props) {
   const t = useTranslations("newVoice");
   const locale = useLocale();
   const errorText = useErrorText();
   const track = useTrack();
   const { ensure } = useSession();
   const { nameOf, sort } = useLanguageNames();
+  const { data: languages = [] } = useQuery(languagesQuery);
   const [source, setSource] = useState<(typeof SOURCES)[number]>(sample ? "upload" : "record");
   const [recording, setRecording] = useState(sample);
   const [name, setName] = useState(sample ? nameFrom(sample) : "");
@@ -77,7 +80,7 @@ export function NewVoiceDialog({ sample, languages, onCreated, onClose }: Props)
     setError("");
     try {
       await ensure();
-      const voice = await api.createVoice({
+      const voice = await library.createVoice({
         name,
         language: String(form.get("language")),
         transcript: String(form.get("transcript")),
@@ -163,7 +166,13 @@ export function NewVoiceDialog({ sample, languages, onCreated, onClose }: Props)
           </label>
           <label className="grid gap-1.5 text-[15px]">
             {t("language")}
-            <select name="language" defaultValue={languages.includes(locale) ? locale : undefined} className={field}>
+            <select
+              // The language of the site can be chosen only when the list has come.
+              key={languages.length}
+              name="language"
+              defaultValue={languages.includes(locale) ? locale : undefined}
+              className={field}
+            >
               {sort(languages).map((code) => (
                 <option key={code} value={code}>
                   {nameOf(code)}

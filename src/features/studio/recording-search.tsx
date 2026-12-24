@@ -11,7 +11,6 @@ const PAUSE_MS = 300;
 
 type Props = {
   project: StudioProject;
-  onFinished: () => void;
   onRename: (id: string, name: string) => Promise<unknown>;
   onDelete: (id: string) => void;
   /** Shown while nothing is searched for or found yet. */
@@ -19,7 +18,7 @@ type Props = {
 };
 
 /** A search among all recordings of the project, and the list below it. They are two cells of the grid of the web app. */
-export function RecordingSearch({ project, onFinished, onRename, onDelete, children }: Props) {
+export function RecordingSearch({ project, onRename, onDelete, children }: Props) {
   const t = useTranslations("studio");
   const tProjects = useTranslations("projects");
   const [typed, setTyped] = useState("");
@@ -49,7 +48,7 @@ export function RecordingSearch({ project, onFinished, onRename, onDelete, child
           {t("recordings")}
         </h2>
         {typed.trim() && search ? (
-          <Found project={project} search={search} onFinished={onFinished} onRename={onRename} onDelete={onDelete}>
+          <Found project={project} search={search} onRename={onRename} onDelete={onDelete}>
             {children}
           </Found>
         ) : (
@@ -60,21 +59,17 @@ export function RecordingSearch({ project, onFinished, onRename, onDelete, child
   );
 }
 
-function Found({ project, search, onFinished, onRename, onDelete, children }: Props & { search: string }) {
+function Found({ project, search, onRename, onDelete, children }: Props & { search: string }) {
   const t = useTranslations("projects");
-  const { recordings, isLoaded, hasMore, showMore, reload } = useRecordings(
-    onFinished,
-    { projectId: project.id, search },
-    project.contents,
-  );
-  if (!isLoaded) return children;
+  const { recordings, hasMore, showMore } = useRecordings(project, { search });
+  if (!recordings) return children;
 
   return (
     <RecordingList
       recordings={recordings}
       emptyText={t("nothingFound")}
       onShowMore={hasMore ? showMore : undefined}
-      onRename={(id, name) => onRename(id, name).then(reload)}
+      onRename={onRename}
       onDelete={onDelete}
     />
   );

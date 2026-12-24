@@ -4,12 +4,12 @@ import { useTranslations } from "next-intl";
 import { Icon } from "@/components/icons";
 import { card, dangerButton, field, iconButton, primaryButton } from "@/components/styles";
 import type { Project, SavedText } from "@/lib/api";
+import { titleOf } from "@/lib/title-of";
 import { useErrorText } from "@/lib/use-error-text";
 import { NewProject } from "./new-project";
 import { ProjectMenu } from "./project-menu";
 import { ProjectRow } from "./project-row";
 import { TextItem } from "./text-item";
-import { titleOf } from "./title-of";
 
 type Props = {
   projects: Project[];
@@ -28,8 +28,8 @@ type Props = {
   /** Without a text opens the editor for a new one. */
   onOpen: (projectId: string, text?: SavedText) => void;
   onToggleText: (projectId: string, textId: string) => void;
-  onRenameText: (projectId: string, textId: string, name: string) => Promise<unknown>;
-  onDeleteText: (projectId: string, text: SavedText) => void;
+  onRenameText: (project: Project, textId: string, name: string) => Promise<unknown>;
+  onDeleteText: (project: Project, text: SavedText) => void;
   onClearSelection: () => void;
   onMerge: () => void;
   onDeleteSelected: () => void;
@@ -116,8 +116,8 @@ export function ProjectsPanel(props: Props) {
                         isSelected={selected.some(({ id }) => id === text.id)}
                         onToggle={() => props.onToggleText(project.id, text.id)}
                         onOpen={() => props.onOpen(project.id, text)}
-                        onRename={(name) => props.onRenameText(project.id, text.id, name)}
-                        onDelete={() => props.onDeleteText(project.id, text)}
+                        onRename={(name) => props.onRenameText(project, text.id, name)}
+                        onDelete={() => props.onDeleteText(project, text)}
                       />
                     ))}
                   </ul>

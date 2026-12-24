@@ -33,7 +33,13 @@ export type NewVoice = {
   consentConfirmed: boolean;
 };
 
-export type Project = { id: string; name: string; isDefault: boolean };
+export type Project = {
+  id: string;
+  name: string;
+  isDefault: boolean;
+  /** Another one after every change of the texts or the recordings. Only the list of projects has it. */
+  version?: string;
+};
 
 export type RecordingStatus = "queued" | "running" | "completed" | "failed";
 
@@ -43,9 +49,6 @@ export type SavedText = {
   /** Missing until the person names the text. */
   name: string | null;
   text: string;
-  createdAt: string;
-  /** The oldest goes first. */
-  recordings: { id: string; voiceName: string; language: string; status: RecordingStatus }[];
 };
 
 /** How to voice several saved texts at once. Those that already have recordings get one more. */
@@ -106,8 +109,9 @@ export type NewOrder = {
 /** Whether it is paid is decided by the backend. "refused" means that the last attempt has failed. */
 export type Order = { state: "pending" | "paid" | "refused"; tokens: number; isTest: boolean };
 
+export type RecordingPage = { items: Recording[]; total: number };
+
 export type RecordingFilter = {
-  projectId?: string;
   textId?: string;
   /** Part of the name, of the text, of its name, of its translation or of the name of the voice. */
   search?: string;
@@ -117,7 +121,8 @@ export type RecordingFilter = {
 export const NAME_LENGTH = 60;
 export const RECORDING_NAME_LENGTH = 100;
 
-type TextKey = Pick<SavedText, "id" | "text">;
+/** As many as the server gives at once. */
+export const RECORDINGS_PAGE = 50;
 
 type NamedCount = { name: string; count: number };
 
@@ -192,25 +197,27 @@ export const api = {
   renameProject: (id: string, name: string) => request<Project>("PUT", `projects/${id}`, { name }),
   deleteProject: (id: string) => request<null>("DELETE", `projects/${id}`),
   getSavedTexts: (projectId: string) => request<SavedText[]>("GET", `projects/${projectId}/texts?all=true`),
-  addText: (projectId: string, text: string) => request<TextKey>("POST", `projects/${projectId}/texts`, { text }),
+  addText: (projectId: string, text: string) => request<SavedText>("POST", `projects/${projectId}/texts`, { text }),
   changeSavedText: (projectId: string, id: string, text: string) =>
-    request<TextKey>("PUT", `projects/${projectId}/texts/${id}`, { text }),
+    request<SavedText>("PUT", `projects/${projectId}/texts/${id}`, { text }),
   renameSavedText: (projectId: string, id: string, name: string) =>
-    request<TextKey>("PUT", `projects/${projectId}/texts/${id}/name`, { name }),
+    request<SavedText>("PUT", `projects/${projectId}/texts/${id}/name`, { name }),
   deleteSavedText: (projectId: string, id: string) => request<null>("DELETE", `projects/${projectId}/texts/${id}`),
   mergeSavedTexts: (projectId: string, textIds: string[]) =>
-    request<TextKey>("POST", `projects/${projectId}/texts/merge`, { textIds }),
+    request<SavedText>("POST", `projects/${projectId}/texts/merge`, { textIds }),
   voiceSavedTexts: (projectId: string, order: VoiceOrder) =>
     request<Recording[]>("POST", `projects/${projectId}/texts/voice`, { ...order, again: true, ...OWN_SERVERS }),
 
   /** Without a text returns the recordings of the whole project, without a project those of the default one. */
-  getRecordings: (take: number, { projectId, textId, search }: RecordingFilter) => {
-    const query = new URLSearchParams({ take: String(take) });
+  getRecordings: (skip: number, projectId?: string, { textId, search }: RecordingFilter = {}) => {
+    const query = new URLSearchParams({ skip: String(skip), take: String(RECORDINGS_PAGE) });
     if (textId) query.set("textId", textId);
     else if (projectId) query.set("projectId", projectId);
     if (search) query.set("search", search);
-    return request<{ items: Recording[]; total: number }>("GET", `speech?${query}`);
+    return request<RecordingPage>("GET", `speech?${query}`);
   },
+  getRecordingsById: (ids: string[]) =>
+    request<RecordingPage>("GET", `speech?${new URLSearchParams(ids.map((id) => ["ids", id]))}`),
   createRecording: (recording: NewRecording) => request<Recording>("POST", "speech", { ...recording, ...OWN_SERVERS }),
   renameRecording: (id: string, name: string) => request<Recording>("PUT", `speech/${id}/name`, { name }),
   deleteRecording: (id: string) => request<null>("DELETE", `speech/${id}`),

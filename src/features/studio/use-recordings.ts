@@ -1,43 +1,80 @@
-import { useCallback, useEffect, useState } from "react";
-import { api, type RecordingFilter, type RecordingStatus } from "@/lib/api";
-import { useLoad, useReloadOnReturn } from "@/lib/use-load";
+import { keepPreviousData, useInfiniteQuery, useQuery } from "@tanstack/react-query";
+import { useState } from "react";
+import { useSession } from "@/features/session/session";
+import { RECORDINGS_PAGE, type Recording, type RecordingFilter } from "@/lib/api";
+import { library } from "@/lib/library";
+import { contentsOf, recordingsQuery, type ProjectKey } from "@/lib/queries";
 
-const PAGE_SIZE = 10;
-const POLL_MS = 2000;
+/** Every recording on the page loads the beginning of its audio, so they are not shown all at once. */
+const SHOWN_AT_ONCE = 10;
 
-export const isActive = ({ status }: { status: RecordingStatus }) => status === "queued" || status === "running";
+/** The longer a recording takes, the less a few seconds more matter. */
+const pauseAfter = (questions: number) => Math.min(2000 + 200 * questions, 10_000);
 
-/** Reloads what is being made until it is done. Then `onFinished` runs: a failed recording returns its tokens. */
-export function useProgress(activeCount: number, reload: () => void, onFinished: () => void) {
-  useEffect(() => {
-    if (activeCount === 0) return;
-    const timer = setInterval(reload, POLL_MS);
-    return () => {
-      clearInterval(timer);
-      onFinished();
-    };
-  }, [activeCount, reload, onFinished]);
+export const isActive = ({ status }: Recording) => status === "queued" || status === "running";
+
+function useAllRecordings(project: ProjectKey) {
+  const { isSignedIn } = useSession();
+  return useInfiniteQuery({
+    ...recordingsQuery(project),
+    enabled: isSignedIn,
+    // In the web app the list of projects says when there is something new.
+    refetchOnWindowFocus: project ? false : "always",
+  });
 }
 
-/**
- * The list of recordings of a project or of one of its texts, which follows unfinished ones until they are done. */
-export function useRecordings(onFinished: () => void, { projectId, textId, search }: RecordingFilter, contents?: string) {
-  const [take, setTake] = useState(PAGE_SIZE);
-  const { data, reload, clear } = useLoad(
-    useCallback(() => api.getRecordings(take, { projectId, textId, search }), [take, projectId, textId, search]),
+/** Finds what the server would find, and the names that are only shown. */
+function search(recordings: Recording[], { textId, search = "" }: RecordingFilter) {
+  const words = search.toLowerCase();
+  return recordings.filter(
+    ({ name, title, text, translatedText, voiceName, ...recording }) =>
+      (!textId || recording.textId === textId) &&
+      [name, title, text, translatedText, voiceName].some((value) => value?.toLowerCase().includes(words)),
   );
-  useReloadOnReturn(reload);
-  useEffect(() => {
-    if (contents !== undefined) void reload();
-  }, [contents, reload]);
-  useProgress(data?.items.filter(isActive).length ?? 0, reload, onFinished);
+}
+
+/** The recordings of a project, or only those of one of its texts or with the given words. */
+export function useRecordings(project: ProjectKey, filter?: RecordingFilter) {
+  const [limit, setLimit] = useState(SHOWN_AT_ONCE);
+  const all = useAllRecordings(project);
+  // Most projects are loaded completely, and there is nothing to ask the server about.
+  const isServerNeeded = filter !== undefined && all.hasNextPage;
+  const found = useInfiniteQuery({
+    ...recordingsQuery(project, filter ?? {}),
+    enabled: isServerNeeded,
+    placeholderData: keepPreviousData,
+  });
+  const { data, hasNextPage, fetchNextPage } = isServerNeeded ? found : all;
+  const recordings = data && filter && !isServerNeeded ? search(data, filter) : data;
 
   return {
-    isLoaded: data !== undefined,
-    recordings: data?.items ?? [],
-    hasMore: (data?.total ?? 0) > take,
-    showMore: () => setTake(take + PAGE_SIZE),
-    reload,
-    clear,
+    /** Missing until they are loaded. */
+    recordings: recordings?.slice(0, limit),
+    hasMore: hasNextPage || (recordings?.length ?? 0) > limit,
+    showMore: () => {
+      setLimit(limit + SHOWN_AT_ONCE);
+      if (hasNextPage && recordings!.length < limit + SHOWN_AT_ONCE) void fetchNextPage();
+    },
   };
+}
+
+/** Follows the recordings of a project that are being made until they are done. */
+export function useProgress(project: ProjectKey) {
+  const { refresh } = useSession();
+  const { data: recordings = [] } = useAllRecordings(project);
+  const active = recordings.filter(isActive).map(({ id }) => id);
+
+  useQuery({
+    // Something new begins with short pauses again.
+    queryKey: [...contentsOf(project), "progress", ...active],
+    queryFn: async () => {
+      // The oldest are made first, and they are at the end.
+      const followed = await library.followRecordings(project, active.slice(-RECORDINGS_PAGE));
+      // A failed recording gives its tokens back.
+      if (followed.some(({ status }) => status === "failed")) void refresh().catch(() => {});
+      return followed;
+    },
+    enabled: active.length > 0,
+    refetchInterval: ({ state }) => pauseAfter(state.dataUpdateCount),
+  });
 }

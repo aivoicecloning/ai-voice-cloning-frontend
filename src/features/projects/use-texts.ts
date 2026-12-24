@@ -1,26 +1,18 @@
-import { useCallback } from "react";
+import { useQueries } from "@tanstack/react-query";
 import { useSession } from "@/features/session/session";
-import { isActive, useProgress } from "@/features/studio/use-recordings";
-import { api, type SavedText } from "@/lib/api";
-import { useLoad, useReloadOnReturn } from "@/lib/use-load";
+import type { Project, SavedText } from "@/lib/api";
+import { textsQuery } from "@/lib/queries";
 
 /** The texts of the given projects, by project. A project is missing until its texts are loaded. */
-export function useTexts(projectIds: string[]) {
-  const { refresh } = useSession();
-  // The same projects must not be loaded again on every render.
-  const key = projectIds.join();
-  const load = useCallback(async () => {
-    const lists = await Promise.all(key.split(",").map(async (id) => [id, await api.getSavedTexts(id)] as const));
-    return Object.fromEntries(lists) as Partial<Record<string, SavedText[]>>;
-  }, [key]);
-  const { data: texts = {}, error, reload } = useLoad(load);
-  useReloadOnReturn(reload);
-
-  const recordings = Object.values(texts).flatMap((list = []) => list.flatMap((text) => text.recordings));
-  useProgress(
-    recordings.filter(isActive).length,
-    reload,
-    useCallback(() => void refresh().catch(() => {}), [refresh]),
-  );
-  return { texts, error, reload };
+export function useTexts(projects: Project[]) {
+  const { isSignedIn } = useSession();
+  return useQueries({
+    queries: projects.map((project) => ({ ...textsQuery(project), enabled: isSignedIn })),
+    combine: (results) => ({
+      texts: Object.fromEntries(results.map(({ data }, index) => [projects[index].id, data])) as Partial<
+        Record<string, SavedText[]>
+      >,
+      error: results.find(({ error }) => error)?.error,
+    }),
+  });
 }

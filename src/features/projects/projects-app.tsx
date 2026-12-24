@@ -1,28 +1,16 @@
 "use client";
 
+import { useQuery } from "@tanstack/react-query";
 import { useTranslations } from "next-intl";
-import { useEffect, useRef } from "react";
-import { useSession } from "@/features/session/session";
 import { SignInButtons } from "@/features/session/sign-in-buttons";
-import { api } from "@/lib/api";
+import { projectsQuery } from "@/lib/queries";
 import { useErrorText } from "@/lib/use-error-text";
-import { useLoad, useReloadOnReturn } from "@/lib/use-load";
 import { Workspace } from "./workspace";
 
 export function ProjectsApp() {
   const t = useTranslations("projects");
   const errorText = useErrorText();
-  const { account } = useSession();
-  const { data: projects, error, reload, clear } = useLoad(api.getProjects);
-  useReloadOnReturn(reload);
-
-  const previousAccount = useRef(account);
-  useEffect(() => {
-    // The next person at this computer must not see the projects of the previous one.
-    if (previousAccount.current !== undefined && previousAccount.current !== account) clear();
-    previousAccount.current = account;
-    void reload();
-  }, [account, reload, clear]);
+  const { data: projects, error } = useQuery(projectsQuery);
 
   if (!projects) return error ? <p className="text-record">{errorText(error)}</p> : null;
   if (projects.length === 0) {
@@ -34,5 +22,5 @@ export function ProjectsApp() {
     );
   }
 
-  return <Workspace projects={projects} onProjectsChange={reload} />;
+  return <Workspace projects={projects} />;
 }

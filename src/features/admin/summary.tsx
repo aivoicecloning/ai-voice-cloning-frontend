@@ -1,19 +1,19 @@
 "use client";
 
+import { useQuery } from "@tanstack/react-query";
 import { useFormatter, useTranslations } from "next-intl";
 import { card } from "@/components/styles";
 import { api, ApiError } from "@/lib/api";
+import { OWN } from "@/lib/queries";
 import { useErrorText } from "@/lib/use-error-text";
-import { useLoad } from "@/lib/use-load";
 
 const DAYS = 30;
-const loadSummary = () => api.getAnalytics(DAYS);
 
 export function Summary() {
   const t = useTranslations("admin");
   const format = useFormatter();
   const errorText = useErrorText();
-  const { data, error } = useLoad(loadSummary);
+  const { data, error } = useQuery({ queryKey: [...OWN, "analytics"], queryFn: () => api.getAnalytics(DAYS) });
 
   if (error) {
     const isForbidden = error instanceof ApiError && ["unknown", "session_required"].includes(error.code);
