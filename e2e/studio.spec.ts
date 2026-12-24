@@ -174,6 +174,73 @@ test("speech cannot be ordered past the website without signing in", async ({ re
   await request.delete("/api/session/account");
 });
 
+const textOf = (page: Page) => page.getByRole("textbox", { name: "Text", exact: true });
+const languageOf = (page: Page) => page.getByRole("banner").getByRole("combobox");
+
+/** The page is shown but does not react yet, as on a slow phone. Returns what lets it come to life. */
+async function holdScripts(page: Page) {
+  let load = () => {};
+  const isLoading = new Promise<void>((resolve) => (load = resolve));
+  await page.route("**/_next/static/**/*.js*", async (route) => {
+    await isLoading;
+    await route.fallback();
+  });
+  return load;
+}
+
+test("what was typed before the scripts are loaded stays", async ({ page }) => {
+  const load = await holdScripts(page);
+  await page.goto("/", { waitUntil: "commit" });
+  const text = textOf(page);
+  await text.fill("Typed early");
+  await expect(page.locator("#text-counter")).toHaveText(/^0 of/);
+  load();
+  await expect(page.locator("#text-counter")).toHaveText(/^11 of/);
+  await expect(page.getByRole("radio").first()).toBeAttached();
+  await text.press("End");
+  await text.pressSequentially(" and later");
+  await expect(text).toHaveValue("Typed early and later");
+});
+
+test("a language chosen before the scripts are loaded is used", async ({ page }) => {
+  const load = await holdScripts(page);
+  await page.goto("/", { waitUntil: "commit" });
+  await textOf(page).fill("Typed early");
+  await languageOf(page).selectOption("de");
+  load();
+  await expect(page).toHaveURL(/\/de$/);
+  await expect(textOf(page)).toHaveValue("Typed early");
+  await expect(languageOf(page)).toHaveValue("de");
+
+  // The browser fills in the fields again when the person comes back to the page. It is not a choice.
+  await page.goto("/about");
+  await page.goBack();
+  await expect(page.getByRole("radio").first()).toBeAttached();
+  await expect(languageOf(page)).toHaveValue("de");
+  await expect(page).toHaveURL(/\/de$/);
+});
+
+test("the text and the voice stay when the language changes", async ({ page }) => {
+  await page.goto("/");
+  await page.getByRole("radio").nth(1).check({ force: true });
+  const nameOfChosen = () => page.getByRole("radio", { checked: true }).evaluate((radio) => radio.nextElementSibling!.textContent);
+  const voice = await nameOfChosen();
+  await textOf(page).fill("In English");
+  await languageOf(page).selectOption("de");
+  await expect(page).toHaveURL(/\/de$/);
+  await expect(textOf(page)).toHaveValue("In English");
+  await expect.poll(nameOfChosen).toBe(voice);
+
+  await textOf(page).fill("In German");
+  await page.getByRole("radio").nth(2).check({ force: true });
+  const another = await nameOfChosen();
+  await languageOf(page).selectOption("en");
+  await expect(page).toHaveURL(/\/en$/);
+  await expect(textOf(page)).toHaveValue("In German");
+  await expect.poll(nameOfChosen).toBe(another);
+  await expect(page.getByRole("button", { name: "Generate speech" })).toBeEnabled();
+});
+
 test("a text file longer than the limit cannot be sent", async ({ page }) => {
   await page.goto("/ru");
   await expect(page.getByRole("radio").first()).toBeAttached();

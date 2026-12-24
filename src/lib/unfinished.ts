@@ -5,13 +5,20 @@ const sources = new Map<string, () => unknown>();
 
 const read = (): Record<string, unknown> => JSON.parse(sessionStorage.getItem(KEY) ?? "{}");
 
-/** Called before the page is left for the payment, so that the person finds everything in its place afterwards. */
+let setKeepable = () => {};
+/** A page shows its fields before their scripts are loaded. Only when they are, what is in the fields can be kept. */
+export const keepable = new Promise<void>((resolve) => (setKeepable = resolve));
+
+/**
+ * Called before the page is left for the payment or opens in another language, so that the person finds everything in its
+ * place afterwards.
+ */
 export function keepUnfinished() {
   const kept = Object.fromEntries([...sources].map(([name, get]) => [name, get()]));
   try {
     sessionStorage.setItem(KEY, JSON.stringify(kept));
   } catch {
-    // The storage is full. The payment matters more.
+    // The storage is full. The way to the next page matters more.
   }
 }
 
@@ -31,6 +38,7 @@ export function useUnfinished<T>(name: string, value: T, restore: (value: T) => 
     }
     const source = () => get();
     sources.set(name, source);
+    setKeepable();
     return () => {
       // The next page may have taken the name already.
       if (sources.get(name) === source) sources.delete(name);

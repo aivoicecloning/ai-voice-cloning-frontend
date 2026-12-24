@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { useState } from "react";
+import { useEffectEvent, useLayoutEffect, useRef, useState } from "react";
 import { CardMenu, CardMenuUpload } from "@/components/card-menu";
 import { card, primaryButton } from "@/components/styles";
 import { readTextFile } from "@/lib/read-text-file";
@@ -20,6 +20,14 @@ export function TextPanel({ text, maxLength, onChange, onSave }: Props) {
   const [isUnreadable, setIsUnreadable] = useState(false);
   const isTooLong = text.length > maxLength;
 
+  /** The field works before the scripts are loaded. What was typed by then would be replaced by the empty text. */
+  const textarea = useRef<HTMLTextAreaElement>(null);
+  const takeTyped = useEffectEvent(() => {
+    const typed = textarea.current!.value;
+    if (typed && !text) onChange(typed);
+  });
+  useLayoutEffect(() => takeTyped(), []);
+
   async function openFile(file: File) {
     const content = await readTextFile(file);
     setIsUnreadable(content === null);
@@ -32,6 +40,7 @@ export function TextPanel({ text, maxLength, onChange, onSave }: Props) {
         <CardMenuUpload label={t("openFile")} accept=".txt,.md,text/plain" onChoose={openFile} />
       </CardMenu>
       <textarea
+        ref={textarea}
         dir={text ? "auto" : undefined}
         aria-label={t("text")}
         aria-describedby="text-counter"

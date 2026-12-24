@@ -1,7 +1,7 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
-import { useRef, useState } from "react";
+import { useId, useRef, useState } from "react";
 import { CardMenu, CardMenuAction, CardMenuUpload } from "@/components/card-menu";
 import { Icon } from "@/components/icons";
 import { card, iconButton, secondaryButton } from "@/components/styles";
@@ -31,6 +31,8 @@ export function VoicePicker({ voices, hasFailed, selectedId, onSelect, onAdd, on
   const [language, setLanguage] = useState("");
   const [playingId, setPlayingId] = useState<string | null>(null);
   const audio = useRef<HTMLAudioElement>(null);
+  /** The previous page stays in the document, hidden. If the names were the same, only one voice on both could be marked. */
+  const group = useId();
 
   const languages = sort([...new Set(voices?.map((voice) => voice.language))]);
   // The visitor's own voices come first, then ready voices in the language of the site.
@@ -103,7 +105,7 @@ export function VoicePicker({ voices, hasFailed, selectedId, onSelect, onAdd, on
             <label className="absolute inset-0 flex flex-col justify-end p-3">
               <input
                 type="radio"
-                name="voice"
+                name={group}
                 checked={voice.id === selectedId}
                 onChange={() => onSelect(voice.id)}
                 className="sr-only"

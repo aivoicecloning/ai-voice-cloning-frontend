@@ -1,8 +1,10 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
+import { useEffect, useEffectEvent, useRef } from "react";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import { LOCALE_NAMES, routing, type Locale } from "@/i18n/routing";
+import { keepable, keepUnfinished } from "@/lib/unfinished";
 import { Icon } from "./icons";
 
 /** The real list lies over the name of the language, invisible. On phones and in the web app only the code is shown. */
@@ -11,6 +13,24 @@ export function LocaleSwitch({ isShort = false }: { isShort?: boolean }) {
   const locale = useLocale();
   const pathname = usePathname();
   const router = useRouter();
+  const list = useRef<HTMLSelectElement>(null);
+
+  /** The same page opens in the other language, with everything that was typed and chosen on it. */
+  function switchTo(chosen: Locale) {
+    keepUnfinished();
+    router.replace(pathname + window.location.search, { locale: chosen, scroll: false });
+  }
+
+  /** The list works before the scripts are loaded. The language chosen by then is opened now. */
+  const takeChosen = useEffectEvent(async () => {
+    const chosen = list.current!.value as Locale;
+    if (chosen === locale) return;
+    list.current!.value = locale;
+    // So does the text field of the home page.
+    if (pathname === "/") await keepable;
+    switchTo(chosen);
+  });
+  useEffect(() => void takeChosen(), []);
 
   return (
     <span
@@ -26,9 +46,10 @@ export function LocaleSwitch({ isShort = false }: { isShort?: boolean }) {
       )}
       <Icon name="chevron" className="size-3.5" />
       <select
+        ref={list}
         aria-label={t("language")}
         value={locale}
-        onChange={(event) => router.replace(pathname, { locale: event.target.value as Locale, scroll: false })}
+        onChange={(event) => switchTo(event.target.value as Locale)}
         className="absolute inset-0 w-full cursor-pointer opacity-0"
       >
         {routing.locales.map((value) => (

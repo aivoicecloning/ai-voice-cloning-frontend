@@ -17,7 +17,7 @@ export function QuickStudio({ children }: { children: ReactNode }) {
       onTextChange={setText}
       recordingsNote={
         <p className="text-[15px] text-muted">
-          {t("project")}: <span className="font-medium text-ink">Default</span>.{" "}
+          {t("project")}: <span className="font-medium text-ink">Default Project</span>.{" "}
           <Link href="/app" title={t("openAppHint")} className="font-medium text-accent hover:underline">
             {t("openApp")}
           </Link>

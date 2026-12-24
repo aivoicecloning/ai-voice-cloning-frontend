@@ -311,6 +311,24 @@ test("the panel ends together with the list of recordings", async ({ page, isMob
   expect(await bottomOf(panelOf(page))).toBe(await bottomOf(list));
 });
 
+test("another language opens the same project with the text that was typed", async ({ page }) => {
+  await replaceAccount(page);
+  await page.route("**/api/projects", (route) =>
+    route.fulfill({ json: [{ id: "new", name: "Book", isDefault: false }, { id: "default", name: "Default", isDefault: true }] }),
+  );
+  await page.goto("/app?project=default");
+  await panelOf(page).getByRole("button", { name: "Second", exact: true }).click();
+  await editorOf(page).fill("Second, changed");
+  await page.getByRole("banner").getByRole("combobox").selectOption("de");
+  await expect(page).toHaveURL(/\/de\/app\?project=default$/);
+  await expect(editorOf(page)).toHaveValue("Second, changed");
+  await expect(page.getByRole("heading", { name: "Default Project" })).toBeAttached();
+  // It is still the same text, not a new one.
+  await page.getByRole("region", { name: "Text", exact: true }).getByRole("button", { name: "Speichern" }).click();
+  await expect(page.getByRole("checkbox", { name: /Second, changed/ })).toHaveCount(1);
+  await expect(page.getByRole("checkbox")).toHaveCount(4);
+});
+
 test("recordings fit the narrowest screen", async ({ page, isMobile }) => {
   test.skip(isMobile, "sets its own width");
   await page.setViewportSize({ width: 320, height: 800 });
