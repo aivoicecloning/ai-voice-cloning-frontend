@@ -129,11 +129,11 @@ test("projects are created, renamed and deleted", async ({ page, isMobile }) => 
     await page.getByRole("heading", { name: "Podcast" }).waitFor({ state: "attached" });
     await page.mouse.move(0, 0);
     await expect(podcast).toBeVisible();
-    await expect(action("Rename")).not.toBeInViewport();
+    await expect(action("Rename: Podcast")).not.toBeInViewport();
   }
   await showActions("Podcast");
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(page.viewportSize()!.width);
-  await action("Rename").click();
+  await action("Rename: Podcast").click();
   await page.getByLabel("Project name").fill("Lectures");
   await page.getByRole("button", { name: "Save", exact: true }).click();
   await expect(page.getByRole("heading", { name: "Lectures" })).toBeAttached();
@@ -303,15 +303,20 @@ test("texts stand under the name of their project", async ({ page, isMobile }) =
   expect(await leftOf(panelOf(page).getByRole("button", { name: "New text" }))).toBeGreaterThan(project + nameIndent);
 });
 
-test("only the project of the opened text has a background", async ({ page, isMobile }) => {
-  test.skip(isMobile, "There the project is chosen in the menu.");
-  await replaceAccount(page);
+/** A second project, "Book", with one text. */
+async function addBook(page: Page) {
   await page.route("**/api/projects", (route) =>
     route.fulfill({ json: [{ id: "default", name: "Default", isDefault: true }, { id: "new", name: "Book", isDefault: false }] }),
   );
   await page.route(/\/api\/projects\/new\/texts(\?|$)/, (route) =>
     route.fulfill({ json: [{ id: "Chapter", name: null, text: "Chapter", createdAt: new Date().toISOString(), recordings: [] }] }),
   );
+}
+
+test("only the project of the opened text has a background", async ({ page, isMobile }) => {
+  test.skip(isMobile, "There the project is chosen in the menu.");
+  await replaceAccount(page);
+  await addBook(page);
   await page.goto("/app");
   const panel = panelOf(page);
   const marked = () =>
@@ -324,6 +329,31 @@ test("only the project of the opened text has a background", async ({ page, isMo
   await panel.getByRole("button", { name: "Texts of the project “Book”" }).click();
   await panel.getByRole("button", { name: "Chapter", exact: true }).click();
   await expect.poll(marked).toEqual(["Book"]);
+});
+
+test("only the triangle collapses a project", async ({ page, isMobile }) => {
+  test.skip(isMobile, "There only the texts of one project are shown.");
+  await replaceAccount(page);
+  await addBook(page);
+  await page.goto("/app");
+  const triangleOf = (name: string) => panelOf(page).getByRole("button", { name: `Texts of the project “${name}”` });
+  const texts = panelOf(page).getByRole("checkbox");
+  const chapter = panelOf(page).getByRole("button", { name: "Chapter", exact: true });
+  await expect(texts).toHaveCount(4);
+  await triangleOf("Book").click();
+  await expect(texts).toHaveCount(5);
+
+  await chapter.click();
+  await expect(page.getByRole("heading", { name: "Book" })).toBeAttached();
+  await expect(texts).toHaveCount(5);
+  await page.reload();
+  await expect(texts).toHaveCount(5);
+
+  await triangleOf("Default Project").click();
+  await expect(texts).toHaveCount(1);
+  await page.reload();
+  await expect(chapter).toBeVisible();
+  await expect(texts).toHaveCount(1);
 });
 
 test("the panel ends together with the list of recordings", async ({ page, isMobile }) => {

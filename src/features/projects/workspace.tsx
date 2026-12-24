@@ -10,6 +10,7 @@ import { useUnfinished } from "@/lib/unfinished";
 import { NAME_LENGTH, NameDialog } from "./name-dialog";
 import { ProjectsPanel } from "./projects-panel";
 import { titleOf } from "./title-of";
+import { useExpanded } from "./use-expanded";
 import { useTexts } from "./use-texts";
 
 /** The address remembers the project, so that it survives a reload and can be bookmarked. */
@@ -34,8 +35,6 @@ export function Workspace({ projects, onProjectsChange }: Props) {
   const [draft, setDraft] = useState(NEW_TEXT);
   /** Only texts of the opened project can be selected. */
   const [selectedIds, setSelectedIds] = useState<string[]>([]);
-  /** What the person has expanded or collapsed. By default only the opened project is expanded. */
-  const [expansion, setExpansion] = useState<Partial<Record<string, boolean>>>({});
   const [search, setSearch] = useState("");
   const [nameRequest, setNameRequest] = useState<NameRequest>();
   const [isBusy, setIsBusy] = useState(false);
@@ -46,7 +45,7 @@ export function Workspace({ projects, onProjectsChange }: Props) {
     setSelectedIds(kept.selectedIds);
   });
 
-  const isExpanded = (id: string) => expansion[id] ?? id === project.id;
+  const { isExpanded, toggleExpanded } = useExpanded(project.id);
   const {
     texts,
     error: loadError,
@@ -92,7 +91,6 @@ export function Workspace({ projects, onProjectsChange }: Props) {
       setDraft(text ? { textId: text.id, text: text.text } : NEW_TEXT);
       if (projectId === project.id) return;
       setSelectedIds([]);
-      setExpansion((all) => ({ ...all, [projectId]: true }));
       remember(projectId);
     });
 
@@ -104,7 +102,6 @@ export function Workspace({ projects, onProjectsChange }: Props) {
         await saveDraft();
         setDraft(NEW_TEXT);
         setSelectedIds([id]);
-        setExpansion((all) => ({ ...all, [projectId]: true }));
         remember(projectId);
       });
     }
@@ -222,7 +219,7 @@ export function Workspace({ projects, onProjectsChange }: Props) {
           isBusy={isBusy}
           isExpanded={isExpanded}
           onSearch={setSearch}
-          onExpand={(id) => setExpansion({ ...expansion, [id]: !isExpanded(id) })}
+          onExpand={toggleExpanded}
           onOpen={open}
           onToggleText={toggleText}
           onRenameText={(projectId, text) =>
