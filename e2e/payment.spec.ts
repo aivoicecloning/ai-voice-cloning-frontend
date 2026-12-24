@@ -265,7 +265,7 @@ test("a year is cheaper, and its whole price is shown before paying", async ({ p
   await page.goto("/pricing");
   const studio = plans(page).filter({ hasText: "Studio" });
   await expect(studio).toContainText("$27.99 / month");
-  await expect(studio).toContainText("$335.92 charged once a year");
+  await expect(studio).not.toContainText("$335.92");
   await expect(page.getByRole("radiogroup")).toContainText("-30%");
   await expect(buy(page)).toHaveText("Buy · $335.92");
   await expect(page.getByText("unused ones do not carry over")).toBeVisible();
