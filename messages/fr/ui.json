@@ -226,7 +226,8 @@
     "training_limit_reached": "Il ne reste plus d’entraînements vocaux dans cette offre.",
     "training_in_progress": "Cette voix est déjà en cours d’entraînement.",
     "training_unavailable": "L’entraînement vocal est temporairement indisponible.",
-    "training_failed": "L’entraînement de la voix a échoué. Réessayez."
+    "training_failed": "La voix n’a pas pu être entraînée. Réessayez plus tard.",
+    "not_enough_speech": "L’enregistrement contient trop peu de parole claire : il en faut au moins 5 minutes."
   },
   "consent": {
     "title": "Cookies",
@@ -281,5 +282,18 @@
     "send": "Envoyer",
     "sent": "Merci, nous avons bien reçu votre message. La réponse arrivera à {email}.",
     "issuing": "Création…"
+  },
+  "training": {
+    "open": "Entraîner la voix {name}",
+    "title": "Entraînement de la voix",
+    "experimental": "Expérimental",
+    "hint": "De 5 à 30 minutes de parole de la même personne, sans musique. MP3, WAV, M4A, OGG, FLAC ou WebM jusqu’à 95 Mo.",
+    "start": "Lancer l’entraînement",
+    "sending": "Envoi du fichier…",
+    "active": "La voix est en cours d’entraînement. Cela prend environ 20 minutes, vous pouvez fermer la fenêtre.",
+    "stop": "Arrêter l’entraînement",
+    "completed": "La voix est entraînée. Les nouveaux enregistrements l’utilisent déjà.",
+    "trained": "Entraînée",
+    "fileTooLarge": "Le fichier dépasse 95 Mo."
   }
 }

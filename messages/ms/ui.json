@@ -226,7 +226,8 @@
     "training_limit_reached": "Tiada latihan suara yang tinggal dalam pelan ini.",
     "training_in_progress": "Suara ini sedang dilatih.",
     "training_unavailable": "Latihan suara tidak tersedia buat sementara.",
-    "training_failed": "Latihan suara gagal. Cuba lagi."
+    "training_failed": "Suara tidak dapat dilatih. Sila cuba lagi nanti.",
+    "not_enough_speech": "Pertuturan yang jelas dalam rakaman terlalu sedikit: sekurang-kurangnya 5 minit diperlukan."
   },
   "consent": {
     "title": "Kuki",
@@ -281,5 +282,18 @@
     "send": "Hantar",
     "sent": "Terima kasih, kami telah menerima mesej anda. Jawapan akan dihantar ke {email}.",
     "issuing": "Membuat…"
+  },
+  "training": {
+    "open": "Latih suara {name}",
+    "title": "Latihan suara",
+    "experimental": "Percubaan",
+    "hint": "5 hingga 30 minit pertuturan orang yang sama, tanpa muzik. MP3, WAV, M4A, OGG, FLAC atau WebM sehingga 95 MB.",
+    "start": "Mulakan latihan",
+    "sending": "Memuat naik fail…",
+    "active": "Suara sedang dilatih. Ini mengambil masa kira-kira 20 minit, anda boleh menutup tetingkap ini.",
+    "stop": "Hentikan latihan",
+    "completed": "Suara telah dilatih. Rakaman baharu sudah menggunakannya.",
+    "trained": "Terlatih",
+    "fileTooLarge": "Fail melebihi 95 MB."
   }
 }

@@ -226,7 +226,8 @@
     "training_limit_reached": "Er zijn geen stemtrainingen meer over in dit abonnement.",
     "training_in_progress": "Deze stem wordt al getraind.",
     "training_unavailable": "Stemtraining is tijdelijk niet beschikbaar.",
-    "training_failed": "De stemtraining is mislukt. Probeer het opnieuw."
+    "training_failed": "De stem kon niet worden getraind. Probeer het later opnieuw.",
+    "not_enough_speech": "De opname bevat te weinig duidelijke spraak: er is minstens 5 minuten nodig."
   },
   "consent": {
     "title": "Cookies",
@@ -281,5 +282,18 @@
     "send": "Versturen",
     "sent": "Bedankt, we hebben je bericht ontvangen. Het antwoord komt op {email}.",
     "issuing": "Aanmaken…"
+  },
+  "training": {
+    "open": "Stem {name} trainen",
+    "title": "Stemtraining",
+    "experimental": "Experimenteel",
+    "hint": "5 tot 30 minuten spraak van dezelfde persoon, geen muziek. MP3, WAV, M4A, OGG, FLAC of WebM tot 95 MB.",
+    "start": "Training starten",
+    "sending": "Bestand uploaden…",
+    "active": "De stem wordt getraind. Dit duurt ongeveer 20 minuten, je kunt het venster sluiten.",
+    "stop": "Training stoppen",
+    "completed": "De stem is getraind. Nieuwe opnamen gebruiken hem al.",
+    "trained": "Getraind",
+    "fileTooLarge": "Het bestand is groter dan 95 MB."
   }
 }

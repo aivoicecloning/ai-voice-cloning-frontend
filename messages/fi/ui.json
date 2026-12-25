@@ -226,7 +226,8 @@
     "training_limit_reached": "Tässä paketissa ei ole äänen koulutuksia jäljellä.",
     "training_in_progress": "Tätä ääntä koulutetaan jo.",
     "training_unavailable": "Äänen koulutus ei ole väliaikaisesti käytettävissä.",
-    "training_failed": "Äänen koulutus epäonnistui. Yritä uudelleen."
+    "training_failed": "Ääntä ei voitu kouluttaa. Yritä myöhemmin uudelleen.",
+    "not_enough_speech": "Äänitteessä on liian vähän selkeää puhetta: sitä tarvitaan vähintään 5 minuuttia."
   },
   "consent": {
     "title": "Evästeet",
@@ -281,5 +282,18 @@
     "send": "Lähetä",
     "sent": "Kiitos, saimme viestisi. Vastaus tulee osoitteeseen {email}.",
     "issuing": "Luodaan…"
+  },
+  "training": {
+    "open": "Kouluta ääni {name}",
+    "title": "Äänen koulutus",
+    "experimental": "Kokeellinen",
+    "hint": "5–30 minuuttia saman henkilön puhetta, ei musiikkia. MP3, WAV, M4A, OGG, FLAC tai WebM, enintään 95 Mt.",
+    "start": "Aloita koulutus",
+    "sending": "Lähetetään tiedostoa…",
+    "active": "Ääntä koulutetaan. Se kestää noin 20 minuuttia, ja voit sulkea ikkunan.",
+    "stop": "Pysäytä koulutus",
+    "completed": "Ääni on koulutettu. Uudet äänitteet käyttävät sitä jo.",
+    "trained": "Koulutettu",
+    "fileTooLarge": "Tiedosto on suurempi kuin 95 Mt."
   }
 }

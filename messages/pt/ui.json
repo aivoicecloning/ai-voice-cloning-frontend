@@ -226,7 +226,8 @@
     "training_limit_reached": "Não restam treinamentos de voz neste plano.",
     "training_in_progress": "Esta voz já está sendo treinada.",
     "training_unavailable": "O treinamento de voz está temporariamente indisponível.",
-    "training_failed": "O treinamento da voz falhou. Tente novamente."
+    "training_failed": "Não foi possível treinar a voz. Tente novamente mais tarde.",
+    "not_enough_speech": "Há pouca fala clara na gravação: são necessários pelo menos 5 minutos."
   },
   "consent": {
     "title": "Cookies",
@@ -281,5 +282,18 @@
     "send": "Enviar",
     "sent": "Obrigado, recebemos sua mensagem. A resposta chegará em {email}.",
     "issuing": "Criando…"
+  },
+  "training": {
+    "open": "Treinar a voz {name}",
+    "title": "Treinamento de voz",
+    "experimental": "Experimental",
+    "hint": "De 5 a 30 minutos de fala da mesma pessoa, sem música. MP3, WAV, M4A, OGG, FLAC ou WebM de até 95 MB.",
+    "start": "Iniciar treinamento",
+    "sending": "Enviando o arquivo…",
+    "active": "A voz está sendo treinada. Leva cerca de 20 minutos, você pode fechar a janela.",
+    "stop": "Parar treinamento",
+    "completed": "A voz foi treinada. As novas gravações já a utilizam.",
+    "trained": "Treinada",
+    "fileTooLarge": "O arquivo tem mais de 95 MB."
   }
 }

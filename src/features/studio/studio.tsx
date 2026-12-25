@@ -25,6 +25,7 @@ import { isOutOfTokens, StudioError } from "./studio-error";
 import { TextPanel } from "./text-panel";
 import { TokenBadge } from "./token-badge";
 import { isActive, useProgress, useRecordings } from "./use-recordings";
+import { TrainVoiceDialog } from "./train-voice-dialog";
 import { VoicePicker } from "./voice-picker";
 
 /** The latest order. The identifier is known once the server has accepted it. */
@@ -82,6 +83,7 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
   /** Empty while the voice speaks its own language. */
   const [language, setLanguage] = useState("");
   const [newVoice, setNewVoice] = useState<{ sample?: File }>();
+  const [voiceToTrain, setVoiceToTrain] = useState<Voice>();
   const [isSending, setIsSending] = useState(false);
   const [order, setOrder] = useState<Order>();
   const [requestToSignInFor, setRequestToSignInFor] = useState<NewRecording>();
@@ -110,6 +112,7 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
     const isReadyVoice = (id: string | undefined) => voices?.some((voice) => voice.id === id && voice.isPreset);
     if (!isReadyVoice(voiceId)) setVoiceId(undefined);
     if (!isReadyVoice(requestToSignInFor?.voiceId)) setRequestToSignInFor(undefined);
+    setVoiceToTrain(undefined);
     setOrder(undefined);
     setError(undefined);
   });
@@ -246,6 +249,7 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
             onSelect={chooseVoice}
             onAdd={(sample) => setNewVoice({ sample })}
             onDelete={deleteVoice}
+            onTrain={session?.isAdmin ? setVoiceToTrain : undefined}
             onRetry={() => void retryVoices()}
           />
           <TextPanel
@@ -347,6 +351,7 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
           onClose={() => setNewVoice(undefined)}
         />
       )}
+      {voiceToTrain && <TrainVoiceDialog voice={voiceToTrain} onClose={() => setVoiceToTrain(undefined)} />}
     </>
   );
 }

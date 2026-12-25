@@ -226,7 +226,8 @@
     "training_limit_reached": "Der er ikke flere stemmetræninger tilbage i denne plan.",
     "training_in_progress": "Denne stemme trænes allerede.",
     "training_unavailable": "Stemmetræning er midlertidigt utilgængelig.",
-    "training_failed": "Stemmetræningen mislykkedes. Prøv igen."
+    "training_failed": "Stemmen kunne ikke trænes. Prøv igen senere.",
+    "not_enough_speech": "Der er for lidt tydelig tale i optagelsen: der skal være mindst 5 minutter."
   },
   "consent": {
     "title": "Cookies",
@@ -281,5 +282,18 @@
     "send": "Send",
     "sent": "Tak, vi har modtaget din besked. Svaret kommer til {email}.",
     "issuing": "Opretter…"
+  },
+  "training": {
+    "open": "Træn stemmen {name}",
+    "title": "Stemmetræning",
+    "experimental": "Eksperimentel",
+    "hint": "5 til 30 minutters tale fra samme person, ingen musik. MP3, WAV, M4A, OGG, FLAC eller WebM op til 95 MB.",
+    "start": "Start træningen",
+    "sending": "Uploader filen…",
+    "active": "Stemmen bliver trænet. Det tager cirka 20 minutter, og du kan lukke vinduet.",
+    "stop": "Stop træningen",
+    "completed": "Stemmen er trænet. Nye optagelser bruger den allerede.",
+    "trained": "Trænet",
+    "fileTooLarge": "Filen er større end 95 MB."
   }
 }

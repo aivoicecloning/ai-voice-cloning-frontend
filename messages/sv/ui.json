@@ -226,7 +226,8 @@
     "training_limit_reached": "Det finns inga röstträningar kvar i den här planen.",
     "training_in_progress": "Den här rösten tränas redan.",
     "training_unavailable": "Röstträning är tillfälligt otillgänglig.",
-    "training_failed": "Röstträningen misslyckades. Försök igen."
+    "training_failed": "Rösten kunde inte tränas. Försök igen senare.",
+    "not_enough_speech": "Det finns för lite tydligt tal i inspelningen: minst 5 minuter behövs."
   },
   "consent": {
     "title": "Kakor",
@@ -281,5 +282,18 @@
     "send": "Skicka",
     "sent": "Tack, vi har fått ditt meddelande. Svaret kommer till {email}.",
     "issuing": "Skapar…"
+  },
+  "training": {
+    "open": "Träna rösten {name}",
+    "title": "Röstträning",
+    "experimental": "Experimentell",
+    "hint": "5 till 30 minuters tal från samma person, ingen musik. MP3, WAV, M4A, OGG, FLAC eller WebM upp till 95 MB.",
+    "start": "Starta träningen",
+    "sending": "Laddar upp filen…",
+    "active": "Rösten tränas. Det tar ungefär 20 minuter och du kan stänga fönstret.",
+    "stop": "Stoppa träningen",
+    "completed": "Rösten är tränad. Nya inspelningar använder den redan.",
+    "trained": "Tränad",
+    "fileTooLarge": "Filen är större än 95 MB."
   }
 }

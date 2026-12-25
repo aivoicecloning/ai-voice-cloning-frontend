@@ -226,7 +226,8 @@
     "training_limit_reached": "Không còn lượt huấn luyện giọng nói nào trong gói này.",
     "training_in_progress": "Giọng nói này đang được huấn luyện rồi.",
     "training_unavailable": "Tính năng huấn luyện giọng nói tạm thời không khả dụng.",
-    "training_failed": "Huấn luyện giọng nói thất bại. Vui lòng thử lại."
+    "training_failed": "Không thể huấn luyện giọng nói. Vui lòng thử lại sau.",
+    "not_enough_speech": "Bản ghi có quá ít lời nói rõ ràng: cần ít nhất 5 phút."
   },
   "consent": {
     "title": "Cookie",
@@ -281,5 +282,18 @@
     "send": "Gửi",
     "sent": "Cảm ơn bạn, chúng tôi đã nhận được tin nhắn. Câu trả lời sẽ được gửi đến {email}.",
     "issuing": "Đang tạo…"
+  },
+  "training": {
+    "open": "Huấn luyện giọng {name}",
+    "title": "Huấn luyện giọng nói",
+    "experimental": "Thử nghiệm",
+    "hint": "Từ 5 đến 30 phút lời nói của cùng một người, không có nhạc. MP3, WAV, M4A, OGG, FLAC hoặc WebM, tối đa 95 MB.",
+    "start": "Bắt đầu huấn luyện",
+    "sending": "Đang tải tệp lên…",
+    "active": "Giọng nói đang được huấn luyện. Việc này mất khoảng 20 phút, bạn có thể đóng cửa sổ.",
+    "stop": "Dừng huấn luyện",
+    "completed": "Giọng nói đã được huấn luyện. Các bản ghi mới đã dùng giọng này.",
+    "trained": "Đã huấn luyện",
+    "fileTooLarge": "Tệp lớn hơn 95 MB."
   }
 }

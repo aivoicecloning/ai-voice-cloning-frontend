@@ -226,7 +226,8 @@
     "training_limit_reached": "In diesem Tarif sind keine Stimmentrainings mehr übrig.",
     "training_in_progress": "Diese Stimme wird bereits trainiert.",
     "training_unavailable": "Stimmentraining ist vorübergehend nicht verfügbar.",
-    "training_failed": "Das Stimmentraining ist fehlgeschlagen. Bitte versuche es erneut."
+    "training_failed": "Die Stimme konnte nicht trainiert werden. Bitte versuchen Sie es später erneut.",
+    "not_enough_speech": "Die Aufnahme enthält zu wenig klare Sprache: Mindestens 5 Minuten sind nötig."
   },
   "consent": {
     "title": "Cookies",
@@ -281,5 +282,18 @@
     "send": "Senden",
     "sent": "Danke, wir haben Ihre Nachricht erhalten. Die Antwort kommt an {email}.",
     "issuing": "Wird erstellt…"
+  },
+  "training": {
+    "open": "Stimme {name} trainieren",
+    "title": "Stimmtraining",
+    "experimental": "Experimentell",
+    "hint": "5 bis 30 Minuten Sprache derselben Person, keine Musik. MP3, WAV, M4A, OGG, FLAC oder WebM bis 95 MB.",
+    "start": "Training starten",
+    "sending": "Datei wird hochgeladen…",
+    "active": "Die Stimme wird trainiert. Das dauert etwa 20 Minuten, Sie können das Fenster schließen.",
+    "stop": "Training stoppen",
+    "completed": "Die Stimme ist trainiert. Neue Aufnahmen nutzen sie bereits.",
+    "trained": "Trainiert",
+    "fileTooLarge": "Die Datei ist größer als 95 MB."
   }
 }

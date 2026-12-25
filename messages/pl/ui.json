@@ -226,7 +226,8 @@
     "training_limit_reached": "W tym planie nie pozostały żadne treningi głosu.",
     "training_in_progress": "Ten głos jest już trenowany.",
     "training_unavailable": "Trening głosu jest chwilowo niedostępny.",
-    "training_failed": "Trening głosu nie powiódł się. Spróbuj ponownie."
+    "training_failed": "Nie udało się wytrenować głosu. Spróbuj ponownie później.",
+    "not_enough_speech": "W nagraniu jest za mało wyraźnej mowy: potrzeba co najmniej 5 minut."
   },
   "consent": {
     "title": "Pliki cookie",
@@ -281,5 +282,18 @@
     "send": "Wyślij",
     "sent": "Dziękujemy, otrzymaliśmy Twoją wiadomość. Odpowiedź przyjdzie na {email}.",
     "issuing": "Tworzenie…"
+  },
+  "training": {
+    "open": "Wytrenuj głos {name}",
+    "title": "Trening głosu",
+    "experimental": "Eksperymentalne",
+    "hint": "Od 5 do 30 minut mowy tej samej osoby, bez muzyki. MP3, WAV, M4A, OGG, FLAC lub WebM do 95 MB.",
+    "start": "Rozpocznij trening",
+    "sending": "Przesyłanie pliku…",
+    "active": "Trwa trening głosu. Zajmie to około 20 minut, możesz zamknąć okno.",
+    "stop": "Zatrzymaj trening",
+    "completed": "Głos jest wytrenowany. Nowe nagrania już z niego korzystają.",
+    "trained": "Wytrenowany",
+    "fileTooLarge": "Plik jest większy niż 95 MB."
   }
 }

@@ -18,6 +18,7 @@ import {
   recordingsOf,
   recordingsQuery,
   textsOf,
+  trainingQuery,
   voicesQuery,
   type ProjectKey,
 } from "./queries";
@@ -91,6 +92,27 @@ export const library = {
     await send(api.deleteVoice(id), VOICES);
     await edit<Voice[]>(VOICES, (voices) => without(voices, id));
   },
+  trainVoice: async (id: string, recording: File) => {
+    try {
+      await api.trainVoice(id, recording);
+    } finally {
+      // It could have been started on another device, or the answer to this order was lost.
+      await reload(trainingQuery(id).queryKey);
+    }
+  },
+  stopTraining: async (id: string) => {
+    try {
+      await api.stopTraining(id);
+    } finally {
+      // It could have finished meanwhile.
+      await reload(trainingQuery(id).queryKey);
+    }
+  },
+  /** Changes nothing on the server, which has finished the training itself. */
+  markTrained: (id: string) =>
+    patch<Voice[]>(VOICES, (voices) =>
+      voices.map((voice) => (voice.id === id ? { ...voice, isTrained: true } : voice)),
+    ),
 
   createProject: async (name: string) => {
     const created = await api.createProject(name);

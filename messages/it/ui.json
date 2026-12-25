@@ -226,7 +226,8 @@
     "training_limit_reached": "Non rimangono addestramenti vocali in questo piano.",
     "training_in_progress": "Questa voce è già in fase di addestramento.",
     "training_unavailable": "L’addestramento vocale è temporaneamente non disponibile.",
-    "training_failed": "L’addestramento della voce non è riuscito. Riprova."
+    "training_failed": "Non è stato possibile addestrare la voce. Riprova più tardi.",
+    "not_enough_speech": "Nella registrazione c’è troppo poco parlato chiaro: servono almeno 5 minuti."
   },
   "consent": {
     "title": "Cookie",
@@ -281,5 +282,18 @@
     "send": "Invia",
     "sent": "Grazie, abbiamo ricevuto il tuo messaggio. La risposta arriverà a {email}.",
     "issuing": "Creazione…"
+  },
+  "training": {
+    "open": "Addestra la voce {name}",
+    "title": "Addestramento della voce",
+    "experimental": "Sperimentale",
+    "hint": "Da 5 a 30 minuti di parlato della stessa persona, senza musica. MP3, WAV, M4A, OGG, FLAC o WebM fino a 95 MB.",
+    "start": "Avvia l’addestramento",
+    "sending": "Caricamento del file…",
+    "active": "La voce è in addestramento. Ci vogliono circa 20 minuti, puoi chiudere la finestra.",
+    "stop": "Interrompi l’addestramento",
+    "completed": "La voce è addestrata. Le nuove registrazioni la usano già.",
+    "trained": "Addestrata",
+    "fileTooLarge": "Il file supera i 95 MB."
   }
 }

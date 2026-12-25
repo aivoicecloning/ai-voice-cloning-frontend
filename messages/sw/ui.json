@@ -226,7 +226,8 @@
     "training_limit_reached": "Hakuna mafunzo ya sauti yaliyobaki katika mpango huu.",
     "training_in_progress": "Sauti hii tayari iko kwenye mafunzo.",
     "training_unavailable": "Mafunzo ya sauti hayapatikani kwa muda.",
-    "training_failed": "Mafunzo ya sauti yameshindikana. Jaribu tena."
+    "training_failed": "Sauti haikuweza kufunzwa. Tafadhali jaribu tena baadaye.",
+    "not_enough_speech": "Usemi ulio wazi kwenye rekodi ni mchache mno: zinahitajika angalau dakika 5."
   },
   "consent": {
     "title": "Vidakuzi",
@@ -281,5 +282,18 @@
     "send": "Tuma",
     "sent": "Asante, tumepokea ujumbe wako. Jibu litatumwa kwa {email}.",
     "issuing": "Inaundwa…"
+  },
+  "training": {
+    "open": "Funza sauti {name}",
+    "title": "Mafunzo ya sauti",
+    "experimental": "Ya majaribio",
+    "hint": "Dakika 5 hadi 30 za usemi wa mtu yuleyule, bila muziki. MP3, WAV, M4A, OGG, FLAC au WebM hadi MB 95.",
+    "start": "Anza mafunzo",
+    "sending": "Faili inapakiwa…",
+    "active": "Sauti inafunzwa. Huchukua takriban dakika 20, unaweza kufunga dirisha hili.",
+    "stop": "Simamisha mafunzo",
+    "completed": "Sauti imefunzwa. Rekodi mpya tayari zinaitumia.",
+    "trained": "Imefunzwa",
+    "fileTooLarge": "Faili ni kubwa kuliko MB 95."
   }
 }

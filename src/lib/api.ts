@@ -23,7 +23,25 @@ export type SignInMethod = "google" | "telegram";
 /** Google gives an access token to the window opened by our button and an ID token to its own offer. */
 export type SignInToken = { idToken: string } | { accessToken: string };
 
-export type Voice = { id: string; name: string; language: string; isPreset: boolean; isTrained: boolean };
+export type Voice = {
+  id: string;
+  name: string;
+  language: string;
+  isPreset: boolean;
+  /** An answer kept from before an update of the server does not have it. */
+  isTrained?: boolean;
+};
+
+/** How the voice learns from a long recording. */
+export type VoiceTraining = {
+  /** The person may start one now. */
+  isAllowed: boolean;
+  latest: {
+    status: "queued" | "running" | "completed" | "failed" | "cancelled";
+    errorCode: string | null;
+    createdAt: string;
+  } | null;
+};
 
 export type ApiKey = {
   id: string;
@@ -234,6 +252,15 @@ export const api = {
   getVoices: () => request<Voice[]>("GET", "voices"),
   createVoice: (voice: NewVoice) => request<Voice>("POST", "voices", toForm(voice)),
   deleteVoice: (id: string) => request<null>("DELETE", `voices/${id}`),
+  getTraining: (voiceId: string) => request<VoiceTraining>("GET", `voices/${voiceId}/training`),
+  /** Only with the consent of the speaker. */
+  trainVoice: (voiceId: string, recording: File) => {
+    const form = new FormData();
+    form.set("recording", recording);
+    form.set("consentConfirmed", "true");
+    return request<VoiceTraining["latest"]>("POST", `voices/${voiceId}/training`, form);
+  },
+  stopTraining: (voiceId: string) => request<null>("DELETE", `voices/${voiceId}/training`),
   sampleUrl: (id: string) => `/api/voices/${id}/sample`,
 
   getProjects: async () => {

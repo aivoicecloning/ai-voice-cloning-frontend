@@ -226,7 +226,8 @@
     "training_limit_reached": "Walang natitirang voice training sa planong ito.",
     "training_in_progress": "Ang boses na ito ay kasalukuyang nire-train na.",
     "training_unavailable": "Pansamantalang hindi available ang voice training.",
-    "training_failed": "Nabigo ang voice training. Subukan muli."
+    "training_failed": "Hindi nasanay ang boses. Pakisubukang muli mamaya.",
+    "not_enough_speech": "Masyadong kaunti ang malinaw na pagsasalita sa recording: kailangan ng hindi bababa sa 5 minuto."
   },
   "consent": {
     "title": "Cookies",
@@ -281,5 +282,18 @@
     "send": "Ipadala",
     "sent": "Salamat, natanggap namin ang mensahe mo. Darating ang sagot sa {email}.",
     "issuing": "Ginagawa…"
+  },
+  "training": {
+    "open": "Sanayin ang boses na {name}",
+    "title": "Pagsasanay ng boses",
+    "experimental": "Eksperimental",
+    "hint": "5 hanggang 30 minutong pagsasalita ng parehong tao, walang musika. MP3, WAV, M4A, OGG, FLAC, o WebM na hanggang 95 MB.",
+    "start": "Simulan ang pagsasanay",
+    "sending": "Ina-upload ang file…",
+    "active": "Sinasanay ang boses. Mga 20 minuto ito, puwede mong isara ang window.",
+    "stop": "Ihinto ang pagsasanay",
+    "completed": "Nasanay na ang boses. Ginagamit na ito ng mga bagong recording.",
+    "trained": "Nasanay na",
+    "fileTooLarge": "Mas malaki sa 95 MB ang file."
   }
 }
