@@ -169,7 +169,8 @@
       "voices": "내 목소리: {count, number}",
       "projects": "프로젝트: {count, number}",
       "activeJobs": "동시에 만드는 음성: {count, number}",
-      "severalTexts": "여러 텍스트를 한 번에 음성으로 만들기"
+      "severalTexts": "여러 텍스트를 한 번에 음성으로 만들기",
+      "trainings": "30일당 음성 학습: {count, number}"
     }
   },
   "admin": {
@@ -218,7 +219,14 @@
     "promo_not_allowed": "이 요금제에는 프로모션 코드를 쓸 수 없습니다.",
     "already_subscribed": "이미 구독 중입니다. 다른 구독을 고르려면 계정 메뉴에서 해지하세요.",
     "support_limit_reached": "오늘 메시지를 너무 많이 보냈습니다. 내일 다시 시도하세요.",
-    "image_invalid": "JPEG, PNG, WebP 이미지를 최대 5개, 각 10MB 이하로 첨부하세요."
+    "image_invalid": "JPEG, PNG, WebP 이미지를 최대 5개, 각 10MB 이하로 첨부하세요.",
+    "api_key_limit": "활성 API 키는 최대 10개까지 보유할 수 있습니다. 먼저 하나를 폐기하세요.",
+    "api_key_token_limit": "이 API 키의 토큰 한도를 모두 사용했습니다.",
+    "webhook_invalid": "쿼리 매개변수가 없는 포트 443의 HTTPS 웹훅 URL을 사용하세요.",
+    "training_limit_reached": "이 요금제에는 남은 음성 학습이 없습니다.",
+    "training_in_progress": "이 음성은 이미 학습 중입니다.",
+    "training_unavailable": "음성 학습을 일시적으로 사용할 수 없습니다.",
+    "training_failed": "음성 학습에 실패했습니다. 다시 시도하세요."
   },
   "consent": {
     "title": "쿠키",
@@ -234,12 +242,28 @@
     "issue": "키 만들기",
     "readonly": "읽기 전용",
     "allowCreate": "음성 업로드 및 내 토큰을 사용한 음성 생성 허용",
+    "permissions": "권한",
+    "createScope": "목소리 생성, 음성 생성, 음성 학습",
+    "libraryScope": "모든 프로젝트, 텍스트 및 녹음 읽기",
+    "manageScope": "라이브러리 개체 이름 바꾸기, 병합 및 삭제",
+    "tokenLimit": "토큰 한도(선택사항)",
+    "unlimited": "무제한",
+    "webhookUrl": "웹훅 URL(선택사항)",
+    "webhookHelp": "HTTPS만 사용하며 포트는 443입니다. 완료 및 실패 이벤트는 서명된 후 다시 시도됩니다.",
+    "usageUnlimited": "사용한 토큰: {used, number} · 음성 작업: {orders, number}",
+    "usageLimited": "사용한 토큰: {used, number}/{limit, number} · 음성 작업: {orders, number}",
+    "refunded": "반환됨: {count, number}",
+    "lastUsed": "마지막 사용: {date}",
+    "neverUsed": "한번도 사용하지 않음",
+    "webhook": "Webhook",
+    "webhookSecret": "웹훅 서명 비밀",
+    "saveKeyHelp": "지금 여기에 표시된 내용을 저장하세요. 한 번만 표시됩니다. 분실한 경우 이 키를 취소하고 다른 키를 만드세요.",
     "saveKey": "지금 저장하세요. 키는 한 번만 표시됩니다.",
     "copy": "복사",
     "copied": "복사됨",
     "revoke": "폐기",
     "revokeConfirm": "이 키를 즉시 폐기하시겠습니까?",
-    "developers": "API 키로 REST API 또는 MCP 클라이언트에 연결해 음성을 선택하고 텍스트를 음성으로 변환한 후 오디오를 다운로드하세요.",
+    "developers": "REST API 또는 MCP 클라이언트를 사용해 음성을 생성하고 음성을 학습시키며 권한이 제한된 API 키로 라이브러리를 관리하세요.",
     "connect": "연결 가이드",
     "subscriptions": "구독",
     "support": "고객지원",
@@ -255,6 +279,7 @@
     "imagesHint": "JPEG, PNG, WebP, 파일당 10MB, 최대 5개",
     "remove": "제거",
     "send": "보내기",
-    "sent": "감사합니다. 메시지를 받았습니다. 답변은 {email}로 보내 드립니다."
+    "sent": "감사합니다. 메시지를 받았습니다. 답변은 {email}로 보내 드립니다.",
+    "issuing": "만드는 중…"
   }
 }

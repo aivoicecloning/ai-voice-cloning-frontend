@@ -9,6 +9,7 @@ export function Features({ limits, isFree = false }: { limits: PlanLimits; isFre
     ...(isFree ? (["cloning", "readyVoices", "languages", "mp3"] as const) : (["allFree"] as const)).map((key) => t(key)),
     ...(["voices", "projects", "activeJobs"] as const).map((key) => t(key, { count: limits[key] })),
     ...(limits.severalTexts ? [t("severalTexts")] : []),
+    ...(limits.trainings ? [t("trainings", { count: limits.trainings })] : []),
   ];
 
   return (

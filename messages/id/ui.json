@@ -169,7 +169,8 @@
       "voices": "Suara Anda sendiri: {count, number}",
       "projects": "Proyek: {count, number}",
       "activeJobs": "Rekaman bersamaan: {count, number}",
-      "severalTexts": "Menyuarakan beberapa teks sekaligus"
+      "severalTexts": "Menyuarakan beberapa teks sekaligus",
+      "trainings": "Pelatihan suara per 30 hari: {count, number}"
     }
   },
   "admin": {
@@ -218,7 +219,14 @@
     "promo_not_allowed": "Kode promo tidak berlaku untuk paket ini.",
     "already_subscribed": "Anda sudah berlangganan. Batalkan di menu akun untuk memilih yang lain.",
     "support_limit_reached": "Anda sudah mengirim terlalu banyak pesan hari ini. Coba lagi besok.",
-    "image_invalid": "Lampirkan hingga 5 gambar JPEG, PNG, atau WebP, masing-masing maksimal 10 MB."
+    "image_invalid": "Lampirkan hingga 5 gambar JPEG, PNG, atau WebP, masing-masing maksimal 10 MB.",
+    "api_key_limit": "Anda dapat memiliki maksimal 10 kunci API aktif. Cabut salah satu terlebih dahulu.",
+    "api_key_token_limit": "Batas token kunci API ini telah habis.",
+    "webhook_invalid": "Gunakan URL webhook HTTPS pada port 443 tanpa parameter kueri.",
+    "training_limit_reached": "Tidak ada pelatihan suara yang tersisa dalam paket ini.",
+    "training_in_progress": "Suara ini sedang dilatih.",
+    "training_unavailable": "Pelatihan suara untuk sementara tidak tersedia.",
+    "training_failed": "Pelatihan suara gagal. Coba lagi."
   },
   "consent": {
     "title": "Kuki",
@@ -234,12 +242,28 @@
     "issue": "Buat kunci",
     "readonly": "Hanya baca",
     "allowCreate": "Izinkan unggahan suara dan pembuatan audio dengan token saya",
+    "permissions": "Izin",
+    "createScope": "Buat suara, ucapan, dan pelatihan suara",
+    "libraryScope": "Baca semua proyek, teks, dan rekaman",
+    "manageScope": "Ganti nama, gabungkan, dan hapus objek perpustakaan",
+    "tokenLimit": "Batas token (opsional)",
+    "unlimited": "Tidak terbatas",
+    "webhookUrl": "URL webhook (opsional)",
+    "webhookHelp": "Hanya HTTPS, port 443. Peristiwa penyelesaian dan kegagalan ditandatangani dan dicoba ulang.",
+    "usageUnlimited": "{used, number} token digunakan · {orders, number} tugas ucapan",
+    "usageLimited": "{used, number} dari {limit, number} token digunakan · {orders, number} tugas ucapan",
+    "refunded": "{count, number} dikembalikan",
+    "lastUsed": "Terakhir digunakan: {date}",
+    "neverUsed": "Tidak pernah digunakan",
+    "webhook": "Webhook",
+    "webhookSecret": "Rahasia penandatanganan webhook",
+    "saveKeyHelp": "Simpan apa yang ditampilkan di sini sekarang. Itu hanya ditampilkan sekali; jika hilang, cabut kunci ini dan buat yang lain.",
     "saveKey": "Simpan kunci sekarang. Kunci hanya ditampilkan sekali.",
     "copy": "Salin",
     "copied": "Disalin",
     "revoke": "Cabut",
     "revokeConfirm": "Cabut kunci ini sekarang?",
-    "developers": "Gunakan kunci API dengan REST API atau klien MCP untuk memilih suara, membuat ucapan, dan mengunduh audio.",
+    "developers": "Gunakan REST API atau klien MCP untuk membuat ucapan, melatih suara, dan mengelola perpustakaan dengan kunci API dengan izin terbatas.",
     "connect": "Panduan koneksi",
     "subscriptions": "Langganan",
     "support": "Dukungan",
@@ -255,6 +279,7 @@
     "imagesHint": "JPEG, PNG, atau WebP, hingga 5 file masing-masing 10 MB",
     "remove": "Hapus",
     "send": "Kirim",
-    "sent": "Terima kasih, pesan Anda sudah kami terima. Balasan akan dikirim ke {email}."
+    "sent": "Terima kasih, pesan Anda sudah kami terima. Balasan akan dikirim ke {email}.",
+    "issuing": "Membuat…"
   }
 }

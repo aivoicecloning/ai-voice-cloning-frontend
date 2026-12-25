@@ -169,7 +169,8 @@
       "voices": "Vos propres voix : {count, number}",
       "projects": "Projets : {count, number}",
       "activeJobs": "Enregistrements en même temps : {count, number}",
-      "severalTexts": "Lecture de plusieurs textes à la fois"
+      "severalTexts": "Lecture de plusieurs textes à la fois",
+      "trainings": "Entraînements vocaux par 30 jours : {count, number}"
     }
   },
   "admin": {
@@ -218,7 +219,14 @@
     "promo_not_allowed": "Les codes promo ne s’appliquent pas à cette offre.",
     "already_subscribed": "Vous avez déjà un abonnement. Résiliez-le dans le menu du compte pour en choisir un autre.",
     "support_limit_reached": "Vous avez envoyé trop de messages aujourd’hui. Réessayez demain.",
-    "image_invalid": "Joignez jusqu’à 5 images JPEG, PNG ou WebP de 10 Mo maximum chacune."
+    "image_invalid": "Joignez jusqu’à 5 images JPEG, PNG ou WebP de 10 Mo maximum chacune.",
+    "api_key_limit": "Vous pouvez avoir au maximum 10 clés API actives. Révoquez-en une d’abord.",
+    "api_key_token_limit": "La limite de jetons de cette clé API est épuisée.",
+    "webhook_invalid": "Utilisez une URL de webhook HTTPS sur le port 443 sans paramètres de requête.",
+    "training_limit_reached": "Il ne reste plus d’entraînements vocaux dans cette offre.",
+    "training_in_progress": "Cette voix est déjà en cours d’entraînement.",
+    "training_unavailable": "L’entraînement vocal est temporairement indisponible.",
+    "training_failed": "L’entraînement de la voix a échoué. Réessayez."
   },
   "consent": {
     "title": "Cookies",
@@ -234,12 +242,28 @@
     "issue": "Créer une clé",
     "readonly": "Lecture seule",
     "allowCreate": "Autoriser l’ajout de voix et la synthèse avec mes jetons",
+    "permissions": "Autorisations",
+    "createScope": "Créer des voix, de la synthèse vocale et des entraînements vocaux",
+    "libraryScope": "Lire tous les projets, textes et enregistrements",
+    "manageScope": "Renommer, fusionner et supprimer des objets de bibliothèque",
+    "tokenLimit": "Limite de jetons (facultatif)",
+    "unlimited": "Illimité",
+    "webhookUrl": "URL du webhook (facultatif)",
+    "webhookHelp": "HTTPS uniquement, port 443. Les événements d’achèvement et d’échec sont signés et font l’objet de nouvelles tentatives.",
+    "usageUnlimited": "{used, number} jetons utilisés · {orders, number} tâches de synthèse",
+    "usageLimited": "{used, number} jetons utilisés sur {limit, number} · {orders, number} tâches de synthèse",
+    "refunded": "{count, number} remboursés",
+    "lastUsed": "Dernière utilisation : {date}",
+    "neverUsed": "Jamais utilisé",
+    "webhook": "Webhook",
+    "webhookSecret": "Secret de signature du webhook",
+    "saveKeyHelp": "Enregistrez ce qui est affiché ici maintenant. Il n'est affiché qu'une seule fois ; si elle est perdue, révoquez cette clé et créez-en une autre.",
     "saveKey": "Enregistrez cette clé maintenant. Elle ne sera affichée qu’une fois.",
     "copy": "Copier",
     "copied": "Copié",
     "revoke": "Révoquer",
     "revokeConfirm": "Révoquer cette clé immédiatement ?",
-    "developers": "Utilisez une clé API avec l’API REST ou un client MCP pour choisir une voix, générer la parole et télécharger le fichier audio.",
+    "developers": "Utilisez l’API REST ou un client MCP pour générer de la voix, entraîner des voix et gérer la bibliothèque avec des clés API à autorisations limitées.",
     "connect": "Guide de connexion",
     "subscriptions": "Abonnements",
     "support": "Assistance",
@@ -255,6 +279,7 @@
     "imagesHint": "JPEG, PNG ou WebP, jusqu’à 5 fichiers de 10 Mo chacun",
     "remove": "Retirer",
     "send": "Envoyer",
-    "sent": "Merci, nous avons bien reçu votre message. La réponse arrivera à {email}."
+    "sent": "Merci, nous avons bien reçu votre message. La réponse arrivera à {email}.",
+    "issuing": "Création…"
   }
 }

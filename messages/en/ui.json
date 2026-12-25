@@ -169,7 +169,8 @@
       "voices": "Your own voices: {count, number}",
       "projects": "Projects: {count, number}",
       "activeJobs": "Simultaneous recordings: {count, number}",
-      "severalTexts": "Voicing several texts at once"
+      "severalTexts": "Voicing several texts at once",
+      "trainings": "Voice trainings per 30 days: {count, number}"
     }
   },
   "admin": {
@@ -218,7 +219,14 @@
     "promo_not_allowed": "Promo codes do not work for this plan.",
     "already_subscribed": "You already have a subscription. Cancel it in the account menu to choose another one.",
     "support_limit_reached": "You have sent too many messages today. Please try again tomorrow.",
-    "image_invalid": "Attach up to 5 images in JPEG, PNG or WebP, 10 MB each at most."
+    "image_invalid": "Attach up to 5 images in JPEG, PNG or WebP, 10 MB each at most.",
+    "api_key_limit": "You can have at most 10 active API keys. Revoke one first.",
+    "api_key_token_limit": "The token limit of this API key is used up.",
+    "webhook_invalid": "Use an HTTPS webhook URL on port 443 without query parameters.",
+    "training_limit_reached": "No voice trainings are left in this plan.",
+    "training_in_progress": "This voice is already being trained.",
+    "training_unavailable": "Voice training is temporarily unavailable.",
+    "training_failed": "The voice training failed. Please try again."
   },
   "consent": {
     "title": "Cookies",
@@ -234,12 +242,28 @@
     "issue": "Create key",
     "readonly": "Read only",
     "allowCreate": "Allow voice uploads and speech generation using my tokens",
+    "permissions": "Permissions",
+    "createScope": "Create voices, speech and voice training",
+    "libraryScope": "Read all projects, texts and recordings",
+    "manageScope": "Rename, merge and delete library objects",
+    "tokenLimit": "Token limit (optional)",
+    "unlimited": "Unlimited",
+    "webhookUrl": "Webhook URL (optional)",
+    "webhookHelp": "HTTPS only, port 443. Completion and failure events are signed and retried.",
+    "usageUnlimited": "{used, number} tokens used · {orders, number} speech jobs",
+    "usageLimited": "{used, number} of {limit, number} tokens used · {orders, number} speech jobs",
+    "refunded": "{count, number} refunded",
+    "lastUsed": "Last used {date}",
+    "neverUsed": "Never used",
+    "webhook": "Webhook",
+    "webhookSecret": "Webhook signing secret",
+    "saveKeyHelp": "Save what is shown here now. It is shown only once; if it is lost, revoke this key and create another.",
     "saveKey": "Save this key now. It is shown only once.",
     "copy": "Copy",
     "copied": "Copied",
     "revoke": "Revoke",
     "revokeConfirm": "Revoke this key immediately?",
-    "developers": "Use the REST API or an MCP client to list voices, generate speech and download audio with an API key.",
+    "developers": "Use the REST API or an MCP client to create speech, train voices and manage the library with scoped API keys.",
     "connect": "Connection guide",
     "subscriptions": "Subscriptions",
     "support": "Support",
@@ -255,6 +279,7 @@
     "imagesHint": "JPEG, PNG or WebP, up to 5 files of 10 MB each",
     "remove": "Remove",
     "send": "Send",
-    "sent": "Thank you, we have received your message. The answer will come to {email}."
+    "sent": "Thank you, we have received your message. The answer will come to {email}.",
+    "issuing": "Creating…"
   }
 }

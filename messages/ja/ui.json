@@ -169,7 +169,8 @@
       "voices": "自分の声: {count, number}",
       "projects": "プロジェクト: {count, number}",
       "activeJobs": "同時に作成できる音声: {count, number}",
-      "severalTexts": "複数のテキストをまとめて音声化"
+      "severalTexts": "複数のテキストをまとめて音声化",
+      "trainings": "30日ごとの音声トレーニング: {count, number}"
     }
   },
   "admin": {
@@ -218,7 +219,14 @@
     "promo_not_allowed": "このプランではプロモコードを使えません。",
     "already_subscribed": "すでに定期購入中です。別のプランを選ぶには、アカウントメニューで解約してください。",
     "support_limit_reached": "今日は送信できる件数を超えました。明日もう一度お試しください。",
-    "image_invalid": "JPEG、PNG、WebP の画像を 5 枚まで、1 枚 10 MB 以内で添付してください。"
+    "image_invalid": "JPEG、PNG、WebP の画像を 5 枚まで、1 枚 10 MB 以内で添付してください。",
+    "api_key_limit": "アクティブな API キーは最大 10 個までです。先に 1 つを無効にしてください。",
+    "api_key_token_limit": "この API キーのトークン上限を使い果たしました。",
+    "webhook_invalid": "クエリパラメータのない、ポート 443 の HTTPS webhook URL を使用してください。",
+    "training_limit_reached": "このプランでは音声トレーニングの残り回数がありません。",
+    "training_in_progress": "この音声はすでにトレーニング中です。",
+    "training_unavailable": "音声トレーニングは一時的に利用できません。",
+    "training_failed": "音声トレーニングに失敗しました。もう一度お試しください。"
   },
   "consent": {
     "title": "Cookie",
@@ -234,12 +242,28 @@
     "issue": "キーを作成",
     "readonly": "読み取り専用",
     "allowCreate": "音声のアップロードと自分のトークンを使った音声生成を許可する",
+    "permissions": "権限",
+    "createScope": "音声の作成、音声生成、音声トレーニング",
+    "libraryScope": "すべてのプロジェクト、テキスト、録音を読む",
+    "manageScope": "ライブラリオブジェクトの名前変更、マージ、削除",
+    "tokenLimit": "トークン制限 (オプション)",
+    "unlimited": "無制限",
+    "webhookUrl": "Webhook URL (オプション)",
+    "webhookHelp": "HTTPS のみ、ポート 443。完了イベントと失敗イベントは署名され、再試行されます。",
+    "usageUnlimited": "使用済みトークン: {used, number} · 音声ジョブ: {orders, number}",
+    "usageLimited": "使用済みトークン: {used, number}/{limit, number} · 音声ジョブ: {orders, number}",
+    "refunded": "払い戻し済み: {count, number}",
+    "lastUsed": "最終使用: {date}",
+    "neverUsed": "一度も使用されていない",
+    "webhook": "Webhook",
+    "webhookSecret": "Webhook署名の秘密",
+    "saveKeyHelp": "ここに表示されている内容を今すぐ保存してください。これは 1 回だけ表示されます。紛失した場合は、このキーを取り消して別のキーを作成してください。",
     "saveKey": "今すぐキーを保存してください。表示されるのは一度だけです。",
     "copy": "コピー",
     "copied": "コピーしました",
     "revoke": "無効にする",
     "revokeConfirm": "このキーを今すぐ無効にしますか？",
-    "developers": "API キーを使って REST API または MCP クライアントから音声を選択し、テキストを読み上げて音声ファイルをダウンロードできます。",
+    "developers": "REST API または MCP クライアントを使用して、音声を生成し、音声をトレーニングし、権限を限定した API キーでライブラリを管理します。",
     "connect": "接続ガイド",
     "subscriptions": "定期購入",
     "support": "サポート",
@@ -255,6 +279,7 @@
     "imagesHint": "JPEG、PNG、WebP、1 ファイル 10 MB まで、最大 5 個",
     "remove": "取り除く",
     "send": "送信",
-    "sent": "ありがとうございます。メッセージを受け取りました。返信は {email} に届きます。"
+    "sent": "ありがとうございます。メッセージを受け取りました。返信は {email} に届きます。",
+    "issuing": "作成中…"
   }
 }

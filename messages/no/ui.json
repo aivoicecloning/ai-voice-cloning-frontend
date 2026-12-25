@@ -169,7 +169,8 @@
       "voices": "Egne stemmer: {count, number}",
       "projects": "Prosjekter: {count, number}",
       "activeJobs": "Opptak samtidig: {count, number}",
-      "severalTexts": "Innlesing av flere tekster på én gang"
+      "severalTexts": "Innlesing av flere tekster på én gang",
+      "trainings": "Stemmetreninger per 30 dager: {count, number}"
     }
   },
   "admin": {
@@ -218,7 +219,14 @@
     "promo_not_allowed": "Rabattkoder gjelder ikke for denne planen.",
     "already_subscribed": "Du har allerede et abonnement. Si det opp i kontomenyen for å velge et annet.",
     "support_limit_reached": "Du har sendt for mange meldinger i dag. Prøv igjen i morgen.",
-    "image_invalid": "Legg ved opptil 5 bilder i JPEG, PNG eller WebP på høyst 10 MB hver."
+    "image_invalid": "Legg ved opptil 5 bilder i JPEG, PNG eller WebP på høyst 10 MB hver.",
+    "api_key_limit": "Du kan ha maksimalt 10 aktive API-nøkler. Trekk tilbake én først.",
+    "api_key_token_limit": "Tokengrensen for denne API-nøkkelen er brukt opp.",
+    "webhook_invalid": "Bruk en HTTPS-webhook-URL på port 443 uten spørringsparametere.",
+    "training_limit_reached": "Det er ingen stemmetreninger igjen i denne planen.",
+    "training_in_progress": "Denne stemmen trenes allerede.",
+    "training_unavailable": "Stemmetrening er midlertidig utilgjengelig.",
+    "training_failed": "Stemmetreningen mislyktes. Prøv igjen."
   },
   "consent": {
     "title": "Informasjonskapsler",
@@ -234,12 +242,28 @@
     "issue": "Opprett nøkkel",
     "readonly": "Kun lesing",
     "allowCreate": "Tillat opplasting av stemmer og tale med mine tokens",
+    "permissions": "Tillatelser",
+    "createScope": "Lag stemmer, tale og stemmetrening",
+    "libraryScope": "Les alle prosjekter, tekster og opptak",
+    "manageScope": "Gi nytt navn, slå sammen og slett bibliotekobjekter",
+    "tokenLimit": "Tokengrense (valgfritt)",
+    "unlimited": "Ubegrenset",
+    "webhookUrl": "Webhook URL (valgfritt)",
+    "webhookHelp": "Kun HTTPS, port 443. Hendelser om fullføring og feil signeres og prøves på nytt.",
+    "usageUnlimited": "{used, number} tokens brukt · {orders, number} talejobber",
+    "usageLimited": "{used, number} av {limit, number} tokens brukt · {orders, number} talejobber",
+    "refunded": "{count, number} refundert",
+    "lastUsed": "Sist brukt: {date}",
+    "neverUsed": "Aldri brukt",
+    "webhook": "Webhook",
+    "webhookSecret": "Webhook-signeringshemmelighet",
+    "saveKeyHelp": "Lagre det som vises her nå. Det vises bare én gang; hvis den går tapt, tilbakekall denne nøkkelen og opprette en annen.",
     "saveKey": "Lagre nøkkelen nå. Den vises bare én gang.",
     "copy": "Kopier",
     "copied": "Kopiert",
     "revoke": "Tilbakekall",
     "revokeConfirm": "Tilbakekalle denne nøkkelen nå?",
-    "developers": "Bruk en API-nøkkel med REST API eller en MCP-klient for å velge stemmer, lage tale og laste ned lyd.",
+    "developers": "Bruk REST-API-en eller en MCP-klient til å lage tale, trene stemmer og administrere biblioteket med API-nøkler med begrensede rettigheter.",
     "connect": "Tilkoblingsveiledning",
     "subscriptions": "Abonnementer",
     "support": "Support",
@@ -255,6 +279,7 @@
     "imagesHint": "JPEG, PNG eller WebP, opptil 5 filer på 10 MB hver",
     "remove": "Fjern",
     "send": "Send",
-    "sent": "Takk, vi har mottatt meldingen din. Svaret kommer til {email}."
+    "sent": "Takk, vi har mottatt meldingen din. Svaret kommer til {email}.",
+    "issuing": "Oppretter…"
   }
 }

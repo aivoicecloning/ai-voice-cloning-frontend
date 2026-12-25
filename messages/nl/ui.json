@@ -169,7 +169,8 @@
       "voices": "Eigen stemmen: {count, number}",
       "projects": "Projecten: {count, number}",
       "activeJobs": "Opnames tegelijk: {count, number}",
-      "severalTexts": "Meerdere teksten tegelijk laten voorlezen"
+      "severalTexts": "Meerdere teksten tegelijk laten voorlezen",
+      "trainings": "Stemtrainingen per 30 dagen: {count, number}"
     }
   },
   "admin": {
@@ -218,7 +219,14 @@
     "promo_not_allowed": "Kortingscodes werken niet voor deze keuze.",
     "already_subscribed": "Je hebt al een abonnement. Zeg het op in het accountmenu om een ander te kiezen.",
     "support_limit_reached": "Je hebt vandaag te veel berichten gestuurd. Probeer het morgen opnieuw.",
-    "image_invalid": "Voeg maximaal 5 afbeeldingen toe in JPEG, PNG of WebP, elk hooguit 10 MB."
+    "image_invalid": "Voeg maximaal 5 afbeeldingen toe in JPEG, PNG of WebP, elk hooguit 10 MB.",
+    "api_key_limit": "Je kunt maximaal 10 actieve API-sleutels hebben. Trek er eerst een in.",
+    "api_key_token_limit": "De tokenlimiet van deze API-sleutel is opgebruikt.",
+    "webhook_invalid": "Gebruik een HTTPS-webhook-URL op poort 443 zonder queryparameters.",
+    "training_limit_reached": "Er zijn geen stemtrainingen meer over in dit abonnement.",
+    "training_in_progress": "Deze stem wordt al getraind.",
+    "training_unavailable": "Stemtraining is tijdelijk niet beschikbaar.",
+    "training_failed": "De stemtraining is mislukt. Probeer het opnieuw."
   },
   "consent": {
     "title": "Cookies",
@@ -234,12 +242,28 @@
     "issue": "Sleutel maken",
     "readonly": "Alleen lezen",
     "allowCreate": "Stemmen uploaden en spraak maken met mijn tokens toestaan",
+    "permissions": "Machtigingen",
+    "createScope": "Stemmen, spraak en stemtraining maken",
+    "libraryScope": "Lees alle projecten, teksten en opnames",
+    "manageScope": "Bibliotheekobjecten hernoemen, samenvoegen en verwijderen",
+    "tokenLimit": "Tokenlimiet (optioneel)",
+    "unlimited": "Onbeperkt",
+    "webhookUrl": "Webhook-URL (optioneel)",
+    "webhookHelp": "Alleen HTTPS, poort 443. Gebeurtenissen over voltooiing en fouten worden ondertekend en opnieuw geprobeerd.",
+    "usageUnlimited": "{used, number} tokens gebruikt · {orders, number} spraaktaken",
+    "usageLimited": "{used, number} van {limit, number} tokens gebruikt · {orders, number} spraaktaken",
+    "refunded": "{count, number} terugbetaald",
+    "lastUsed": "Laatst gebruikt: {date}",
+    "neverUsed": "Nooit gebruikt",
+    "webhook": "Webhook",
+    "webhookSecret": "Webhook-ondertekeningsgeheim",
+    "saveKeyHelp": "Bewaar nu wat hier wordt weergegeven. Het wordt slechts één keer getoond; als deze verloren gaat, trekt u deze sleutel in en maakt u een nieuwe.",
     "saveKey": "Bewaar deze sleutel nu. Je ziet hem maar één keer.",
     "copy": "Kopiëren",
     "copied": "Gekopieerd",
     "revoke": "Intrekken",
     "revokeConfirm": "Deze sleutel direct intrekken?",
-    "developers": "Gebruik een API-sleutel met de REST-API of een MCP-client om stemmen te kiezen, spraak te maken en audio te downloaden.",
+    "developers": "Gebruik de REST API of een MCP-client om spraak te maken, stemmen te trainen en de bibliotheek te beheren met API-sleutels met beperkte rechten.",
     "connect": "Verbinding maken",
     "subscriptions": "Abonnementen",
     "support": "Support",
@@ -255,6 +279,7 @@
     "imagesHint": "JPEG, PNG of WebP, maximaal 5 bestanden van 10 MB",
     "remove": "Verwijderen",
     "send": "Versturen",
-    "sent": "Bedankt, we hebben je bericht ontvangen. Het antwoord komt op {email}."
+    "sent": "Bedankt, we hebben je bericht ontvangen. Het antwoord komt op {email}.",
+    "issuing": "Aanmaken…"
   }
 }

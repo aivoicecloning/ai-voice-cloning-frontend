@@ -169,7 +169,8 @@
       "voices": "Egna röster: {count, number}",
       "projects": "Projekt: {count, number}",
       "activeJobs": "Inspelningar samtidigt: {count, number}",
-      "severalTexts": "Inläsning av flera texter på en gång"
+      "severalTexts": "Inläsning av flera texter på en gång",
+      "trainings": "Röstträningar per 30 dagar: {count, number}"
     }
   },
   "admin": {
@@ -218,7 +219,14 @@
     "promo_not_allowed": "Rabattkoder gäller inte för den här planen.",
     "already_subscribed": "Du har redan ett abonnemang. Säg upp det i kontomenyn för att välja ett annat.",
     "support_limit_reached": "Du har skickat för många meddelanden i dag. Försök igen i morgon.",
-    "image_invalid": "Bifoga upp till 5 bilder i JPEG, PNG eller WebP på högst 10 MB vardera."
+    "image_invalid": "Bifoga upp till 5 bilder i JPEG, PNG eller WebP på högst 10 MB vardera.",
+    "api_key_limit": "Du kan ha högst 10 aktiva API-nycklar. Återkalla en först.",
+    "api_key_token_limit": "Tokengränsen för den här API-nyckeln är förbrukad.",
+    "webhook_invalid": "Använd en HTTPS-webhook-URL på port 443 utan frågeparametrar.",
+    "training_limit_reached": "Det finns inga röstträningar kvar i den här planen.",
+    "training_in_progress": "Den här rösten tränas redan.",
+    "training_unavailable": "Röstträning är tillfälligt otillgänglig.",
+    "training_failed": "Röstträningen misslyckades. Försök igen."
   },
   "consent": {
     "title": "Kakor",
@@ -234,12 +242,28 @@
     "issue": "Skapa nyckel",
     "readonly": "Endast läsning",
     "allowCreate": "Tillåt uppladdning av röster och talgenerering med mina tokens",
+    "permissions": "Behörigheter",
+    "createScope": "Skapa röster, tal och röstträning",
+    "libraryScope": "Läs alla projekt, texter och inspelningar",
+    "manageScope": "Byt namn på, slå samman och ta bort biblioteksobjekt",
+    "tokenLimit": "Tokengräns (valfritt)",
+    "unlimited": "Obegränsad",
+    "webhookUrl": "Webhook URL (valfritt)",
+    "webhookHelp": "Endast HTTPS, port 443. Händelser om slutförande och fel signeras och skickas igen.",
+    "usageUnlimited": "{used, number} tokens använda · {orders, number} taljobb",
+    "usageLimited": "{used, number} av {limit, number} tokens använda · {orders, number} taljobb",
+    "refunded": "{count, number} återbetalade",
+    "lastUsed": "Senast använd: {date}",
+    "neverUsed": "Aldrig använd",
+    "webhook": "Webhook",
+    "webhookSecret": "Webhook-signeringshemlighet",
+    "saveKeyHelp": "Spara det som visas här nu. Det visas bara en gång; om den försvinner, återkalla denna nyckel och skapa en annan.",
     "saveKey": "Spara nyckeln nu. Den visas bara en gång.",
     "copy": "Kopiera",
     "copied": "Kopierad",
     "revoke": "Återkalla",
     "revokeConfirm": "Återkalla nyckeln direkt?",
-    "developers": "Använd en API-nyckel med REST API eller en MCP-klient för att välja röster, skapa tal och ladda ner ljud.",
+    "developers": "Använd REST-API:et eller en MCP-klient för att skapa tal, träna röster och hantera biblioteket med API-nycklar med begränsade behörigheter.",
     "connect": "Anslutningsguide",
     "subscriptions": "Abonnemang",
     "support": "Support",
@@ -255,6 +279,7 @@
     "imagesHint": "JPEG, PNG eller WebP, upp till 5 filer på 10 MB vardera",
     "remove": "Ta bort",
     "send": "Skicka",
-    "sent": "Tack, vi har fått ditt meddelande. Svaret kommer till {email}."
+    "sent": "Tack, vi har fått ditt meddelande. Svaret kommer till {email}.",
+    "issuing": "Skapar…"
   }
 }

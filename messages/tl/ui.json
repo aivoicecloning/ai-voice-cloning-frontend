@@ -169,7 +169,8 @@
       "voices": "Sarili mong mga boses: {count, number}",
       "projects": "Mga proyekto: {count, number}",
       "activeJobs": "Sabay-sabay na recording: {count, number}",
-      "severalTexts": "Pagbigkas ng ilang teksto nang sabay"
+      "severalTexts": "Pagbigkas ng ilang teksto nang sabay",
+      "trainings": "Mga voice training bawat 30 araw: {count, number}"
     }
   },
   "admin": {
@@ -218,7 +219,14 @@
     "promo_not_allowed": "Hindi gumagana ang mga promo code sa planong ito.",
     "already_subscribed": "May subscription ka na. Kanselahin ito sa menu ng account para pumili ng iba.",
     "support_limit_reached": "Masyadong marami ka nang naipadalang mensahe ngayon. Subukan ulit bukas.",
-    "image_invalid": "Mag-attach ng hanggang 5 larawang JPEG, PNG o WebP na hindi hihigit sa 10 MB bawat isa."
+    "image_invalid": "Mag-attach ng hanggang 5 larawang JPEG, PNG o WebP na hindi hihigit sa 10 MB bawat isa.",
+    "api_key_limit": "Maaari kang magkaroon ng hanggang 10 aktibong API key. Bawiin muna ang isa.",
+    "api_key_token_limit": "Naubos na ang token limit ng API key na ito.",
+    "webhook_invalid": "Gumamit ng HTTPS webhook URL sa port 443 nang walang query parameter.",
+    "training_limit_reached": "Walang natitirang voice training sa planong ito.",
+    "training_in_progress": "Ang boses na ito ay kasalukuyang nire-train na.",
+    "training_unavailable": "Pansamantalang hindi available ang voice training.",
+    "training_failed": "Nabigo ang voice training. Subukan muli."
   },
   "consent": {
     "title": "Cookies",
@@ -234,12 +242,28 @@
     "issue": "Gumawa ng key",
     "readonly": "Pagbasa lang",
     "allowCreate": "Payagan ang pag-upload ng boses at paglikha ng audio gamit ang mga token ko",
+    "permissions": "Mga Pahintulot",
+    "createScope": "Lumikha ng mga boses, pagsasalita at pagsasanay sa boses",
+    "libraryScope": "Basahin ang lahat ng mga proyekto, mga teksto at mga pag-record",
+    "manageScope": "Palitan ang pangalan, pagsamahin at tanggalin ang mga bagay sa library",
+    "tokenLimit": "Limitasyon ng token (opsyonal)",
+    "unlimited": "Walang limitasyon",
+    "webhookUrl": "URL ng Webhook (opsyonal)",
+    "webhookHelp": "HTTPS lang, port 443. Ang mga event ng pagkumpleto at kabiguan ay naka-sign at sinusubukang muli.",
+    "usageUnlimited": "{used, number} token ang nagamit · {orders, number} trabaho ng speech",
+    "usageLimited": "{used, number} sa {limit, number} token ang nagamit · {orders, number} trabaho ng speech",
+    "refunded": "{count, number} ang na-refund",
+    "lastUsed": "Huling ginamit: {date}",
+    "neverUsed": "Hindi kailanman ginamit",
+    "webhook": "Webhook",
+    "webhookSecret": "Lihim sa pagpirma sa webhook",
+    "saveKeyHelp": "I-save ang ipinapakita dito ngayon. Ito ay ipinapakita nang isang beses lamang; kung nawala ito, bawiin ang key na ito at lumikha ng isa pa.",
     "saveKey": "I-save na ang key. Isang beses lang ito ipapakita.",
     "copy": "Kopyahin",
     "copied": "Nakopya",
     "revoke": "Bawiin",
     "revokeConfirm": "Bawiin agad ang key na ito?",
-    "developers": "Gamitin ang API key sa REST API o MCP client para pumili ng mga boses, gawing pagsasalita ang teksto at mag-download ng audio.",
+    "developers": "Gamitin ang REST API o MCP client para gumawa ng speech, mag-train ng mga boses, at pamahalaan ang library gamit ang mga API key na may limitadong pahintulot.",
     "connect": "Gabay sa pagkonekta",
     "subscriptions": "Mga subscription",
     "support": "Support",
@@ -255,6 +279,7 @@
     "imagesHint": "JPEG, PNG o WebP, hanggang 5 file na tig-10 MB",
     "remove": "Alisin",
     "send": "Ipadala",
-    "sent": "Salamat, natanggap namin ang mensahe mo. Darating ang sagot sa {email}."
+    "sent": "Salamat, natanggap namin ang mensahe mo. Darating ang sagot sa {email}.",
+    "issuing": "Ginagawa…"
   }
 }

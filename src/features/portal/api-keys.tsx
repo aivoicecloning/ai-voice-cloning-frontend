@@ -2,149 +2,307 @@
 
 import { useQuery } from "@tanstack/react-query";
 import { useFormatter, useTranslations } from "next-intl";
-import { useRef, useState, type FormEvent } from "react";
+import { useState, type FormEvent } from "react";
 import { Dialog } from "@/components/dialog";
-import { card, field, primaryButton, secondaryButton } from "@/components/styles";
-import { Link } from "@/i18n/navigation";
+import { field, primaryButton, secondaryButton } from "@/components/styles";
 import { api, type ApiKey } from "@/lib/api";
 import { OWN } from "@/lib/queries";
 import { useErrorText } from "@/lib/use-error-text";
 
-function Secret({ value, onClose }: { value: string; onClose: () => void }) {
-  const t = useTranslations("portal");
-  const [copied, setCopied] = useState(false);
-  const input = useRef<HTMLTextAreaElement>(null);
+type IssuedKey = Awaited<ReturnType<typeof api.issueKey>>;
 
-  async function copy() {
-    input.current?.select();
-    try {
-      await navigator.clipboard.writeText(value);
-      setCopied(true);
-    } catch {
-      // The selected key can still be copied manually when clipboard permission is denied.
-      input.current?.focus();
-    }
-  }
+type KeyDraft = {
+  name: string;
+  canCreate: boolean;
+  canReadLibrary: boolean;
+  canManage: boolean;
+  tokenLimit: string;
+  webhookUrl: string;
+};
 
+const EMPTY_DRAFT: KeyDraft = {
+  name: "",
+  canCreate: false,
+  canReadLibrary: false,
+  canManage: false,
+  tokenLimit: "",
+  webhookUrl: "",
+};
+
+const checkbox = "size-4 shrink-0 accent-accent";
+const badge = "rounded-full bg-accent-soft px-2.5 py-1 text-xs font-medium";
+
+function CopyButton({
+  text,
+  copyLabel,
+  copiedLabel,
+  copied,
+  onCopy,
+}: {
+  text: string;
+  copyLabel: string;
+  copiedLabel: string;
+  copied: boolean;
+  onCopy: () => void;
+}) {
   return (
-    <Dialog title={t("keys")} className="w-[min(30rem,94vw)]" onClose={onClose}>
-      <label className="my-5 grid gap-3">
-        {t("saveKey")}
-        <textarea
-          readOnly dir="ltr" autoComplete="off" spellCheck={false} ref={input} value={value}
-          className={`${field} min-h-28 resize-none break-all py-3 font-mono text-sm`}
-          onFocus={(event) => event.currentTarget.select()}
-        />
-      </label>
-      <button type="button" className={primaryButton} onClick={() => void copy()}>
-        {t(copied ? "copied" : "copy")}
-      </button>
-    </Dialog>
+    <button
+      type="button"
+      className={secondaryButton}
+      onClick={() => {
+        void navigator.clipboard.writeText(text);
+        onCopy();
+      }}
+    >
+      {copied ? copiedLabel : copyLabel}
+    </button>
   );
 }
 
+/** Keys for scripts and MCP clients. They are never a second way into the browser account itself. */
 export function ApiKeys() {
   const t = useTranslations("portal");
-  const studio = useTranslations("studio");
   const format = useFormatter();
   const errorText = useErrorText();
   const keys = useQuery({ queryKey: [...OWN, "api-keys"], queryFn: api.listKeys, staleTime: 0, refetchOnWindowFocus: true });
-  const [busy, setBusy] = useState(false);
+  const [draft, setDraft] = useState(EMPTY_DRAFT);
+  const [isIssuing, setIsIssuing] = useState(false);
   const [error, setError] = useState<unknown>();
-  const [secret, setSecret] = useState("");
-  const [name, setName] = useState("");
-  const [canCreate, setCanCreate] = useState(false);
+  const [issued, setIssued] = useState<IssuedKey>();
+  const [copied, setCopied] = useState<string>();
 
-  async function change(action: () => Promise<unknown>) {
+  async function issue(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (isIssuing) return;
+    setIsIssuing(true);
     setError(undefined);
-    setBusy(true);
     try {
-      await action();
+      const tokenLimit = draft.canCreate && draft.tokenLimit ? Number(draft.tokenLimit) : null;
+      const result = await api.issueKey({
+        name: draft.name.trim(),
+        canCreate: draft.canCreate,
+        canReadLibrary: draft.canReadLibrary || draft.canManage,
+        canManage: draft.canManage,
+        tokenLimit,
+        webhookUrl: draft.canCreate && draft.webhookUrl.trim() ? draft.webhookUrl.trim() : null,
+      });
+      setIssued(result);
+      setDraft(EMPTY_DRAFT);
       await keys.refetch();
     } catch (reason) {
       setError(reason);
     } finally {
-      setBusy(false);
+      setIsIssuing(false);
     }
-  }
-
-  function issue(event: FormEvent) {
-    event.preventDefault();
-    if (!name.trim() || busy) return;
-    void change(async () => {
-      // Keep the full key out of the query and mutation caches.
-      const result = await api.issueKey(name.trim(), canCreate);
-      setSecret(result.secret);
-      setName("");
-      setCanCreate(false);
-    });
   }
 
   function revoke(key: ApiKey) {
-    if (window.confirm(`${t("revokeConfirm")}\n${key.name} · ${key.prefix}…`)) {
-      void change(() => api.revokeKey(key.id));
-    }
+    if (!confirm(t("revokeConfirm"))) return;
+    void api
+      .revokeKey(key.id)
+      .then(() => keys.refetch())
+      .catch((reason) => setError(reason));
+  }
+
+  function scopeBadges(key: ApiKey) {
+    const scopes = [
+      key.canCreate ? t("createScope") : null,
+      key.canReadLibrary ? t("libraryScope") : null,
+      key.canManage ? t("manageScope") : null,
+    ].filter((scope) => scope !== null);
+    return scopes.length > 0 ? scopes : [t("readonly")];
   }
 
   return (
-    <div className="grid min-w-0 gap-6">
-      <header>
-        <h1 className="text-3xl font-semibold">{t("keys")} · MCP</h1>
-        <p className="mt-3 text-muted">{t("developers")}</p>
-        <Link href="/developers" className="mt-2 inline-block text-accent underline underline-offset-4">
-          {t("connect")}
-        </Link>
-      </header>
+    <section className="grid content-start gap-6">
+      <div>
+        <h1 className="text-3xl font-semibold">{t("keys")}</h1>
+        <p className="mt-2 max-w-2xl text-muted">{t("developers")}</p>
+      </div>
 
-      <form className={`${card} grid gap-4 p-5`} onSubmit={issue}>
-        <label className="grid gap-2 font-medium">
-          {t("keyName")}
+      <form onSubmit={(event) => void issue(event)} className="grid max-w-3xl gap-5 rounded-2xl border border-line bg-surface p-5">
+        <label className="grid gap-2">
+          <span className="font-medium">{t("keyName")}</span>
           <input
-            className={field} value={name} onChange={(event) => setName(event.target.value)}
-            maxLength={60} required autoComplete="off" placeholder="MCP"
+            value={draft.name}
+            onChange={(event) => setDraft({ ...draft, name: event.target.value })}
+            required
+            maxLength={60}
+            className={field}
           />
         </label>
-        <label className="flex items-start gap-2.5 text-[15px]">
-          <input
-            type="checkbox" className="mt-1 size-4 shrink-0 accent-accent"
-            checked={canCreate} onChange={(event) => setCanCreate(event.target.checked)}
-          />
-          {t("allowCreate")}
-        </label>
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <button type="submit" className={primaryButton}
-            disabled={!name.trim() || busy || !keys.data || keys.data.length >= 10}>
-            {t("issue")}
+
+        <fieldset className="grid gap-3">
+          <legend className="font-medium">{t("permissions")}</legend>
+          <label className="flex items-start gap-3 text-sm">
+            <input type="checkbox" checked disabled readOnly className={checkbox} />
+            <span>{t("readonly")}</span>
+          </label>
+          <label className="flex items-start gap-3 text-sm">
+            <input
+              type="checkbox"
+              checked={draft.canCreate}
+              onChange={(event) => setDraft({ ...draft, canCreate: event.target.checked })}
+              className={checkbox}
+            />
+            <span>{t("createScope")}</span>
+          </label>
+          <label className="flex items-start gap-3 text-sm">
+            <input
+              type="checkbox"
+              checked={draft.canReadLibrary || draft.canManage}
+              disabled={draft.canManage}
+              onChange={(event) => setDraft({ ...draft, canReadLibrary: event.target.checked })}
+              className={checkbox}
+            />
+            <span>{t("libraryScope")}</span>
+          </label>
+          <label className="flex items-start gap-3 text-sm">
+            <input
+              type="checkbox"
+              checked={draft.canManage}
+              onChange={(event) =>
+                setDraft({
+                  ...draft,
+                  canManage: event.target.checked,
+                  canReadLibrary: event.target.checked ? true : draft.canReadLibrary,
+                })
+              }
+              className={checkbox}
+            />
+            <span>{t("manageScope")}</span>
+          </label>
+        </fieldset>
+
+        <div className="grid gap-4 sm:grid-cols-2">
+          <label className="grid gap-2">
+            <span className="font-medium">{t("tokenLimit")}</span>
+            <input
+              type="number"
+              min={1}
+              step={1}
+              inputMode="numeric"
+              value={draft.tokenLimit}
+              disabled={!draft.canCreate}
+              onChange={(event) => setDraft({ ...draft, tokenLimit: event.target.value })}
+              placeholder={t("unlimited")}
+              className={field}
+            />
+          </label>
+          <label className="grid gap-2">
+            <span className="font-medium">{t("webhookUrl")}</span>
+            <input
+              type="url"
+              value={draft.webhookUrl}
+              disabled={!draft.canCreate}
+              onChange={(event) => setDraft({ ...draft, webhookUrl: event.target.value })}
+              placeholder="https://example.com/hooks/voice"
+              dir="ltr"
+              className={field}
+            />
+          </label>
+        </div>
+        <p className="-mt-3 text-sm text-muted">{t("webhookHelp")}</p>
+
+        {error !== undefined && (
+          <p role="alert" className="text-sm text-record">
+            {errorText(error)}
+          </p>
+        )}
+        <div>
+          <button type="submit" disabled={isIssuing} className={primaryButton}>
+            {isIssuing ? t("issuing") : t("issue")}
           </button>
-          {keys.data && <span className="text-sm text-muted">{t("keys")} · {keys.data.length} / 10</span>}
         </div>
       </form>
 
-      {!!(error || keys.error) && (
-        <div role="alert" className="text-danger">
-          {errorText(error || keys.error)}{" "}
-          {keys.error && <button type="button" onClick={() => void keys.refetch()}>{studio("retry")}</button>}
-        </div>
-      )}
-      {!!keys.data?.length && (
-        <ul className={`${card} divide-y divide-line`}>
-          {keys.data.map((key) => (
-            <li key={key.id} className="flex flex-wrap items-center justify-between gap-4 p-5">
-              <div className="min-w-0 flex-1 basis-52">
-                <p className="font-semibold wrap-anywhere">{key.name}</p>
-                <p className="mt-1 text-sm text-muted">
-                  <bdi className="font-mono">{key.prefix}…</bdi> · {format.dateTime(new Date(key.createdAt))}
-                </p>
-                <p className="mt-1 text-sm">{t(key.canCreate ? "allowCreate" : "readonly")}</p>
+      <ul className="grid max-w-4xl gap-3">
+        {keys.data?.map((key) => {
+          const used = Math.max(0, key.tokensSpent - key.tokensRefunded);
+          return (
+            <li key={key.id} className="rounded-2xl border border-line bg-surface p-4">
+              <div className="flex flex-wrap items-start justify-between gap-3">
+                <div className="min-w-0">
+                  <p className="font-semibold wrap-anywhere">{key.name}</p>
+                  <p className="mt-1 text-sm text-muted">
+                    <bdi className="font-mono">{key.prefix}…</bdi> · {format.dateTime(new Date(key.createdAt))}
+                  </p>
+                </div>
+                <button type="button" onClick={() => revoke(key)} className={secondaryButton}>
+                  {t("revoke")}
+                </button>
               </div>
-              <button type="button" className={`${secondaryButton} text-danger`} disabled={busy} onClick={() => revoke(key)}>
-                {t("revoke")}
-              </button>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {scopeBadges(key).map((scope) => (
+                  <span key={scope} className={badge}>
+                    {scope}
+                  </span>
+                ))}
+              </div>
+              <div className="mt-3 grid gap-1 text-sm text-muted">
+                <p>
+                  {key.tokenLimit === null
+                    ? t("usageUnlimited", { used: used, orders: key.orders })
+                    : t("usageLimited", { used: used, limit: key.tokenLimit, orders: key.orders })}
+                  {key.tokensRefunded > 0 && ` · ${t("refunded", { count: key.tokensRefunded })}`}
+                </p>
+                <p>
+                  {key.lastUsedAt
+                    ? t("lastUsed", {
+                        date: format.dateTime(new Date(key.lastUsedAt), { dateStyle: "medium", timeStyle: "short" }),
+                      })
+                    : t("neverUsed")}
+                </p>
+                {key.webhookUrl && (
+                  <p className="break-all">
+                    {t("webhook")}: <bdi className="font-mono text-xs">{key.webhookUrl}</bdi>
+                  </p>
+                )}
+              </div>
             </li>
-          ))}
-        </ul>
+          );
+        })}
+      </ul>
+
+      {issued && (
+        <Dialog title={t("saveKey")} className="w-[min(92vw,36rem)]" onClose={() => setIssued(undefined)}>
+          <div className="mt-5 grid gap-4">
+            <div>
+              <p className="text-sm font-medium text-muted">API key</p>
+              <code dir="ltr" className="mt-1 block rounded-xl bg-accent-soft p-3 break-all">
+                {issued.secret}
+              </code>
+              <div className="mt-2">
+                <CopyButton
+                  text={issued.secret}
+                  copyLabel={t("copy")}
+                  copiedLabel={t("copied")}
+                  copied={copied === "key"}
+                  onCopy={() => setCopied("key")}
+                />
+              </div>
+            </div>
+            {issued.webhookSecret && (
+              <div>
+                <p className="text-sm font-medium text-muted">{t("webhookSecret")}</p>
+                <code dir="ltr" className="mt-1 block rounded-xl bg-accent-soft p-3 break-all">
+                  {issued.webhookSecret}
+                </code>
+                <div className="mt-2">
+                  <CopyButton
+                    text={issued.webhookSecret}
+                    copyLabel={t("copy")}
+                    copiedLabel={t("copied")}
+                    copied={copied === "webhook"}
+                    onCopy={() => setCopied("webhook")}
+                  />
+                </div>
+              </div>
+            )}
+            <p className="text-sm text-muted">{t("saveKeyHelp")}</p>
+          </div>
+        </Dialog>
       )}
-      {secret && <Secret value={secret} onClose={() => setSecret("")} />}
-    </div>
+    </section>
   );
 }

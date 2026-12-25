@@ -169,7 +169,8 @@
       "voices": "Kendi sesleriniz: {count, number}",
       "projects": "Projeler: {count, number}",
       "activeJobs": "Aynı anda kayıt: {count, number}",
-      "severalTexts": "Birden fazla metni tek seferde seslendirme"
+      "severalTexts": "Birden fazla metni tek seferde seslendirme",
+      "trainings": "30 gün başına ses eğitimi: {count, number}"
     }
   },
   "admin": {
@@ -218,7 +219,14 @@
     "promo_not_allowed": "Promosyon kodları bu planda geçerli değil.",
     "already_subscribed": "Zaten bir aboneliğiniz var. Başka birini seçmek için hesap menüsünden iptal edin.",
     "support_limit_reached": "Bugün çok fazla mesaj gönderdiniz. Yarın tekrar deneyin.",
-    "image_invalid": "Her biri en fazla 10 MB olan 5 adede kadar JPEG, PNG veya WebP görseli ekleyin."
+    "image_invalid": "Her biri en fazla 10 MB olan 5 adede kadar JPEG, PNG veya WebP görseli ekleyin.",
+    "api_key_limit": "En fazla 10 etkin API anahtarınız olabilir. Önce birini iptal edin.",
+    "api_key_token_limit": "Bu API anahtarının token sınırı kullanıldı.",
+    "webhook_invalid": "Sorgu parametreleri olmadan 443 numaralı bağlantı noktasında bir HTTPS webhook URL’si kullanın.",
+    "training_limit_reached": "Bu planda kalan ses eğitimi yok.",
+    "training_in_progress": "Bu ses zaten eğitiliyor.",
+    "training_unavailable": "Ses eğitimi geçici olarak kullanılamıyor.",
+    "training_failed": "Ses eğitimi başarısız oldu. Lütfen yeniden deneyin."
   },
   "consent": {
     "title": "Çerezler",
@@ -234,12 +242,28 @@
     "issue": "Anahtar oluştur",
     "readonly": "Salt okunur",
     "allowCreate": "Ses yüklemeye ve tokenlerimle konuşma oluşturmaya izin ver",
+    "permissions": "İzinler",
+    "createScope": "Sesler, konuşma ve ses eğitimi oluştur",
+    "libraryScope": "Tüm projeleri, metinleri ve kayıtları okuyun",
+    "manageScope": "Kütüphane nesnelerini yeniden adlandırın, birleştirin ve silin",
+    "tokenLimit": "Jeton limiti (isteğe bağlı)",
+    "unlimited": "Sınırsız",
+    "webhookUrl": "Web kancası URL'si (isteğe bağlı)",
+    "webhookHelp": "Yalnızca HTTPS, bağlantı noktası 443. Tamamlanma ve hata olayları imzalanır ve yeniden denenir.",
+    "usageUnlimited": "Kullanılan token: {used, number} · Konuşma işi: {orders, number}",
+    "usageLimited": "Kullanılan token: {used, number}/{limit, number} · Konuşma işi: {orders, number}",
+    "refunded": "Geri ödenen: {count, number}",
+    "lastUsed": "Son kullanım: {date}",
+    "neverUsed": "Hiç kullanılmadı",
+    "webhook": "Webhook",
+    "webhookSecret": "Webhook imzalama sırrı",
+    "saveKeyHelp": "Şimdi burada gösterilenleri kaydedin. Yalnızca bir kez gösterilir; kaybolursa bu anahtarı iptal edin ve yeni bir anahtar oluşturun.",
     "saveKey": "Anahtarı şimdi kaydedin. Yalnızca bir kez gösterilir.",
     "copy": "Kopyala",
     "copied": "Kopyalandı",
     "revoke": "İptal et",
     "revokeConfirm": "Bu anahtar hemen iptal edilsin mi?",
-    "developers": "Ses seçmek, metni seslendirmek ve ses dosyasını indirmek için REST API veya MCP istemcisiyle bir API anahtarı kullanın.",
+    "developers": "Konuşma oluşturmak, sesleri eğitmek ve kitaplığı sınırlı yetkili API anahtarlarıyla yönetmek için REST API’yi veya bir MCP istemcisini kullanın.",
     "connect": "Bağlantı kılavuzu",
     "subscriptions": "Abonelikler",
     "support": "Destek",
@@ -255,6 +279,7 @@
     "imagesHint": "JPEG, PNG veya WebP, her biri 10 MB olan en fazla 5 dosya",
     "remove": "Kaldır",
     "send": "Gönder",
-    "sent": "Teşekkürler, mesajınızı aldık. Yanıt {email} adresine gelecek."
+    "sent": "Teşekkürler, mesajınızı aldık. Yanıt {email} adresine gelecek.",
+    "issuing": "Oluşturuluyor…"
   }
 }

@@ -169,7 +169,8 @@
       "voices": "Egne stemmer: {count, number}",
       "projects": "Projekter: {count, number}",
       "activeJobs": "Optagelser på samme tid: {count, number}",
-      "severalTexts": "Indtaling af flere tekster på én gang"
+      "severalTexts": "Indtaling af flere tekster på én gang",
+      "trainings": "Stemmetræninger pr. 30 dage: {count, number}"
     }
   },
   "admin": {
@@ -218,7 +219,14 @@
     "promo_not_allowed": "Rabatkoder gælder ikke for denne plan.",
     "already_subscribed": "Du har allerede et abonnement. Opsig det i kontomenuen for at vælge et andet.",
     "support_limit_reached": "Du har sendt for mange beskeder i dag. Prøv igen i morgen.",
-    "image_invalid": "Vedhæft op til 5 billeder i JPEG, PNG eller WebP på højst 10 MB hver."
+    "image_invalid": "Vedhæft op til 5 billeder i JPEG, PNG eller WebP på højst 10 MB hver.",
+    "api_key_limit": "Du kan højst have 10 aktive API-nøgler. Tilbagekald én først.",
+    "api_key_token_limit": "Tokengrænsen for denne API-nøgle er opbrugt.",
+    "webhook_invalid": "Brug en HTTPS-webhook-URL på port 443 uden forespørgselsparametre.",
+    "training_limit_reached": "Der er ikke flere stemmetræninger tilbage i denne plan.",
+    "training_in_progress": "Denne stemme trænes allerede.",
+    "training_unavailable": "Stemmetræning er midlertidigt utilgængelig.",
+    "training_failed": "Stemmetræningen mislykkedes. Prøv igen."
   },
   "consent": {
     "title": "Cookies",
@@ -234,12 +242,28 @@
     "issue": "Opret nøgle",
     "readonly": "Kun læsning",
     "allowCreate": "Tillad upload af stemmer og tale med mine tokens",
+    "permissions": "Tilladelser",
+    "createScope": "Opret stemmer, tale og stemmetræning",
+    "libraryScope": "Læs alle projekter, tekster og optagelser",
+    "manageScope": "Omdøb, flet og slet biblioteksobjekter",
+    "tokenLimit": "Tokengrænse (valgfrit)",
+    "unlimited": "Ubegrænset",
+    "webhookUrl": "Webhook URL (valgfrit)",
+    "webhookHelp": "Kun HTTPS, port 443. Hændelser om fuldførelse og fejl signeres og sendes igen.",
+    "usageUnlimited": "{used, number} tokens brugt · {orders, number} taleopgaver",
+    "usageLimited": "{used, number} af {limit, number} tokens brugt · {orders, number} taleopgaver",
+    "refunded": "{count, number} refunderet",
+    "lastUsed": "Sidst brugt: {date}",
+    "neverUsed": "Aldrig brugt",
+    "webhook": "Webhook",
+    "webhookSecret": "Webhook-signeringshemmelighed",
+    "saveKeyHelp": "Gem det, der vises her nu. Det vises kun én gang; hvis den går tabt, tilbagekald denne nøgle og opret en anden.",
     "saveKey": "Gem nøglen nu. Den vises kun én gang.",
     "copy": "Kopiér",
     "copied": "Kopieret",
     "revoke": "Tilbagekald",
     "revokeConfirm": "Tilbagekald denne nøgle med det samme?",
-    "developers": "Brug en API-nøgle med REST API eller en MCP-klient til at vælge stemmer, generere tale og hente lyd.",
+    "developers": "Brug REST API’en eller en MCP-klient til at oprette tale, træne stemmer og administrere biblioteket med API-nøgler med afgrænsede rettigheder.",
     "connect": "Vejledning til forbindelse",
     "subscriptions": "Abonnementer",
     "support": "Support",
@@ -255,6 +279,7 @@
     "imagesHint": "JPEG, PNG eller WebP, op til 5 filer på 10 MB hver",
     "remove": "Fjern",
     "send": "Send",
-    "sent": "Tak, vi har modtaget din besked. Svaret kommer til {email}."
+    "sent": "Tak, vi har modtaget din besked. Svaret kommer til {email}.",
+    "issuing": "Opretter…"
   }
 }

@@ -23,8 +23,32 @@ export type SignInMethod = "google" | "telegram";
 /** Google gives an access token to the window opened by our button and an ID token to its own offer. */
 export type SignInToken = { idToken: string } | { accessToken: string };
 
-export type Voice = { id: string; name: string; language: string; isPreset: boolean };
-export type ApiKey = { id: string; name: string; prefix: string; canCreate: boolean; createdAt: string };
+export type Voice = { id: string; name: string; language: string; isPreset: boolean; isTrained: boolean };
+
+export type ApiKey = {
+  id: string;
+  name: string;
+  prefix: string;
+  canCreate: boolean;
+  createdAt: string;
+  canReadLibrary: boolean;
+  canManage: boolean;
+  tokenLimit: number | null;
+  tokensSpent: number;
+  tokensRefunded: number;
+  orders: number;
+  lastUsedAt: string | null;
+  webhookUrl: string | null;
+};
+
+export type NewApiKey = {
+  name: string;
+  canCreate: boolean;
+  canReadLibrary: boolean;
+  canManage: boolean;
+  tokenLimit: number | null;
+  webhookUrl: string | null;
+};
 
 export type NewVoice = {
   name: string;
@@ -87,7 +111,7 @@ export type NewRecording = {
 };
 
 /** What a person may do besides spending tokens. */
-export type PlanLimits = { voices: number; projects: number; activeJobs: number; severalTexts: boolean };
+export type PlanLimits = { voices: number; projects: number; activeJobs: number; severalTexts: boolean; trainings: number };
 
 export type TokenPackage = {
   id: string;
@@ -200,8 +224,7 @@ export const api = {
   deleteAccount: () => request<null>("DELETE", "session/account"),
 
   listKeys: () => request<ApiKey[]>("GET", "keys"),
-  issueKey: (name: string, canCreate: boolean) =>
-    request<{ key: ApiKey; secret: string }>("POST", "keys", { name, canCreate }),
+  issueKey: (key: NewApiKey) => request<{ key: ApiKey; secret: string; webhookSecret?: string | null }>("POST", "keys", key),
   revokeKey: (id: string) => request<null>("DELETE", `keys/${id}`),
 
   /** What voices speak. */

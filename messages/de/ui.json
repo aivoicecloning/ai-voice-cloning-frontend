@@ -169,7 +169,8 @@
       "voices": "Eigene Stimmen: {count, number}",
       "projects": "Projekte: {count, number}",
       "activeJobs": "Aufnahmen gleichzeitig: {count, number}",
-      "severalTexts": "Mehrere Texte auf einmal vertonen"
+      "severalTexts": "Mehrere Texte auf einmal vertonen",
+      "trainings": "Stimmentrainings pro 30 Tage: {count, number}"
     }
   },
   "admin": {
@@ -218,7 +219,14 @@
     "promo_not_allowed": "Für diesen Tarif gelten keine Gutscheincodes.",
     "already_subscribed": "Sie haben bereits ein Abo. Kündigen Sie es im Kontomenü, um ein anderes zu wählen.",
     "support_limit_reached": "Sie haben heute zu viele Nachrichten gesendet. Versuchen Sie es morgen erneut.",
-    "image_invalid": "Fügen Sie bis zu 5 Bilder als JPEG, PNG oder WebP mit höchstens je 10 MB an."
+    "image_invalid": "Fügen Sie bis zu 5 Bilder als JPEG, PNG oder WebP mit höchstens je 10 MB an.",
+    "api_key_limit": "Sie können höchstens 10 aktive API-Schlüssel haben. Widerrufen Sie zuerst einen.",
+    "api_key_token_limit": "Das Tokenlimit dieses API-Schlüssels ist aufgebraucht.",
+    "webhook_invalid": "Verwenden Sie eine HTTPS-Webhook-URL auf Port 443 ohne Abfrageparameter.",
+    "training_limit_reached": "In diesem Tarif sind keine Stimmentrainings mehr übrig.",
+    "training_in_progress": "Diese Stimme wird bereits trainiert.",
+    "training_unavailable": "Stimmentraining ist vorübergehend nicht verfügbar.",
+    "training_failed": "Das Stimmentraining ist fehlgeschlagen. Bitte versuche es erneut."
   },
   "consent": {
     "title": "Cookies",
@@ -234,12 +242,28 @@
     "issue": "Schlüssel erstellen",
     "readonly": "Nur lesen",
     "allowCreate": "Stimmen hochladen und Sprache mit meinen Tokens erzeugen",
+    "permissions": "Berechtigungen",
+    "createScope": "Stimmen, Sprache und Stimmtraining erstellen",
+    "libraryScope": "Lesen Sie alle Projekte, Texte und Aufnahmen",
+    "manageScope": "Bibliotheksobjekte umbenennen, zusammenführen und löschen",
+    "tokenLimit": "Token-Limit (optional)",
+    "unlimited": "Unbegrenzt",
+    "webhookUrl": "Webhook-URL (optional)",
+    "webhookHelp": "Nur HTTPS, Port 443. Ereignisse über Abschluss und Fehler werden signiert und erneut gesendet.",
+    "usageUnlimited": "{used, number} Tokens verwendet · {orders, number} Sprachaufträge",
+    "usageLimited": "{used, number} von {limit, number} Tokens verwendet · {orders, number} Sprachaufträge",
+    "refunded": "{count, number} erstattet",
+    "lastUsed": "Zuletzt verwendet: {date}",
+    "neverUsed": "Nie benutzt",
+    "webhook": "Webhook",
+    "webhookSecret": "Webhook-Signaturgeheimnis",
+    "saveKeyHelp": "Speichern Sie jetzt, was hier angezeigt wird. Es wird nur einmal angezeigt; Wenn er verloren geht, widerrufen Sie diesen Schlüssel und erstellen Sie einen neuen.",
     "saveKey": "Speichere den Schlüssel jetzt. Er wird nur einmal angezeigt.",
     "copy": "Kopieren",
     "copied": "Kopiert",
     "revoke": "Widerrufen",
     "revokeConfirm": "Diesen Schlüssel sofort widerrufen?",
-    "developers": "Mit einem API-Schlüssel kannst du über die REST-API oder einen MCP-Client Stimmen auswählen, Sprache erzeugen und Audio herunterladen.",
+    "developers": "Verwenden Sie die REST-API oder einen MCP-Client, um Sprache zu erzeugen, Stimmen zu trainieren und die Bibliothek mit API-Schlüsseln mit begrenzten Berechtigungen zu verwalten.",
     "connect": "Anleitung",
     "subscriptions": "Abos",
     "support": "Support",
@@ -255,6 +279,7 @@
     "imagesHint": "JPEG, PNG oder WebP, bis zu 5 Dateien mit je 10 MB",
     "remove": "Entfernen",
     "send": "Senden",
-    "sent": "Danke, wir haben Ihre Nachricht erhalten. Die Antwort kommt an {email}."
+    "sent": "Danke, wir haben Ihre Nachricht erhalten. Die Antwort kommt an {email}.",
+    "issuing": "Wird erstellt…"
   }
 }

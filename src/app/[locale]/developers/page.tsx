@@ -33,8 +33,15 @@ export default function DevelopersPage() {
         <Example>{`${site.url}/api/mcp
 Authorization: Bearer <API_KEY>`}</Example>
         <p className="mt-4 font-mono text-sm leading-7 wrap-anywhere" dir="ltr">
-          get_balance · list_languages · list_projects · list_voices · create_speech · get_speech · download_audio
+          get_balance · list_languages · list_projects · list_voices · create_speech · get_speech · download_audio ·
+          start_voice_training · get_voice_training · cancel_voice_training
         </p>
+        <a
+          href="https://github.com/aivoicecloning/ai-voice-cloning-mcp"
+          className="mt-4 inline-block text-accent underline underline-offset-4"
+        >
+          MCP server · GitHub
+        </a>
       </section>
       <section className={`${card} mt-6 p-5 sm:p-7`}>
         <h2 className="text-2xl font-semibold">REST API · v1</h2>
@@ -50,6 +57,13 @@ curl -fsS -H "$AUTH" "$API/voices"`}</Example>
 curl -fsS -H "$AUTH" "$API/speech/<ID>"
 # status = completed
 curl -fsS -H "$AUTH" "$API/speech/<ID>/audio" -o speech.mp3`}</Example>
+        <h3 className="mt-6 text-lg font-semibold">Voice training</h3>
+        <Example>{`curl -fsS -H "$AUTH" "$API/voices/<VOICE_ID>/training" \
+  -F consentConfirmed=true \
+  -F "recording=@long-sample.mp3;type=audio/mpeg"
+
+curl -fsS -H "$AUTH" "$API/voices/<VOICE_ID>/training"
+curl -fsS -X DELETE -H "$AUTH" "$API/voices/<VOICE_ID>/training"`}</Example>
         <a href={reference} className="mt-5 inline-block text-accent underline underline-offset-4">
           {t("connect")} · GitHub
         </a>

@@ -169,7 +169,8 @@
       "voices": "קולות משלכם: {count, number}",
       "projects": "פרויקטים: {count, number}",
       "activeJobs": "הקלטות בו-זמנית: {count, number}",
-      "severalTexts": "הקראת כמה טקסטים בבת אחת"
+      "severalTexts": "הקראת כמה טקסטים בבת אחת",
+      "trainings": "אימוני קול לכל 30 יום: {count, number}"
     }
   },
   "admin": {
@@ -218,7 +219,14 @@
     "promo_not_allowed": "קודי הטבה אינם חלים על התוכנית הזאת.",
     "already_subscribed": "כבר יש לכם מינוי. כדי לבחור אחר, בטלו אותו בתפריט החשבון.",
     "support_limit_reached": "שלחתם היום יותר מדי הודעות. נסו שוב מחר.",
-    "image_invalid": "צרפו עד 5 תמונות JPEG,‏ PNG או WebP, עד 10 MB כל אחת."
+    "image_invalid": "צרפו עד 5 תמונות JPEG,‏ PNG או WebP, עד 10 MB כל אחת.",
+    "api_key_limit": "ניתן להחזיק עד 10 מפתחות API פעילים. בטלו אחד קודם.",
+    "api_key_token_limit": "מגבלת האסימונים של מפתח API זה נוצלה.",
+    "webhook_invalid": "השתמשו בכתובת webhook מסוג HTTPS ביציאה 443 ללא פרמטרי שאילתה.",
+    "training_limit_reached": "לא נותרו אימוני קול בתוכנית הזו.",
+    "training_in_progress": "הקול הזה כבר נמצא באימון.",
+    "training_unavailable": "אימון קול אינו זמין זמנית.",
+    "training_failed": "אימון הקול נכשל. נסה שוב."
   },
   "consent": {
     "title": "עוגיות",
@@ -234,12 +242,28 @@
     "issue": "יצירת מפתח",
     "readonly": "קריאה בלבד",
     "allowCreate": "לאפשר העלאת קולות והפקת דיבור באמצעות הטוקנים שלי",
+    "permissions": "הרשאות",
+    "createScope": "יצירת קולות, דיבור ואימון קולות",
+    "libraryScope": "קרא את כל הפרויקטים, הטקסטים וההקלטות",
+    "manageScope": "שנה שם, מיזוג ומחק אובייקטי ספרייה",
+    "tokenLimit": "מגבלת אסימון (אופציונלי)",
+    "unlimited": "ללא הגבלה",
+    "webhookUrl": "URL של Webhook (אופציונלי)",
+    "webhookHelp": "HTTPS בלבד, יציאה 443. אירועי השלמה וכישלון נחתמים ונשלחים שוב.",
+    "usageUnlimited": "אסימונים בשימוש: {used, number} · משימות דיבור: {orders, number}",
+    "usageLimited": "אסימונים בשימוש: {used, number} מתוך {limit, number} · משימות דיבור: {orders, number}",
+    "refunded": "הוחזרו: {count, number}",
+    "lastUsed": "שימוש אחרון: {date}",
+    "neverUsed": "מעולם לא היה בשימוש",
+    "webhook": "Webhook",
+    "webhookSecret": "סוד חתימת Webhook",
+    "saveKeyHelp": "שמור את מה שמוצג כאן עכשיו. הוא מוצג פעם אחת בלבד; אם הוא אבד, בטל מפתח זה וצור מפתח נוסף.",
     "saveKey": "יש לשמור את המפתח עכשיו. הוא יוצג פעם אחת בלבד.",
     "copy": "העתקה",
     "copied": "הועתק",
     "revoke": "ביטול מפתח",
     "revokeConfirm": "לבטל את המפתח מיידית?",
-    "developers": "באמצעות מפתח API אפשר לבחור קולות, להפיק דיבור ולהוריד קובצי שמע דרך REST API או לקוח MCP.",
+    "developers": "השתמשו ב-REST API או בלקוח MCP כדי ליצור דיבור, לאמן קולות ולנהל את הספרייה עם מפתחות API עם הרשאות מוגבלות.",
     "connect": "מדריך חיבור",
     "subscriptions": "מינויים",
     "support": "תמיכה",
@@ -255,6 +279,7 @@
     "imagesHint": "JPEG,‏ PNG או WebP, עד 5 קבצים של 10 MB כל אחד",
     "remove": "הסרה",
     "send": "שליחה",
-    "sent": "תודה, קיבלנו את ההודעה. התשובה תגיע אל {email}."
+    "sent": "תודה, קיבלנו את ההודעה. התשובה תגיע אל {email}.",
+    "issuing": "יוצר…"
   }
 }

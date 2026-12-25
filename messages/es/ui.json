@@ -169,7 +169,8 @@
       "voices": "Voces propias: {count, number}",
       "projects": "Proyectos: {count, number}",
       "activeJobs": "Grabaciones a la vez: {count, number}",
-      "severalTexts": "Convertir varios textos a la vez"
+      "severalTexts": "Convertir varios textos a la vez",
+      "trainings": "Entrenamientos de voz por 30 días: {count, number}"
     }
   },
   "admin": {
@@ -218,7 +219,14 @@
     "promo_not_allowed": "Los códigos promocionales no sirven para este plan.",
     "already_subscribed": "Ya tienes una suscripción. Cancélala en el menú de la cuenta para elegir otra.",
     "support_limit_reached": "Hoy has enviado demasiados mensajes. Inténtalo de nuevo mañana.",
-    "image_invalid": "Adjunta hasta 5 imágenes JPEG, PNG o WebP, de 10 MB como máximo cada una."
+    "image_invalid": "Adjunta hasta 5 imágenes JPEG, PNG o WebP, de 10 MB como máximo cada una.",
+    "api_key_limit": "Puedes tener como máximo 10 claves API activas. Revoca una primero.",
+    "api_key_token_limit": "El límite de tokens de esta clave API está agotado.",
+    "webhook_invalid": "Usa una URL de webhook HTTPS en el puerto 443 sin parámetros de consulta.",
+    "training_limit_reached": "No quedan entrenamientos de voz en este plan.",
+    "training_in_progress": "Esta voz ya se está entrenando.",
+    "training_unavailable": "El entrenamiento de voz no está disponible temporalmente.",
+    "training_failed": "El entrenamiento de la voz falló. Inténtalo de nuevo."
   },
   "consent": {
     "title": "Cookies",
@@ -234,12 +242,28 @@
     "issue": "Crear clave",
     "readonly": "Solo lectura",
     "allowCreate": "Permitir subir voces y generar voz con mis tokens",
+    "permissions": "Permisos",
+    "createScope": "Crear voces, voz y entrenamiento de voz",
+    "libraryScope": "Leer todos los proyectos, textos y grabaciones.",
+    "manageScope": "Cambiar el nombre, fusionar y eliminar objetos de la biblioteca",
+    "tokenLimit": "Límite de tokens (opcional)",
+    "unlimited": "Ilimitado",
+    "webhookUrl": "URL de webhook (opcional)",
+    "webhookHelp": "Solo HTTPS, puerto 443. Los eventos de finalización y error se firman y se reintentan.",
+    "usageUnlimited": "{used, number} tokens usados · {orders, number} trabajos de voz",
+    "usageLimited": "{used, number} de {limit, number} tokens usados · {orders, number} trabajos de voz",
+    "refunded": "{count, number} reembolsados",
+    "lastUsed": "Último uso: {date}",
+    "neverUsed": "Nunca usado",
+    "webhook": "Webhook",
+    "webhookSecret": "Secreto de firma de webhook",
+    "saveKeyHelp": "Guarde lo que se muestra aquí ahora. Se muestra sólo una vez; si se pierde, revoca esta clave y crea otra.",
     "saveKey": "Guarda la clave ahora. Solo se muestra una vez.",
     "copy": "Copiar",
     "copied": "Copiada",
     "revoke": "Revocar",
     "revokeConfirm": "¿Revocar esta clave ahora?",
-    "developers": "Usa la API REST o un cliente MCP con una clave API para elegir voces, convertir texto en voz y descargar el audio.",
+    "developers": "Usa la API REST o un cliente MCP para generar voz, entrenar voces y gestionar la biblioteca con claves API de permisos limitados.",
     "connect": "Guía de conexión",
     "subscriptions": "Suscripciones",
     "support": "Soporte",
@@ -255,6 +279,7 @@
     "imagesHint": "JPEG, PNG o WebP, hasta 5 archivos de 10 MB cada uno",
     "remove": "Quitar",
     "send": "Enviar",
-    "sent": "Gracias, hemos recibido tu mensaje. La respuesta llegará a {email}."
+    "sent": "Gracias, hemos recibido tu mensaje. La respuesta llegará a {email}.",
+    "issuing": "Creando…"
   }
 }

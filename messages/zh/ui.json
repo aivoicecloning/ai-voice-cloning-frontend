@@ -169,7 +169,8 @@
       "voices": "自己的声音：{count, number}",
       "projects": "项目：{count, number}",
       "activeJobs": "同时生成的录音：{count, number}",
-      "severalTexts": "一次为多个文本生成语音"
+      "severalTexts": "一次为多个文本生成语音",
+      "trainings": "每 30 天语音训练次数: {count, number}"
     }
   },
   "admin": {
@@ -218,7 +219,14 @@
     "promo_not_allowed": "此方案不能使用优惠码。",
     "already_subscribed": "您已有订阅。如需更换，请先在账户菜单中取消。",
     "support_limit_reached": "您今天发送的留言过多，请明天再试。",
-    "image_invalid": "最多添加 5 张 JPEG、PNG 或 WebP 图片，每张不超过 10 MB。"
+    "image_invalid": "最多添加 5 张 JPEG、PNG 或 WebP 图片，每张不超过 10 MB。",
+    "api_key_limit": "您最多可以拥有 10 个活动 API 密钥。请先撤销一个。",
+    "api_key_token_limit": "此 API 密钥的令牌限额已用完。",
+    "webhook_invalid": "请使用端口 443 上不带查询参数的 HTTPS webhook URL。",
+    "training_limit_reached": "此套餐的语音训练次数已用完。",
+    "training_in_progress": "该声音正在训练中。",
+    "training_unavailable": "语音训练暂时不可用。",
+    "training_failed": "语音训练失败。请重试。"
   },
   "consent": {
     "title": "Cookie",
@@ -234,12 +242,28 @@
     "issue": "创建密钥",
     "readonly": "只读",
     "allowCreate": "允许上传声音并使用我的令牌生成语音",
+    "permissions": "权限",
+    "createScope": "创建声音、生成语音和训练声音",
+    "libraryScope": "阅读所有项目、文本和录音",
+    "manageScope": "重命名、合并和删除库对象",
+    "tokenLimit": "令牌限制（可选）",
+    "unlimited": "无限",
+    "webhookUrl": "Webhook URL（可选）",
+    "webhookHelp": "仅限 HTTPS，端口 443。完成和失败事件会被签名并重试。",
+    "usageUnlimited": "已使用令牌：{used, number} · 语音任务：{orders, number}",
+    "usageLimited": "已使用令牌：{used, number}/{limit, number} · 语音任务：{orders, number}",
+    "refunded": "已退还：{count, number}",
+    "lastUsed": "最后使用：{date}",
+    "neverUsed": "从未使用过",
+    "webhook": "Webhook",
+    "webhookSecret": "Webhook 签名秘密",
+    "saveKeyHelp": "现在保存此处显示的内容。仅显示一次；如果丢失，则撤销该密钥并创建另一个。",
     "saveKey": "请立即保存密钥。密钥只显示一次。",
     "copy": "复制",
     "copied": "已复制",
     "revoke": "撤销",
     "revokeConfirm": "立即撤销此密钥？",
-    "developers": "使用 API 密钥连接 REST API 或 MCP 客户端，选择声音，将文本转换成语音并下载音频文件。",
+    "developers": "使用 REST API 或 MCP 客户端生成语音、训练声音，并使用具有限定权限的 API 密钥管理库。",
     "connect": "连接指南",
     "subscriptions": "订阅",
     "support": "客服",
@@ -255,6 +279,7 @@
     "imagesHint": "JPEG、PNG 或 WebP，最多 5 个文件，每个 10 MB",
     "remove": "移除",
     "send": "发送",
-    "sent": "谢谢，我们已收到您的留言。回复将发送至 {email}。"
+    "sent": "谢谢，我们已收到您的留言。回复将发送至 {email}。",
+    "issuing": "创建中…"
   }
 }

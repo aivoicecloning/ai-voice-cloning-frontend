@@ -25,4 +25,5 @@ export const FREE_LIMITS = {
   projects: 3,
   activeJobs: 1,
   severalTexts: false,
+  trainings: 0,
 };

@@ -169,7 +169,8 @@
       "voices": "Sauti zako mwenyewe: {count, number}",
       "projects": "Miradi: {count, number}",
       "activeJobs": "Rekodi kwa wakati mmoja: {count, number}",
-      "severalTexts": "Kutamka maandishi kadhaa kwa pamoja"
+      "severalTexts": "Kutamka maandishi kadhaa kwa pamoja",
+      "trainings": "Mafunzo ya sauti kwa siku 30: {count, number}"
     }
   },
   "admin": {
@@ -218,7 +219,14 @@
     "promo_not_allowed": "Misimbo ya ofa haitumiki kwa mpango huu.",
     "already_subscribed": "Tayari una usajili. Usitishe kwenye menyu ya akaunti ili uchague mwingine.",
     "support_limit_reached": "Umetuma ujumbe mwingi mno leo. Jaribu tena kesho.",
-    "image_invalid": "Ambatisha hadi picha 5 za JPEG, PNG au WebP, kila moja isizidi MB 10."
+    "image_invalid": "Ambatisha hadi picha 5 za JPEG, PNG au WebP, kila moja isizidi MB 10.",
+    "api_key_limit": "Unaweza kuwa na funguo za API zinazotumika zisizozidi 10. Batilisha moja kwanza.",
+    "api_key_token_limit": "Kikomo cha tokeni cha ufunguo huu wa API kimetumika.",
+    "webhook_invalid": "Tumia URL ya webhook ya HTTPS kwenye mlango 443 bila vigezo vya query.",
+    "training_limit_reached": "Hakuna mafunzo ya sauti yaliyobaki katika mpango huu.",
+    "training_in_progress": "Sauti hii tayari iko kwenye mafunzo.",
+    "training_unavailable": "Mafunzo ya sauti hayapatikani kwa muda.",
+    "training_failed": "Mafunzo ya sauti yameshindikana. Jaribu tena."
   },
   "consent": {
     "title": "Vidakuzi",
@@ -234,12 +242,28 @@
     "issue": "Unda ufunguo",
     "readonly": "Kusoma tu",
     "allowCreate": "Ruhusu kupakia sauti na kutengeneza matamshi kwa tokeni zangu",
+    "permissions": "Ruhusa",
+    "createScope": "Unda sauti, usemi na mafunzo ya sauti",
+    "libraryScope": "Soma miradi yote, maandishi na rekodi",
+    "manageScope": "Badilisha jina, unganisha na ufute vitu vya maktaba",
+    "tokenLimit": "Kikomo cha ishara (si lazima)",
+    "unlimited": "Bila kikomo",
+    "webhookUrl": "URL ya Mtandao (ya hiari)",
+    "webhookHelp": "HTTPS pekee, mlango 443. Matukio ya kukamilika na kushindwa husainiwa na kujaribiwa tena.",
+    "usageUnlimited": "Tokeni zilizotumika: {used, number} · kazi za usemi: {orders, number}",
+    "usageLimited": "Tokeni zilizotumika: {used, number} kati ya {limit, number} · kazi za usemi: {orders, number}",
+    "refunded": "Zimerudishwa: {count, number}",
+    "lastUsed": "Matumizi ya mwisho: {date}",
+    "neverUsed": "Haijawahi kutumika",
+    "webhook": "Webhook",
+    "webhookSecret": "Siri ya kusaini kwenye Webhook",
+    "saveKeyHelp": "Hifadhi kile kinachoonyeshwa hapa sasa. Inaonyeshwa mara moja tu; ikiwa imepotea, batilisha ufunguo huu na uunde mwingine.",
     "saveKey": "Hifadhi ufunguo huu sasa. Utaonyeshwa mara moja tu.",
     "copy": "Nakili",
     "copied": "Imenakiliwa",
     "revoke": "Batilisha",
     "revokeConfirm": "Ubatilishe ufunguo huu mara moja?",
-    "developers": "Tumia ufunguo wa API na REST API au kiteja cha MCP kuchagua sauti, kutengeneza matamshi na kupakua faili ya sauti.",
+    "developers": "Tumia REST API au mteja wa MCP kuunda usemi, kufundisha sauti na kusimamia maktaba kwa vitufe vya API vilivyo na ruhusa mahduduti.",
     "connect": "Mwongozo wa kuunganisha",
     "subscriptions": "Usajili",
     "support": "Msaada",
@@ -255,6 +279,7 @@
     "imagesHint": "JPEG, PNG au WebP, hadi faili 5 za MB 10 kila moja",
     "remove": "Ondoa",
     "send": "Tuma",
-    "sent": "Asante, tumepokea ujumbe wako. Jibu litatumwa kwa {email}."
+    "sent": "Asante, tumepokea ujumbe wako. Jibu litatumwa kwa {email}.",
+    "issuing": "Inaundwa…"
   }
 }
