@@ -127,6 +127,19 @@
     "save": "Stem opslaan",
     "saving": "Opslaan…"
   },
+  "training": {
+    "open": "Stem {name} trainen",
+    "title": "Stemtraining",
+    "experimental": "Experimenteel",
+    "hint": "5 tot 30 minuten spraak van dezelfde persoon, geen muziek. MP3, WAV, M4A, OGG, FLAC of WebM tot 95 MB.",
+    "start": "Training starten",
+    "sending": "Bestand uploaden…",
+    "active": "De stem wordt getraind. Dit duurt ongeveer 20 minuten, je kunt het venster sluiten.",
+    "stop": "Training stoppen",
+    "completed": "De stem is getraind. Nieuwe opnamen gebruiken hem al.",
+    "trained": "Getraind",
+    "fileTooLarge": "Het bestand is groter dan 95 MB."
+  },
   "pricing": {
     "free": "Gratis",
     "freeName": "Om te proberen",
@@ -218,7 +231,10 @@
     "promo_not_allowed": "Kortingscodes werken niet voor deze keuze.",
     "already_subscribed": "Je hebt al een abonnement. Zeg het op in het accountmenu om een ander te kiezen.",
     "support_limit_reached": "Je hebt vandaag te veel berichten gestuurd. Probeer het morgen opnieuw.",
-    "image_invalid": "Voeg maximaal 5 afbeeldingen toe in JPEG, PNG of WebP, elk hooguit 10 MB."
+    "image_invalid": "Voeg maximaal 5 afbeeldingen toe in JPEG, PNG of WebP, elk hooguit 10 MB.",
+    "training_limit_reached": "Je hebt deze maand geen stemtrainingen meer over.",
+    "not_enough_speech": "De opname bevat te weinig duidelijke spraak: er is minstens 5 minuten nodig.",
+    "training_failed": "De stem kon niet worden getraind. Probeer het later opnieuw."
   },
   "consent": {
     "title": "Cookies",

@@ -127,6 +127,19 @@
     "save": "Sesi kaydet",
     "saving": "Kaydediliyor…"
   },
+  "training": {
+    "open": "{name} sesini eğit",
+    "title": "Ses eğitimi",
+    "experimental": "Deneysel",
+    "hint": "Aynı kişinin 5 ila 30 dakikalık konuşması, müzik yok. 95 MB’a kadar MP3, WAV, M4A, OGG, FLAC veya WebM.",
+    "start": "Eğitimi başlat",
+    "sending": "Dosya yükleniyor…",
+    "active": "Ses eğitiliyor. Yaklaşık 20 dakika sürer, pencereyi kapatabilirsiniz.",
+    "stop": "Eğitimi durdur",
+    "completed": "Ses eğitildi. Yeni kayıtlar artık onu kullanıyor.",
+    "trained": "Eğitildi",
+    "fileTooLarge": "Dosya 95 MB’tan büyük."
+  },
   "pricing": {
     "free": "Ücretsiz",
     "freeName": "Denemek için",
@@ -218,7 +231,10 @@
     "promo_not_allowed": "Promosyon kodları bu planda geçerli değil.",
     "already_subscribed": "Zaten bir aboneliğiniz var. Başka birini seçmek için hesap menüsünden iptal edin.",
     "support_limit_reached": "Bugün çok fazla mesaj gönderdiniz. Yarın tekrar deneyin.",
-    "image_invalid": "Her biri en fazla 10 MB olan 5 adede kadar JPEG, PNG veya WebP görseli ekleyin."
+    "image_invalid": "Her biri en fazla 10 MB olan 5 adede kadar JPEG, PNG veya WebP görseli ekleyin.",
+    "training_limit_reached": "Bu ay ses eğitimi hakkınız kalmadı.",
+    "not_enough_speech": "Kayıtta çok az net konuşma var: en az 5 dakika gerekiyor.",
+    "training_failed": "Ses eğitilemedi. Lütfen daha sonra tekrar deneyin."
   },
   "consent": {
     "title": "Çerezler",

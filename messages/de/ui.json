@@ -127,6 +127,19 @@
     "save": "Stimme speichern",
     "saving": "Wird gespeichert…"
   },
+  "training": {
+    "open": "Stimme {name} trainieren",
+    "title": "Stimmtraining",
+    "experimental": "Experimentell",
+    "hint": "5 bis 30 Minuten Sprache derselben Person, keine Musik. MP3, WAV, M4A, OGG, FLAC oder WebM bis 95 MB.",
+    "start": "Training starten",
+    "sending": "Datei wird hochgeladen…",
+    "active": "Die Stimme wird trainiert. Das dauert etwa 20 Minuten, Sie können das Fenster schließen.",
+    "stop": "Training stoppen",
+    "completed": "Die Stimme ist trainiert. Neue Aufnahmen nutzen sie bereits.",
+    "trained": "Trainiert",
+    "fileTooLarge": "Die Datei ist größer als 95 MB."
+  },
   "pricing": {
     "free": "Kostenlos",
     "freeName": "Zum Ausprobieren",
@@ -218,7 +231,10 @@
     "promo_not_allowed": "Für diesen Tarif gelten keine Gutscheincodes.",
     "already_subscribed": "Sie haben bereits ein Abo. Kündigen Sie es im Kontomenü, um ein anderes zu wählen.",
     "support_limit_reached": "Sie haben heute zu viele Nachrichten gesendet. Versuchen Sie es morgen erneut.",
-    "image_invalid": "Fügen Sie bis zu 5 Bilder als JPEG, PNG oder WebP mit höchstens je 10 MB an."
+    "image_invalid": "Fügen Sie bis zu 5 Bilder als JPEG, PNG oder WebP mit höchstens je 10 MB an.",
+    "training_limit_reached": "Sie haben diesen Monat kein Stimmtraining mehr übrig.",
+    "not_enough_speech": "Die Aufnahme enthält zu wenig klare Sprache: Mindestens 5 Minuten sind nötig.",
+    "training_failed": "Die Stimme konnte nicht trainiert werden. Bitte versuchen Sie es später erneut."
   },
   "consent": {
     "title": "Cookies",

@@ -127,6 +127,19 @@
     "save": "I-save ang boses",
     "saving": "Sine-save…"
   },
+  "training": {
+    "open": "Sanayin ang boses na {name}",
+    "title": "Pagsasanay ng boses",
+    "experimental": "Eksperimental",
+    "hint": "5 hanggang 30 minutong pagsasalita ng parehong tao, walang musika. MP3, WAV, M4A, OGG, FLAC, o WebM na hanggang 95 MB.",
+    "start": "Simulan ang pagsasanay",
+    "sending": "Ina-upload ang file…",
+    "active": "Sinasanay ang boses. Mga 20 minuto ito, puwede mong isara ang window.",
+    "stop": "Ihinto ang pagsasanay",
+    "completed": "Nasanay na ang boses. Ginagamit na ito ng mga bagong recording.",
+    "trained": "Nasanay na",
+    "fileTooLarge": "Mas malaki sa 95 MB ang file."
+  },
   "pricing": {
     "free": "Libre",
     "freeName": "Para subukan",
@@ -218,7 +231,10 @@
     "promo_not_allowed": "Hindi gumagana ang mga promo code sa planong ito.",
     "already_subscribed": "May subscription ka na. Kanselahin ito sa menu ng account para pumili ng iba.",
     "support_limit_reached": "Masyadong marami ka nang naipadalang mensahe ngayon. Subukan ulit bukas.",
-    "image_invalid": "Mag-attach ng hanggang 5 larawang JPEG, PNG o WebP na hindi hihigit sa 10 MB bawat isa."
+    "image_invalid": "Mag-attach ng hanggang 5 larawang JPEG, PNG o WebP na hindi hihigit sa 10 MB bawat isa.",
+    "training_limit_reached": "Wala ka nang natitirang pagsasanay ng boses ngayong buwan.",
+    "not_enough_speech": "Masyadong kaunti ang malinaw na pagsasalita sa recording: kailangan ng hindi bababa sa 5 minuto.",
+    "training_failed": "Hindi nasanay ang boses. Pakisubukang muli mamaya."
   },
   "consent": {
     "title": "Cookies",

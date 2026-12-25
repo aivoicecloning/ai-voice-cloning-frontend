@@ -127,6 +127,19 @@
     "save": "Tallenna ääni",
     "saving": "Tallennetaan…"
   },
+  "training": {
+    "open": "Kouluta ääni {name}",
+    "title": "Äänen koulutus",
+    "experimental": "Kokeellinen",
+    "hint": "5–30 minuuttia saman henkilön puhetta, ei musiikkia. MP3, WAV, M4A, OGG, FLAC tai WebM, enintään 95 Mt.",
+    "start": "Aloita koulutus",
+    "sending": "Lähetetään tiedostoa…",
+    "active": "Ääntä koulutetaan. Se kestää noin 20 minuuttia, ja voit sulkea ikkunan.",
+    "stop": "Pysäytä koulutus",
+    "completed": "Ääni on koulutettu. Uudet äänitteet käyttävät sitä jo.",
+    "trained": "Koulutettu",
+    "fileTooLarge": "Tiedosto on suurempi kuin 95 Mt."
+  },
   "pricing": {
     "free": "Ilmainen",
     "freeName": "Kokeiluun",
@@ -218,7 +231,10 @@
     "promo_not_allowed": "Alennuskoodit eivät käy tähän vaihtoehtoon.",
     "already_subscribed": "Sinulla on jo tilaus. Peru se tilivalikossa, jos haluat valita toisen.",
     "support_limit_reached": "Olet lähettänyt tänään liian monta viestiä. Yritä huomenna uudelleen.",
-    "image_invalid": "Liitä enintään 5 kuvaa (JPEG, PNG tai WebP), kukin enintään 10 Mt."
+    "image_invalid": "Liitä enintään 5 kuvaa (JPEG, PNG tai WebP), kukin enintään 10 Mt.",
+    "training_limit_reached": "Sinulla ei ole enää äänen koulutuksia jäljellä tässä kuussa.",
+    "not_enough_speech": "Äänitteessä on liian vähän selkeää puhetta: sitä tarvitaan vähintään 5 minuuttia.",
+    "training_failed": "Ääntä ei voitu kouluttaa. Yritä myöhemmin uudelleen."
   },
   "consent": {
     "title": "Evästeet",

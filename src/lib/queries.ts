@@ -1,5 +1,5 @@
 import { infiniteQueryOptions, queryOptions, type QueryFunctionContext } from "@tanstack/react-query";
-import { api, type Project, type RecordingFilter } from "./api";
+import { api, type Project, type RecordingFilter, type VoiceTraining } from "./api";
 import { reload } from "./query-client";
 
 /** Begins the keys of everything that belongs to the account. The next person at this computer must not see it. */
@@ -40,6 +40,18 @@ export const translationLanguagesQuery = queryOptions({
 export const packagesQuery = queryOptions({ queryKey: ["packages"], queryFn: api.getPackages });
 
 export const voicesQuery = queryOptions({ queryKey: [...OWN, "voices"], queryFn: api.getVoices });
+
+const TRAINING_INTERVAL = 15_000;
+
+export const isTraining = ({ latest }: VoiceTraining) => latest?.status === "queued" || latest?.status === "running";
+
+export const trainingQuery = (voiceId: string) =>
+  queryOptions({
+    queryKey: [...OWN, "training", voiceId],
+    queryFn: () => api.getTraining(voiceId),
+    staleTime: 0,
+    refetchInterval: ({ state }) => (state.data && isTraining(state.data) ? TRAINING_INTERVAL : false),
+  });
 
 /**
  * Texts can be sent from other tabs and devices, so this list is asked for whenever the person comes back to the page.

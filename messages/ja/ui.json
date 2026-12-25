@@ -127,6 +127,19 @@
     "save": "声を保存",
     "saving": "保存中…"
   },
+  "training": {
+    "open": "声「{name}」をトレーニング",
+    "title": "声のトレーニング",
+    "experimental": "試験運用中",
+    "hint": "同じ人が話している 5～30 分の録音。音楽なしでお願いします。MP3、WAV、M4A、OGG、FLAC、WebM、95 MB まで。",
+    "start": "トレーニングを開始",
+    "sending": "ファイルをアップロードしています…",
+    "active": "声をトレーニングしています。20 分ほどかかります。このウィンドウは閉じてもかまいません。",
+    "stop": "トレーニングを中止",
+    "completed": "トレーニングが完了しました。新しい録音にはこの声が使われます。",
+    "trained": "トレーニング済み",
+    "fileTooLarge": "ファイルが 95 MB を超えています。"
+  },
   "pricing": {
     "free": "無料",
     "freeName": "お試し用",
@@ -218,7 +231,10 @@
     "promo_not_allowed": "このプランではプロモコードを使えません。",
     "already_subscribed": "すでに定期購入中です。別のプランを選ぶには、アカウントメニューで解約してください。",
     "support_limit_reached": "今日は送信できる件数を超えました。明日もう一度お試しください。",
-    "image_invalid": "JPEG、PNG、WebP の画像を 5 枚まで、1 枚 10 MB 以内で添付してください。"
+    "image_invalid": "JPEG、PNG、WebP の画像を 5 枚まで、1 枚 10 MB 以内で添付してください。",
+    "training_limit_reached": "今月の声のトレーニングは残っていません。",
+    "not_enough_speech": "はっきり聞き取れる話し声が足りません。5 分以上必要です。",
+    "training_failed": "声をトレーニングできませんでした。しばらくしてからもう一度お試しください。"
   },
   "consent": {
     "title": "Cookie",

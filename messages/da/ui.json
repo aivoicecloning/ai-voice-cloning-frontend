@@ -127,6 +127,19 @@
     "save": "Gem stemmen",
     "saving": "Gemmer…"
   },
+  "training": {
+    "open": "Træn stemmen {name}",
+    "title": "Stemmetræning",
+    "experimental": "Eksperimentel",
+    "hint": "5 til 30 minutters tale fra samme person, ingen musik. MP3, WAV, M4A, OGG, FLAC eller WebM op til 95 MB.",
+    "start": "Start træningen",
+    "sending": "Uploader filen…",
+    "active": "Stemmen bliver trænet. Det tager cirka 20 minutter, og du kan lukke vinduet.",
+    "stop": "Stop træningen",
+    "completed": "Stemmen er trænet. Nye optagelser bruger den allerede.",
+    "trained": "Trænet",
+    "fileTooLarge": "Filen er større end 95 MB."
+  },
   "pricing": {
     "free": "Gratis",
     "freeName": "For at prøve",
@@ -218,7 +231,10 @@
     "promo_not_allowed": "Rabatkoder gælder ikke for denne plan.",
     "already_subscribed": "Du har allerede et abonnement. Opsig det i kontomenuen for at vælge et andet.",
     "support_limit_reached": "Du har sendt for mange beskeder i dag. Prøv igen i morgen.",
-    "image_invalid": "Vedhæft op til 5 billeder i JPEG, PNG eller WebP på højst 10 MB hver."
+    "image_invalid": "Vedhæft op til 5 billeder i JPEG, PNG eller WebP på højst 10 MB hver.",
+    "training_limit_reached": "Du har ikke flere stemmetræninger tilbage denne måned.",
+    "not_enough_speech": "Der er for lidt tydelig tale i optagelsen: der skal være mindst 5 minutter.",
+    "training_failed": "Stemmen kunne ikke trænes. Prøv igen senere."
   },
   "consent": {
     "title": "Cookies",

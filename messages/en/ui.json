@@ -127,6 +127,19 @@
     "save": "Save the voice",
     "saving": "Saving…"
   },
+  "training": {
+    "open": "Train the voice {name}",
+    "title": "Voice training",
+    "experimental": "Experimental",
+    "hint": "From 5 to 30 minutes of the same person’s speech, no music. MP3, WAV, M4A, OGG, FLAC or WebM up to 95 MB.",
+    "start": "Start training",
+    "sending": "Uploading the file…",
+    "active": "The voice is being trained. This takes about 20 minutes, you can close the window.",
+    "stop": "Stop training",
+    "completed": "The voice is trained. New recordings already use it.",
+    "trained": "Trained",
+    "fileTooLarge": "The file is larger than 95 MB."
+  },
   "pricing": {
     "free": "Free",
     "freeName": "To try",
@@ -218,7 +231,10 @@
     "promo_not_allowed": "Promo codes do not work for this plan.",
     "already_subscribed": "You already have a subscription. Cancel it in the account menu to choose another one.",
     "support_limit_reached": "You have sent too many messages today. Please try again tomorrow.",
-    "image_invalid": "Attach up to 5 images in JPEG, PNG or WebP, 10 MB each at most."
+    "image_invalid": "Attach up to 5 images in JPEG, PNG or WebP, 10 MB each at most.",
+    "training_limit_reached": "You have no voice trainings left this month.",
+    "not_enough_speech": "There is too little clear speech in the recording: at least 5 minutes are needed.",
+    "training_failed": "The voice could not be trained. Please try again later."
   },
   "consent": {
     "title": "Cookies",

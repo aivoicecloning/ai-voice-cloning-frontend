@@ -127,6 +127,19 @@
     "save": "Salva la voce",
     "saving": "Salvataggio…"
   },
+  "training": {
+    "open": "Addestra la voce {name}",
+    "title": "Addestramento della voce",
+    "experimental": "Sperimentale",
+    "hint": "Da 5 a 30 minuti di parlato della stessa persona, senza musica. MP3, WAV, M4A, OGG, FLAC o WebM fino a 95 MB.",
+    "start": "Avvia l’addestramento",
+    "sending": "Caricamento del file…",
+    "active": "La voce è in addestramento. Ci vogliono circa 20 minuti, puoi chiudere la finestra.",
+    "stop": "Interrompi l’addestramento",
+    "completed": "La voce è addestrata. Le nuove registrazioni la usano già.",
+    "trained": "Addestrata",
+    "fileTooLarge": "Il file supera i 95 MB."
+  },
   "pricing": {
     "free": "Gratis",
     "freeName": "Per provare",
@@ -218,7 +231,10 @@
     "promo_not_allowed": "I codici promozionali non valgono per questo piano.",
     "already_subscribed": "Hai già un abbonamento. Disdicilo nel menu dell’account per sceglierne un altro.",
     "support_limit_reached": "Oggi hai inviato troppi messaggi. Riprova domani.",
-    "image_invalid": "Allega fino a 5 immagini JPEG, PNG o WebP, di massimo 10 MB ciascuna."
+    "image_invalid": "Allega fino a 5 immagini JPEG, PNG o WebP, di massimo 10 MB ciascuna.",
+    "training_limit_reached": "Non hai più addestramenti della voce per questo mese.",
+    "not_enough_speech": "Nella registrazione c’è troppo poco parlato chiaro: servono almeno 5 minuti.",
+    "training_failed": "Non è stato possibile addestrare la voce. Riprova più tardi."
   },
   "consent": {
     "title": "Cookie",

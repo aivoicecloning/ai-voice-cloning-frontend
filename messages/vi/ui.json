@@ -127,6 +127,19 @@
     "save": "Lưu giọng nói",
     "saving": "Đang lưu…"
   },
+  "training": {
+    "open": "Huấn luyện giọng {name}",
+    "title": "Huấn luyện giọng nói",
+    "experimental": "Thử nghiệm",
+    "hint": "Từ 5 đến 30 phút lời nói của cùng một người, không có nhạc. MP3, WAV, M4A, OGG, FLAC hoặc WebM, tối đa 95 MB.",
+    "start": "Bắt đầu huấn luyện",
+    "sending": "Đang tải tệp lên…",
+    "active": "Giọng nói đang được huấn luyện. Việc này mất khoảng 20 phút, bạn có thể đóng cửa sổ.",
+    "stop": "Dừng huấn luyện",
+    "completed": "Giọng nói đã được huấn luyện. Các bản ghi mới đã dùng giọng này.",
+    "trained": "Đã huấn luyện",
+    "fileTooLarge": "Tệp lớn hơn 95 MB."
+  },
   "pricing": {
     "free": "Miễn phí",
     "freeName": "Để dùng thử",
@@ -218,7 +231,10 @@
     "promo_not_allowed": "Mã khuyến mãi không áp dụng cho gói này.",
     "already_subscribed": "Bạn đã có gói đăng ký. Hãy hủy trong menu tài khoản để chọn gói khác.",
     "support_limit_reached": "Hôm nay bạn đã gửi quá nhiều tin nhắn. Hãy thử lại vào ngày mai.",
-    "image_invalid": "Đính kèm tối đa 5 hình JPEG, PNG hoặc WebP, mỗi hình không quá 10 MB."
+    "image_invalid": "Đính kèm tối đa 5 hình JPEG, PNG hoặc WebP, mỗi hình không quá 10 MB.",
+    "training_limit_reached": "Bạn đã hết lượt huấn luyện giọng nói trong tháng này.",
+    "not_enough_speech": "Bản ghi có quá ít lời nói rõ ràng: cần ít nhất 5 phút.",
+    "training_failed": "Không thể huấn luyện giọng nói. Vui lòng thử lại sau."
   },
   "consent": {
     "title": "Cookie",

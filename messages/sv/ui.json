@@ -127,6 +127,19 @@
     "save": "Spara rösten",
     "saving": "Sparar…"
   },
+  "training": {
+    "open": "Träna rösten {name}",
+    "title": "Röstträning",
+    "experimental": "Experimentell",
+    "hint": "5 till 30 minuters tal från samma person, ingen musik. MP3, WAV, M4A, OGG, FLAC eller WebM upp till 95 MB.",
+    "start": "Starta träningen",
+    "sending": "Laddar upp filen…",
+    "active": "Rösten tränas. Det tar ungefär 20 minuter och du kan stänga fönstret.",
+    "stop": "Stoppa träningen",
+    "completed": "Rösten är tränad. Nya inspelningar använder den redan.",
+    "trained": "Tränad",
+    "fileTooLarge": "Filen är större än 95 MB."
+  },
   "pricing": {
     "free": "Gratis",
     "freeName": "För att prova",
@@ -218,7 +231,10 @@
     "promo_not_allowed": "Rabattkoder gäller inte för den här planen.",
     "already_subscribed": "Du har redan ett abonnemang. Säg upp det i kontomenyn för att välja ett annat.",
     "support_limit_reached": "Du har skickat för många meddelanden i dag. Försök igen i morgon.",
-    "image_invalid": "Bifoga upp till 5 bilder i JPEG, PNG eller WebP på högst 10 MB vardera."
+    "image_invalid": "Bifoga upp till 5 bilder i JPEG, PNG eller WebP på högst 10 MB vardera.",
+    "training_limit_reached": "Du har inga röstträningar kvar den här månaden.",
+    "not_enough_speech": "Det finns för lite tydligt tal i inspelningen: minst 5 minuter behövs.",
+    "training_failed": "Rösten kunde inte tränas. Försök igen senare."
   },
   "consent": {
     "title": "Kakor",

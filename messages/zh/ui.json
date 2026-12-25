@@ -127,6 +127,19 @@
     "save": "保存声音",
     "saving": "正在保存…"
   },
+  "training": {
+    "open": "训练声音 {name}",
+    "title": "声音训练",
+    "experimental": "实验功能",
+    "hint": "同一个人 5 到 30 分钟的讲话录音，不要有音乐。支持 MP3、WAV、M4A、OGG、FLAC 或 WebM，最大 95 MB。",
+    "start": "开始训练",
+    "sending": "正在上传文件…",
+    "active": "声音正在训练，大约需要 20 分钟，可以关闭此窗口。",
+    "stop": "停止训练",
+    "completed": "声音已训练完成，新的录音会使用它。",
+    "trained": "已训练",
+    "fileTooLarge": "文件超过 95 MB。"
+  },
   "pricing": {
     "free": "免费",
     "freeName": "先试试看",
@@ -218,7 +231,10 @@
     "promo_not_allowed": "此方案不能使用优惠码。",
     "already_subscribed": "您已有订阅。如需更换，请先在账户菜单中取消。",
     "support_limit_reached": "您今天发送的留言过多，请明天再试。",
-    "image_invalid": "最多添加 5 张 JPEG、PNG 或 WebP 图片，每张不超过 10 MB。"
+    "image_invalid": "最多添加 5 张 JPEG、PNG 或 WebP 图片，每张不超过 10 MB。",
+    "training_limit_reached": "本月的声音训练次数已用完。",
+    "not_enough_speech": "录音中清晰的讲话太少，至少需要 5 分钟。",
+    "training_failed": "声音训练失败，请稍后再试。"
   },
   "consent": {
     "title": "Cookie",

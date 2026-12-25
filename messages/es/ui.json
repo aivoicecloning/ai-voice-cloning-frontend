@@ -127,6 +127,19 @@
     "save": "Guardar la voz",
     "saving": "Guardando…"
   },
+  "training": {
+    "open": "Entrenar la voz {name}",
+    "title": "Entrenamiento de voz",
+    "experimental": "Experimental",
+    "hint": "De 5 a 30 minutos de habla de la misma persona, sin música. MP3, WAV, M4A, OGG, FLAC o WebM de hasta 95 MB.",
+    "start": "Empezar el entrenamiento",
+    "sending": "Subiendo el archivo…",
+    "active": "La voz se está entrenando. Tarda unos 20 minutos, puedes cerrar la ventana.",
+    "stop": "Detener el entrenamiento",
+    "completed": "La voz está entrenada. Las grabaciones nuevas ya la usan.",
+    "trained": "Entrenada",
+    "fileTooLarge": "El archivo supera los 95 MB."
+  },
   "pricing": {
     "free": "Gratis",
     "freeName": "Para probar",
@@ -218,7 +231,10 @@
     "promo_not_allowed": "Los códigos promocionales no sirven para este plan.",
     "already_subscribed": "Ya tienes una suscripción. Cancélala en el menú de la cuenta para elegir otra.",
     "support_limit_reached": "Hoy has enviado demasiados mensajes. Inténtalo de nuevo mañana.",
-    "image_invalid": "Adjunta hasta 5 imágenes JPEG, PNG o WebP, de 10 MB como máximo cada una."
+    "image_invalid": "Adjunta hasta 5 imágenes JPEG, PNG o WebP, de 10 MB como máximo cada una.",
+    "training_limit_reached": "No te quedan entrenamientos de voz este mes.",
+    "not_enough_speech": "Hay muy poca voz clara en la grabación: se necesitan al menos 5 minutos.",
+    "training_failed": "No se pudo entrenar la voz. Inténtalo más tarde."
   },
   "consent": {
     "title": "Cookies",

@@ -127,6 +127,19 @@
     "save": "Hifadhi sauti",
     "saving": "Inahifadhi…"
   },
+  "training": {
+    "open": "Funza sauti {name}",
+    "title": "Mafunzo ya sauti",
+    "experimental": "Ya majaribio",
+    "hint": "Dakika 5 hadi 30 za usemi wa mtu yuleyule, bila muziki. MP3, WAV, M4A, OGG, FLAC au WebM hadi MB 95.",
+    "start": "Anza mafunzo",
+    "sending": "Faili inapakiwa…",
+    "active": "Sauti inafunzwa. Huchukua takriban dakika 20, unaweza kufunga dirisha hili.",
+    "stop": "Simamisha mafunzo",
+    "completed": "Sauti imefunzwa. Rekodi mpya tayari zinaitumia.",
+    "trained": "Imefunzwa",
+    "fileTooLarge": "Faili ni kubwa kuliko MB 95."
+  },
   "pricing": {
     "free": "Bure",
     "freeName": "Kwa kujaribu",
@@ -218,7 +231,10 @@
     "promo_not_allowed": "Misimbo ya ofa haitumiki kwa mpango huu.",
     "already_subscribed": "Tayari una usajili. Usitishe kwenye menyu ya akaunti ili uchague mwingine.",
     "support_limit_reached": "Umetuma ujumbe mwingi mno leo. Jaribu tena kesho.",
-    "image_invalid": "Ambatisha hadi picha 5 za JPEG, PNG au WebP, kila moja isizidi MB 10."
+    "image_invalid": "Ambatisha hadi picha 5 za JPEG, PNG au WebP, kila moja isizidi MB 10.",
+    "training_limit_reached": "Huna mafunzo ya sauti yaliyobaki mwezi huu.",
+    "not_enough_speech": "Usemi ulio wazi kwenye rekodi ni mchache mno: zinahitajika angalau dakika 5.",
+    "training_failed": "Sauti haikuweza kufunzwa. Tafadhali jaribu tena baadaye."
   },
   "consent": {
     "title": "Vidakuzi",
