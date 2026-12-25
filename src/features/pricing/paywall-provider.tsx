@@ -1,7 +1,9 @@
 "use client";
 
+import { useQueryClient } from "@tanstack/react-query";
 import dynamic from "next/dynamic";
-import { createContext, use, useCallback, useState, type ReactNode } from "react";
+import { createContext, use, useCallback, useEffect, useState, type ReactNode } from "react";
+import { packagesQuery } from "@/lib/queries";
 import type { Choice } from "./plans";
 
 export const loadPaywall = () => import("./paywall").then((module) => module.Paywall);
@@ -20,6 +22,11 @@ export function usePaywall(): OpenPaywall {
 
 export function PaywallProvider({ children }: { children: ReactNode }) {
   const [request, setRequest] = useState<{ choice?: Choice }>();
+  const client = useQueryClient();
+
+  // Once for all pages, so that prices never have to be waited for.
+  useEffect(() => void client.prefetchQuery(packagesQuery), [client]);
+
   const open = useCallback((choice?: Choice) => setRequest({ choice }), []);
 
   return (

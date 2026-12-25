@@ -76,6 +76,7 @@ export function useConsent() {
   const current = useSyncExternalStore(subscribe, () => state, () => UNKNOWN);
   const { country, choice, isOpen } = current;
   return {
+    country,
     choice,
     isAllowed: current !== UNKNOWN && isAllowed(current),
     isAsked: isOpen || (country !== undefined && country !== "US" && choice === undefined),

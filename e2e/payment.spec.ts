@@ -149,7 +149,7 @@ test("a visitor signs in inside the window and gets to the card without choosing
   await expect(notice(page).or(page.getByText("Готово, токены на вашем счёте."))).toBeVisible();
   await expect(page.getByText("Готово, токены на вашем счёте.")).toBeVisible();
   await expect(page).toHaveURL(/\/ru\/app$/);
-  expect(orders).toEqual([{ packageId: "start-year", returnPath: "/ru/app", locale: "ru" }]);
+  expect(orders).toEqual([{ packageId: "start-year", currency: "RUB", returnPath: "/ru/app", locale: "ru" }]);
 });
 
 test("the home page gives the text back", async ({ page }) => {
@@ -218,6 +218,79 @@ test("prices are shown and paid in the chosen currency", async ({ page }) => {
   await buy(page).click();
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
   expect(orders).toEqual([{ packageId: "studio-year", currency: "EUR", returnPath: "/app", locale: "en" }]);
+});
+
+for (const [path, country, prices] of [
+  ["/ru/pricing", "DE", [/458,33\s₽/, /3\s332,50\s₽/, /7\s690\s₽/]],
+  ["/pricing", "FR", [/€3\.92/, /€27\.50/, /€64\.99/]],
+  ["/de/pricing", "CH", [/\$/, /\$/, /\$/]],
+  ["/pricing", "RU", [/\$4\.17/, /\$27\.99/, /\$69\.99/]],
+] as const) {
+  test(`${path} opened in ${country} has the right currency at once`, async ({ page, request }) => {
+    const headers = { "CF-IPCountry": country };
+    const html = await (await request.get(path, { headers })).text();
+    const sign = { RUB: "₽", EUR: "€", USD: "$" };
+    const currency = prices[0].source.includes("₽") ? "RUB" : prices[0].source.includes("€") ? "EUR" : "USD";
+    expect(html).toMatch(new RegExp(`value="${currency}"[^>]*checked|checked[^>]*value="${currency}"`));
+
+    await replacePayments(page, { account: person });
+    await page.route("**/api/region", (route) => route.fulfill({ json: { country } }));
+    // Only the page: other sites do not take the header.
+    await page.route(`**${path}`, (route) => route.continue({ headers: { ...route.request().headers(), ...headers } }));
+    await page.goto(path);
+    await expect(plans(page)).toContainText([...prices]);
+    await expect(plans(page).first()).toContainText(sign[currency]);
+  });
+}
+
+test("prices stay in sight when the language changes", async ({ page, isMobile }) => {
+  await replacePayments(page, { account: person });
+  await page.goto("/pricing");
+  await expect(plans(page)).toContainText([/\$4\.17/, /\$27\.99/, /\$69\.99/]);
+  // The server is slow from now on.
+  await page.route(/_rsc=/, async (route) => {
+    await new Promise((done) => setTimeout(done, 700));
+    await route.fallback().catch(() => {});
+  });
+  await page.evaluate(() => {
+    const state = Object.assign(window, { gaps: 0, isWatched: true });
+    const look = () => {
+      const isShown = [...document.querySelectorAll("main input[name=plan]")].some((one) => one.closest("label")!.offsetParent);
+      if (!isShown) state.gaps++;
+      if (state.isWatched) requestAnimationFrame(look);
+    };
+    look();
+  });
+  for (const [language, price] of [["ru", /3\s332,50\s₽/], ["de", /27,99\s\$/]] as const) {
+    // Under a heavy load of the computer a choice was lost now and then, never when looked at closely.
+    await expect(async () => {
+      await page.locator("header select:visible").first().selectOption(language);
+      await expect(page.locator("html")).toHaveAttribute("lang", language, { timeout: 4000 });
+    }).toPass();
+    await expect(plans(page).filter({ hasText: price })).toBeVisible();
+    await page.waitForTimeout(isMobile ? 1000 : 1500);
+  }
+  expect(await page.evaluate(() => (window as unknown as { gaps: number }).gaps)).toBe(0);
+});
+
+test("the window suggests a currency and keeps another one that was chosen", async ({ page }) => {
+  const orders = await replacePayments(page, { account: person });
+  await page.route("**/api/region", (route) => route.fulfill({ json: { country: "IT" } }));
+  const answer = await holdAnswer(page, "**/api/billing/orders");
+  await page.goto("/");
+  await page.getByRole("button", { name: "10 left" }).click();
+  await expect(currencies(page)).toHaveText("EUR");
+  await currencies(page).click();
+  await page.locator("[data-closes]").filter({ hasText: "USD" }).click();
+  await buy(page).click();
+  await cancel(page);
+  await expect(currencies(page)).toHaveText("USD");
+  await currencies(page).click();
+  await page.locator("[data-closes]").filter({ hasText: "EUR" }).click();
+  answer();
+  await buy(page).click();
+  await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
+  expect(orders.at(-1)).toMatchObject({ packageId: "studio-year", currency: "EUR" });
 });
 
 test("nothing moves when another plan is chosen", async ({ page }) => {

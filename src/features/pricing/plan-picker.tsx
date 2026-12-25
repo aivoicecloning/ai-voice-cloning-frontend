@@ -6,11 +6,13 @@ import { field, primaryButton } from "@/components/styles";
 import type { TokenPackage } from "@/lib/api";
 import { CurrencySwitch } from "./currency-switch";
 import { Features } from "./features";
-import { findBestValue, findCurrencies, findYearDiscount, groupPlans, inCurrency, isSubscription, offerOf, planNameOf, type Choice, type Period } from "./plans";
+import { findBestValue, findCurrencies, findYearDiscount, groupPlans, inCurrency, isSubscription, offerOf, planNameOf, type Choice, type Currency, type Period } from "./plans";
 import { useOfferTexts } from "./use-offer-texts";
 
 type Props = {
   packages: TokenPackage[];
+  /** Shown until the person chooses another one. */
+  suggestedCurrency: Currency;
   /** What was chosen before, if the window is shown again. */
   initial?: Choice;
   /** The page has room to say what comes with every plan. */
@@ -21,13 +23,17 @@ type Props = {
 const PERIODS: Period[] = ["month", "year"];
 
 /** Subscriptions and the single purchase side by side, one button for all of them. */
-export function PlanPicker({ packages, initial, hasFeatures, onBuy }: Props) {
+export function PlanPicker({ packages, suggestedCurrency, initial, hasFeatures, onBuy }: Props) {
   const t = useTranslations("pricing");
   const tErrors = useTranslations("errors");
   const { numbers, describeName, describeTokens, formatPrice } = useOfferTexts();
   const currencies = findCurrencies(packages);
   const mainCurrency = packages[0]?.currency;
-  const [currency, setCurrency] = useState(initial?.currency ?? currencies.find((one) => one === mainCurrency));
+  // A choice made before says nothing about the main currency.
+  const [chosenCurrency, setCurrency] = useState(initial && (initial.currency ?? mainCurrency));
+  const currency = [chosenCurrency, suggestedCurrency, mainCurrency]
+    .map((wanted) => currencies.find((one) => one === wanted))
+    .find(Boolean);
   const plans = groupPlans(inCurrency(packages, currency));
   const [period, setPeriod] = useState<Period>(initial?.packageId.endsWith("-month") ? "month" : "year");
   const [name, setName] = useState(() => (initial ? planNameOf(initial.packageId) : findBestValue(plans, "year")));

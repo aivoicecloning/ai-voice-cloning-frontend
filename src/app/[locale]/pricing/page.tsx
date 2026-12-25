@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import { useLocale, useMessages, useTranslations } from "next-intl";
 import { getLocale, getTranslations } from "next-intl/server";
-import { connection } from "next/server";
+import { headers } from "next/headers";
 import { Suspense } from "react";
 import { Faq } from "@/components/faq";
 import { BreadcrumbJsonLd } from "@/components/json-ld";
 import { card, container, secondaryButton } from "@/components/styles";
 import { Features } from "@/features/pricing/features";
-import { Packages } from "@/features/pricing/packages";
+import { Packages, type Offers } from "@/features/pricing/packages";
 import { Link } from "@/i18n/navigation";
 import { pageMetadata } from "@/lib/seo";
 import { getPackages } from "@/lib/server-api";
@@ -47,7 +47,7 @@ export default function PricingPage() {
         </div>
         <div className={`${card} p-5 sm:p-6`}>
           <Suspense fallback={<div className="h-96 animate-pulse rounded-2xl bg-accent-soft" />}>
-            <LoadedPackages />
+            <Packages offers={loadOffers()} />
           </Suspense>
         </div>
       </div>
@@ -58,9 +58,8 @@ export default function PricingPage() {
   );
 }
 
-async function LoadedPackages() {
-  await connection();
-  const t = await getTranslations("pricing");
-  const packages = await getPackages().catch(() => null);
-  return packages ? <Packages packages={packages} /> : <p className="text-muted">{t("loadFailed")}</p>;
+/** The country is known from the request, so that the currency does not change before the eyes. */
+async function loadOffers(): Promise<Offers> {
+  const country = (await headers()).get("cf-ipcountry");
+  return { packages: await getPackages().catch(() => null), country };
 }

@@ -6,6 +6,7 @@ import { useEffect, useEffectEvent, useRef, useState, type FormEvent } from "rea
 import { Dialog } from "@/components/dialog";
 import { field, primaryButton } from "@/components/styles";
 import { useTrack } from "@/features/analytics/track";
+import { useConsent } from "@/features/consent/consent";
 import { PersonalDataCheckbox } from "@/features/consent/personal-data";
 import { useSession } from "@/features/session/session";
 import { SignInButtons } from "@/features/session/sign-in-buttons";
@@ -15,7 +16,7 @@ import { packagesQuery } from "@/lib/queries";
 import { forgetUnfinished, keepUnfinished } from "@/lib/unfinished";
 import { useErrorText } from "@/lib/use-error-text";
 import { PlanPicker } from "./plan-picker";
-import { isSubscription, type Choice } from "./plans";
+import { isSubscription, suggestCurrency, type Choice } from "./plans";
 import { PreparingPayment } from "./preparing-payment";
 
 type Props = {
@@ -44,6 +45,7 @@ export function Paywall({ choice, onClose }: Props) {
   const locale = useLocale();
   const errorText = useErrorText();
   const track = useTrack();
+  const { country } = useConsent();
   const { session, isSignedIn, isLoaded, setSignInError, refresh } = useSession();
   const { data: packages, isError: isUnavailable } = useQuery({ ...packagesQuery, enabled: !choice });
   const [chosen, setChosen] = useState(choice);
@@ -211,7 +213,7 @@ export function Paywall({ choice, onClose }: Props) {
         ) : (
           <div className="mt-6">
             {packages ? (
-              <PlanPicker packages={packages} initial={last} onBuy={choose} />
+              <PlanPicker packages={packages} suggestedCurrency={suggestCurrency(locale, country)} initial={last} onBuy={choose} />
             ) : (
               <div className="h-96 animate-pulse rounded-2xl bg-accent-soft" />
             )}
