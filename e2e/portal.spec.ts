@@ -112,13 +112,35 @@ test("choosing the language does not move the page", async ({ page, isMobile }) 
 test("a signed-in user can create a scoped key, see it once and revoke it", async ({ page }) => {
   await signIn(page);
   const secret = "avc_" + "a".repeat(64);
-  const key = { id: "1", name: "My client", prefix: secret.slice(0, 12), canCreate: true, createdAt: new Date().toISOString() };
+  const webhookSecret = "whs_" + "b".repeat(32);
+  const key = {
+    id: "1",
+    name: "My client",
+    prefix: secret.slice(0, 12),
+    canCreate: true,
+    createdAt: new Date().toISOString(),
+    canReadLibrary: true,
+    canManage: true,
+    tokenLimit: 1000,
+    tokensSpent: 0,
+    tokensRefunded: 0,
+    orders: 0,
+    lastUsedAt: null,
+    webhookUrl: "https://example.com/hooks/voice",
+  };
   let active = false;
   await page.route("**/api/keys", (route) => {
     if (route.request().method() === "POST") {
-      expect(route.request().postDataJSON()).toEqual({ name: key.name, canCreate: true });
+      expect(route.request().postDataJSON()).toEqual({
+        name: key.name,
+        canCreate: true,
+        canReadLibrary: true,
+        canManage: true,
+        tokenLimit: 1000,
+        webhookUrl: key.webhookUrl,
+      });
       active = true;
-      return route.fulfill({ json: { key, secret } });
+      return route.fulfill({ json: { key, secret, webhookSecret } });
     }
     return route.fulfill({ json: active ? [key] : [] });
   });
@@ -130,26 +152,77 @@ test("a signed-in user can create a scoped key, see it once and revoke it", asyn
 
   await page.goto("/developers");
   await page.getByRole("main").getByRole("link", { name: "API keys" }).click();
-  await expect(page.getByRole("heading", { name: "API keys · MCP" })).toBeVisible();
-  const issue = page.getByRole("button", { name: "Create key" });
-  await expect(issue).toBeDisabled();
+  await expect(page.getByRole("heading", { name: "API keys", exact: true })).toBeVisible();
+
+  // Reading is always allowed, the rest is opt-in; spending controls open up with the creation scope.
+  const readonly = page.getByRole("checkbox", { name: "Read only" });
+  await expect(readonly).toBeChecked();
+  await expect(readonly).toBeDisabled();
+  const create = page.getByRole("checkbox", { name: "Create voices, speech and voice training" });
+  const library = page.getByRole("checkbox", { name: "Read all projects, texts and recordings" });
+  const manage = page.getByRole("checkbox", { name: "Rename, merge and delete library objects" });
+  const tokenLimit = page.getByLabel("Token limit (optional)");
+  const webhook = page.getByLabel("Webhook URL (optional)");
+  await expect(tokenLimit).toBeDisabled();
+  await expect(webhook).toBeDisabled();
+
   await page.getByLabel("Key name").fill("My client");
-  const permission = page.getByRole("checkbox", { name: /Allow voice uploads/ });
-  await expect(permission).not.toBeChecked();
-  await permission.check();
-  await issue.click();
-  const dialog = page.getByRole("dialog", { name: "API keys" });
-  await expect(dialog.locator("textarea")).toHaveValue(secret);
+  await create.check();
+  await expect(tokenLimit).toBeEnabled();
+  await expect(webhook).toBeEnabled();
+  await expect(library).not.toBeChecked();
+  // Managing includes reading: the library box follows and is locked.
+  await manage.check();
+  await expect(library).toBeChecked();
+  await expect(library).toBeDisabled();
+  await tokenLimit.fill("1000");
+  await webhook.fill(key.webhookUrl!);
+
+  await page.getByRole("button", { name: "Create key" }).click();
+  const dialog = page.getByRole("dialog", { name: /Save this key now/ });
+  await expect(dialog).toBeVisible();
+  await expect(dialog.getByText(secret)).toBeVisible();
+  await expect(dialog.getByText(webhookSecret)).toBeVisible();
   await dialog.getByRole("button", { name: "Close" }).click();
   await expect(dialog).toHaveCount(0);
+
   await page.reload();
-  await expect(page.getByText("My client")).toBeVisible();
+  const item = page.locator("li", { hasText: "My client" });
+  await expect(item).toBeVisible();
+  await expect(item.getByText(`${key.prefix}…`)).toBeVisible();
+  await expect(item.getByText("Create voices, speech and voice training")).toBeVisible();
+  await expect(item.getByText("Rename, merge and delete library objects")).toBeVisible();
+  await expect(item.getByText(/of 1,000 tokens used/)).toBeVisible();
+  await expect(item.getByText("Never used")).toBeVisible();
+  await expect(item.getByText(key.webhookUrl!)).toBeVisible();
+  // The secret is never shown again or kept in the browser.
   expect(await page.content()).not.toContain(secret);
   expect(await page.evaluate(() => JSON.stringify([localStorage, sessionStorage]))).not.toContain(secret);
+
   page.once("dialog", (confirm) => confirm.accept());
   await page.getByRole("button", { name: "Revoke" }).click();
   await expect(page.getByText("My client")).toHaveCount(0);
   expect(active).toBe(false);
+});
+
+test("a key without the creation scope spends nothing and needs no webhook", async ({ page }) => {
+  await signIn(page);
+  await page.route("**/api/keys", (route) => route.fulfill({ json: [] }));
+  await page.goto("/account/keys");
+
+  const create = page.getByRole("checkbox", { name: "Create voices, speech and voice training" });
+  const tokenLimit = page.getByLabel("Token limit (optional)");
+  const webhook = page.getByLabel("Webhook URL (optional)");
+  await expect(create).not.toBeChecked();
+  await expect(tokenLimit).toBeDisabled();
+  await expect(webhook).toBeDisabled();
+
+  // Unchecking the creation scope keeps the library choice but disables the spending controls again.
+  await create.check();
+  await expect(tokenLimit).toBeEnabled();
+  await create.uncheck();
+  await expect(tokenLimit).toBeDisabled();
+  await expect(webhook).toBeDisabled();
 });
 
 test("guests cannot manage API keys", async ({ page }) => {
