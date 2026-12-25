@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { useLocale, useMessages, useTranslations } from "next-intl";
 import { getLocale, getTranslations } from "next-intl/server";
 import { headers } from "next/headers";
-import { Suspense } from "react";
 import { Faq } from "@/components/faq";
 import { BreadcrumbJsonLd } from "@/components/json-ld";
 import { card, container, secondaryButton } from "@/components/styles";
@@ -12,6 +11,9 @@ import { Link } from "@/i18n/navigation";
 import { pageMetadata } from "@/lib/seo";
 import { getPackages } from "@/lib/server-api";
 import { FREE_LIMITS } from "@/lib/site";
+
+/** The page is sent whole. In parts, the prices would come after the footer, where simple robots do not look. */
+export const instant = false;
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("pricingPage");
@@ -46,9 +48,7 @@ export default function PricingPage() {
           </Link>
         </div>
         <div className={`${card} p-5 sm:p-6`}>
-          <Suspense fallback={<div className="h-96 animate-pulse rounded-2xl bg-accent-soft" />}>
-            <Packages offers={loadOffers()} />
-          </Suspense>
+          <Packages offers={loadOffers()} />
         </div>
       </div>
       <section className="mt-20 max-w-3xl">

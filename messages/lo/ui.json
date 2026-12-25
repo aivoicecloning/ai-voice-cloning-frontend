@@ -163,12 +163,12 @@
     "features": {
       "cloning": "ໂຄລນສຽງ",
       "readyVoices": "ສຽງພ້ອມໃຊ້",
-      "languages": "30 ພາສາ ພ້ອມການແປ",
+      "languages": "30 ພາສາ, ແປເປັນ 27 ພາສາ",
       "mp3": "ດາວໂຫຼດເປັນ MP3",
       "allFree": "ທຸກຢ່າງໃນແພັກເກດຟຣີ",
-      "voices": "ສຽງຂອງທ່ານເອງ: {count, number}",
-      "projects": "ໂຄງການ: {count, number}",
-      "activeJobs": "ການບັນທຶກພ້ອມກັນ: {count, number}",
+      "voices": "ສຽງຂອງທ່ານເອງ: {count}",
+      "projects": "ໂຄງການ: {count}",
+      "activeJobs": "ການບັນທຶກພ້ອມກັນ: {count}",
       "severalTexts": "ສ້າງສຽງຈາກຫຼາຍຂໍ້ຄວາມພ້ອມກັນ"
     }
   },

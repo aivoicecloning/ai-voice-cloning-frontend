@@ -3,6 +3,7 @@ import { ConsentLinks } from "@/features/consent/consent-links";
 import { Link } from "@/i18n/navigation";
 import { site } from "@/lib/site";
 import { USE_CASES } from "@/lib/use-cases";
+import { LanguageLinks } from "./language-links";
 import { container } from "./styles";
 
 const PAGES = [
@@ -56,6 +57,9 @@ export function Footer() {
           ))}
           <ConsentLinks className={text} />
         </ul>
+      </div>
+      <div className={`${container} mt-10 text-[15px]`}>
+        <LanguageLinks className={text} />
       </div>
     </footer>
   );

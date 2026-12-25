@@ -163,7 +163,7 @@
     "features": {
       "cloning": "声音克隆",
       "readyVoices": "现成的声音",
-      "languages": "30 种语言，含翻译",
+      "languages": "30 种语言，可翻译成 27 种",
       "mp3": "下载 MP3",
       "allFree": "免费版的全部功能",
       "voices": "自己的声音：{count, number}",

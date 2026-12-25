@@ -163,7 +163,7 @@
     "features": {
       "cloning": "Äänen kloonaus",
       "readyVoices": "Valmiit äänet",
-      "languages": "30 kieltä ja käännös",
+      "languages": "30 kieltä, käännös 27 kielelle",
       "mp3": "Lataus MP3-muodossa",
       "allFree": "Kaikki ilmaisen sisältö",
       "voices": "Omat äänet: {count, number}",

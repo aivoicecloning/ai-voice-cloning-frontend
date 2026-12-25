@@ -163,12 +163,12 @@
     "features": {
       "cloning": "ក្លូនសំឡេង",
       "readyVoices": "សំឡេងមានស្រាប់",
-      "languages": "30 ភាសា ជាមួយការបកប្រែ",
+      "languages": "30 ភាសា បកប្រែជា 27 ភាសា",
       "mp3": "ទាញយកជា MP3",
       "allFree": "អ្វីៗទាំងអស់ក្នុងគម្រោងឥតគិតថ្លៃ",
-      "voices": "សំឡេងផ្ទាល់ខ្លួន៖ {count, number}",
-      "projects": "គម្រោង៖ {count, number}",
-      "activeJobs": "ការថតក្នុងពេលតែមួយ៖ {count, number}",
+      "voices": "សំឡេងផ្ទាល់ខ្លួន៖ {count}",
+      "projects": "គម្រោង៖ {count}",
+      "activeJobs": "ការថតក្នុងពេលតែមួយ៖ {count}",
       "severalTexts": "បង្កើតសំឡេងពីអត្ថបទច្រើនក្នុងពេលតែមួយ"
     }
   },

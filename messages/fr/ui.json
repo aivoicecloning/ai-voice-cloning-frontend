@@ -163,7 +163,7 @@
     "features": {
       "cloning": "Clonage de voix",
       "readyVoices": "Voix prêtes à l’emploi",
-      "languages": "30 langues avec traduction",
+      "languages": "30 langues, traduction vers 27",
       "mp3": "Téléchargement en MP3",
       "allFree": "Tout ce qui est gratuit",
       "voices": "Vos propres voix : {count, number}",

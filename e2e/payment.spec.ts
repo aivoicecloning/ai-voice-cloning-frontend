@@ -600,7 +600,7 @@ test("the pricing page says what comes with every plan", async ({ page }) => {
   await page.goto("/pricing");
   const free = page.locator("main div").filter({ has: page.getByRole("heading", { name: "To try" }) }).last();
   await expect(free.getByRole("listitem")).toHaveText([
-    "Voice cloning", "Ready voices", "30 languages with translation", "Download as MP3",
+    "Voice cloning", "Ready voices", "30 languages, translation into 27", "Download as MP3",
     "Your own voices: 2", "Projects: 3", "Simultaneous recordings: 1",
   ]);
   const paid = (voices: number, projects: number, recordings: number) => [

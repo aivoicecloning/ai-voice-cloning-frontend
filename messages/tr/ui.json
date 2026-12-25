@@ -163,7 +163,7 @@
     "features": {
       "cloning": "Ses klonlama",
       "readyVoices": "Hazır sesler",
-      "languages": "Çeviriyle birlikte 30 dil",
+      "languages": "30 dil, 27 dile çeviri",
       "mp3": "MP3 olarak indirme",
       "allFree": "Ücretsiz plandaki her şey",
       "voices": "Kendi sesleriniz: {count, number}",

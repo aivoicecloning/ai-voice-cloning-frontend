@@ -163,7 +163,7 @@
     "features": {
       "cloning": "音声クローン",
       "readyVoices": "用意された声",
-      "languages": "30 言語、翻訳付き",
+      "languages": "30 言語、翻訳は 27 言語",
       "mp3": "MP3 でダウンロード",
       "allFree": "無料プランのすべて",
       "voices": "自分の声: {count, number}",

@@ -163,7 +163,7 @@
     "features": {
       "cloning": "음성 복제",
       "readyVoices": "기본 제공 목소리",
-      "languages": "30개 언어와 번역",
+      "languages": "30개 언어, 번역은 27개 언어",
       "mp3": "MP3로 다운로드",
       "allFree": "무료 요금제의 모든 기능",
       "voices": "내 목소리: {count, number}",

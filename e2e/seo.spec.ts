@@ -63,8 +63,19 @@ test("the About page names the author", async ({ request }) => {
   expect(html).toContain('href="https://vladcher.substack.com"');
 });
 
-test("prices are in the HTML itself", async ({ request }) => {
-  expect(await (await request.get("/pricing")).text()).toContain("$27.99");
+test("prices are in the main part of the HTML itself", async ({ request }) => {
+  const html = await (await request.get("/pricing")).text();
+  expect(html.slice(html.indexOf("<main"), html.indexOf("</main>"))).toContain("$27.99");
+});
+
+test("every page links to itself in the other languages", async ({ request }) => {
+  for (const path of ["", "/pricing", "/ru/use-cases/audiobooks", "/ar/guide"]) {
+    const html = await (await request.get(path || "/")).text();
+    const footer = html.slice(html.indexOf("<footer"), html.indexOf("</footer>"));
+    const links = [...footer.matchAll(/<a [^>]*>/g)].filter(([tag]) => /hreflang=/i.test(tag)).map(([tag]) => /href="([^"]*)"/.exec(tag)![1]);
+    const page = path.replace(/^\/(ru|ar)(?=\/)/, "");
+    expect(links).toEqual(routing.locales.map((locale) => (locale === "en" ? "" : `/${locale}`) + page || "/"));
+  }
 });
 
 test("the root address is English for every browser", async ({ request }) => {
@@ -83,9 +94,12 @@ test("unknown pages answer with 404", async ({ request }) => {
   expect((await request.get("/nothing-here")).status()).toBe(404);
 });
 
-test("unknown use cases are not indexed", async ({ request }) => {
-  // The status depends on whether the page has started to stream, the tag is always there.
-  expect(await (await request.get("/use-cases/nothing-here")).text()).toContain('name="robots" content="noindex"');
+test("unknown use cases answer with 404 at once", async ({ request }) => {
+  for (const start of ["", "/ru", "/en"]) {
+    const response = await request.get(`${start}/use-cases/nothing-${Date.now()}`);
+    expect(response.status()).toBe(404);
+    expect(await response.text()).toContain('name="robots" content="noindex"');
+  }
 });
 
 test("the sitemap lists every page and looks like a tree", async ({ page }) => {

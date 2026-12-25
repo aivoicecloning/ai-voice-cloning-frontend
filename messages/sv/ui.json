@@ -163,7 +163,7 @@
     "features": {
       "cloning": "Röstkloning",
       "readyVoices": "Färdiga röster",
-      "languages": "30 språk med översättning",
+      "languages": "30 språk, översättning till 27",
       "mp3": "Ladda ner som MP3",
       "allFree": "Allt i gratisplanen",
       "voices": "Egna röster: {count, number}",
