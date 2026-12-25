@@ -229,6 +229,18 @@
     "personalData": "I agree to the processing of my personal data under the <link>privacy policy</link>."
   },
   "portal": {
+    "keys": "API keys",
+    "keyName": "Key name",
+    "issue": "Create key",
+    "readonly": "Read only",
+    "allowCreate": "Allow voice uploads and speech generation using my tokens",
+    "saveKey": "Save this key now. It is shown only once.",
+    "copy": "Copy",
+    "copied": "Copied",
+    "revoke": "Revoke",
+    "revokeConfirm": "Revoke this key immediately?",
+    "developers": "Use the REST API or an MCP client to list voices, generate speech and download audio with an API key.",
+    "connect": "Connection guide",
     "subscriptions": "Subscriptions",
     "support": "Support",
     "subscriptionsTitle": "Subscription management",

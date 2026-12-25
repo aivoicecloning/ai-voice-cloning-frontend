@@ -229,6 +229,18 @@
     "personalData": "Concordo com o tratamento dos meus dados pessoais conforme a <link>política de privacidade</link>."
   },
   "portal": {
+    "keys": "Chaves de API",
+    "keyName": "Nome da chave",
+    "issue": "Criar chave",
+    "readonly": "Somente leitura",
+    "allowCreate": "Permitir o envio de vozes e a síntese com meus tokens",
+    "saveKey": "Salve esta chave agora. Ela só será exibida uma vez.",
+    "copy": "Copiar",
+    "copied": "Copiada",
+    "revoke": "Revogar",
+    "revokeConfirm": "Revogar esta chave agora?",
+    "developers": "Use uma chave de API com a API REST ou um cliente MCP para escolher vozes, gerar fala e baixar o áudio.",
+    "connect": "Guia de conexão",
     "subscriptions": "Assinaturas",
     "support": "Suporte",
     "subscriptionsTitle": "Gerenciamento de assinaturas",

@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 import { directionOf, routing } from "../src/i18n/routing";
 
-const PATHS = ["", "/pricing", "/use-cases", "/use-cases/audiobooks", "/guide", "/about", "/privacy", "/terms", "/refund"];
+const PATHS = ["", "/pricing", "/use-cases", "/use-cases/audiobooks", "/guide", "/developers", "/about", "/privacy", "/terms", "/refund"];
 
 /** Every page is checked in these languages, one of them is written from right to left. The rest get the home page. */
 const FULLY_CHECKED = ["en", "ru", "ar"];
@@ -110,7 +110,7 @@ test("the sitemap lists every page and looks like a tree", async ({ page }) => {
       return branch + new URL(element.textContent!).pathname;
     }),
   );
-  expect(lines).toHaveLength(14 * routing.locales.length);
+  expect(lines).toHaveLength(15 * routing.locales.length);
   expect(lines).toEqual(expect.arrayContaining(["/", "├─ /pricing", "│  ├─ /use-cases/audiobooks", "/ru", "├─ /ru/terms", "└─ /ru/refund"]));
 });
 

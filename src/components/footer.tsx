@@ -55,6 +55,9 @@ export function Footer() {
               </Link>
             </li>
           ))}
+          <li>
+            <Link href="/developers" {...link}>REST API · MCP</Link>
+          </li>
           <ConsentLinks className={text} />
         </ul>
       </div>

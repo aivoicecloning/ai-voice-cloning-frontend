@@ -229,6 +229,18 @@
     "personalData": "<link>プライバシーポリシー</link>に基づく個人データの取り扱いに同意します。"
   },
   "portal": {
+    "keys": "API キー",
+    "keyName": "キー名",
+    "issue": "キーを作成",
+    "readonly": "読み取り専用",
+    "allowCreate": "音声のアップロードと自分のトークンを使った音声生成を許可する",
+    "saveKey": "今すぐキーを保存してください。表示されるのは一度だけです。",
+    "copy": "コピー",
+    "copied": "コピーしました",
+    "revoke": "無効にする",
+    "revokeConfirm": "このキーを今すぐ無効にしますか？",
+    "developers": "API キーを使って REST API または MCP クライアントから音声を選択し、テキストを読み上げて音声ファイルをダウンロードできます。",
+    "connect": "接続ガイド",
     "subscriptions": "定期購入",
     "support": "サポート",
     "subscriptionsTitle": "定期購入の管理",

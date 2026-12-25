@@ -229,6 +229,18 @@
     "personalData": "Ik ga akkoord met de verwerking van mijn persoonsgegevens volgens het <link>privacybeleid</link>."
   },
   "portal": {
+    "keys": "API-sleutels",
+    "keyName": "Sleutelnaam",
+    "issue": "Sleutel maken",
+    "readonly": "Alleen lezen",
+    "allowCreate": "Stemmen uploaden en spraak maken met mijn tokens toestaan",
+    "saveKey": "Bewaar deze sleutel nu. Je ziet hem maar één keer.",
+    "copy": "Kopiëren",
+    "copied": "Gekopieerd",
+    "revoke": "Intrekken",
+    "revokeConfirm": "Deze sleutel direct intrekken?",
+    "developers": "Gebruik een API-sleutel met de REST-API of een MCP-client om stemmen te kiezen, spraak te maken en audio te downloaden.",
+    "connect": "Verbinding maken",
     "subscriptions": "Abonnementen",
     "support": "Support",
     "subscriptionsTitle": "Abonnementen beheren",

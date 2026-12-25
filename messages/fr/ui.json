@@ -229,6 +229,18 @@
     "personalData": "J’accepte le traitement de mes données personnelles selon la <link>politique de confidentialité</link>."
   },
   "portal": {
+    "keys": "Clés API",
+    "keyName": "Nom de la clé",
+    "issue": "Créer une clé",
+    "readonly": "Lecture seule",
+    "allowCreate": "Autoriser l’ajout de voix et la synthèse avec mes jetons",
+    "saveKey": "Enregistrez cette clé maintenant. Elle ne sera affichée qu’une fois.",
+    "copy": "Copier",
+    "copied": "Copié",
+    "revoke": "Révoquer",
+    "revokeConfirm": "Révoquer cette clé immédiatement ?",
+    "developers": "Utilisez une clé API avec l’API REST ou un client MCP pour choisir une voix, générer la parole et télécharger le fichier audio.",
+    "connect": "Guide de connexion",
     "subscriptions": "Abonnements",
     "support": "Assistance",
     "subscriptionsTitle": "Gestion des abonnements",

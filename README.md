@@ -8,6 +8,8 @@ Next.js, React and Tailwind CSS.
 
 ## What the voice cloner can do
 
+- **Connect scripts and assistants.** [REST API and MCP](https://github.com/aivoicecloning/ai-voice-cloning-backend/blob/main/docs/api.md)
+  share the studio's voices, recordings and token balance. Manage keys under Account → API keys · MCP.
 - **Clone a voice from a short sample.** Record it in the browser or upload MP3, WAV, M4A, OGG, FLAC or WebM; 5 to 30
   seconds are used.
 - **Speak other languages.** The text is translated, then spoken in the cloned voice.

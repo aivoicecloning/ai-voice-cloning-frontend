@@ -229,6 +229,18 @@
     "personalData": "Jeg godtar at personopplysningene mine behandles etter <link>personvernerklæringen</link>."
   },
   "portal": {
+    "keys": "API-nøkler",
+    "keyName": "Navn på nøkkelen",
+    "issue": "Opprett nøkkel",
+    "readonly": "Kun lesing",
+    "allowCreate": "Tillat opplasting av stemmer og tale med mine tokens",
+    "saveKey": "Lagre nøkkelen nå. Den vises bare én gang.",
+    "copy": "Kopier",
+    "copied": "Kopiert",
+    "revoke": "Tilbakekall",
+    "revokeConfirm": "Tilbakekalle denne nøkkelen nå?",
+    "developers": "Bruk en API-nøkkel med REST API eller en MCP-klient for å velge stemmer, lage tale og laste ned lyd.",
+    "connect": "Tilkoblingsveiledning",
     "subscriptions": "Abonnementer",
     "support": "Support",
     "subscriptionsTitle": "Administrasjon av abonnementer",

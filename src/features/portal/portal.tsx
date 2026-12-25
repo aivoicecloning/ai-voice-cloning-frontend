@@ -7,7 +7,7 @@ import { useSession } from "@/features/session/session";
 import { SignInButtons } from "@/features/session/sign-in-buttons";
 import { Link, usePathname } from "@/i18n/navigation";
 
-const PAGES = ["subscriptions", "support"] as const;
+const PAGES = ["subscriptions", "keys", "support"] as const;
 const item = "rounded-xl px-3 py-2.5 text-start transition-colors hover:bg-accent-soft";
 
 /** The personal account: who has signed in and the pages on one side, the open page on the other. */

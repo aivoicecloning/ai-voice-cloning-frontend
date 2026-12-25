@@ -33,6 +33,7 @@ const nextConfig: NextConfig = {
   ],
   // In production the reverse proxy sends /api to the backend before it gets here.
   rewrites: async () => [
+    { source: "/api/mcp", destination: `${process.env.MCP_URL ?? "http://127.0.0.1:8000"}/api/mcp` },
     { source: "/api/:path*", destination: `${process.env.API_URL ?? "http://localhost:5080"}/api/:path*` },
   ],
 };

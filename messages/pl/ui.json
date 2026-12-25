@@ -229,6 +229,18 @@
     "personalData": "Zgadzam się na przetwarzanie moich danych osobowych zgodnie z <link>polityką prywatności</link>."
   },
   "portal": {
+    "keys": "Klucze API",
+    "keyName": "Nazwa klucza",
+    "issue": "Utwórz klucz",
+    "readonly": "Tylko odczyt",
+    "allowCreate": "Zezwól na przesyłanie głosów i syntezę mowy za moje tokeny",
+    "saveKey": "Zapisz klucz teraz. Pojawi się tylko raz.",
+    "copy": "Kopiuj",
+    "copied": "Skopiowano",
+    "revoke": "Unieważnij",
+    "revokeConfirm": "Natychmiast unieważnić ten klucz?",
+    "developers": "Użyj klucza API z REST API lub klientem MCP, aby wybierać głosy, tworzyć nagrania i pobierać pliki audio.",
+    "connect": "Instrukcja połączenia",
     "subscriptions": "Subskrypcje",
     "support": "Pomoc",
     "subscriptionsTitle": "Zarządzanie subskrypcjami",

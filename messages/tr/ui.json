@@ -229,6 +229,18 @@
     "personalData": "Kişisel verilerimin <link>gizlilik politikasına</link> göre işlenmesini kabul ediyorum."
   },
   "portal": {
+    "keys": "API anahtarları",
+    "keyName": "Anahtar adı",
+    "issue": "Anahtar oluştur",
+    "readonly": "Salt okunur",
+    "allowCreate": "Ses yüklemeye ve tokenlerimle konuşma oluşturmaya izin ver",
+    "saveKey": "Anahtarı şimdi kaydedin. Yalnızca bir kez gösterilir.",
+    "copy": "Kopyala",
+    "copied": "Kopyalandı",
+    "revoke": "İptal et",
+    "revokeConfirm": "Bu anahtar hemen iptal edilsin mi?",
+    "developers": "Ses seçmek, metni seslendirmek ve ses dosyasını indirmek için REST API veya MCP istemcisiyle bir API anahtarı kullanın.",
+    "connect": "Bağlantı kılavuzu",
     "subscriptions": "Abonelikler",
     "support": "Destek",
     "subscriptionsTitle": "Abonelik yönetimi",

@@ -229,6 +229,18 @@
     "personalData": "Saya menyetujui pemrosesan data pribadi saya sesuai <link>kebijakan privasi</link>."
   },
   "portal": {
+    "keys": "Kunci API",
+    "keyName": "Nama kunci",
+    "issue": "Buat kunci",
+    "readonly": "Hanya baca",
+    "allowCreate": "Izinkan unggahan suara dan pembuatan audio dengan token saya",
+    "saveKey": "Simpan kunci sekarang. Kunci hanya ditampilkan sekali.",
+    "copy": "Salin",
+    "copied": "Disalin",
+    "revoke": "Cabut",
+    "revokeConfirm": "Cabut kunci ini sekarang?",
+    "developers": "Gunakan kunci API dengan REST API atau klien MCP untuk memilih suara, membuat ucapan, dan mengunduh audio.",
+    "connect": "Panduan koneksi",
     "subscriptions": "Langganan",
     "support": "Dukungan",
     "subscriptionsTitle": "Pengelolaan langganan",

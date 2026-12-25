@@ -229,6 +229,18 @@
     "personalData": "Jag godkänner att mina personuppgifter behandlas enligt <link>integritetspolicyn</link>."
   },
   "portal": {
+    "keys": "API-nycklar",
+    "keyName": "Nyckelns namn",
+    "issue": "Skapa nyckel",
+    "readonly": "Endast läsning",
+    "allowCreate": "Tillåt uppladdning av röster och talgenerering med mina tokens",
+    "saveKey": "Spara nyckeln nu. Den visas bara en gång.",
+    "copy": "Kopiera",
+    "copied": "Kopierad",
+    "revoke": "Återkalla",
+    "revokeConfirm": "Återkalla nyckeln direkt?",
+    "developers": "Använd en API-nyckel med REST API eller en MCP-klient för att välja röster, skapa tal och ladda ner ljud.",
+    "connect": "Anslutningsguide",
     "subscriptions": "Abonnemang",
     "support": "Support",
     "subscriptionsTitle": "Hantering av abonnemang",

@@ -229,6 +229,18 @@
     "personalData": "Ich stimme der Verarbeitung meiner personenbezogenen Daten gemäß der <link>Datenschutzerklärung</link> zu."
   },
   "portal": {
+    "keys": "API-Schlüssel",
+    "keyName": "Schlüsselname",
+    "issue": "Schlüssel erstellen",
+    "readonly": "Nur lesen",
+    "allowCreate": "Stimmen hochladen und Sprache mit meinen Tokens erzeugen",
+    "saveKey": "Speichere den Schlüssel jetzt. Er wird nur einmal angezeigt.",
+    "copy": "Kopieren",
+    "copied": "Kopiert",
+    "revoke": "Widerrufen",
+    "revokeConfirm": "Diesen Schlüssel sofort widerrufen?",
+    "developers": "Mit einem API-Schlüssel kannst du über die REST-API oder einen MCP-Client Stimmen auswählen, Sprache erzeugen und Audio herunterladen.",
+    "connect": "Anleitung",
     "subscriptions": "Abos",
     "support": "Support",
     "subscriptionsTitle": "Aboverwaltung",

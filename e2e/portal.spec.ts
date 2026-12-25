@@ -16,6 +16,7 @@ test("the account menu leads to the support and the documents", async ({ page })
     await expect(menu.getByRole("link", { name, exact: true })).toHaveAttribute("href", href);
   }
   await expect(menu.getByRole("link", { name: "Manage subscription" })).toHaveCount(0);
+  await expect(menu.getByRole("link", { name: "API keys · MCP" })).toHaveAttribute("href", "/account/keys");
   await menu.getByRole("link", { name: "Contact support" }).click();
   await expect(page.getByRole("heading", { name: "Support", exact: true })).toBeVisible();
   await expect(menu).toHaveCount(0);
@@ -106,4 +107,54 @@ test("choosing the language does not move the page", async ({ page, isMobile }) 
   await expect(page.locator("html")).toHaveAttribute("lang", "de");
   await page.waitForTimeout(500);
   expect(await position()).toBe(190);
+});
+
+test("a signed-in user can create a scoped key, see it once and revoke it", async ({ page }) => {
+  await signIn(page);
+  const secret = "avc_" + "a".repeat(64);
+  const key = { id: "1", name: "My client", prefix: secret.slice(0, 12), canCreate: true, createdAt: new Date().toISOString() };
+  let active = false;
+  await page.route("**/api/keys", (route) => {
+    if (route.request().method() === "POST") {
+      expect(route.request().postDataJSON()).toEqual({ name: key.name, canCreate: true });
+      active = true;
+      return route.fulfill({ json: { key, secret } });
+    }
+    return route.fulfill({ json: active ? [key] : [] });
+  });
+  await page.route("**/api/keys/1", (route) => {
+    expect(route.request().method()).toBe("DELETE");
+    active = false;
+    return route.fulfill({ status: 204 });
+  });
+
+  await page.goto("/developers");
+  await page.getByRole("main").getByRole("link", { name: "API keys" }).click();
+  await expect(page.getByRole("heading", { name: "API keys · MCP" })).toBeVisible();
+  const issue = page.getByRole("button", { name: "Create key" });
+  await expect(issue).toBeDisabled();
+  await page.getByLabel("Key name").fill("My client");
+  const permission = page.getByRole("checkbox", { name: /Allow voice uploads/ });
+  await expect(permission).not.toBeChecked();
+  await permission.check();
+  await issue.click();
+  const dialog = page.getByRole("dialog", { name: "API keys" });
+  await expect(dialog.locator("textarea")).toHaveValue(secret);
+  await dialog.getByRole("button", { name: "Close" }).click();
+  await expect(dialog).toHaveCount(0);
+  await page.reload();
+  await expect(page.getByText("My client")).toBeVisible();
+  expect(await page.content()).not.toContain(secret);
+  expect(await page.evaluate(() => JSON.stringify([localStorage, sessionStorage]))).not.toContain(secret);
+  page.once("dialog", (confirm) => confirm.accept());
+  await page.getByRole("button", { name: "Revoke" }).click();
+  await expect(page.getByText("My client")).toHaveCount(0);
+  expect(active).toBe(false);
+});
+
+test("guests cannot manage API keys", async ({ page }) => {
+  await signIn(page, null);
+  await page.goto("/account/keys");
+  await expect(page.getByRole("main").getByRole("heading")).toBeVisible();
+  await expect(page.getByLabel("Key name")).toHaveCount(0);
 });

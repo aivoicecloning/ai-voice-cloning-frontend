@@ -229,6 +229,18 @@
     "personalData": "Ninakubali data yangu binafsi ishughulikiwe kulingana na <link>sera ya faragha</link>."
   },
   "portal": {
+    "keys": "Funguo za API",
+    "keyName": "Jina la ufunguo",
+    "issue": "Unda ufunguo",
+    "readonly": "Kusoma tu",
+    "allowCreate": "Ruhusu kupakia sauti na kutengeneza matamshi kwa tokeni zangu",
+    "saveKey": "Hifadhi ufunguo huu sasa. Utaonyeshwa mara moja tu.",
+    "copy": "Nakili",
+    "copied": "Imenakiliwa",
+    "revoke": "Batilisha",
+    "revokeConfirm": "Ubatilishe ufunguo huu mara moja?",
+    "developers": "Tumia ufunguo wa API na REST API au kiteja cha MCP kuchagua sauti, kutengeneza matamshi na kupakua faili ya sauti.",
+    "connect": "Mwongozo wa kuunganisha",
     "subscriptions": "Usajili",
     "support": "Msaada",
     "subscriptionsTitle": "Usimamizi wa usajili",

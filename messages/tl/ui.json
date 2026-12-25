@@ -229,6 +229,18 @@
     "personalData": "Pumapayag ako sa pagproseso ng personal kong data ayon sa <link>patakaran sa privacy</link>."
   },
   "portal": {
+    "keys": "Mga API key",
+    "keyName": "Pangalan ng key",
+    "issue": "Gumawa ng key",
+    "readonly": "Pagbasa lang",
+    "allowCreate": "Payagan ang pag-upload ng boses at paglikha ng audio gamit ang mga token ko",
+    "saveKey": "I-save na ang key. Isang beses lang ito ipapakita.",
+    "copy": "Kopyahin",
+    "copied": "Nakopya",
+    "revoke": "Bawiin",
+    "revokeConfirm": "Bawiin agad ang key na ito?",
+    "developers": "Gamitin ang API key sa REST API o MCP client para pumili ng mga boses, gawing pagsasalita ang teksto at mag-download ng audio.",
+    "connect": "Gabay sa pagkonekta",
     "subscriptions": "Mga subscription",
     "support": "Support",
     "subscriptionsTitle": "Pamamahala ng subscription",

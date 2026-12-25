@@ -8,7 +8,7 @@ import { USE_CASES } from "@/lib/use-cases";
 /** A short map of the site for language models, see llmstxt.org. */
 export async function GET() {
   const locale = routing.defaultLocale;
-  const { home, pricingPage, useCases, about } = await loadMessages(locale);
+  const { home, pricingPage, useCases, about, portal } = await loadMessages(locale);
   const guide = loadGuide(locale);
   const link = (title: string, path: string, text: string) => `- [${title}](${absoluteUrl(locale, path)}): ${text}`;
 
@@ -20,6 +20,7 @@ export async function GET() {
       link(home.metaTitle, "", home.lead),
       link(pricingPage.metaTitle, "/pricing", pricingPage.metaDescription),
       link(guide.title, "/guide", guide.description),
+      link("Voice Cloning REST API and MCP", "/developers", portal.developers),
       link(about.metaTitle, "/about", about.metaDescription),
     ].join("\n"),
     "## Use cases",

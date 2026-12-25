@@ -229,6 +229,18 @@
     "personalData": "<link>개인정보 처리방침</link>에 따른 개인정보 처리에 동의합니다."
   },
   "portal": {
+    "keys": "API 키",
+    "keyName": "키 이름",
+    "issue": "키 만들기",
+    "readonly": "읽기 전용",
+    "allowCreate": "음성 업로드 및 내 토큰을 사용한 음성 생성 허용",
+    "saveKey": "지금 저장하세요. 키는 한 번만 표시됩니다.",
+    "copy": "복사",
+    "copied": "복사됨",
+    "revoke": "폐기",
+    "revokeConfirm": "이 키를 즉시 폐기하시겠습니까?",
+    "developers": "API 키로 REST API 또는 MCP 클라이언트에 연결해 음성을 선택하고 텍스트를 음성으로 변환한 후 오디오를 다운로드하세요.",
+    "connect": "연결 가이드",
     "subscriptions": "구독",
     "support": "고객지원",
     "subscriptionsTitle": "구독 관리",

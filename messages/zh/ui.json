@@ -229,6 +229,18 @@
     "personalData": "我同意按照<link>隐私政策</link>处理我的个人数据。"
   },
   "portal": {
+    "keys": "API 密钥",
+    "keyName": "密钥名称",
+    "issue": "创建密钥",
+    "readonly": "只读",
+    "allowCreate": "允许上传声音并使用我的令牌生成语音",
+    "saveKey": "请立即保存密钥。密钥只显示一次。",
+    "copy": "复制",
+    "copied": "已复制",
+    "revoke": "撤销",
+    "revokeConfirm": "立即撤销此密钥？",
+    "developers": "使用 API 密钥连接 REST API 或 MCP 客户端，选择声音，将文本转换成语音并下载音频文件。",
+    "connect": "连接指南",
     "subscriptions": "订阅",
     "support": "客服",
     "subscriptionsTitle": "订阅管理",

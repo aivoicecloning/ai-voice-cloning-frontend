@@ -229,6 +229,18 @@
     "personalData": "Tôi đồng ý cho xử lý dữ liệu cá nhân của mình theo <link>chính sách quyền riêng tư</link>."
   },
   "portal": {
+    "keys": "Khóa API",
+    "keyName": "Tên khóa",
+    "issue": "Tạo khóa",
+    "readonly": "Chỉ đọc",
+    "allowCreate": "Cho phép tải giọng lên và tạo lời nói bằng token của tôi",
+    "saveKey": "Hãy lưu khóa ngay. Khóa chỉ hiển thị một lần.",
+    "copy": "Sao chép",
+    "copied": "Đã sao chép",
+    "revoke": "Thu hồi",
+    "revokeConfirm": "Thu hồi khóa này ngay?",
+    "developers": "Dùng khóa API với REST API hoặc trình khách MCP để chọn giọng, chuyển văn bản thành lời nói và tải âm thanh.",
+    "connect": "Hướng dẫn kết nối",
     "subscriptions": "Gói đăng ký",
     "support": "Hỗ trợ",
     "subscriptionsTitle": "Quản lý gói đăng ký",

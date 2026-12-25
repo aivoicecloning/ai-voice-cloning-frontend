@@ -229,6 +229,18 @@
     "personalData": "Hyväksyn henkilötietojeni käsittelyn <link>tietosuojakäytännön</link> mukaisesti."
   },
   "portal": {
+    "keys": "API-avaimet",
+    "keyName": "Avaimen nimi",
+    "issue": "Luo avain",
+    "readonly": "Vain luku",
+    "allowCreate": "Salli äänien lataus ja puheen luominen käyttämällä tokeneitani",
+    "saveKey": "Tallenna avain nyt. Se näytetään vain kerran.",
+    "copy": "Kopioi",
+    "copied": "Kopioitu",
+    "revoke": "Peruuta avain",
+    "revokeConfirm": "Poistetaanko avain heti käytöstä?",
+    "developers": "Valitse ääniä, luo puhetta ja lataa äänitiedostoja API-avaimella REST-rajapinnan tai MCP-asiakkaan kautta.",
+    "connect": "Yhteysohje",
     "subscriptions": "Tilaukset",
     "support": "Tuki",
     "subscriptionsTitle": "Tilausten hallinta",

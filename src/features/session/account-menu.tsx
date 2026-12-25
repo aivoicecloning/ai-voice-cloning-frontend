@@ -17,6 +17,7 @@ const DOCUMENTS = ["terms", "privacy", "refund"] as const;
 export function AccountMenu() {
   const t = useTranslations("account");
   const tNav = useTranslations("nav");
+  const tPortal = useTranslations("portal");
   const { session, isSignedIn, isLoaded, signOut } = useSession();
   const openPaywall = usePaywall();
 
@@ -61,6 +62,11 @@ export function AccountMenu() {
             <button type="button" data-closes onClick={() => openPaywall()} className={item}>
               {t("buy")}
             </button>
+            {isSignedIn && (
+              <Link href="/account/keys" className={item}>
+                {tPortal("keys")} · MCP
+              </Link>
+            )}
             {session.isAdmin && (
               <Link href="/admin" className={item}>
                 {t("analytics")}

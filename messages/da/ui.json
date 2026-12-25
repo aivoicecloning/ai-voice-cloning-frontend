@@ -229,6 +229,18 @@
     "personalData": "Jeg accepterer, at mine personoplysninger behandles efter <link>privatlivspolitikken</link>."
   },
   "portal": {
+    "keys": "API-nøgler",
+    "keyName": "Nøglens navn",
+    "issue": "Opret nøgle",
+    "readonly": "Kun læsning",
+    "allowCreate": "Tillad upload af stemmer og tale med mine tokens",
+    "saveKey": "Gem nøglen nu. Den vises kun én gang.",
+    "copy": "Kopiér",
+    "copied": "Kopieret",
+    "revoke": "Tilbagekald",
+    "revokeConfirm": "Tilbagekald denne nøgle med det samme?",
+    "developers": "Brug en API-nøgle med REST API eller en MCP-klient til at vælge stemmer, generere tale og hente lyd.",
+    "connect": "Vejledning til forbindelse",
     "subscriptions": "Abonnementer",
     "support": "Support",
     "subscriptionsTitle": "Administration af abonnementer",

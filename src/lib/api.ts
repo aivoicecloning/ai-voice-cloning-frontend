@@ -24,6 +24,7 @@ export type SignInMethod = "google" | "telegram";
 export type SignInToken = { idToken: string } | { accessToken: string };
 
 export type Voice = { id: string; name: string; language: string; isPreset: boolean };
+export type ApiKey = { id: string; name: string; prefix: string; canCreate: boolean; createdAt: string };
 
 export type NewVoice = {
   name: string;
@@ -197,6 +198,11 @@ export const api = {
   signIn: (method: SignInMethod, token: SignInToken) => request<Session>("POST", `session/${method}`, token),
   signOut: () => request<null>("DELETE", "session"),
   deleteAccount: () => request<null>("DELETE", "session/account"),
+
+  listKeys: () => request<ApiKey[]>("GET", "keys"),
+  issueKey: (name: string, canCreate: boolean) =>
+    request<{ key: ApiKey; secret: string }>("POST", "keys", { name, canCreate }),
+  revokeKey: (id: string) => request<null>("DELETE", `keys/${id}`),
 
   /** What voices speak. */
   getLanguages: () => request<string[]>("GET", "languages"),
