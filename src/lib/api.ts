@@ -160,11 +160,34 @@ export const RECORDINGS_PAGE = 50;
 
 type NamedCount = { name: string; count: number };
 
+export type AnalyticsPeriod = { days?: number; from?: string; to?: string };
+
 export type AnalyticsSummary = {
   days: { date: string; visitors: number; pageViews: number }[];
   events: NamedCount[];
   pages: NamedCount[];
   referrers: NamedCount[];
+};
+
+export type AnalyticsUsersFilter = { user?: string; ip?: string; country?: string; tool?: string };
+
+export type AnalyticsUserRow = {
+  actorId: string;
+  email: string | null;
+  ipAddress: string | null;
+  country: string | null;
+  pageViews: number;
+  events: number;
+  tools: NamedCount[];
+  firstSeen: string;
+  lastSeen: string;
+};
+
+export type AnalyticsUsersSummary = {
+  rows: AnalyticsUserRow[];
+  total: number;
+  countries: NamedCount[];
+  tools: NamedCount[];
 };
 
 export type SupportMessage = {
@@ -215,6 +238,21 @@ function toForm(voice: NewVoice): FormData {
 
 /** The website does not ask for permission to use partner services, so nothing is sent to them. */
 const OWN_SERVERS = { allowExternal: false };
+
+function analyticsQuery(period: AnalyticsPeriod, filter: AnalyticsUsersFilter = {}): URLSearchParams {
+  const query = new URLSearchParams();
+  if (period.from && period.to) {
+    query.set("from", period.from);
+    query.set("to", period.to);
+  } else {
+    query.set("days", String(period.days ?? 30));
+  }
+
+  for (const [name, value] of Object.entries(filter)) {
+    if (value) query.set(name, value);
+  }
+  return query;
+}
 
 export const api = {
   getSession: () => request<Session | null>("GET", "session"),
@@ -287,5 +325,7 @@ export const api = {
   /** Two letters, or null when it is not known. */
   getRegion: () => request<{ country: string | null }>("GET", "region"),
 
-  getAnalytics: (days: number) => request<AnalyticsSummary>("GET", `analytics/summary?days=${days}`),
+  getAnalytics: (period: AnalyticsPeriod) => request<AnalyticsSummary>("GET", `analytics/summary?${analyticsQuery(period)}`),
+  getAnalyticsUsers: (period: AnalyticsPeriod, filter: AnalyticsUsersFilter) =>
+    request<AnalyticsUsersSummary>("GET", `analytics/users?${analyticsQuery(period, filter)}`),
 };
