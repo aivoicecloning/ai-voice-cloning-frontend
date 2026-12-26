@@ -1,9 +1,9 @@
 import { useLocale } from "next-intl";
-import { useCallback } from "react";
+import { useMemo } from "react";
 import { isCountingAllowed, VISITOR_KEY } from "@/features/consent/consent";
 import { usePathname } from "@/i18n/navigation";
 
-type EventName = "page_view" | "voice_created" | "speech_created" | "signed_in" | "package_ordered";
+import { makeTracker } from "./event-sink";
 
 function getVisitorId(): string {
   const saved = localStorage.getItem(VISITOR_KEY);
@@ -20,13 +20,12 @@ function getExternalReferrer(): string | null {
 export function useTrack() {
   const locale = useLocale();
   const path = usePathname();
-  return useCallback(
-    (name: EventName) => {
-      if (!isCountingAllowed()) return;
+  return useMemo(
+    () => makeTracker(isCountingAllowed, name => {
       const event = { name, path, locale, referrer: getExternalReferrer(), visitorId: getVisitorId() };
       const body = new Blob([JSON.stringify(event)], { type: "application/json" });
       navigator.sendBeacon("/api/analytics/events", body);
-    },
+    }),
     [locale, path],
   );
 }
