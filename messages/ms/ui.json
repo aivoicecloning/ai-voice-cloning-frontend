@@ -114,6 +114,7 @@
     "again": "Rakam semula",
     "recorded": "Rakaman anda",
     "tooShort": "Rakam sekurang-kurangnya {seconds} saat.",
+    "microphoneVolume": "Kelantangan mikrofon",
     "microphoneDenied": "Pelayar tidak mempunyai akses kepada mikrofon. Benarkannya dalam tetapan laman atau muat naik fail.",
     "uploadHint": "MP3, WAV, M4A, OGG, FLAC atau WebM sehingga 20 MB. 30 saat pertama digunakan; seorang penutur, tanpa muzik.",
     "chooseFile": "Pilih fail",

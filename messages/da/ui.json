@@ -114,6 +114,7 @@
     "again": "Optag igen",
     "recorded": "Din optagelse",
     "tooShort": "Optag mindst {seconds} sekunder.",
+    "microphoneVolume": "Mikrofonens lydstyrke",
     "microphoneDenied": "Browseren har ikke adgang til mikrofonen. Tillad det i webstedets indstillinger, eller upload en fil.",
     "uploadHint": "MP3, WAV, M4A, OGG, FLAC eller WebM op til 20 MB. De første 30 sekunder bruges; én person, ingen musik.",
     "chooseFile": "Vælg en fil",

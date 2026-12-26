@@ -114,6 +114,7 @@
     "again": "録音し直す",
     "recorded": "あなたの録音",
     "tooShort": "{seconds} 秒以上録音してください。",
+    "microphoneVolume": "マイクの音量",
     "microphoneDenied": "ブラウザがマイクを使えません。サイトの設定で許可するか、ファイルをアップロードしてください。",
     "uploadHint": "MP3、WAV、M4A、OGG、FLAC、WebM、20 MB まで。最初の 30 秒を使います。話すのは 1 人だけ、音楽なしでお願いします。",
     "chooseFile": "ファイルを選ぶ",

@@ -114,6 +114,7 @@
     "again": "Spela in igen",
     "recorded": "Din inspelning",
     "tooShort": "Spela in minst {seconds} sekunder.",
+    "microphoneVolume": "Mikrofonvolym",
     "microphoneDenied": "Webbläsaren har inte tillgång till mikrofonen. Tillåt det i webbplatsens inställningar eller ladda upp en fil.",
     "uploadHint": "MP3, WAV, M4A, OGG, FLAC eller WebM upp till 20 MB. De första 30 sekunderna används; en person, ingen musik.",
     "chooseFile": "Välj en fil",

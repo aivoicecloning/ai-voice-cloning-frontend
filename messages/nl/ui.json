@@ -114,6 +114,7 @@
     "again": "Opnieuw opnemen",
     "recorded": "Je opname",
     "tooShort": "Neem minstens {seconds} seconden op.",
+    "microphoneVolume": "Microfoonvolume",
     "microphoneDenied": "De browser heeft geen toegang tot de microfoon. Sta dit toe in de site-instellingen of upload een bestand.",
     "uploadHint": "MP3, WAV, M4A, OGG, FLAC of WebM tot 20 MB. De eerste 30 seconden worden gebruikt; één spreker, geen muziek.",
     "chooseFile": "Bestand kiezen",

@@ -114,6 +114,7 @@
     "again": "Mag-record ulit",
     "recorded": "Ang recording mo",
     "tooShort": "Mag-record ng hindi bababa sa {seconds} segundo.",
+    "microphoneVolume": "Lakas ng mikropono",
     "microphoneDenied": "Walang access sa mikropono ang browser. Payagan ito sa settings ng site o mag-upload ng file.",
     "uploadHint": "MP3, WAV, M4A, OGG, FLAC, o WebM na hanggang 20 MB. Ang unang 30 segundo ang gagamitin; isang nagsasalita, walang musika.",
     "chooseFile": "Pumili ng file",

@@ -114,6 +114,7 @@
     "again": "Ta opp på nytt",
     "recorded": "Opptaket ditt",
     "tooShort": "Ta opp minst {seconds} sekunder.",
+    "microphoneVolume": "Mikrofonvolum",
     "microphoneDenied": "Nettleseren har ikke tilgang til mikrofonen. Tillat det i innstillingene for nettstedet, eller last opp en fil.",
     "uploadHint": "MP3, WAV, M4A, OGG, FLAC eller WebM på opptil 20 MB. De første 30 sekundene brukes; én person, ingen musikk.",
     "chooseFile": "Velg en fil",

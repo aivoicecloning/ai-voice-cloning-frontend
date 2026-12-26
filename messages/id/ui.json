@@ -114,6 +114,7 @@
     "again": "Rekam ulang",
     "recorded": "Rekaman Anda",
     "tooShort": "Rekam setidaknya {seconds} detik.",
+    "microphoneVolume": "Volume mikrofon",
     "microphoneDenied": "Peramban tidak punya akses ke mikrofon. Izinkan di pengaturan situs atau unggah berkas.",
     "uploadHint": "MP3, WAV, M4A, OGG, FLAC, atau WebM hingga 20 MB. Yang dipakai 30 detik pertama; satu pembicara, tanpa musik.",
     "chooseFile": "Pilih berkas",

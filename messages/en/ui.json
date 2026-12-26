@@ -114,6 +114,7 @@
     "again": "Record again",
     "recorded": "Your recording",
     "tooShort": "Please record at least {seconds} seconds.",
+    "microphoneVolume": "Microphone volume",
     "microphoneDenied": "The browser has no access to the microphone. Allow it in the site settings or upload a file.",
     "uploadHint": "MP3, WAV, M4A, OGG, FLAC or WebM up to 20 MB. The first 30 seconds are used, one speaker, no music.",
     "chooseFile": "Choose a file",

@@ -114,6 +114,7 @@
     "again": "הקלטה מחדש",
     "recorded": "ההקלטה שלך",
     "tooShort": "יש להקליט לפחות {seconds} שניות.",
+    "microphoneVolume": "עוצמת המיקרופון",
     "microphoneDenied": "לדפדפן אין גישה למיקרופון. אשרו אותה בהגדרות האתר או העלו קובץ.",
     "uploadHint": "MP3, WAV, M4A, OGG, FLAC או WebM עד 20MB. משתמשים ב-30 השניות הראשונות; דובר אחד, בלי מוזיקה.",
     "chooseFile": "בחירת קובץ",

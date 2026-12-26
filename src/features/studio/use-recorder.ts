@@ -20,7 +20,7 @@ export function useRecorder(capture: StartCapture, onReady: (recording: File, se
     setStatus("idle");
   }
 
-  function start() {
+  function start(gain: number) {
     if (current.current) return;
     setStatus("requesting");
     setSeconds(0);
@@ -40,8 +40,12 @@ export function useRecorder(capture: StartCapture, onReady: (recording: File, se
         setStatus("idle");
         onReady(file, time);
       },
-    });
+    }, gain);
   }
 
-  return { status, seconds, level, start, cancel, stop: () => current.current?.finish() };
+  return {
+    status, seconds, level, start, cancel,
+    stop: () => current.current?.finish(),
+    setGain: (gain: number) => current.current?.setGain(gain),
+  };
 }

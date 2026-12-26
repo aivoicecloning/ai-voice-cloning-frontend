@@ -114,6 +114,7 @@
     "again": "Nagraj ponownie",
     "recorded": "Twoje nagranie",
     "tooShort": "Nagraj co najmniej {seconds} sekund.",
+    "microphoneVolume": "Głośność mikrofonu",
     "microphoneDenied": "Przeglądarka nie ma dostępu do mikrofonu. Zezwól na niego w ustawieniach witryny lub prześlij plik.",
     "uploadHint": "MP3, WAV, M4A, OGG, FLAC lub WebM do 20 MB. Używamy pierwszych 30 sekund; mówi jedna osoba, bez muzyki.",
     "chooseFile": "Wybierz plik",

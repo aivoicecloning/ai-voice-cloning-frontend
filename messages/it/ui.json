@@ -114,6 +114,7 @@
     "again": "Registra di nuovo",
     "recorded": "La tua registrazione",
     "tooShort": "Registra almeno {seconds} secondi.",
+    "microphoneVolume": "Volume del microfono",
     "microphoneDenied": "Il browser non ha accesso al microfono. Consentilo nelle impostazioni del sito oppure carica un file.",
     "uploadHint": "MP3, WAV, M4A, OGG, FLAC o WebM fino a 20 MB. Si usano i primi 30 secondi; una sola persona, niente musica.",
     "chooseFile": "Scegli un file",

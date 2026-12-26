@@ -114,6 +114,7 @@
     "again": "Thu lại",
     "recorded": "Bản thu của bạn",
     "tooShort": "Hãy thu ít nhất {seconds} giây.",
+    "microphoneVolume": "Âm lượng micro",
     "microphoneDenied": "Trình duyệt không được phép dùng micrô. Hãy cho phép trong cài đặt trang hoặc tải tệp lên.",
     "uploadHint": "MP3, WAV, M4A, OGG, FLAC hoặc WebM, tối đa 20 MB. Chỉ dùng 30 giây đầu; một người nói, không có nhạc.",
     "chooseFile": "Chọn tệp",

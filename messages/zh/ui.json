@@ -114,6 +114,7 @@
     "again": "重新录音",
     "recorded": "你的录音",
     "tooShort": "请至少录 {seconds} 秒。",
+    "microphoneVolume": "麦克风音量",
     "microphoneDenied": "浏览器无法使用麦克风。请在网站设置中允许，或上传文件。",
     "uploadHint": "支持 MP3、WAV、M4A、OGG、FLAC 或 WebM，最大 20 MB。只使用前 30 秒；一个人说话，不要有音乐。",
     "chooseFile": "选择文件",

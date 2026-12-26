@@ -101,6 +101,47 @@ test("a visitor records a voice, signs in, the recording starts by itself and th
   await expect(voice).toBeHidden();
 });
 
+test("a quiet microphone is recorded louder, and the browser remembers how much", async ({ page }) => {
+  await page.addInitScript(() => {
+    navigator.mediaDevices.getUserMedia = async () => {
+      const context = new AudioContext();
+      const volume = new GainNode(context, { gain: 0.02 });
+      const output = context.createMediaStreamDestination();
+      const voice = new OscillatorNode(context, { frequency: 300 });
+      voice.connect(volume).connect(output);
+      voice.start();
+      return output.stream;
+    };
+  });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Your voice" }).click();
+  const newVoice = page.getByRole("dialog", { name: "Add a voice" });
+  const volume = newVoice.getByRole("slider", { name: "Microphone volume" });
+  await expect(volume).toHaveValue("1");
+
+  /** The loudest sample of what was recorded. */
+  async function record(start: string) {
+    await newVoice.getByRole("button", { name: start }).click();
+    await expect(newVoice.getByRole("button", { name: "Stop" })).toContainText("0:05", { timeout: 10_000 });
+    await newVoice.getByRole("button", { name: "Stop" }).click();
+    return newVoice.locator("audio").evaluate(async (audio: HTMLAudioElement) => {
+      const bytes = await (await fetch(audio.src)).arrayBuffer();
+      const samples = (await new AudioContext().decodeAudioData(bytes)).getChannelData(0);
+      return samples.slice(samples.length / 2).reduce((peak, sample) => Math.max(peak, Math.abs(sample)), 0);
+    });
+  }
+  const quiet = await record("Start recording");
+  await volume.fill("8");
+  const loud = await record("Record again");
+  expect(quiet).toBeGreaterThan(0.01);
+  expect(loud / quiet).toBeGreaterThan(6);
+  expect(loud / quiet).toBeLessThan(10);
+
+  await page.reload();
+  await page.getByRole("button", { name: "Your voice" }).click();
+  await expect(volume).toHaveValue("8");
+});
+
 /** A tone as a WAV file: 8,000 samples a second, 8 bits each. */
 function tone(seconds: number) {
   const rate = 8000;

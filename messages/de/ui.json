@@ -114,6 +114,7 @@
     "again": "Neu aufnehmen",
     "recorded": "Ihre Aufnahme",
     "tooShort": "Bitte nehmen Sie mindestens {seconds} Sekunden auf.",
+    "microphoneVolume": "Mikrofonlautstärke",
     "microphoneDenied": "Der Browser hat keinen Zugriff auf das Mikrofon. Erlauben Sie ihn in den Website-Einstellungen oder laden Sie eine Datei hoch.",
     "uploadHint": "MP3, WAV, M4A, OGG, FLAC oder WebM bis 20 MB. Verwendet werden die ersten 30 Sekunden; eine Person, keine Musik.",
     "chooseFile": "Datei auswählen",

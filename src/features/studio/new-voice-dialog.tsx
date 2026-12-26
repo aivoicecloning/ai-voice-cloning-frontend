@@ -16,6 +16,7 @@ import { useDataQueries } from "@/lib/client-services";
 import { useErrorText } from "@/lib/use-error-text";
 import { useLanguageNames } from "@/lib/use-language-names";
 import { browserCapture, MAX_SECONDS } from "./capture";
+import { MAX_GAIN, useMicrophoneGain } from "./use-microphone-gain";
 import { useRecorder } from "./use-recorder";
 
 const MIN_SECONDS = 5;
@@ -48,6 +49,8 @@ export function NewVoiceDialog({ sample, onCreated, onClose }: Props) {
   const [isSaving, setIsSaving] = useState(false);
   const [error, setError] = useState("");
 
+  const [gain, setGain] = useMicrophoneGain();
+
   const isTooLarge = recording !== undefined && recording.size > MAX_FILE_BYTES;
 
   const recorder = useRecorder(browserCapture, (file, seconds) => {
@@ -65,7 +68,7 @@ export function NewVoiceDialog({ sample, onCreated, onClose }: Props) {
   function startRecording() {
     setRecording(undefined);
     setError("");
-    void recorder.start();
+    void recorder.start(gain);
   }
 
   function chooseFile({ target }: ChangeEvent<HTMLInputElement>) {
@@ -122,6 +125,24 @@ export function NewVoiceDialog({ sample, onCreated, onClose }: Props) {
             <blockquote className="rounded-2xl border-2 border-accent bg-accent-soft p-4 text-lg leading-relaxed font-medium text-accent sm:p-5 sm:text-xl">
               {t("script")}
             </blockquote>
+            <label className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[15px]">
+              {t("microphoneVolume")}
+              <input
+                type="range"
+                min={1}
+                max={MAX_GAIN}
+                step={0.5}
+                value={gain}
+                onChange={({ target }) => {
+                  const next = Number(target.value);
+                  setGain(next);
+                  recorder.setGain(next);
+                }}
+                aria-valuetext={`${gain}×`}
+                className="min-w-32 flex-1 accent-accent"
+              />
+              <bdi className="w-10 text-end tabular-nums">{gain}×</bdi>
+            </label>
             {recorder.status === "recording" ? (
               <button
                 type="button"

@@ -114,6 +114,7 @@
     "again": "Yeniden kaydet",
     "recorded": "Kaydınız",
     "tooShort": "En az {seconds} saniye kaydedin.",
+    "microphoneVolume": "Mikrofon ses düzeyi",
     "microphoneDenied": "Tarayıcının mikrofona erişimi yok. Site ayarlarından izin verin veya bir dosya yükleyin.",
     "uploadHint": "20 MB’a kadar MP3, WAV, M4A, OGG, FLAC veya WebM. İlk 30 saniye kullanılır; tek konuşmacı, müzik yok.",
     "chooseFile": "Dosya seç",

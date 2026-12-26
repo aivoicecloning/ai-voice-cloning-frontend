@@ -114,6 +114,7 @@
     "again": "Recommencer",
     "recorded": "Votre enregistrement",
     "tooShort": "Enregistrez au moins {seconds} secondes.",
+    "microphoneVolume": "Volume du micro",
     "microphoneDenied": "Le navigateur n’a pas accès au micro. Autorisez-le dans les réglages du site ou envoyez un fichier.",
     "uploadHint": "MP3, WAV, M4A, OGG, FLAC ou WebM jusqu’à 20 Mo. Les 30 premières secondes sont utilisées ; une seule personne, sans musique.",
     "chooseFile": "Choisir un fichier",
