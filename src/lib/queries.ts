@@ -64,7 +64,7 @@ export const projectsQuery = queryOptions({
     const projects = await api.getProjects();
     for (const project of projects) {
       const before = known.find(({ id }) => id === project.id);
-      if (before && before.version !== project.version) void reload(contentsOf(project));
+      if (before && before.version !== project.version) void reload(client, contentsOf(project));
     }
     return projects;
   },

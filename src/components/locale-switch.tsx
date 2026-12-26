@@ -4,7 +4,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useEffectEvent, useRef } from "react";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import { LOCALE_NAMES, routing, type Locale } from "@/i18n/routing";
-import { keepable, keepUnfinished } from "@/lib/unfinished";
+import { waitForText, keepUnfinished } from "@/lib/unfinished";
 import { Icon } from "./icons";
 
 /** The real list lies over the name of the language, invisible. On phones and in the web app only the code is shown. */
@@ -18,7 +18,7 @@ export function LocaleSwitch({ isShort = false }: { isShort?: boolean }) {
   /** The same page opens in the other language, with everything that was typed and chosen on it. */
   async function switchTo(chosen: Locale) {
     // The header comes to life sooner than the text field of the home page, in which a text may be already.
-    if (pathname === "/") await keepable;
+    if (pathname === "/") await waitForText();
     keepUnfinished();
     router.replace(pathname + window.location.search, { locale: chosen, scroll: false });
   }

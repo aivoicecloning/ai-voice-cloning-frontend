@@ -39,7 +39,7 @@ export const viewport: Viewport = {
 export const generateStaticParams = () => routing.locales.map((locale) => ({ locale }));
 
 /** Runs before the first paint, otherwise the dark theme would flash white. */
-const THEME_SCRIPT = `document.documentElement.dataset.theme=localStorage.getItem("${THEME_KEY}")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")`;
+const THEME_SCRIPT = `document.documentElement.dataset.theme=(()=>{try{return localStorage.getItem("${THEME_KEY}")}catch{}})()||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")`;
 
 /** Notes a press on a button that does not react yet, see EarlyPress. Any later press takes its place. */
 const PRESS_SCRIPT = `addEventListener("click",e=>{window.earlyPress=e.target.closest("button[type=button]")},true)`;

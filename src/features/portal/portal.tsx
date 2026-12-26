@@ -1,5 +1,7 @@
 "use client";
 
+import { useState } from "react";
+import { useErrorText } from "@/lib/use-error-text";
 import { useTranslations } from "next-intl";
 import type { ReactNode } from "react";
 import { card, container } from "@/components/styles";
@@ -13,6 +15,8 @@ const item = "rounded-xl px-3 py-2.5 text-start transition-colors hover:bg-accen
 /** The personal account: who has signed in and the pages on one side, the open page on the other. */
 export function Portal({ children }: { children: ReactNode }) {
   const t = useTranslations("portal");
+  const errorText = useErrorText();
+  const [exitError, setExitError] = useState<unknown>();
   const tAccount = useTranslations("account");
   const pathname = usePathname();
   const { session, isSignedIn, isLoaded, signOut } = useSession();
@@ -53,9 +57,10 @@ export function Portal({ children }: { children: ReactNode }) {
               {t(page)}
             </Link>
           ))}
-          <button type="button" onClick={() => void signOut()} className={item}>
+          <button type="button" onClick={() => void signOut().catch(setExitError)} className={item}>
             {tAccount("signOut")}
           </button>
+          {exitError !== undefined && <p role="alert">{errorText(exitError)}</p>}
         </nav>
       </aside>
       <div className="min-w-0">{children}</div>

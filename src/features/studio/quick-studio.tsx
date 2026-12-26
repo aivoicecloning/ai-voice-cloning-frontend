@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { useState, type ReactNode } from "react";
 import { Link } from "@/i18n/navigation";
+import { useSession } from "@/features/session/session";
 import { useUnfinished } from "@/lib/unfinished";
 import { Studio } from "./studio";
 
@@ -10,7 +11,7 @@ import { Studio } from "./studio";
 export function QuickStudio({ children }: { children: ReactNode }) {
   const t = useTranslations("projects");
   const [text, setText] = useState("");
-  useUnfinished("text", text, setText);
+  useUnfinished("text", text, setText, useSession());
   return (
     <Studio
       text={text}

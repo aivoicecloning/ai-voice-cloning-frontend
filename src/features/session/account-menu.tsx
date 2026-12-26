@@ -1,5 +1,7 @@
 "use client";
 
+import { useState } from "react";
+import { useErrorText } from "@/lib/use-error-text";
 import { useTranslations } from "next-intl";
 import { Dropdown } from "@/components/dropdown";
 import { Icon } from "@/components/icons";
@@ -15,6 +17,8 @@ const item = "rounded-lg px-2 py-2 text-start transition-colors hover:bg-accent-
 const DOCUMENTS = ["terms", "privacy", "refund"] as const;
 
 export function AccountMenu() {
+  const errorText = useErrorText();
+  const [exitError, setExitError] = useState<unknown>();
   const t = useTranslations("account");
   const tNav = useTranslations("nav");
   const tPortal = useTranslations("portal");
@@ -84,10 +88,11 @@ export function AccountMenu() {
             </Link>
           ))}
           {isSignedIn && (
-            <button type="button" onClick={() => void signOut()} className={item}>
+            <button type="button" onClick={() => void signOut().catch(setExitError)} className={item}>
               {t("signOut")}
             </button>
           )}
+          {exitError !== undefined && <p role="alert">{errorText(exitError)}</p>}
         </div>
       </div>
     </Dropdown>

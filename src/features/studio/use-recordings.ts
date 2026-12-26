@@ -2,7 +2,7 @@ import { keepPreviousData, useInfiniteQuery, useQuery } from "@tanstack/react-qu
 import { useState } from "react";
 import { useSession } from "@/features/session/session";
 import { RECORDINGS_PAGE, type Recording, type RecordingFilter } from "@/lib/api";
-import { library } from "@/lib/library";
+import { useLibrary } from "@/lib/use-library";
 import { contentsOf, recordingsQuery, type ProjectKey } from "@/lib/queries";
 
 /** Every recording on the page loads the beginning of its audio, so they are not shown all at once. */
@@ -60,6 +60,7 @@ export function useRecordings(project: ProjectKey, filter?: RecordingFilter) {
 
 /** Follows the recordings of a project that are being made until they are done. */
 export function useProgress(project: ProjectKey) {
+  const library = useLibrary();
   const { refresh } = useSession();
   const { data: recordings = [] } = useAllRecordings(project);
   const active = recordings.filter(isActive).map(({ id }) => id);

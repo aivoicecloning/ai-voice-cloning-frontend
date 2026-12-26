@@ -1,8 +1,9 @@
 import { beforeEach, expect, test, vi } from "vitest";
-import type { Recording } from "./api";
-import { library } from "./library";
+import { api, type Recording } from "./api";
+import { makeLibrary } from "./library";
 import { projectsQuery, recordingsQuery, textsQuery } from "./queries";
-import { getQueryClient } from "./query-client";
+import { QueryClient } from "@tanstack/react-query";
+import { createScope } from "./account-scope";
 
 const project = { id: "default", name: "Default", isDefault: true };
 const book = { id: "book", name: "Book", isDefault: false };
@@ -12,8 +13,6 @@ const recording = (id: string, textId = "text") => ({ id, textId, title: "Text" 
 const answers: Record<string, () => unknown> = {};
 const asked: string[] = [];
 
-// In a browser all pages share one client.
-vi.stubGlobal("window", {});
 vi.stubGlobal("fetch", async (url: string, { method = "GET" }: RequestInit = {}) => {
   const request = `${method} ${url.replace("/api/", "")}`;
   asked.push(request);
@@ -21,7 +20,8 @@ vi.stubGlobal("fetch", async (url: string, { method = "GET" }: RequestInit = {})
   return answer instanceof Response ? answer : Response.json(answer);
 });
 
-const client = getQueryClient();
+const client = new QueryClient();
+const library = makeLibrary(client, api, new AbortController().signal);
 const projects = () => client.getQueryData(projectsQuery.queryKey);
 const recordings = () => client.getQueryData(recordingsQuery(project).queryKey);
 
@@ -74,4 +74,19 @@ test("only a change that the server does not know about makes the site load agai
   answers["PUT projects/book"] = refuse(404, "not_found");
   await expect(library.renameProject("book", "Novel")).rejects.toThrow();
   await vi.waitFor(() => expect(isOutdated()).toBe(true));
+});
+
+test("a late response cannot write into another account's default project", async () => {
+  const scope = createScope();
+  const first = makeLibrary(client, api, scope.current());
+  const delayed = Promise.withResolvers<Recording>();
+  answers["POST speech"] = () => delayed.promise;
+  const pending = first.createRecording(undefined, { text: "A", language: null, voiceId: "own" });
+  scope.rotate();
+  await client.resetQueries();
+  const next = { pages: [{ total: 1, items: [recording("B")] }], pageParams: [0] };
+  client.setQueryData(recordingsQuery(project).queryKey, next);
+  delayed.resolve(recording("A"));
+  await expect(pending).rejects.toMatchObject({ name: "AbortError" });
+  expect(recordings()).toEqual(next);
 });

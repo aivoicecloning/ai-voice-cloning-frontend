@@ -10,7 +10,7 @@ import { primaryButton, secondaryButton } from "@/components/styles";
 import { PersonalDataCheckbox } from "@/features/consent/personal-data";
 import type { Voice } from "@/lib/api";
 import { SAMPLE_TYPES } from "@/lib/audio";
-import { library } from "@/lib/library";
+import { useLibrary } from "@/lib/use-library";
 import { isTraining, trainingQuery } from "@/lib/queries";
 import { useErrorText } from "@/lib/use-error-text";
 
@@ -20,6 +20,7 @@ type Props = { voice: Voice; onClose: () => void };
 
 /** Teaches an own voice from a long recording. The work goes on when the window is closed. */
 export function TrainVoiceDialog({ voice, onClose }: Props) {
+  const library = useLibrary();
   const t = useTranslations("training");
   const tVoice = useTranslations("newVoice");
   const tStudio = useTranslations("studio");
@@ -34,7 +35,7 @@ export function TrainVoiceDialog({ voice, onClose }: Props) {
 
   useEffect(() => {
     if (status === "completed") library.markTrained(voice.id);
-  }, [status, voice.id]);
+  }, [status, voice.id, library]);
 
   function chooseFile({ target }: ChangeEvent<HTMLInputElement>) {
     const file = target.files?.[0];

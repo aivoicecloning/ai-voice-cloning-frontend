@@ -11,7 +11,7 @@ import { PersonalDataCheckbox } from "@/features/consent/personal-data";
 import { useSession } from "@/features/session/session";
 import type { Voice } from "@/lib/api";
 import { formatTime, SAMPLE_TYPES } from "@/lib/audio";
-import { library } from "@/lib/library";
+import { useLibrary } from "@/lib/use-library";
 import { languagesQuery } from "@/lib/queries";
 import { useErrorText } from "@/lib/use-error-text";
 import { useLanguageNames } from "@/lib/use-language-names";
@@ -33,6 +33,7 @@ type Props = {
 const nameFrom = (file: File) => file.name.replace(/\.\w+$/, "").slice(0, NAME_LENGTH);
 
 export function NewVoiceDialog({ sample, onCreated, onClose }: Props) {
+  const library = useLibrary();
   const t = useTranslations("newVoice");
   const locale = useLocale();
   const errorText = useErrorText();

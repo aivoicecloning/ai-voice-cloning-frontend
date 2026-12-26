@@ -6,8 +6,9 @@ import { useState } from "react";
 import { Studio } from "@/features/studio/studio";
 import { announceChange } from "@/lib/announce-change";
 import type { Project, Recording, SavedText, VoiceOrder } from "@/lib/api";
-import { library } from "@/lib/library";
+import { useLibrary } from "@/lib/use-library";
 import { titleOf } from "@/lib/title-of";
+import { useSession } from "@/features/session/session";
 import { useUnfinished } from "@/lib/unfinished";
 import { ProjectsPanel } from "./projects-panel";
 import { useExpanded } from "./use-expanded";
@@ -23,6 +24,7 @@ const NEW_TEXT: Draft = { text: "" };
 
 /** Projects with their texts on one side, the studio for the opened text on the other. */
 export function Workspace({ projects }: { projects: Project[] }) {
+  const library = useLibrary();
   const t = useTranslations("projects");
   const openedId = useSearchParams().get("project");
   const project = projects.find(({ id }) => id === openedId) ?? projects[0];
@@ -37,7 +39,7 @@ export function Workspace({ projects }: { projects: Project[] }) {
   useUnfinished("draft", { textId: draft.textId, text: draft.text, selectedIds }, (kept) => {
     setDraft({ textId: kept.textId, text: kept.text });
     setSelectedIds(kept.selectedIds);
-  });
+  }, useSession(), project.id);
 
   const { isExpanded, toggleExpanded } = useExpanded(project.id);
   const { texts, error: loadError } = useTexts(

@@ -11,7 +11,7 @@ import { useSession } from "@/features/session/session";
 import { SignInDialog } from "@/features/session/sign-in-dialog";
 import { useRouter } from "@/i18n/navigation";
 import type { NewRecording, Project, Recording, SavedText, Voice, VoiceOrder } from "@/lib/api";
-import { library } from "@/lib/library";
+import { useLibrary } from "@/lib/use-library";
 import { translationLanguagesQuery, voicesQuery } from "@/lib/queries";
 import { FREE_LIMITS } from "@/lib/site";
 import { useLanguageNames } from "@/lib/use-language-names";
@@ -63,12 +63,13 @@ type Props = {
 
 /** In the web app its parts are cells of the grid of the page, in the second column. */
 export function Studio({ children, text, onTextChange, project, recordingsNote }: Props) {
+  const library = useLibrary();
   const t = useTranslations("studio");
   const tProjects = useTranslations("projects");
   const projectId = project?.id;
   const track = useTrack();
   const { nameOf, sort } = useLanguageNames();
-  const { session, isSignedIn, account, setSignInError, refresh } = useSession();
+  const { session, isSignedIn, account, isLoaded, setSignInError, refresh } = useSession();
 
   const { data: voices, isError: haveVoicesFailed, refetch: retryVoices } = useQuery(voicesQuery);
   const { data: translations } = useQuery(translationLanguagesQuery);
@@ -93,7 +94,7 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
   useUnfinished("speech", { voiceId, language }, (kept) => {
     setVoiceId(kept.voiceId);
     setLanguage(kept.language);
-  });
+  }, { account, isLoaded }, projectId);
 
   const continueWith = useEffectEvent(({ recording, request }: StartedRecording) => {
     setVoiceId(request.voiceId);
@@ -103,10 +104,11 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
     project?.onOrdered(recording);
   });
   useEffect(() => {
-    const started = takeOver();
+    if (!isLoaded || !projectId) return;
+    const started = takeOver(account);
     // eslint-disable-next-line react-hooks/set-state-in-effect -- the order comes from another page, once
     if (started) continueWith(started);
-  }, []);
+  }, [account, isLoaded, projectId]);
 
   /** The next person at this computer must not see or use what belongs to the account. */
   const forgetAccount = useEffectEvent(() => {
@@ -114,6 +116,8 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
     if (!isReadyVoice(voiceId)) setVoiceId(undefined);
     if (!isReadyVoice(requestToSignInFor?.voiceId)) setRequestToSignInFor(undefined);
     setVoiceToTrain(undefined);
+    setNewVoice(undefined);
+    onTextChange("");
     setOrder(undefined);
     setError(undefined);
   });
@@ -184,7 +188,7 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
       refreshBalance();
       project?.onOrdered(recording);
       if (hasJustSignedIn && !projectId) {
-        handOver({ recording, request });
+        handOver({ recording, request }, account);
         router.push("/app");
       }
     });
