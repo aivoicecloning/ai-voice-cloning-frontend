@@ -22,3 +22,27 @@ declare global {
     };
   }
 }
+
+// One configuration per document. Only the current subscriber gets credentials.
+let initialized: NonNullable<Window["google"]>["accounts"]["id"] | undefined;
+let listener: ((credential: string) => void) | undefined;
+
+export function subscribeOneTap(clientId: string, receive: (credential: string) => void) {
+  const sdk = window.google?.accounts.id;
+  if (!sdk) return;
+  if (sdk !== initialized) {
+    sdk.initialize({ client_id: clientId, callback: ({ credential }) => listener?.(credential) });
+    initialized = sdk;
+  }
+  listener = receive;
+  return {
+    prompt: () => sdk.prompt(),
+    cancel: () => sdk.cancel(),
+    dispose() {
+      if (listener === receive) {
+        listener = undefined;
+        sdk.cancel();
+      }
+    },
+  };
+}

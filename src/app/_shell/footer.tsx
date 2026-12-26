@@ -3,8 +3,8 @@ import { ConsentLinks } from "@/features/consent/consent-links";
 import { Link } from "@/i18n/navigation";
 import { site } from "@/lib/site";
 import { USE_CASES } from "@/lib/use-cases";
-import { LanguageLinks } from "./language-links";
-import { container } from "./styles";
+import { LanguageLinks } from "@/components/language-links";
+import { container } from "@/components/styles";
 
 const PAGES = [
   { key: "pricing", href: "/pricing" },

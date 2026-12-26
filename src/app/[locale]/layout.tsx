@@ -4,8 +4,8 @@ import { getLocale, getMessages, getTranslations } from "next-intl/server";
 import { Onest } from "next/font/google";
 import { Suspense } from "react";
 import { EarlyPress } from "@/components/early-press";
-import { Footer } from "@/components/footer";
-import { Header } from "@/components/header";
+import { Footer } from "@/app/_shell/footer";
+import { Header } from "@/app/_shell/header";
 import { JsonLd } from "@/components/json-ld";
 
 import { ConsentBar } from "@/features/consent/consent-bar";

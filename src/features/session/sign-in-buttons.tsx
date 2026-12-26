@@ -6,6 +6,7 @@ import { useConsent } from "@/features/consent/consent";
 import { PersonalDataCheckbox } from "@/features/consent/personal-data";
 import { site } from "@/lib/site";
 import { useErrorText } from "@/lib/use-error-text";
+import { startGoogle, startTelegram } from "./login-adapters";
 import { GoogleButton } from "./google-button";
 import { useSession } from "./session";
 import { TelegramButton } from "./telegram-button";
@@ -24,8 +25,8 @@ export function SignInButtons() {
     <>
       <PersonalDataCheckbox checked={hasAgreed} onChange={setHasAgreed} />
       <fieldset disabled={isRussia && !hasAgreed} className="contents">
-        {site.googleClientId && <GoogleButton />}
-        {site.telegramClientId && <TelegramButton />}
+        {site.googleClientId && <GoogleButton start={startGoogle} />}
+        {site.telegramClientId && <TelegramButton start={startTelegram} />}
       </fieldset>
       {signInError !== undefined && (
         <p role="alert" className="text-sm text-record">

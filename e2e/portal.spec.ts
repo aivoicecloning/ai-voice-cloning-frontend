@@ -183,6 +183,21 @@ test("a signed-in user can create a scoped key, see it once and revoke it", asyn
   await expect(dialog).toBeVisible();
   await expect(dialog.getByText(secret)).toBeVisible();
   await expect(dialog.getByText(webhookSecret)).toBeVisible();
+  // A refused clipboard is reported, and the next attempt works.
+  await page.evaluate(() => {
+    let refusals = 1;
+    navigator.clipboard.writeText = async (text) => {
+      if (refusals-- > 0) throw new Error("refused");
+      document.documentElement.dataset.copied = text;
+    };
+  });
+  const copy = dialog.getByRole("button", { name: "Copy" }).first();
+  await copy.click();
+  await expect(dialog.getByRole("alert")).toBeVisible();
+  await copy.click();
+  await expect(dialog.getByRole("button", { name: "Copied" })).toBeVisible();
+  await expect(dialog.getByRole("alert")).toHaveCount(0);
+  await expect(page.locator("html")).toHaveAttribute("data-copied", secret);
   await dialog.getByRole("button", { name: "Close" }).click();
   await expect(dialog).toHaveCount(0);
 

@@ -10,7 +10,6 @@ import { accountOf } from "@/lib/account-scope";
 import { reload, useAccountScope } from "@/lib/query-client";
 import { forgetUnfinished } from "@/lib/unfinished";
 
-
 type SessionContextValue = {
   /** Null until it is loaded and for visitors who have not done anything yet. */
   session: Session | null;

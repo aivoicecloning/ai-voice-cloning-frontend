@@ -64,6 +64,19 @@ test("One Tap waits until the open window is closed", async ({ page }) => {
   await expect.poll(() => read(page, "offers"), { timeout: 7000 }).toBe(1);
 });
 
+test("One Tap stays when the person goes to another page", async ({ page }) => {
+  await replaceGoogle(page);
+  await page.goto("/about");
+  await expect.poll(() => read(page, "offers"), { timeout: 7000 }).toBe(1);
+  await page.locator("header a[href='/']").first().click();
+  await expect(page).toHaveURL(/\/$/);
+  await expect(page.getByRole("button", { name: "Your voice" })).toBeVisible();
+  expect(await read(page, "cancellations")).toBe(0);
+  await page.evaluate(() => (window as unknown as { accept: () => void }).accept());
+  await page.locator("header summary[title=Account]").click();
+  await expect(page.getByRole("button", { name: "Sign out" })).toBeVisible();
+});
+
 // It appears on top of the menu and would catch the clicks on the buttons there.
 test("One Tap gives way to the account menu", async ({ page }) => {
   await replaceGoogle(page);

@@ -1,5 +1,7 @@
-import { beforeEach, expect, test, vi } from "vitest";
+import { afterEach, beforeEach, expect, test, vi } from "vitest";
 import { loadScript } from "./use-script";
+
+afterEach(() => { vi.unstubAllGlobals(); });
 
 const added: HTMLScriptElement[] = [];
 

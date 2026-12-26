@@ -2,15 +2,16 @@
 
 import { useTranslations } from "next-intl";
 import icon from "@/app/icon.svg";
+import { usePaywall } from "@/features/pricing/paywall-provider";
 import { AccountMenu } from "@/features/session/account-menu";
 import { Link, usePathname } from "@/i18n/navigation";
 import { TokenBadgeSlot } from "@/features/studio/token-badge";
 import { site } from "@/lib/site";
-import { Dropdown } from "./dropdown";
-import { Icon } from "./icons";
-import { secondaryButton } from "./styles";
-import { LocaleSwitch } from "./locale-switch";
-import { ThemeToggle } from "./theme-toggle";
+import { Dropdown } from "@/components/dropdown";
+import { Icon } from "@/components/icons";
+import { secondaryButton } from "@/components/styles";
+import { LocaleSwitch } from "@/components/locale-switch";
+import { ThemeToggle } from "@/components/theme-toggle";
 
 const LINKS = [
   { key: "howItWorks", href: "/#how-it-works" },
@@ -22,6 +23,7 @@ const LINKS = [
 
 /** In the web app it is as wide as the page and has no links on narrow screens. */
 export function Header() {
+  const openPaywall = usePaywall();
   const pathname = usePathname();
   const isApp = pathname === "/app";
   const hasBadge = isApp || pathname === "/";
@@ -65,7 +67,7 @@ export function Header() {
         )}
         <LocaleSwitch isShort={isApp} />
         <ThemeToggle />
-        <AccountMenu />
+        <AccountMenu onBuy={() => openPaywall()} />
         {!isApp && (
           <Dropdown label={t("menu")} trigger={<Icon name="menu" />} className="xl:hidden">
             <nav aria-label={t("menu")} className="flex flex-col">

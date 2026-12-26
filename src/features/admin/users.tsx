@@ -2,15 +2,14 @@
 
 import { keepPreviousData, useQuery } from "@tanstack/react-query";
 import { useFormatter, useTranslations } from "next-intl";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { card, field } from "@/components/styles";
 import { useAnalyticsReader } from "@/lib/client-services";
-import { failureCode } from "@/lib/failure";
+import { isAccessDenied, isCompletePeriod } from "./analytics-policy";
 import type { AnalyticsPeriod, AnalyticsUserRow } from "@/lib/models";
 import { OWN } from "@/lib/queries";
 import { useErrorText } from "@/lib/use-error-text";
-
-const PAUSE_MS = 300;
+import { useDebounced } from "@/lib/use-debounced";
 
 export function UsersAnalytics({ period }: { period: AnalyticsPeriod }) {
   const api = useAnalyticsReader();
@@ -144,19 +143,6 @@ export function UsersAnalytics({ period }: { period: AnalyticsPeriod }) {
   );
 }
 
-function isCompletePeriod(period: AnalyticsPeriod): boolean {
-  return period.days !== undefined || Boolean(period.from && period.to);
-}
-
-function useDebounced(typed: string): string {
-  const [value, setValue] = useState(typed.trim());
-  useEffect(() => {
-    const timer = setTimeout(() => setValue(typed.trim()), PAUSE_MS);
-    return () => clearTimeout(timer);
-  }, [typed]);
-  return value;
-}
-
 function countOf(row: AnalyticsUserRow, tool: string): number {
   return row.tools.find(({ name }) => name === tool)?.count ?? 0;
 }
@@ -168,6 +154,6 @@ function toolName(t: ReturnType<typeof useTranslations>, name: string): string {
 }
 
 function errorMessage(error: unknown, t: ReturnType<typeof useTranslations>, errorText: (error: unknown) => string) {
-  const isForbidden = ["unknown", "session_required"].includes(failureCode(error));
+  const isForbidden = isAccessDenied(error);
   return isForbidden ? t("forbidden") : errorText(error);
 }

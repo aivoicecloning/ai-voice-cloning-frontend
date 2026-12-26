@@ -53,8 +53,8 @@ export function VoicePicker({ voices, hasFailed, selectedId, onSelect, onAdd, on
       return;
     }
     player.src = api.sampleUrl(id);
-    playAlone(player);
     player.onplay = () => setPlayingId(id);
+    playAlone(player);
   }
 
   return (

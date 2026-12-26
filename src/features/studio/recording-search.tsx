@@ -1,13 +1,11 @@
 import { useTranslations } from "next-intl";
-import { useEffect, useState, type ReactNode } from "react";
+import { useState, type ReactNode } from "react";
 import { Icon } from "@/components/icons";
 import { field } from "@/components/styles";
 import { RecordingList } from "./recording-list";
 import type { ProjectKey } from "@/lib/queries";
 import { useRecordings } from "./use-recordings";
-
-/** The server is asked only after a pause in typing. */
-const PAUSE_MS = 300;
+import { useDebounced } from "@/lib/use-debounced";
 
 type Props = {
   project: NonNullable<ProjectKey>;
@@ -22,12 +20,7 @@ export function RecordingSearch({ project, onRename, onDelete, children }: Props
   const t = useTranslations("studio");
   const tProjects = useTranslations("projects");
   const [typed, setTyped] = useState("");
-  const [search, setSearch] = useState("");
-
-  useEffect(() => {
-    const timer = setTimeout(() => setSearch(typed.trim()), PAUSE_MS);
-    return () => clearTimeout(timer);
-  }, [typed]);
+  const search = useDebounced(typed);
 
   return (
     <>

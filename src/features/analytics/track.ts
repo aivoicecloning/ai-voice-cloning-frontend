@@ -2,7 +2,6 @@ import { useLocale } from "next-intl";
 import { useMemo } from "react";
 import { isCountingAllowed, VISITOR_KEY } from "@/features/consent/consent";
 import { usePathname } from "@/i18n/navigation";
-
 import { makeTracker } from "./event-sink";
 
 function getVisitorId(): string {

@@ -9,17 +9,7 @@ import { useKeysApi } from "@/lib/client-services";
 import type { ApiKey, IssuedKey } from "@/lib/models";
 import { OWN } from "@/lib/queries";
 import { useErrorText } from "@/lib/use-error-text";
-
-
-
-type KeyDraft = {
-  name: string;
-  canCreate: boolean;
-  canReadLibrary: boolean;
-  canManage: boolean;
-  tokenLimit: string;
-  webhookUrl: string;
-};
+import { keyRequest, type KeyDraft } from "./key-request";
 
 const EMPTY_DRAFT: KeyDraft = {
   name: "",
@@ -46,17 +36,27 @@ function CopyButton({
   copied: boolean;
   onCopy: () => void;
 }) {
+  const [failed, setFailed] = useState(false);
+  const errorText = useErrorText();
   return (
-    <button
-      type="button"
-      className={secondaryButton}
-      onClick={() => {
-        void navigator.clipboard.writeText(text);
-        onCopy();
-      }}
-    >
-      {copied ? copiedLabel : copyLabel}
-    </button>
+    <>
+      <button
+        type="button"
+        className={secondaryButton}
+        onClick={async () => {
+          setFailed(false);
+          try {
+            await navigator.clipboard.writeText(text);
+            onCopy();
+          } catch {
+            setFailed(true);
+          }
+        }}
+      >
+        {copied ? copiedLabel : copyLabel}
+      </button>
+      {failed && <span role="alert">{errorText("unknown")}</span>}
+    </>
   );
 }
 
@@ -79,15 +79,8 @@ export function ApiKeys() {
     setIsIssuing(true);
     setError(undefined);
     try {
-      const tokenLimit = draft.canCreate && draft.tokenLimit ? Number(draft.tokenLimit) : null;
-      const result = await api.issueKey({
-        name: draft.name.trim(),
-        canCreate: draft.canCreate,
-        canReadLibrary: draft.canReadLibrary || draft.canManage,
-        canManage: draft.canManage,
-        tokenLimit,
-        webhookUrl: draft.canCreate && draft.webhookUrl.trim() ? draft.webhookUrl.trim() : null,
-      });
+      const result = await api.issueKey(keyRequest(draft));
+      setCopied(undefined);
       setIssued(result);
       setDraft(EMPTY_DRAFT);
       await keys.refetch();

@@ -345,6 +345,15 @@ async function holdAnswer(page: Page, url: string) {
 const preparing = (page: Page) => page.getByRole("dialog", { name: "Preparing payment for the selected plan…" });
 const cancel = (page: Page) => preparing(page).getByRole("button", { name: "Cancel" }).click();
 
+test("the account menu opens the prices and orders nothing", async ({ page }) => {
+  const orders = await replacePayments(page, { account: person });
+  await page.goto("/about");
+  await page.getByLabel("Account", { exact: true }).click();
+  await page.getByRole("button", { name: "Buy tokens" }).click();
+  await expect(plans(page).first()).toBeVisible();
+  expect(orders).toEqual([]);
+});
+
 test("the pricing page leads to the card without showing the prices again", async ({ page }) => {
   await replacePayments(page, { account: person });
   const answer = await holdAnswer(page, "**/api/billing/orders");

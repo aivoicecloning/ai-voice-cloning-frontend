@@ -5,7 +5,7 @@ import { useFormatter, useTranslations } from "next-intl";
 import { type KeyboardEvent, useState } from "react";
 import { card, field } from "@/components/styles";
 import { useAnalyticsReader } from "@/lib/client-services";
-import { failureCode } from "@/lib/failure";
+import { isAccessDenied, isCompletePeriod } from "./analytics-policy";
 import type { AnalyticsPeriod } from "@/lib/models";
 import { OWN } from "@/lib/queries";
 import { useErrorText } from "@/lib/use-error-text";
@@ -100,7 +100,7 @@ function SiteStatistics({ period }: { period: AnalyticsPeriod }) {
   });
 
   if (error) {
-    const isForbidden = ["unknown", "session_required"].includes(failureCode(error));
+    const isForbidden = isAccessDenied(error);
     return <p className="mt-6 text-muted">{isForbidden ? t("forbidden") : errorText(error)}</p>;
   }
   if (!data) return null;
@@ -194,10 +194,6 @@ function DateField({
       <input type="date" value={value} max={max} onChange={(event) => onChange(event.target.value)} className={field} />
     </label>
   );
-}
-
-function isCompletePeriod(period: AnalyticsPeriod): boolean {
-  return period.days !== undefined || Boolean(period.from && period.to);
 }
 
 function defaultCustomPeriod(): CustomPeriod {

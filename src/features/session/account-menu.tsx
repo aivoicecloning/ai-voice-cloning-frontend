@@ -1,12 +1,9 @@
-"use client";
-
 import { useState } from "react";
 import { useErrorText } from "@/lib/use-error-text";
 import { useTranslations } from "next-intl";
 import { Dropdown } from "@/components/dropdown";
 import { Icon } from "@/components/icons";
 import { secondaryButton } from "@/components/styles";
-import { usePaywall } from "@/features/pricing/paywall-provider";
 import { Link } from "@/i18n/navigation";
 import { FREE_LIMITS } from "@/lib/site";
 import { useSession } from "./session";
@@ -16,14 +13,13 @@ import { Subscription } from "./subscription";
 const item = "rounded-lg px-2 py-2 text-start transition-colors hover:bg-accent-soft";
 const DOCUMENTS = ["terms", "privacy", "refund"] as const;
 
-export function AccountMenu() {
+export function AccountMenu({ onBuy }: { onBuy: () => void }) {
   const errorText = useErrorText();
   const [exitError, setExitError] = useState<unknown>();
   const t = useTranslations("account");
   const tNav = useTranslations("nav");
   const tPortal = useTranslations("portal");
   const { session, isSignedIn, isLoaded, signOut } = useSession();
-  const openPaywall = usePaywall();
 
   return (
     <Dropdown
@@ -63,7 +59,7 @@ export function AccountMenu() {
             {isSignedIn && (
               <p className="px-2 pb-2 text-lg font-semibold tabular-nums">{t("balance", { tokens: session.balance })}</p>
             )}
-            <button type="button" data-closes onClick={() => openPaywall()} className={item}>
+            <button type="button" data-closes onClick={onBuy} className={item}>
               {t("buy")}
             </button>
             {isSignedIn && (

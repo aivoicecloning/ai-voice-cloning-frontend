@@ -1,9 +1,10 @@
 import type { TokenPackage } from "@/lib/models";
+import { planNameOf } from "@/lib/plan-name";
 
 export type Period = "month" | "year";
 
 /** A subscription has a price for a month, for a year or both. A single purchase has one price. */
-export type Plan = { name: string; month?: TokenPackage; year?: TokenPackage; once?: TokenPackage };
+type Plan = { name: string; month?: TokenPackage; year?: TokenPackage; once?: TokenPackage };
 
 /** The currency is missing when it is the main one. */
 export type Choice = { packageId: string; currency?: Currency; promoCode?: string };
@@ -27,9 +28,6 @@ export const inCurrency = (packages: TokenPackage[], currency: Currency | undefi
     const price = currency && one.prices?.[currency];
     return price ? { ...one, price, currency } : one;
   });
-
-/** "studio-year" is the plan "studio" paid once a year. */
-export const planNameOf = (packageId: string) => packageId.replace(/-(month|year)$/, "");
 
 /** Anything else is a single purchase. */
 export const isSubscription = (packageId: string) => /-(month|year)$/.test(packageId);

@@ -25,11 +25,13 @@ export function loadScript(src: string): Promise<boolean> {
 
 /** Undefined while the script is loading, then whether it has loaded. */
 export function useScript(src: string): boolean | undefined {
-  const [isLoaded, setIsLoaded] = useState<boolean>();
+  const [result, setResult] = useState<{ src: string; ready: boolean }>();
 
   useEffect(() => {
-    void loadScript(src).then(setIsLoaded);
+    let current = true;
+    void loadScript(src).then(ready => { if (current) setResult({ src, ready }); });
+    return () => { current = false; };
   }, [src]);
 
-  return isLoaded;
+  return result?.src === src ? result.ready : undefined;
 }

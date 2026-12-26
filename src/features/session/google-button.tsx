@@ -1,5 +1,4 @@
-"use client";
-
+import type { StartLogin } from "./login-adapters";
 import { site } from "@/lib/site";
 import { GOOGLE_SCRIPT } from "./google";
 import { useSession } from "./session";
@@ -10,26 +9,11 @@ import { useSignIn } from "./use-sign-in";
  * Always lets the person choose an account. The button drawn by Google itself offers the last one, and when the browser
  * does not let it sign in, it stays silent.
  */
-export function GoogleButton() {
+export function GoogleButton({ start }: { start: StartLogin }) {
   const { setSignInError } = useSession();
   const signIn = useSignIn();
 
-  function openWindow() {
-    const client = window.google!.accounts.oauth2.initTokenClient({
-      client_id: site.googleClientId,
-      scope: "openid email profile",
-      prompt: "select_account",
-      callback: ({ access_token, error }) => {
-        if (access_token) signIn("google", { accessToken: access_token });
-        else if (error !== "access_denied") setSignInError("google_token_invalid");
-      },
-      error_callback: ({ type }) => {
-        if (type === "popup_failed_to_open") setSignInError("popup_blocked");
-        else if (type !== "popup_closed") setSignInError("google_token_invalid");
-      },
-    });
-    client.requestAccessToken();
-  }
+  const openWindow = () => start(site.googleClientId, "", token => signIn("google", token), setSignInError);
 
   return <SignInButton method="google" script={GOOGLE_SCRIPT} logo={<Logo />} openWindow={openWindow} />;
 }
