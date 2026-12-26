@@ -22,10 +22,16 @@ export function Packages({ offers }: { offers: Promise<Offers> }) {
   const client = useQueryClient();
   const { country, isCountryKnown } = useConsent();
   const [known] = useState((): Offers | null => {
-    const packages = client.getQueryData(packagesQuery.queryKey);
+    const cached = client.getQueryCache().find({ queryKey: packagesQuery.queryKey });
+    const packages = cached && !cached.isStaleByTime(typeof packagesQuery.staleTime === "number" ? packagesQuery.staleTime : 0)
+      ? client.getQueryData(packagesQuery.queryKey) : undefined;
     return packages && isCountryKnown ? { packages, country: country ?? null } : null;
   });
   const { packages, country: from } = known ?? use(offers);
+
+  useEffect(() => {
+    if (!known && packages) client.setQueryData(packagesQuery.queryKey, packages);
+  }, [client, known, packages, packagesQuery]);
 
   // The window has to open at the click, not after its script has been loaded.
   useEffect(() => void loadPaywall(), []);

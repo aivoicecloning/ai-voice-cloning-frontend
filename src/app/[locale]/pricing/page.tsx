@@ -48,7 +48,7 @@ export default function PricingPage() {
           </Link>
         </div>
         <div className={`${card} p-5 sm:p-6`}>
-          <Packages offers={loadOffers()} />
+          <Packages offers={loadOffers(getPackages)} />
         </div>
       </div>
       <section className="mt-20 max-w-3xl">
@@ -59,7 +59,7 @@ export default function PricingPage() {
 }
 
 /** The country is known from the request, so that the currency does not change before the eyes. */
-async function loadOffers(): Promise<Offers> {
+async function loadOffers(read: () => Promise<NonNullable<Offers["packages"]>>): Promise<Offers> {
   const country = (await headers()).get("cf-ipcountry");
-  return { packages: await getPackages().catch(() => null), country };
+  return { packages: await read().catch(() => null), country };
 }

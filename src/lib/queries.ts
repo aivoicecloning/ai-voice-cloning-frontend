@@ -61,7 +61,7 @@ export function createQueries(api: ReadApi) {
     staleTime: Infinity,
   });
 
-  const packagesQuery = queryOptions({ queryKey: ["packages"], queryFn: ({ signal }) => api.getPackages(signal) });
+  const packagesQuery = queryOptions({ queryKey: ["packages"], staleTime: 5 * 60_000, queryFn: ({ signal }) => api.getPackages(signal) });
 
   const voicesQuery = queryOptions({ queryKey: VOICES, queryFn: ({ signal }) => api.getVoices(signal) });
 

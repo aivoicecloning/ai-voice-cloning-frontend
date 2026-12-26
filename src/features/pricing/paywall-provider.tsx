@@ -25,8 +25,10 @@ export function PaywallProvider({ children }: { children: ReactNode }) {
   const client = useQueryClient();
   const { packagesQuery } = useDataQueries();
 
-  // Once for all pages, so that prices never have to be waited for.
-  useEffect(() => void client.prefetchQuery(packagesQuery), [client, packagesQuery]);
+  // Pricing seeds the same public key from its server-rendered catalog.
+  useEffect(() => {
+    if (!window.location.pathname.endsWith("/pricing")) void client.prefetchQuery(packagesQuery);
+  }, [client, packagesQuery]);
 
   const open = useCallback((choice?: Choice) => setRequest({ choice }), []);
 

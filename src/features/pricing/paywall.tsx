@@ -66,11 +66,16 @@ export function Paywall({ choice, onClose }: Props) {
   const hasEmail = !!session?.email && !isEmailAsked;
   const isReady = chosen !== undefined && isSignedIn && hasEmail;
 
+  const inFlight = useRef(false);
+  useEffect(() => () => { attempt.current++; inFlight.current = false; }, []);
+
   async function pay(email?: string) {
+    if (!chosen || inFlight.current) return;
+    inFlight.current = true;
     const number = ++attempt.current;
     const isCancelled = () => number !== attempt.current;
     try {
-      const { url } = await api.createOrder({ ...chosen!, returnPath: getReturnPath(locale), email, locale });
+      const { url } = await api.createOrder({ ...chosen, returnPath: getReturnPath(locale), email, locale });
       if (isCancelled()) return;
       track("package_ordered");
       keepUnfinished();
@@ -78,6 +83,7 @@ export function Paywall({ choice, onClose }: Props) {
       window.location.assign(url);
     } catch (reason) {
       if (isCancelled()) return;
+      inFlight.current = false;
       setError(reason);
       setIsSending(false);
       if (isAboutEmail(reason)) setIsEmailAsked(true);
@@ -87,6 +93,7 @@ export function Paywall({ choice, onClose }: Props) {
 
   /** Leads back to where "Buy" was clicked. */
   function cancel() {
+    inFlight.current = false;
     attempt.current++;
     if (isLeaving.current) {
       isLeaving.current = false;
@@ -100,11 +107,16 @@ export function Paywall({ choice, onClose }: Props) {
 
   const proceed = useEffectEvent(() => void pay());
   useEffect(() => {
-    // eslint-disable-next-line react-hooks/set-state-in-effect -- the state changes only when the order has failed
-    if (isReady) proceed();
+    if (!isReady) return;
+    // Let a discarded effect detach before any non-idempotent request is sent.
+    let active = true;
+    queueMicrotask(() => { if (active) proceed(); });
+    return () => { active = false; };
   }, [isReady]);
 
   const startAnew = useEffectEvent(() => {
+    inFlight.current = false;
+    attempt.current++;
     isLeaving.current = false;
     forgetUnfinished();
     if (choice) onClose();

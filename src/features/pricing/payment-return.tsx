@@ -8,22 +8,15 @@ import { card, iconButton, primaryButton } from "@/components/styles";
 import { useSession } from "@/features/session/session";
 import { announceChange } from "@/lib/announce-change";
 import { useBillingApi } from "@/lib/client-services";
-import { failureCode } from "@/lib/failure";
-import type { Order } from "@/lib/models";
+import { watchOrder, waitForCheck, type PaymentResult } from "./watch-order";
 import { usePaywall } from "./paywall-provider";
 
-const CHECK_EVERY_MS = 2000;
-const CHECKS = 30;
-/** The address says that nothing was paid. It is not proof, so the order is still checked. */
-const CHECKS_WHEN_UNPAID = 2;
 const PRAISE_FOR_MS = 10_000;
 
 /** What the payment page and the gateway add to the address. */
 const PARAMETERS = ["order", "payment", "invoiceId", "status"];
 
 type State = "checking" | "test" | "paid" | "unpaid" | "late";
-
-const pause = () => new Promise((resolve) => setTimeout(resolve, CHECK_EVERY_MS));
 
 /** Reports about the payment on whatever page the person has come back to. */
 export function PaymentReturn() {
@@ -59,50 +52,26 @@ function PaymentStatus({ id, isUnpaid, onClose }: Props) {
   const [state, setState] = useState<State>("checking");
   const [tokens, setTokens] = useState(0);
 
-  const show = useEffectEvent((next: State, order?: Order) => {
-    setState(next);
-    if (next === "paid") {
-      setTokens(order!.tokens);
+  const show = useEffectEvent((result: PaymentResult) => {
+    if (result.kind === "dismiss") return onClose();
+    setState(result.kind);
+    if (result.kind === "paid") {
+      setTokens(result.tokens);
       void refresh().then(announceChange, () => {});
     }
-    // Until it is known what has happened, reloading the page checks again.
-    if (next === "paid" || next === "unpaid") forgetOrder();
+    if (result.kind === "paid" || result.kind === "unpaid") forgetOrder();
   });
   const close = useEffectEvent(onClose);
 
   const isChecking = state === "checking";
   useEffect(() => {
     if (!isChecking) return;
-    let isLeft = false;
-
-    async function check() {
-      const checks = isUnpaid ? CHECKS_WHEN_UNPAID : CHECKS;
-      for (let number = 0; number < checks; number++) {
-        if (number > 0) await pause();
-        if (isLeft) return;
-        let order: Order;
-        try {
-          order = await api.getOrder(id);
-        } catch (reason) {
-          // The order of another person, or a made-up one.
-          if (["not_found", "sign_in_required"].includes(failureCode(reason))) {
-            if (!isLeft) close();
-            return;
-          }
-          continue;
-        }
-        if (isLeft) return;
-        if (order.state === "paid") return show("paid", order);
-        if (order.state === "refused") return show("unpaid");
-        if (order.isTest) return show("test");
-      }
-      if (!isLeft) show(isUnpaid ? "unpaid" : "late");
-    }
-
-    void check();
-    return () => {
-      isLeft = true;
-    };
+    const controller = new AbortController();
+    const { signal } = controller;
+    void watchOrder(id, isUnpaid, signal, api.getOrder, waitForCheck).then(result => {
+      if (!signal.aborted) show(result);
+    });
+    return () => controller.abort();
   }, [api, id, isUnpaid, isChecking]);
 
   useEffect(() => {
