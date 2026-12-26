@@ -2,7 +2,7 @@
 
 import { useQuery } from "@tanstack/react-query";
 import { useLocale, useTranslations } from "next-intl";
-import { useEffect, useMemo, useState, type ChangeEvent, type FormEvent } from "react";
+import { useEffect, useRef, useState, type ChangeEvent, type FormEvent } from "react";
 import { Dialog } from "@/components/dialog";
 import { Icon } from "@/components/icons";
 import { field, primaryButton, secondaryButton } from "@/components/styles";
@@ -15,7 +15,8 @@ import { library } from "@/lib/library";
 import { languagesQuery } from "@/lib/queries";
 import { useErrorText } from "@/lib/use-error-text";
 import { useLanguageNames } from "@/lib/use-language-names";
-import { MAX_SECONDS, useRecorder } from "./use-recorder";
+import { browserCapture, MAX_SECONDS } from "./capture";
+import { useRecorder } from "./use-recorder";
 
 const MIN_SECONDS = 5;
 const MAX_FILE_BYTES = 20 * 1024 * 1024;
@@ -47,13 +48,13 @@ export function NewVoiceDialog({ sample, onCreated, onClose }: Props) {
 
   const isTooLarge = recording !== undefined && recording.size > MAX_FILE_BYTES;
 
-  const recorder = useRecorder((file, seconds) => {
+  const recorder = useRecorder(browserCapture, (file, seconds) => {
     if (seconds < MIN_SECONDS) setError(t("tooShort", { seconds: MIN_SECONDS }));
     else setRecording(file);
   });
 
   function changeSource(next: typeof source) {
-    recorder.stop();
+    recorder.cancel();
     setSource(next);
     setRecording(undefined);
     setError("");
@@ -136,7 +137,7 @@ export function NewVoiceDialog({ sample, onCreated, onClose }: Props) {
                 </span>
               </button>
             ) : (
-              <button type="button" onClick={startRecording} className={recording ? secondaryButton : primaryButton}>
+              <button type="button" disabled={recorder.status === "requesting"} onClick={startRecording} className={recording ? secondaryButton : primaryButton}>
                 <Icon name="microphone" />
                 {recording ? t("again") : t("start")}
               </button>
@@ -210,7 +211,11 @@ export function NewVoiceDialog({ sample, onCreated, onClose }: Props) {
 }
 
 function Preview({ recording, label }: { recording: File; label: string }) {
-  const url = useMemo(() => URL.createObjectURL(recording), [recording]);
-  useEffect(() => () => URL.revokeObjectURL(url), [url]);
-  return <audio controls src={url} aria-label={label} className="w-full" />;
+  const audio = useRef<HTMLAudioElement>(null);
+  useEffect(() => {
+    const url = URL.createObjectURL(recording);
+    if (audio.current) audio.current.src = url;
+    return () => URL.revokeObjectURL(url);
+  }, [recording]);
+  return <audio ref={audio} controls aria-label={label} className="w-full" />;
 }

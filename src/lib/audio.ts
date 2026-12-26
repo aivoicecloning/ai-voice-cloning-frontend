@@ -6,7 +6,7 @@ export function playAlone(audio: HTMLAudioElement) {
   for (const other of document.querySelectorAll("audio")) {
     if (other !== audio) other.pause();
   }
-  void audio.play();
+  void audio.play().catch(() => { /* The browser may have cancelled a pending play. */ });
 }
 
 export function formatTime(seconds: number): string {
