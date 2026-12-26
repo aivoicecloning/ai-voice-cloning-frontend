@@ -46,15 +46,17 @@ export function useRecordings(project: ProjectKey, filter?: RecordingFilter) {
     ...recordingsQuery(project, filter ?? {}),
     enabled: isServerNeeded,
   });
-  const { data, hasNextPage, fetchNextPage } = isServerNeeded ? found : all;
+  const { data, error, isFetchingNextPage, hasNextPage, fetchNextPage } = isServerNeeded ? found : all;
   const recordings = data && filter && !isServerNeeded ? search(data, filter) : data;
 
   return {
     /** Missing until they are loaded. */
+    getById: (id?: string) => id ? all.data?.find(row => row.id === id) : undefined,
+    loadError: error,
     recordings: recordings?.slice(0, limit),
     hasMore: hasNextPage || (recordings?.length ?? 0) > limit,
     showMore: () => {
-      if (!recordings) return;
+      if (!recordings || isFetchingNextPage) return;
       setLimit(current => current + SHOWN_AT_ONCE);
       if (hasNextPage && recordings.length < limit + SHOWN_AT_ONCE) void fetchNextPage();
     },

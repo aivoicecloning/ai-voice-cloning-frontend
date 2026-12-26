@@ -2,7 +2,7 @@
 
 import { useQuery } from "@tanstack/react-query";
 import { useTranslations } from "next-intl";
-import { useEffect, useEffectEvent, useRef, useState, type ReactNode } from "react";
+import { useLayoutEffect, useEffect, useEffectEvent, useRef, useState, type ReactNode } from "react";
 import { Spinner } from "@/components/spinner";
 import { card, field, primaryButton } from "@/components/styles";
 import { useTrack } from "@/features/analytics/track";
@@ -18,6 +18,7 @@ import { useLanguageNames } from "@/lib/use-language-names";
 import { useUnfinished } from "@/lib/unfinished";
 import { CurrentRecording } from "./current-recording";
 import { NewVoiceDialog } from "./new-voice-dialog";
+import { prepareSpeech, sameOrder, speechOptions } from "./recording-policy";
 import { RecordingList } from "./recording-list";
 import { RecordingSearch } from "./recording-search";
 import { handOver, takeOver, type StartedRecording } from "./started-recording";
@@ -31,10 +32,6 @@ import { VoicePicker } from "./voice-picker";
 
 /** The latest order. The identifier is known once the server has accepted it. */
 type Order = { number: number; request: NewRecording; recordingId?: string };
-
-const isSame = (a: NewRecording, b: NewRecording) =>
-  a.voiceId === b.voiceId && a.text === b.text && a.language === b.language &&
-  a.projectId === b.projectId;
 
 const mainButton = `${primaryButton} min-h-13 min-w-48 px-8 text-lg aria-busy:cursor-progress aria-busy:opacity-100`;
 
@@ -74,7 +71,7 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
 
   const { data: voices, isError: haveVoicesFailed, refetch: retryVoices } = useQuery(voicesQuery);
   const { data: translations } = useQuery(translationLanguagesQuery);
-  const { recordings, hasMore, showMore } = useRecordings(
+  const { recordings, hasMore, showMore, getById, loadError } = useRecordings(
     project,
     project?.textId ? { textId: project.textId } : undefined,
   );
@@ -134,25 +131,22 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
   }, [account]);
 
   const chosenVoice = voices?.find(({ id }) => id === voiceId);
-  const spoken = language || chosenVoice?.language || "";
-  const canTranslate = !spoken || (translations?.includes(spoken) ?? true);
-  // Nobody translates into some languages, but a voice still speaks its own.
-  const spokenLanguages = [...new Set([...(translations ?? []), chosenVoice?.language ?? "", spoken])].filter(Boolean);
-
+  const { spoken, canTranslate, spokenLanguages } = speechOptions(chosenVoice, language, translations);
   const maxLength = session?.maxCharacters ?? FREE_LIMITS.characters;
   const selected = project?.selected ?? [];
-  const cost = selected.length > 0 ? selected.reduce((sum, { text }) => sum + text.length, 0) : text.trim().length;
-  const request = voiceId
-    ? { voiceId, text, language: language || null, projectId, textId: project?.textId }
-    : undefined;
-  const ordered = recordings?.find(({ id }) => id === order?.recordingId);
+  const { cost, intent } = prepareSpeech(text, voiceId, language, project);
+  const request = intent?.kind === "single" ? intent.input : undefined;
+  const ordered = getById(order?.recordingId);
   const translated = recordings?.find(
     (recording) => recording.translatedText && recording.text === text.trim() && recording.language === spoken,
   );
   // The same text cannot be ordered twice by impatient clicks, but a changed one can join the queue.
   const isGenerating =
-    isSending || (ordered !== undefined && isActive(ordered) && !!request && isSame(request, order!.request));
+    isSending || (!!order && !!ordered && isActive(ordered) && !!request && sameOrder(request, order.request));
   const canGenerate = request !== undefined && cost > 0 && text.length <= maxLength && !isGenerating;
+
+  const generation = useRef(0);
+  useLayoutEffect(() => () => { generation.current++; }, [account, projectId]);
 
   async function attempt(action: () => Promise<unknown>) {
     setError(undefined);
@@ -173,6 +167,7 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
       setRequestToSignInFor(request);
       return;
     }
+    const ticket = generation.current;
     const next = { number: (order?.number ?? 0) + 1, request };
     setIsSending(true);
     setOrder(next);
@@ -180,8 +175,11 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
       let recording: Recording;
       try {
         recording = await library.createRecording(project, request);
-        setOrder({ ...next, recordingId: recording.id });
+        if (generation.current !== ticket) return;
+        const accepted = projectId ? { ...request, textId: recording.textId } : request;
+        setOrder({ ...next, request: accepted, recordingId: recording.id });
       } catch (reason) {
+        if (generation.current !== ticket) return;
         setOrder(undefined);
         throw reason;
       }
@@ -196,11 +194,11 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
     setIsSending(false);
   }
 
-  async function voiceTexts(texts: SavedText[]) {
+  async function voiceTexts() {
+    if (!project || intent?.kind !== "batch") return;
     setIsSending(true);
     setOrder(undefined);
-    const textIds = texts.map(({ id }) => id);
-    await attempt(() => project!.onVoice({ textIds, voiceId: voiceId!, language: language || null }));
+    await attempt(() => project.onVoice(intent.input));
     refreshBalance();
     setIsSending(false);
   }
@@ -288,7 +286,7 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
           {selected.length > 0 ? (
             <button
               type="button"
-              onClick={() => voiceTexts(selected)}
+              onClick={voiceTexts}
               disabled={!voiceId || isSending}
               className={mainButton}
             >
@@ -297,7 +295,7 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
           ) : (
             <button
               type="button"
-              onClick={() => generate(request!)}
+              onClick={() => request && generate(request)}
               disabled={!canGenerate}
               aria-busy={isGenerating}
               className={mainButton}
@@ -315,7 +313,7 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
           {order && (isSending || ordered) && (
             <CurrentRecording key={order.number} recording={ordered} />
           )}
-          {error !== undefined && <StudioError error={error} className="lg:col-span-3" />}
+          {(error !== undefined || loadError) && <StudioError error={error ?? loadError} className="lg:col-span-3" />}
         </div>
       </div>
 

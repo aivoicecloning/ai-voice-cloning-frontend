@@ -30,8 +30,13 @@ export function TextPanel({ text, maxLength, translation, onChange, onSave }: Pr
   });
   useLayoutEffect(() => takeTyped(), []);
 
+  const revision = useRef(0);
+  useLayoutEffect(() => () => { revision.current++; }, [text]);
+
   async function openFile(file: File) {
-    const content = await readTextFile(file);
+    const ticket = ++revision.current;
+    const content = await readTextFile(file).catch(() => null);
+    if (ticket !== revision.current) return;
     setIsUnreadable(content === null);
     if (content !== null) onChange(content);
   }
@@ -48,7 +53,7 @@ export function TextPanel({ text, maxLength, translation, onChange, onSave }: Pr
           aria-label={t("text")}
           aria-describedby="text-counter"
           value={text}
-          onChange={(event) => onChange(event.target.value)}
+          onChange={(event) => { revision.current++; onChange(event.target.value); }}
           placeholder={t("textPlaceholder")}
           className={`min-h-56 flex-1 resize-none bg-transparent p-4 text-lg leading-relaxed outline-none placeholder:text-muted ${translation ? "lg:min-h-44" : ""}`}
         />

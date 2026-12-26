@@ -8,6 +8,7 @@ import { useAudioUrls } from "@/lib/client-services";
 import type { Recording } from "@/lib/models";
 import { useErrorText } from "@/lib/use-error-text";
 import { formatTime } from "@/lib/audio";
+import { isFinished as finished } from "./recording-policy";
 import { Player } from "./player";
 import { fileNameOf } from "./recording-name";
 
@@ -23,7 +24,7 @@ export function CurrentRecording({ recording }: Props) {
   const errorText = useErrorText();
   const panel = useRef<HTMLDivElement>(null);
   const status = recording?.status ?? "sending";
-  const isFinished = status === "completed" || status === "failed";
+  const isFinished = finished(status);
 
   useEffect(() => {
     panel.current?.scrollIntoView({ block: "nearest" });

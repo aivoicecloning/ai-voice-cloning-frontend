@@ -11,6 +11,7 @@ import { useAudioUrls } from "@/lib/client-services";
 import { RECORDING_NAME_LENGTH, type Recording } from "@/lib/models";
 import { useErrorText } from "@/lib/use-error-text";
 import { useLanguageNames } from "@/lib/use-language-names";
+import { isFinished as finished } from "./recording-policy";
 import { Player } from "./player";
 import { fileNameOf, partsOf } from "./recording-name";
 
@@ -28,7 +29,7 @@ export function RecordingItem({ recording, onRename, onDelete }: Props) {
   const [isRenaming, setIsRenaming] = useState(false);
   const { id, status } = recording;
   const { start, end } = partsOf(recording);
-  const isFinished = status === "completed" || status === "failed";
+  const isFinished = finished(status);
 
   return (
     <li className="group/row grid gap-3 py-5 sm:grid-cols-[1fr_20rem] sm:gap-8">

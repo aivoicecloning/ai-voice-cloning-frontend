@@ -11,16 +11,12 @@ import { titleOf } from "@/lib/title-of";
 import { useSession } from "@/features/session/session";
 import { useUnfinished } from "@/lib/unfinished";
 import { ProjectsPanel } from "./projects-panel";
+import { NEW_TEXT, useDraft } from "./use-draft";
 import { useExpanded } from "./use-expanded";
 import { useTexts } from "./use-texts";
 
 /** The address remembers the project, so that it survives a reload and can be bookmarked. */
 const remember = (projectId: string) => window.history.replaceState(null, "", `?project=${projectId}`);
-
-/** What is in the editor. A new text has no identifier yet. */
-type Draft = { textId?: string; text: string };
-
-const NEW_TEXT: Draft = { text: "" };
 
 /** Projects with their texts on one side, the studio for the opened text on the other. */
 export function Workspace({ projects }: { projects: Project[] }) {
@@ -29,7 +25,7 @@ export function Workspace({ projects }: { projects: Project[] }) {
   const openedId = useSearchParams().get("project");
   const project = projects.find(({ id }) => id === openedId) ?? projects[0];
 
-  const [draft, setDraft] = useState(NEW_TEXT);
+  const { draft, replace, change, revision, attach } = useDraft(project.id);
   /** Only texts of the opened project can be selected. */
   const [selectedIds, setSelectedIds] = useState<string[]>([]);
   const [search, setSearch] = useState("");
@@ -37,7 +33,7 @@ export function Workspace({ projects }: { projects: Project[] }) {
   const [error, setError] = useState<unknown>();
 
   useUnfinished("draft", { textId: draft.textId, text: draft.text, selectedIds }, (kept) => {
-    setDraft({ textId: kept.textId, text: kept.text });
+    replace({ textId: kept.textId, text: kept.text });
     setSelectedIds(kept.selectedIds);
   }, useSession(), project.id);
 
@@ -53,10 +49,12 @@ export function Workspace({ projects }: { projects: Project[] }) {
   const isUnsaved = words !== "" && words !== stored?.text;
 
   async function saveDraft() {
-    if (!isUnsaved) return;
+    if (!isUnsaved) return true;
+    const current = revision();
     const { id } = await library.saveText(project, words, stored?.id);
     // The person may have typed more meanwhile.
-    setDraft((current) => ({ ...current, textId: id }));
+    attach(id);
+    return current();
   }
 
   async function run(action: () => Promise<unknown>) {
@@ -76,8 +74,8 @@ export function Workspace({ projects }: { projects: Project[] }) {
     run(async () => {
       // It is opened already: what is in the editor stays.
       if (text && text.id === draft.textId) return;
-      await saveDraft();
-      setDraft(text ? { textId: text.id, text: text.text } : NEW_TEXT);
+      if (!await saveDraft()) return;
+      replace(text ? { textId: text.id, text: text.text } : NEW_TEXT);
       if (projectId === project.id) return;
       setSelectedIds([]);
       remember(projectId);
@@ -88,8 +86,8 @@ export function Workspace({ projects }: { projects: Project[] }) {
       setSelectedIds((ids) => (ids.includes(id) ? ids.filter((other) => other !== id) : [...ids, id]));
     } else {
       void run(async () => {
-        await saveDraft();
-        setDraft(NEW_TEXT);
+        if (!await saveDraft()) return;
+        replace(NEW_TEXT);
         setSelectedIds([id]);
         remember(projectId);
       });
@@ -98,10 +96,11 @@ export function Workspace({ projects }: { projects: Project[] }) {
 
   const merge = () =>
     run(async () => {
-      await saveDraft();
+      if (!await saveDraft()) return;
+      const current = revision();
       const merged = await library.mergeTexts(project, selected.map(({ id }) => id));
       setSelectedIds([]);
-      setDraft({ textId: merged.id, text: merged.text });
+      if (current()) replace({ textId: merged.id, text: merged.text });
     });
 
   function deleteSelected() {
@@ -109,7 +108,7 @@ export function Workspace({ projects }: { projects: Project[] }) {
     void run(async () => {
       for (const { id } of selected) {
         await library.deleteText(project, id);
-        if (id === draft.textId) setDraft(NEW_TEXT);
+        if (id === draft.textId) replace(NEW_TEXT);
       }
     });
   }
@@ -118,22 +117,23 @@ export function Workspace({ projects }: { projects: Project[] }) {
     if (!window.confirm(t("deleteTextConfirm", { name: titleOf(text) }))) return;
     void run(async () => {
       await library.deleteText(owner, text.id);
-      if (text.id === draft.textId) setDraft(NEW_TEXT);
+      if (text.id === draft.textId) replace(NEW_TEXT);
     });
   }
 
   /** The studio shows the errors of this one. */
   async function voice(order: VoiceOrder) {
-    await saveDraft();
+    if (!await saveDraft()) return;
+    const current = revision();
     await library.voiceTexts(project, order);
     setSelectedIds([]);
-    setDraft(NEW_TEXT);
+    if (current()) replace(NEW_TEXT);
   }
 
   /** The words that were just voiced have become a text of the project. */
   function openOrdered({ textId, text }: Recording) {
     // The person may have opened or typed something else meanwhile.
-    setDraft((current) => (current.text.trim() === text ? { ...current, textId } : current));
+    attach(textId, text);
   }
 
   async function renameProject({ id }: Project, name: string) {
@@ -142,10 +142,12 @@ export function Workspace({ projects }: { projects: Project[] }) {
   }
 
   async function createProject(name: string) {
-    await saveDraft();
+    if (!await saveDraft()) return;
+    const current = revision();
     const { id } = await library.createProject(name);
     announceChange();
-    setDraft(NEW_TEXT);
+    if (!current()) return;
+    replace(NEW_TEXT);
     setSelectedIds([]);
     remember(id);
   }
@@ -156,7 +158,7 @@ export function Workspace({ projects }: { projects: Project[] }) {
       await library.deleteProject(id);
       announceChange();
       if (id === project.id) {
-        setDraft(NEW_TEXT);
+        replace(NEW_TEXT);
         setSelectedIds([]);
       }
     });
@@ -166,7 +168,7 @@ export function Workspace({ projects }: { projects: Project[] }) {
     <div className="grid grid-cols-[minmax(0,1fr)] gap-4 lg:grid-cols-[17.5rem_minmax(0,1fr)]">
       <Studio
         text={draft.text}
-        onTextChange={(text) => setDraft((current) => ({ ...current, text }))}
+        onTextChange={change}
         project={{
           id: project.id,
           isDefault: project.isDefault,
@@ -197,9 +199,7 @@ export function Workspace({ projects }: { projects: Project[] }) {
           onToggleText={toggleText}
           onRenameText={library.renameText}
           onDeleteText={deleteText}
-          onClearSelection={() => setSelectedIds([])}
-          onMerge={merge}
-          onDeleteSelected={deleteSelected}
+          selection={{ clear: () => setSelectedIds([]), merge, remove: deleteSelected }}
           onCreateProject={createProject}
           onRenameProject={renameProject}
           onDeleteProject={deleteProject}

@@ -30,9 +30,7 @@ type Props = {
   onToggleText: (projectId: string, textId: string) => void;
   onRenameText: (project: Project, textId: string, name: string) => Promise<unknown>;
   onDeleteText: (project: Project, text: SavedText) => void;
-  onClearSelection: () => void;
-  onMerge: () => void;
-  onDeleteSelected: () => void;
+  selection: { clear(): void; merge(): void; remove(): void };
   onCreateProject: (name: string) => Promise<unknown>;
   onRenameProject: (project: Project, name: string) => Promise<unknown>;
   onDeleteProject: (project: Project) => void;
@@ -144,7 +142,7 @@ export function ProjectsPanel(props: Props) {
             {t("selected", { count: selected.length })}
             <button
               type="button"
-              onClick={props.onClearSelection}
+              onClick={props.selection.clear}
               aria-label={t("clearSelection")}
               title={t("clearSelection")}
               className={`${iconButton} size-8!`}
@@ -155,7 +153,7 @@ export function ProjectsPanel(props: Props) {
           <div className="mt-1 flex gap-2">
             <button
               type="button"
-              onClick={props.onMerge}
+              onClick={props.selection.merge}
               disabled={isBusy || selected.length < 2}
               className={`${primaryButton} min-h-10 min-w-0 flex-1 px-3`}
             >
@@ -163,7 +161,7 @@ export function ProjectsPanel(props: Props) {
             </button>
             <button
               type="button"
-              onClick={props.onDeleteSelected}
+              onClick={props.selection.remove}
               disabled={isBusy}
               aria-label={t("deleteTexts")}
               title={t("deleteTexts")}
