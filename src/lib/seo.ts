@@ -21,7 +21,7 @@ const languagePrefix = (locale: Locale) => (locale === routing.defaultLocale ? "
 
 export const absoluteUrl = (locale: Locale, path: string) => `${site.url}${languagePrefix(locale)}${path}`;
 
-export function languageAlternates(path: string): Record<string, string> {
+function languageAlternates(path: string): Record<string, string> {
   return {
     ...Object.fromEntries(routing.locales.map((locale) => [locale, absoluteUrl(locale, path)])),
     "x-default": absoluteUrl(routing.defaultLocale, path),

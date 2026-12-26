@@ -20,7 +20,7 @@ const createClient = () =>
 let browserClient: QueryClient | undefined;
 
 /** One for all pages: what is loaded stays loaded on the way between them. On the server every visitor has their own. */
-export const getQueryClient = () =>
+const getQueryClient = () =>
   typeof window === "undefined" ? createClient() : (browserClient ??= createClient());
 
 const Scope = createContext<ReturnType<typeof createScope> | null>(null);

@@ -61,7 +61,7 @@ The site opens at <http://localhost:3000> and sends `/api` to `API_URL`, by defa
 | Folder | Contents |
 |---|---|
 | `src/app/[locale]` | Pages; almost everything is static HTML |
-| `src/features` | Interactive parts, one folder per task: studio, session, pricing, analytics, admin |
+| `src/features` | Interactive parts, one folder per task: studio, projects, session, pricing, portal and others |
 | `src/components` | Shared parts of the interface |
 | `src/lib` | API client, loaded data, SEO helpers, small hooks |
 | `src/i18n`, `messages` | Languages and all texts |
@@ -69,6 +69,10 @@ The site opens at <http://localhost:3000> and sends `/api` to `API_URL`, by defa
 **Requests to the server:** what has been loaded stays in the browser, `src/lib/queries.ts` says for how long, so moving
 around the app asks for nothing. Changes go through `src/lib/library.ts`: each is one request, and its answer updates
 what is already loaded.
+
+**Dependencies:** pages use features, features use the shared parts, never the other way round. The order of the
+features is in `src/architecture.test.ts`. Components take the narrow contracts of `src/lib/contracts.ts` from
+`src/lib/client-services.tsx`, not the API client itself. `pnpm lint` and `pnpm test` check this.
 
 **Add a language:** copy `messages/en` to a new folder, translate it, and name the language in `src/i18n/routing.ts`.
 Addresses, the sitemap and links between translations are made from that list.

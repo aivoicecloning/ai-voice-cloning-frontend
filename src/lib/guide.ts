@@ -46,7 +46,7 @@ function shorten(text: string) {
  * content/guide holds unchanged copies of the files from the guide repository.
  * They start with a title, links to other languages, an introduction, a note about the authors and the contents.
  */
-export function parseGuide(source: string) {
+function parseGuide(source: string) {
   const [heading, , intro, , contents, ...rest] = source.replaceAll("\r\n", "\n").split(/\n{2,}/);
   const sections = rest.join("\n\n").split(/^(?=## )/m).slice(0, SECTIONS);
   return {

@@ -36,7 +36,7 @@ type Order = { number: number; request: NewRecording; recordingId?: string };
 const mainButton = `${primaryButton} min-h-13 min-w-48 px-8 text-lg aria-busy:cursor-progress aria-busy:opacity-100`;
 
 /** What the web app adds to the studio. */
-export type StudioProject = Pick<Project, "id" | "isDefault"> & {
+type StudioProject = Pick<Project, "id" | "isDefault"> & {
   /** The opened text. Missing for a new one: then recordings of the whole project are shown. */
   textId?: string;
   /** Texts that are voiced together instead of the opened one. */
