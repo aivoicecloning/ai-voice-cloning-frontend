@@ -26,6 +26,7 @@ import { TextPanel } from "./text-panel";
 import { TokenBadge } from "./token-badge";
 import { isActive, useProgress, useRecordings } from "./use-recordings";
 import { TrainVoiceDialog } from "./train-voice-dialog";
+import { canOpenTraining } from "./training-access";
 import { VoicePicker } from "./voice-picker";
 
 /** The latest order. The identifier is known once the server has accepted it. */
@@ -249,7 +250,8 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
             onSelect={chooseVoice}
             onAdd={(sample) => setNewVoice({ sample })}
             onDelete={deleteVoice}
-            onTrain={session?.isAdmin ? setVoiceToTrain : undefined}
+            canTrain={(voice) => canOpenTraining(session, voice)}
+            onTrain={setVoiceToTrain}
             onRetry={() => void retryVoices()}
           />
           <TextPanel
@@ -351,7 +353,7 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
           onClose={() => setNewVoice(undefined)}
         />
       )}
-      {voiceToTrain && <TrainVoiceDialog voice={voiceToTrain} onClose={() => setVoiceToTrain(undefined)} />}
+      {voiceToTrain && canOpenTraining(session, voiceToTrain) && <TrainVoiceDialog voice={voiceToTrain} onClose={() => setVoiceToTrain(undefined)} />}
     </>
   );
 }

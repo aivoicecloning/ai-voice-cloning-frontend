@@ -57,7 +57,9 @@ export function TrainVoiceDialog({ voice, onClose }: Props) {
 
   function start(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    void attempt(() => library.trainVoice(voice.id, recording!));
+    const consent = new FormData(event.currentTarget).has("consent");
+    if (!recording || !consent || isSending || isTooLarge || !training?.isAllowed || isTraining(training)) return;
+    void attempt(() => library.trainVoice(voice.id, recording, consent));
   }
 
   const failure = error ?? (status === "failed" ? training?.latest?.errorCode : undefined);
@@ -110,7 +112,7 @@ export function TrainVoiceDialog({ voice, onClose }: Props) {
               />
             </label>
             <label className="flex gap-3 text-[15px]">
-              <input type="checkbox" required className="mt-1 size-4 shrink-0 accent-accent" />
+              <input type="checkbox" name="consent" required className="mt-1 size-4 shrink-0 accent-accent" />
               {tVoice("consent")}
             </label>
             <PersonalDataCheckbox />
@@ -119,7 +121,7 @@ export function TrainVoiceDialog({ voice, onClose }: Props) {
             </button>
           </form>
         ) : (
-          <p>{errorText("training_limit_reached")}</p>
+          <p>{errorText(training.unavailableCode ?? "training_unavailable")}</p>
         )}
 
         <p role="alert" className="text-record empty:hidden">

@@ -1,4 +1,7 @@
 export type Session = {
+  accountId?: string;
+  trainingIncluded?: boolean;
+  activeTrainingVoiceIds?: string[];
   isGuest: boolean;
   email: string | null;
   displayName: string | null;
@@ -36,6 +39,7 @@ export type Voice = {
 export type VoiceTraining = {
   /** The person may start one now. */
   isAllowed: boolean;
+  unavailableCode?: string | null;
   latest: {
     status: "queued" | "running" | "completed" | "failed" | "cancelled";
     errorCode: string | null;
@@ -292,10 +296,10 @@ export const api = {
   deleteVoice: (id: string) => request<null>("DELETE", `voices/${id}`),
   getTraining: (voiceId: string) => request<VoiceTraining>("GET", `voices/${voiceId}/training`),
   /** Only with the consent of the speaker. */
-  trainVoice: (voiceId: string, recording: File) => {
+  trainVoice: (voiceId: string, recording: File, consentConfirmed: boolean) => {
     const form = new FormData();
     form.set("recording", recording);
-    form.set("consentConfirmed", "true");
+    form.set("consentConfirmed", String(consentConfirmed));
     return request<VoiceTraining["latest"]>("POST", `voices/${voiceId}/training`, form);
   },
   stopTraining: (voiceId: string) => request<null>("DELETE", `voices/${voiceId}/training`),

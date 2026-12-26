@@ -1,13 +1,15 @@
 import { expect, test, type Page } from "@playwright/test";
 
+import type { TokenPackage } from "../src/lib/api";
+
 const person = { isGuest: false, email: "maria@example.com", displayName: "Maria", balance: 10, maxCharacters: 5000, isAdmin: false, subscription: null };
 const packages = [
-  { id: "start-month", tokens: 50_000, months: 1, price: 5.99, currency: "USD", prices: { USD: 5.99, EUR: 5.69, RUB: 600 }, acceptsPromo: false, limits: { voices: 10, projects: 20, activeJobs: 2, severalTexts: true } },
-  { id: "start-year", tokens: 50_000, months: 12, price: 49.99, currency: "USD", prices: { USD: 49.99, EUR: 46.99, RUB: 5500 }, acceptsPromo: true, limits: { voices: 10, projects: 20, activeJobs: 2, severalTexts: true } },
-  { id: "studio-month", tokens: 700_000, months: 1, price: 39.99, currency: "USD", prices: { USD: 39.99, EUR: 36.99, RUB: 4390 }, acceptsPromo: true, limits: { voices: 20, projects: 100, activeJobs: 3, severalTexts: true } },
-  { id: "studio-year", tokens: 700_000, months: 12, price: 335.92, currency: "USD", prices: { USD: 335.92, EUR: 329.99, RUB: 39_990 }, acceptsPromo: true, limits: { voices: 20, projects: 100, activeJobs: 3, severalTexts: true } },
-  { id: "payg", tokens: 1_000_000, months: 0, price: 69.99, currency: "USD", prices: { USD: 69.99, EUR: 64.99, RUB: 7690 }, acceptsPromo: false, limits: { voices: 20, projects: 100, activeJobs: 3, severalTexts: true } },
-];
+  { id: "start-month", tokens: 50_000, months: 1, price: 5.99, currency: "USD", prices: { USD: 5.99, EUR: 5.69, RUB: 600 }, acceptsPromo: false, limits: { voices: 10, projects: 20, activeJobs: 2, severalTexts: true, trainings: 1 } },
+  { id: "start-year", tokens: 50_000, months: 12, price: 49.99, currency: "USD", prices: { USD: 49.99, EUR: 46.99, RUB: 5500 }, acceptsPromo: true, limits: { voices: 10, projects: 20, activeJobs: 2, severalTexts: true, trainings: 1 } },
+  { id: "studio-month", tokens: 700_000, months: 1, price: 39.99, currency: "USD", prices: { USD: 39.99, EUR: 36.99, RUB: 4390 }, acceptsPromo: true, limits: { voices: 20, projects: 100, activeJobs: 3, severalTexts: true, trainings: 3 } },
+  { id: "studio-year", tokens: 700_000, months: 12, price: 335.92, currency: "USD", prices: { USD: 335.92, EUR: 329.99, RUB: 39_990 }, acceptsPromo: true, limits: { voices: 20, projects: 100, activeJobs: 3, severalTexts: true, trainings: 3 } },
+  { id: "payg", tokens: 1_000_000, months: 0, price: 69.99, currency: "USD", prices: { USD: 69.99, EUR: 64.99, RUB: 7690 }, acceptsPromo: false, limits: { voices: 20, projects: 100, activeJobs: 3, severalTexts: true, trainings: 3 } },
+] satisfies TokenPackage[];
 const TEXT = "This text costs more than there is";
 
 type Account = typeof person | { isGuest: false; email: null; displayName: string; balance: number };
@@ -603,12 +605,12 @@ test("the pricing page says what comes with every plan", async ({ page }) => {
     "Voice cloning", "Ready voices", "30 languages, translation into 27", "Download as MP3",
     "Your own voices: 2", "Projects: 3", "Simultaneous recordings: 1",
   ]);
-  const paid = (voices: number, projects: number, recordings: number) => [
+  const paid = (voices: number, projects: number, recordings: number, trainings: number) => [
     "Everything in Free", `Your own voices: ${voices}`, `Projects: ${projects}`, `Simultaneous recordings: ${recordings}`,
-    "Voicing several texts at once",
+    "Voicing several texts at once", `Voice trainings per 30 days: ${trainings}`,
   ];
   const featuresOf = (plan: string) => page.locator(`label:has(input[value=${plan}])`).getByRole("listitem");
-  await expect(featuresOf("start")).toHaveText(paid(10, 20, 2));
-  await expect(featuresOf("studio")).toHaveText(paid(20, 100, 3));
-  await expect(featuresOf("payg")).toHaveText(paid(20, 100, 3));
+  await expect(featuresOf("start")).toHaveText(paid(10, 20, 2, 1));
+  await expect(featuresOf("studio")).toHaveText(paid(20, 100, 3, 3));
+  await expect(featuresOf("payg")).toHaveText(paid(20, 100, 3, 3));
 });

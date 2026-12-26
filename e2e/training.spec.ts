@@ -3,8 +3,8 @@ import { expect, test, type Page } from "@playwright/test";
 type Latest = { status: string; errorCode: string | null; createdAt: string } | null;
 
 /** The whole backend is replaced: a real training takes a rented computer. */
-async function replaceBackend(page: Page, { isAdmin = true, latest = null as Latest } = {}) {
-  const state = { latest, isAllowed: true, sent: [] as string[] };
+async function replaceBackend(page: Page, { isAdmin = true, trainingIncluded = false, latest = null as Latest } = {}) {
+  const state = { latest, unavailableCode: "", isAllowed: true, sent: [] as string[] };
   const became = (status: string, errorCode: string | null = null) =>
     (state.latest = { status, errorCode, createdAt: new Date().toISOString() });
 
@@ -16,7 +16,7 @@ async function replaceBackend(page: Page, { isAdmin = true, latest = null as Lat
     route.fulfill({
       json: {
         isGuest: false, email: "maria@example.com", displayName: "Maria", balance: 300, maxCharacters: 5000, isAdmin,
-        subscription: null,
+        subscription: null, trainingIncluded,
       },
     }),
   );
@@ -30,7 +30,7 @@ async function replaceBackend(page: Page, { isAdmin = true, latest = null as Lat
   );
   await page.route("**/api/voices/own/training", (route) => {
     const method = route.request().method();
-    if (method === "GET") return route.fulfill({ json: { isAllowed: state.isAllowed, latest: state.latest } });
+    if (method === "GET") return route.fulfill({ json: { isAllowed: state.isAllowed, unavailableCode: state.unavailableCode, latest: state.latest } });
     if (method === "DELETE") {
       became("cancelled");
       return route.fulfill({ status: 204 });
@@ -51,7 +51,7 @@ const speech = { name: "book.mp3", mimeType: "audio/mpeg", buffer: Buffer.from("
 
 test("a voice is trained from a long recording", async ({ page }) => {
   await page.clock.install();
-  const { state, became } = await replaceBackend(page);
+  const { state, became } = await replaceBackend(page, { isAdmin: false, trainingIncluded: true });
   const training = await open(page);
 
   const start = training.getByRole("button", { name: "Start training" });
@@ -88,9 +88,29 @@ test("a failed training says why", async ({ page }) => {
   await expect(training.getByRole("alert")).toContainText("at least 5 minutes");
 });
 
-test("only administrators see the training for now", async ({ page }) => {
+test("a free account cannot start training", async ({ page }) => {
   await replaceBackend(page, { isAdmin: false });
   await page.goto("/");
   await expect(page.getByRole("button", { name: "Delete the voice Grandmother" })).toBeVisible();
   await expect(page.getByRole("button", { name: /Train the voice/ })).toHaveCount(0);
+});
+
+test("a paid owner without a subscription has training in the app, only for their own voice", async ({ page }) => {
+  const { state } = await replaceBackend(page, { isAdmin: false, trainingIncluded: true });
+  await page.route("**/api/projects", route => route.fulfill({ json: [{ id: "default", name: "Default", isDefault: true }] }));
+  await page.goto("/app");
+  await expect(page.getByRole("button", { name: /Train the voice/ })).toHaveCount(1);
+  state.isAllowed = false;
+  state.unavailableCode = "training_limit_reached";
+  await page.getByRole("button", { name: "Train the voice Grandmother" }).click();
+  await expect(page.getByText("No voice trainings are left in this plan.")).toBeVisible();
+  await expect(page.getByRole("button", { name: "Start training" })).toHaveCount(0);
+});
+
+test("a disabled gateway is not a spent quota", async ({ page }) => {
+  const { state } = await replaceBackend(page, { isAdmin: false, trainingIncluded: true });
+  state.isAllowed = false;
+  state.unavailableCode = "training_unavailable";
+  const dialog = await open(page);
+  await expect(dialog.getByText("Voice training is temporarily unavailable.")).toBeVisible();
 });

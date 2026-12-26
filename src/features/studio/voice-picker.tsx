@@ -18,15 +18,15 @@ type Props = {
   /** With a sample that is already chosen, or without one to record it. */
   onAdd: (sample?: File) => void;
   onDelete: (voice: Voice) => void;
-  /** Missing for those who may not train voices. */
-  onTrain?: (voice: Voice) => void;
+  canTrain: (voice: Voice) => boolean;
+  onTrain: (voice: Voice) => void;
   onRetry: () => void;
 };
 
 const SKELETON_TILES = 7;
 const tile = "relative h-28 rounded-xl border p-3 text-start transition-colors";
 
-export function VoicePicker({ voices, hasFailed, selectedId, onSelect, onAdd, onDelete, onTrain, onRetry }: Props) {
+export function VoicePicker({ voices, hasFailed, selectedId, onSelect, onAdd, onDelete, canTrain, onTrain, onRetry }: Props) {
   const t = useTranslations("studio");
   const tTraining = useTranslations("training");
   const locale = useLocale();
@@ -128,13 +128,13 @@ export function VoicePicker({ voices, hasFailed, selectedId, onSelect, onAdd, on
               >
                 <Icon name={playingId === voice.id ? "pause" : "play"} className="size-4" />
               </button>
-              {!voice.isPreset && onTrain ? (
+              {canTrain(voice) ? (
                 // Two buttons leave no room for the picture.
                 <span className="flex-1" />
               ) : (
                 <Voiceprint seed={voice.id} className="pointer-events-none h-6 min-w-0 flex-1 text-accent" />
               )}
-              {!voice.isPreset && onTrain && (
+              {canTrain(voice) && (
                 <button
                   type="button"
                   onClick={() => onTrain(voice)}

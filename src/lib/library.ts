@@ -92,12 +92,12 @@ export const library = {
     await send(api.deleteVoice(id), VOICES);
     await edit<Voice[]>(VOICES, (voices) => without(voices, id));
   },
-  trainVoice: async (id: string, recording: File) => {
+  trainVoice: async (id: string, recording: File, consentConfirmed: boolean) => {
     try {
-      await api.trainVoice(id, recording);
+      await api.trainVoice(id, recording, consentConfirmed);
     } finally {
       // It could have been started on another device, or the answer to this order was lost.
-      await reload(trainingQuery(id).queryKey);
+      await reload(trainingQuery(id).queryKey.slice(0, -1));
     }
   },
   stopTraining: async (id: string) => {
@@ -105,7 +105,7 @@ export const library = {
       await api.stopTraining(id);
     } finally {
       // It could have finished meanwhile.
-      await reload(trainingQuery(id).queryKey);
+      await reload(trainingQuery(id).queryKey.slice(0, -1));
     }
   },
   /** Changes nothing on the server, which has finished the training itself. */
