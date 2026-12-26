@@ -131,8 +131,14 @@ test("a quiet microphone is recorded louder, and the browser remembers how much"
     });
   }
   const quiet = await record("Start recording");
+  const original = newVoice.getByRole("button", { name: "Original" });
+  await expect(original).toHaveAttribute("aria-pressed", "true");
+  await newVoice.getByRole("button", { name: "Reduced noise" }).click();
+  await expect(newVoice.locator("audio")).toBeVisible();
+  await expect(original).toHaveAttribute("aria-pressed", "false");
   await volume.fill("8");
   const loud = await record("Record again");
+  await expect(original).toHaveAttribute("aria-pressed", "true");
   expect(quiet).toBeGreaterThan(0.01);
   expect(loud / quiet).toBeGreaterThan(6);
   expect(loud / quiet).toBeLessThan(10);
@@ -162,6 +168,90 @@ function tone(seconds: number) {
   return Buffer.concat([header, samples]);
 }
 
+test("noise reduction is optional, reversible and uploads only the selected sample", async ({ page }) => {
+  const uploads: string[][] = [];
+  await page.exposeFunction("inspectFiles", (names: string[]) => uploads.push(names));
+  await page.addInitScript(() => {
+    const send = window.fetch;
+    window.fetch = async (url, init) => {
+      if (init?.body instanceof FormData && init.body.has("recording")) {
+        const files = [...init.body.values()].filter(value => value instanceof File);
+        await Reflect.get(window, "inspectFiles")(files.map(file => file.name));
+        // Keep the dialog open to check what is sent after switching back.
+        return Response.json({ code: "unknown" }, { status: 400 });
+      }
+      return send(url, init);
+    };
+  });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Your voice" }).click();
+  const dialog = page.getByRole("dialog", { name: "Add a voice" });
+  await dialog.getByRole("button", { name: "Upload a file" }).click();
+  const input = dialog.locator('input[type="file"]');
+  const original = dialog.getByRole("button", { name: "Original" });
+  const reduced = dialog.getByRole("button", { name: "Reduced noise" });
+  const save = dialog.getByRole("button", { name: "Save the voice" });
+  const audio = dialog.locator("audio");
+  const size = () => audio.evaluate(async (player: HTMLAudioElement) => (await (await fetch(player.src)).blob()).size);
+  await input.setInputFiles({ name: "voice.wav", mimeType: "audio/wav", buffer: tone(32) });
+  await expect(original).toHaveAttribute("aria-pressed", "true");
+  await expect.poll(size).toBe(tone(32).length);
+  await reduced.click();
+  await expect.poll(size).toBe(44 + 30 * 48000 * 2);
+  await original.click();
+  await expect.poll(size).toBe(tone(32).length);
+  await reduced.click();
+  await expect.poll(size).toBe(44 + 30 * 48000 * 2);
+  await input.setInputFiles({ name: "other.wav", mimeType: "audio/wav", buffer: tone(6) });
+  await expect(original).toHaveAttribute("aria-pressed", "true");
+  await reduced.click();
+  await expect.poll(size).toBe(44 + 6 * 48000 * 2);
+  await dialog.getByLabel(/my own voice/).check();
+  await save.click();
+  await expect.poll(() => uploads).toEqual([["denoised.wav"]]);
+  await original.click();
+  await save.click();
+  await expect.poll(() => uploads).toEqual([["denoised.wav"], ["other.wav"]]);
+});
+
+test("replacing a file cancels pending noise reduction", async ({ page }) => {
+  let release!: () => void;
+  const waiting = new Promise<void>(resolve => { release = resolve; });
+  await page.route("**/rnnoise*.wasm", async route => {
+    await waiting;
+    await route.continue();
+  });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Your voice" }).click();
+  const dialog = page.getByRole("dialog", { name: "Add a voice" });
+  await dialog.getByRole("button", { name: "Upload a file" }).click();
+  const input = dialog.locator('input[type="file"]');
+  const save = dialog.getByRole("button", { name: "Save the voice" });
+  await input.setInputFiles({ name: "one.wav", mimeType: "audio/wav", buffer: tone(6) });
+  const loading = page.waitForRequest("**/rnnoise*.wasm");
+  await dialog.getByRole("button", { name: "Reduced noise" }).click();
+  await loading;
+  await expect(save).toBeDisabled();
+  await input.setInputFiles({ name: "two.wav", mimeType: "audio/wav", buffer: tone(7) });
+  release();
+  await expect(save).toBeEnabled();
+  await expect(dialog.getByRole("button", { name: "Original" })).toHaveAttribute("aria-pressed", "true");
+  const audio = dialog.locator("audio");
+  await expect.poll(() => audio.evaluate((player: HTMLAudioElement) => player.duration)).toBe(7);
+});
+
+test("failed noise reduction leaves the original available", async ({ page }) => {
+  await page.goto("/");
+  await page.getByRole("button", { name: "Your voice" }).click();
+  const dialog = page.getByRole("dialog", { name: "Add a voice" });
+  await dialog.getByRole("button", { name: "Upload a file" }).click();
+  await dialog.locator('input[type="file"]').setInputFiles({ name: "bad.wav", mimeType: "audio/wav", buffer: Buffer.of(1) });
+  await dialog.getByRole("button", { name: "Reduced noise" }).click();
+  await expect(dialog.getByText(/Couldn’t reduce/)).toBeVisible();
+  await expect(dialog.getByRole("button", { name: "Original" })).toHaveAttribute("aria-pressed", "true");
+  await expect(dialog.getByRole("button", { name: "Save the voice" })).toBeEnabled();
+});
+
 test("a visitor makes a voice from a file", async ({ page }) => {
   await page.goto("/");
   const voices = page.getByRole("region", { name: "Voice", exact: true });
@@ -184,6 +274,9 @@ test("a visitor makes a voice from a file", async ({ page }) => {
     .getByLabel("Grandmother.wav")
     .setInputFiles({ name: "longer.wav", mimeType: "audio/wav", buffer: tone(6) });
   await expect(newVoice.getByRole("alert")).toBeHidden();
+  await newVoice.getByRole("button", { name: "Reduced noise" }).click();
+  await expect(newVoice.getByRole("button", { name: "Save the voice" })).toBeEnabled();
+  await expect(newVoice.getByRole("button", { name: "Reduced noise" })).toHaveAttribute("aria-pressed", "true");
   await newVoice.getByRole("button", { name: "Save the voice" }).click();
   await expect(newVoice).toBeHidden();
   const voice = voices.getByRole("radio", { name: /Grandmother/ });
