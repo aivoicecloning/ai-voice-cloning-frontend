@@ -1,4 +1,4 @@
-import type { Session } from "./api";
+import type { Session } from "./models";
 
 export function accountOf(session?: Session | null) {
   if (!session) return undefined;

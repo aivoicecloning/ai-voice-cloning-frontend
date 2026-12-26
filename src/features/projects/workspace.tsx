@@ -5,7 +5,7 @@ import { useSearchParams } from "next/navigation";
 import { useState } from "react";
 import { Studio } from "@/features/studio/studio";
 import { announceChange } from "@/lib/announce-change";
-import type { Project, Recording, SavedText, VoiceOrder } from "@/lib/api";
+import type { Project, Recording, SavedText, VoiceOrder } from "@/lib/models";
 import { useLibrary } from "@/lib/use-library";
 import { titleOf } from "@/lib/title-of";
 import { useSession } from "@/features/session/session";

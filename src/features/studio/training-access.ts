@@ -1,4 +1,4 @@
-import type { Session, Voice } from "@/lib/api";
+import type { Session, Voice } from "@/lib/models";
 
 type Access = Pick<Session, "isGuest" | "isAdmin" | "trainingIncluded" | "activeTrainingVoiceIds">;
 

@@ -4,13 +4,16 @@ import { keepPreviousData, useQuery } from "@tanstack/react-query";
 import { useFormatter, useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
 import { card, field } from "@/components/styles";
-import { api, ApiError, type AnalyticsPeriod, type AnalyticsUserRow } from "@/lib/api";
+import { useAnalyticsReader } from "@/lib/client-services";
+import { failureCode } from "@/lib/failure";
+import type { AnalyticsPeriod, AnalyticsUserRow } from "@/lib/models";
 import { OWN } from "@/lib/queries";
 import { useErrorText } from "@/lib/use-error-text";
 
 const PAUSE_MS = 300;
 
 export function UsersAnalytics({ period }: { period: AnalyticsPeriod }) {
+  const api = useAnalyticsReader();
   const t = useTranslations("admin");
   const format = useFormatter();
   const errorText = useErrorText();
@@ -23,7 +26,7 @@ export function UsersAnalytics({ period }: { period: AnalyticsPeriod }) {
   const filter = { user: user || undefined, ip: ip || undefined, country: country || undefined, tool: tool || undefined };
   const { data, error, isFetching } = useQuery({
     queryKey: [...OWN, "analytics", "users", period, filter],
-    queryFn: () => api.getAnalyticsUsers(period, filter),
+    queryFn: ({ signal }) => api.getAnalyticsUsers(period, filter, signal),
     enabled: isCompletePeriod(period),
     placeholderData: keepPreviousData,
   });
@@ -165,6 +168,6 @@ function toolName(t: ReturnType<typeof useTranslations>, name: string): string {
 }
 
 function errorMessage(error: unknown, t: ReturnType<typeof useTranslations>, errorText: (error: unknown) => string) {
-  const isForbidden = error instanceof ApiError && ["unknown", "session_required"].includes(error.code);
+  const isForbidden = ["unknown", "session_required"].includes(failureCode(error));
   return isForbidden ? t("forbidden") : errorText(error);
 }

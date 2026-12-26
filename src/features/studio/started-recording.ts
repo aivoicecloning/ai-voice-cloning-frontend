@@ -1,4 +1,4 @@
-import type { NewRecording, Recording } from "@/lib/api";
+import type { NewRecording, Recording } from "@/lib/models";
 
 export type StartedRecording = { recording: Recording; request: NewRecording };
 

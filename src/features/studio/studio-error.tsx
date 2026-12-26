@@ -2,13 +2,13 @@
 
 import { useTranslations } from "next-intl";
 import { usePaywall } from "@/features/pricing/paywall-provider";
-import { ApiError } from "@/lib/api";
+import { failureCode } from "@/lib/failure";
 import { useErrorText } from "@/lib/use-error-text";
 
-export const isOutOfTokens = (error: unknown) => error instanceof ApiError && error.code === "insufficient_tokens";
+export const isOutOfTokens = (error: unknown) => failureCode(error) === "insufficient_tokens";
 
 const canBeBought = (error: unknown) =>
-  isOutOfTokens(error) || (error instanceof ApiError && error.code === "paid_plan_required");
+  isOutOfTokens(error) || (failureCode(error) === "paid_plan_required");
 
 /** Says what went wrong, and where to buy what is missing. */
 export function StudioError({ error, className }: { error: unknown; className: string }) {

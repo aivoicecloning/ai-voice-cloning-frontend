@@ -3,14 +3,15 @@
 import { useQuery } from "@tanstack/react-query";
 import { useFormatter, useTranslations } from "next-intl";
 import { card } from "@/components/styles";
-import { api } from "@/lib/api";
+import { useSupportReader } from "@/lib/client-services";
 import { OWN } from "@/lib/queries";
 
 /** What people have written to the support. The answer is sent by email. Says nothing to those who may not see it. */
 export function SupportMessages() {
+  const api = useSupportReader();
   const t = useTranslations("admin");
   const format = useFormatter();
-  const { data: messages } = useQuery({ queryKey: [...OWN, "support"], queryFn: api.getSupportMessages });
+  const { data: messages } = useQuery({ queryKey: [...OWN, "support"], queryFn: ({ signal }) => api.getSupportMessages(signal) });
   if (!messages) return null;
 
   return (

@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { useState, type ReactNode } from "react";
 import { Link } from "@/i18n/navigation";
+import { DEFAULT_PROJECT_NAME } from "@/lib/queries";
 import { useSession } from "@/features/session/session";
 import { useUnfinished } from "@/lib/unfinished";
 import { Studio } from "./studio";
@@ -18,7 +19,7 @@ export function QuickStudio({ children }: { children: ReactNode }) {
       onTextChange={setText}
       recordingsNote={
         <p className="text-[15px] text-muted">
-          {t("project")}: <span className="font-medium text-ink">Default Project</span>.{" "}
+          {t("project")}: <span className="font-medium text-ink">{DEFAULT_PROJECT_NAME}</span>.{" "}
           <Link href="/app" title={t("openAppHint")} className="font-medium text-accent hover:underline">
             {t("openApp")}
           </Link>

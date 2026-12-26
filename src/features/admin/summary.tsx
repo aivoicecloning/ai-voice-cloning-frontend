@@ -4,7 +4,9 @@ import { useQuery } from "@tanstack/react-query";
 import { useFormatter, useTranslations } from "next-intl";
 import { type KeyboardEvent, useState } from "react";
 import { card, field } from "@/components/styles";
-import { api, ApiError, type AnalyticsPeriod } from "@/lib/api";
+import { useAnalyticsReader } from "@/lib/client-services";
+import { failureCode } from "@/lib/failure";
+import type { AnalyticsPeriod } from "@/lib/models";
 import { OWN } from "@/lib/queries";
 import { useErrorText } from "@/lib/use-error-text";
 import { UsersAnalytics } from "./users";
@@ -87,17 +89,18 @@ export function Summary() {
 }
 
 function SiteStatistics({ period }: { period: AnalyticsPeriod }) {
+  const api = useAnalyticsReader();
   const t = useTranslations("admin");
   const format = useFormatter();
   const errorText = useErrorText();
   const { data, error } = useQuery({
     queryKey: [...OWN, "analytics", "site", period],
-    queryFn: () => api.getAnalytics(period),
+    queryFn: ({ signal }) => api.getAnalytics(period, signal),
     enabled: isCompletePeriod(period),
   });
 
   if (error) {
-    const isForbidden = error instanceof ApiError && ["unknown", "session_required"].includes(error.code);
+    const isForbidden = ["unknown", "session_required"].includes(failureCode(error));
     return <p className="mt-6 text-muted">{isForbidden ? t("forbidden") : errorText(error)}</p>;
   }
   if (!data) return null;

@@ -1,4 +1,4 @@
-import type { Recording } from "@/lib/api";
+import type { Recording } from "@/lib/models";
 
 type Named = Pick<Recording, "name" | "title" | "language" | "number">;
 

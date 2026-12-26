@@ -3,14 +3,14 @@ import { useEffect, useState, type ReactNode } from "react";
 import { Icon } from "@/components/icons";
 import { field } from "@/components/styles";
 import { RecordingList } from "./recording-list";
-import type { StudioProject } from "./studio";
+import type { ProjectKey } from "@/lib/queries";
 import { useRecordings } from "./use-recordings";
 
 /** The server is asked only after a pause in typing. */
 const PAUSE_MS = 300;
 
 type Props = {
-  project: StudioProject;
+  project: NonNullable<ProjectKey>;
   onRename: (id: string, name: string) => Promise<unknown>;
   onDelete: (id: string) => void;
   /** Shown while nothing is searched for or found yet. */

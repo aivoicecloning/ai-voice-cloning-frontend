@@ -3,7 +3,7 @@
 import { useTranslations } from "next-intl";
 import { useState } from "react";
 import { field, primaryButton } from "@/components/styles";
-import type { TokenPackage } from "@/lib/api";
+import type { TokenPackage } from "@/lib/models";
 import { CurrencySwitch } from "./currency-switch";
 import { Features } from "./features";
 import { findBestValue, findCurrencies, findYearDiscount, groupPlans, inCurrency, isSubscription, offerOf, planNameOf, type Choice, type Currency, type Period } from "./plans";

@@ -11,8 +11,9 @@ import { PersonalDataCheckbox } from "@/features/consent/personal-data";
 import { useSession } from "@/features/session/session";
 import { SignInButtons } from "@/features/session/sign-in-buttons";
 import { getPathname } from "@/i18n/navigation";
-import { api, ApiError } from "@/lib/api";
-import { packagesQuery } from "@/lib/queries";
+import { useBillingApi } from "@/lib/client-services";
+import { failureCode } from "@/lib/failure";
+import { useDataQueries } from "@/lib/client-services";
 import { forgetUnfinished, keepUnfinished } from "@/lib/unfinished";
 import { useErrorText } from "@/lib/use-error-text";
 import { PlanPicker } from "./plan-picker";
@@ -27,7 +28,7 @@ type Props = {
 
 /** With another address the payment will go through. */
 const isAboutEmail = (error: unknown) =>
-  error instanceof ApiError && ["email_invalid", "email_refused"].includes(error.code);
+  ["email_invalid", "email_refused"].includes(failureCode(error));
 
 /** The page the person is on if speech is made there, otherwise the web app. */
 function getReturnPath(locale: Locale) {
@@ -40,6 +41,8 @@ function getReturnPath(locale: Locale) {
 
 /** A package is chosen, the person signs in if needed, and the page where the card is entered opens by itself. */
 export function Paywall({ choice, onClose }: Props) {
+  const { packagesQuery } = useDataQueries();
+  const api = useBillingApi();
   const t = useTranslations("pricing");
   const tAccount = useTranslations("account");
   const locale = useLocale();

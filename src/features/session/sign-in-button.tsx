@@ -3,7 +3,7 @@
 import { useTranslations } from "next-intl";
 import type { ReactNode } from "react";
 import { secondaryButton } from "@/components/styles";
-import type { SignInMethod } from "@/lib/api";
+import type { SignInMethod } from "@/lib/models";
 import { useScript } from "@/lib/use-script";
 import { useSession } from "./session";
 

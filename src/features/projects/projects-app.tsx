@@ -3,11 +3,12 @@
 import { useQuery } from "@tanstack/react-query";
 import { useTranslations } from "next-intl";
 import { SignInButtons } from "@/features/session/sign-in-buttons";
-import { projectsQuery } from "@/lib/queries";
+import { useDataQueries } from "@/lib/client-services";
 import { useErrorText } from "@/lib/use-error-text";
 import { Workspace } from "./workspace";
 
 export function ProjectsApp() {
+  const { projectsQuery } = useDataQueries();
   const t = useTranslations("projects");
   const errorText = useErrorText();
   const { data: projects, error } = useQuery(projectsQuery);

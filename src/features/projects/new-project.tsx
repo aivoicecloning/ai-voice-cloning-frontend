@@ -1,7 +1,7 @@
 import { useTranslations } from "next-intl";
 import { useState, type ReactNode } from "react";
 import { NameField } from "@/components/name-field";
-import { NAME_LENGTH } from "@/lib/api";
+import { NAME_LENGTH } from "@/lib/models";
 
 type Props = { onCreate: (name: string) => Promise<unknown>; className: string; children: ReactNode };
 

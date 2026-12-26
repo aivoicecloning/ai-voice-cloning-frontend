@@ -6,7 +6,8 @@ import { CardMenu, CardMenuAction, CardMenuUpload } from "@/components/card-menu
 import { Icon } from "@/components/icons";
 import { card, iconButton, secondaryButton } from "@/components/styles";
 import { Voiceprint } from "@/components/voiceprint";
-import { api, type Voice } from "@/lib/api";
+import { useSamples } from "@/lib/client-services";
+import type { Voice } from "@/lib/models";
 import { useLanguageNames } from "@/lib/use-language-names";
 import { playAlone, SAMPLE_TYPES } from "@/lib/audio";
 
@@ -27,6 +28,7 @@ const SKELETON_TILES = 7;
 const tile = "relative h-28 rounded-xl border p-3 text-start transition-colors";
 
 export function VoicePicker({ voices, hasFailed, selectedId, onSelect, onAdd, onDelete, canTrain, onTrain, onRetry }: Props) {
+  const api = useSamples();
   const t = useTranslations("studio");
   const tTraining = useTranslations("training");
   const locale = useLocale();

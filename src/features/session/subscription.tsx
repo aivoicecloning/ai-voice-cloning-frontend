@@ -5,7 +5,8 @@ import { useState } from "react";
 import { secondaryButton } from "@/components/styles";
 import { planNameOf } from "@/features/pricing/plans";
 import { isKnownToBrowsers } from "@/i18n/browser-support";
-import { api, type Subscription as Details } from "@/lib/api";
+import { useBillingApi } from "@/lib/client-services";
+import type { Subscription as Details } from "@/lib/models";
 import { useErrorText } from "@/lib/use-error-text";
 import { useSession } from "./session";
 
@@ -13,6 +14,7 @@ type PlanName = Parameters<ReturnType<typeof useTranslations<"pricing.packages">
 
 /** What the person is subscribed to and until when. In the personal account also how to stop paying. */
 export function Subscription({ packageId, monthlyTokens, paidUntil, isCanceled, canCancel }: Details & { canCancel?: boolean }) {
+  const api = useBillingApi();
   const t = useTranslations("account");
   const tPricing = useTranslations("pricing");
   const tPlan = useTranslations("pricing.packages");

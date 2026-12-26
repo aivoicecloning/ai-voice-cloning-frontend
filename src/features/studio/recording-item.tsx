@@ -7,7 +7,8 @@ import { NameField } from "@/components/name-field";
 import { RowActions } from "@/components/row-actions";
 import { Spinner } from "@/components/spinner";
 import { iconButton } from "@/components/styles";
-import { api, RECORDING_NAME_LENGTH, type Recording } from "@/lib/api";
+import { useAudioUrls } from "@/lib/client-services";
+import { RECORDING_NAME_LENGTH, type Recording } from "@/lib/models";
 import { useErrorText } from "@/lib/use-error-text";
 import { useLanguageNames } from "@/lib/use-language-names";
 import { Player } from "./player";
@@ -20,6 +21,7 @@ type Props = {
 };
 
 export function RecordingItem({ recording, onRename, onDelete }: Props) {
+  const api = useAudioUrls();
   const t = useTranslations("studio");
   const errorText = useErrorText();
   const { nameOf } = useLanguageNames();

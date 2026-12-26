@@ -3,7 +3,7 @@
 import { useTranslations } from "next-intl";
 import { Icon } from "@/components/icons";
 import { card, dangerButton, field, iconButton, primaryButton } from "@/components/styles";
-import type { Project, SavedText } from "@/lib/api";
+import type { Project, SavedText } from "@/lib/models";
 import { titleOf } from "@/lib/title-of";
 import { useErrorText } from "@/lib/use-error-text";
 import { NewProject } from "./new-project";

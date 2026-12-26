@@ -1,6 +1,6 @@
 import { useLocale, useTranslations } from "next-intl";
 import { isKnownToBrowsers } from "@/i18n/browser-support";
-import type { TokenPackage } from "@/lib/api";
+import type { TokenPackage } from "@/lib/models";
 
 type PlanName = Parameters<ReturnType<typeof useTranslations<"pricing.packages">>>[0];
 

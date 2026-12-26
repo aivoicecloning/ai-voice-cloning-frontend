@@ -4,7 +4,7 @@ import { Icon } from "@/components/icons";
 import { NameField } from "@/components/name-field";
 import { RowActions } from "@/components/row-actions";
 import { iconButton } from "@/components/styles";
-import { NAME_LENGTH, type Project } from "@/lib/api";
+import { NAME_LENGTH, type Project } from "@/lib/models";
 
 type Props = {
   project: Project;

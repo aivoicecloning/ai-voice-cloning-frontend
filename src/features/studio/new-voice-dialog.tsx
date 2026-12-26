@@ -9,10 +9,10 @@ import { field, primaryButton, secondaryButton } from "@/components/styles";
 import { useTrack } from "@/features/analytics/track";
 import { PersonalDataCheckbox } from "@/features/consent/personal-data";
 import { useSession } from "@/features/session/session";
-import type { Voice } from "@/lib/api";
+import type { Voice } from "@/lib/models";
 import { formatTime, SAMPLE_TYPES } from "@/lib/audio";
 import { useLibrary } from "@/lib/use-library";
-import { languagesQuery } from "@/lib/queries";
+import { useDataQueries } from "@/lib/client-services";
 import { useErrorText } from "@/lib/use-error-text";
 import { useLanguageNames } from "@/lib/use-language-names";
 import { browserCapture, MAX_SECONDS } from "./capture";
@@ -33,6 +33,7 @@ type Props = {
 const nameFrom = (file: File) => file.name.replace(/\.\w+$/, "").slice(0, NAME_LENGTH);
 
 export function NewVoiceDialog({ sample, onCreated, onClose }: Props) {
+  const { languagesQuery } = useDataQueries();
   const library = useLibrary();
   const t = useTranslations("newVoice");
   const locale = useLocale();

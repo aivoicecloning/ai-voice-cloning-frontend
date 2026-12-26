@@ -10,9 +10,9 @@ import { usePaywall } from "@/features/pricing/paywall-provider";
 import { useSession } from "@/features/session/session";
 import { SignInDialog } from "@/features/session/sign-in-dialog";
 import { useRouter } from "@/i18n/navigation";
-import type { NewRecording, Project, Recording, SavedText, Voice, VoiceOrder } from "@/lib/api";
+import type { NewRecording, Project, Recording, SavedText, Voice, VoiceOrder } from "@/lib/models";
 import { useLibrary } from "@/lib/use-library";
-import { translationLanguagesQuery, voicesQuery } from "@/lib/queries";
+import { useDataQueries } from "@/lib/client-services";
 import { FREE_LIMITS } from "@/lib/site";
 import { useLanguageNames } from "@/lib/use-language-names";
 import { useUnfinished } from "@/lib/unfinished";
@@ -63,6 +63,7 @@ type Props = {
 
 /** In the web app its parts are cells of the grid of the page, in the second column. */
 export function Studio({ children, text, onTextChange, project, recordingsNote }: Props) {
+  const { translationLanguagesQuery, voicesQuery } = useDataQueries();
   const library = useLibrary();
   const t = useTranslations("studio");
   const tProjects = useTranslations("projects");

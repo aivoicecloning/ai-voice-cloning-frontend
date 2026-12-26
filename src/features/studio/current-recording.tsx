@@ -4,7 +4,8 @@ import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
 import { Icon } from "@/components/icons";
 import { iconButton } from "@/components/styles";
-import { api, type Recording } from "@/lib/api";
+import { useAudioUrls } from "@/lib/client-services";
+import type { Recording } from "@/lib/models";
 import { useErrorText } from "@/lib/use-error-text";
 import { formatTime } from "@/lib/audio";
 import { Player } from "./player";
@@ -17,6 +18,7 @@ type Props = {
 
 /** Follows the recording that was just ordered, next to the button that ordered it. */
 export function CurrentRecording({ recording }: Props) {
+  const api = useAudioUrls();
   const t = useTranslations("studio");
   const errorText = useErrorText();
   const panel = useRef<HTMLDivElement>(null);

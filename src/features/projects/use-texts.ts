@@ -1,10 +1,11 @@
 import { useQueries } from "@tanstack/react-query";
 import { useSession } from "@/features/session/session";
-import type { Project, SavedText } from "@/lib/api";
-import { textsQuery } from "@/lib/queries";
+import type { Project, SavedText } from "@/lib/models";
+import { useDataQueries } from "@/lib/client-services";
 
 /** The texts of the given projects, by project. A project is missing until its texts are loaded. */
 export function useTexts(projects: Project[]) {
+  const { textsQuery } = useDataQueries();
   const { isSignedIn } = useSession();
   return useQueries({
     queries: projects.map((project) => ({ ...textsQuery(project), enabled: isSignedIn })),

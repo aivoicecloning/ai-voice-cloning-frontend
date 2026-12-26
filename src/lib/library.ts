@@ -1,35 +1,23 @@
+import type { LibraryApi } from "./contracts";
 import type { InfiniteData, QueryClient, QueryKey } from "@tanstack/react-query";
-import {
-  type api as transport,
-  ApiError,
-  type NewRecording,
-  type NewVoice,
-  type Project,
-  type Recording,
-  type RecordingPage,
-  type SavedText,
-  type Voice,
-  type VoiceOrder,
-} from "./api";
+import { failureCode } from "./failure";
+import type { NewRecording, NewVoice, Project, Recording, RecordingPage, SavedText, Voice, VoiceOrder } from "./models";
 import {
   contentsOf,
   foundRecordingsOf,
-  projectsQuery,
+  PROJECTS,
   recordingsOf,
-  recordingsQuery,
+  recordingKey,
   textsOf,
-  trainingQuery,
-  voicesQuery,
+  TRAINING,
+  VOICES,
   type ProjectKey,
 } from "./queries";
 import { reload as refresh } from "./query-client";
 import { titleOf } from "./title-of";
 
-const VOICES = voicesQuery.queryKey;
-const PROJECTS = projectsQuery.queryKey;
-
 /** Something was changed on another device or, when the answer is lost, perhaps by this very request. */
-const isOutdated = (reason: unknown) => reason instanceof ApiError && ["not_found", "network"].includes(reason.code);
+const isOutdated = (reason: unknown) => ["not_found", "network"].includes(failureCode(reason));
 
 const without = <T extends { id: string }>(items: T[], ...ids: string[]) => items.filter(({ id }) => !ids.includes(id));
 const replace = <T extends { id: string }>(items: T[], changed: T) =>
@@ -44,25 +32,35 @@ const inPages =
     return { pageParams, pages: changed.map((items, page) => ({ items, total: pages[page].total + added })) };
   };
 
-export function makeLibrary(client: QueryClient, api: typeof transport, signal: AbortSignal) {
+export function makeLibrary(client: QueryClient, api: LibraryApi, signal: AbortSignal) {
   const reload = (key: QueryKey) => refresh(client, key, signal);
+
+  const invalidateSearch = (project: ProjectKey) => {
+    signal.throwIfAborted();
+    return client.invalidateQueries({
+      queryKey: foundRecordingsOf(project),
+      predicate: ({ queryKey }) => {
+        const filter = queryKey.at(-1);
+        return !!filter && typeof filter === "object" && "search" in filter;
+      },
+    });
+  };
 
   /** Sends a change. When the server knows something else than this page, that part is loaded again. */
   async function send<T>(request: Promise<T>, queryKey: QueryKey): Promise<T> {
     try {
       return await request;
     } catch (reason) {
-      if (!signal.aborted && isOutdated(reason)) void reload(queryKey);
+      if (!signal.aborted && isOutdated(reason)) void refresh(client, queryKey);
       throw reason;
     }
   }
 
   /** Changes what is loaded. The rest will come from the server as it is there. */
-  const patch = <T>(queryKey: QueryKey, change: (data: T) => T) =>
-  {
-      signal.throwIfAborted();
-      client.setQueriesData<T>({ queryKey }, (data) => data && change(data));
-    };
+  const patch = <T>(queryKey: QueryKey, change: (data: T) => T) => {
+    signal.throwIfAborted();
+    client.setQueriesData<T>({ queryKey }, (data) => data && change(data));
+  };
 
   /** Repeats a change of the server here. An answer that is on its way may have been sent before the change. */
   async function edit<T>(queryKey: QueryKey, change: (data: T) => T) {
@@ -103,7 +101,7 @@ export function makeLibrary(client: QueryClient, api: typeof transport, signal: 
         await api.trainVoice(id, recording, consentConfirmed);
       } finally {
         // It could have been started on another device, or the answer to this order was lost.
-        await reload(trainingQuery(id).queryKey.slice(0, -1));
+        await reload(TRAINING);
       }
     },
     stopTraining: async (id: string) => {
@@ -111,7 +109,7 @@ export function makeLibrary(client: QueryClient, api: typeof transport, signal: 
         await api.stopTraining(id);
       } finally {
         // It could have finished meanwhile.
-        await reload(trainingQuery(id).queryKey.slice(0, -1));
+        await reload(TRAINING);
       }
     },
     /** Changes nothing on the server, which has finished the training itself. */
@@ -125,7 +123,7 @@ export function makeLibrary(client: QueryClient, api: typeof transport, signal: 
       // There is nothing to load for it yet.
       signal.throwIfAborted();
       client.setQueryData<SavedText[]>(textsOf(created), []);
-      client.setQueryData(recordingsQuery(created).queryKey, { pages: [{ items: [], total: 0 }], pageParams: [0] });
+      client.setQueryData(recordingKey(created), { pages: [{ items: [], total: 0 }], pageParams: [0] });
       // The default project stays the first, the others go from new to old.
       await edit<Project[]>(PROJECTS, ([first, ...others]) => [first, created, ...without(others, created.id)]);
       return created;
@@ -148,11 +146,13 @@ export function makeLibrary(client: QueryClient, api: typeof transport, signal: 
         contentsOf(project),
       );
       await putText(project, saved, titleOf(saved));
+      await invalidateSearch(project);
       return saved;
     },
     renameText: async (project: Project, id: string, name: string) => {
       const renamed = await send(api.renameSavedText(project.id, id, name), contentsOf(project));
       await putText(project, renamed, titleOf(renamed));
+      await invalidateSearch(project);
     },
     deleteText: async (project: Project, id: string) => {
       await send(api.deleteSavedText(project.id, id), contentsOf(project));
@@ -181,7 +181,7 @@ export function makeLibrary(client: QueryClient, api: typeof transport, signal: 
       const recording = await send(api.createRecording(request), contentsOf(project));
       await putText(project, { id: recording.textId, text: recording.text }, recording.title);
       await edit(
-        recordingsQuery(project).queryKey,
+        recordingKey(project),
         inPages((recordings, page) => (page === 0 ? [recording, ...without(recordings, recording.id)] : recordings)),
       );
       await reload(foundRecordingsOf(project));
@@ -190,14 +190,16 @@ export function makeLibrary(client: QueryClient, api: typeof transport, signal: 
     renameRecording: async (project: ProjectKey, id: string, name: string) => {
       const renamed = await send(api.renameRecording(id, name), contentsOf(project));
       await editRecordings(project, (recordings) => replace(recordings, renamed));
+      await invalidateSearch(project);
     },
     deleteRecording: async (project: ProjectKey, id: string) => {
       await send(api.deleteRecording(id), contentsOf(project));
       await editRecordings(project, (recordings) => without(recordings, id));
     },
     /** Changes nothing on the server, but brings the news about recordings that are being made. */
-    followRecordings: async (project: ProjectKey, ids: string[]) => {
-      const { items } = await api.getRecordingsById(ids);
+    followRecordings: async (project: ProjectKey, ids: string[], cancellation?: AbortSignal) => {
+      const { items } = await api.getRecordingsById(ids, cancellation);
+      cancellation?.throwIfAborted();
       const news = new Map(items.map((recording) => [recording.id, recording]));
       patch(
         recordingsOf(project),
@@ -206,6 +208,7 @@ export function makeLibrary(client: QueryClient, api: typeof transport, signal: 
           recordings.flatMap((recording) => (ids.includes(recording.id) ? (news.get(recording.id) ?? []) : recording)),
         ),
       );
+      await invalidateSearch(project);
       return items;
     },
   };

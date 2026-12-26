@@ -6,7 +6,7 @@ import { Icon } from "@/components/icons";
 import { field, iconButton, primaryButton } from "@/components/styles";
 import { PersonalDataCheckbox } from "@/features/consent/personal-data";
 import { useSession } from "@/features/session/session";
-import { api } from "@/lib/api";
+import { useSupportSender } from "@/lib/client-services";
 import { useErrorText } from "@/lib/use-error-text";
 
 const TYPES = ["image/jpeg", "image/png", "image/webp"];
@@ -14,6 +14,7 @@ const MAX_IMAGES = 5;
 const MAX_BYTES = 10 * 1024 * 1024;
 
 export function SupportForm() {
+  const api = useSupportSender();
   const t = useTranslations("portal");
   const errorText = useErrorText();
   const { session } = useSession();
@@ -33,11 +34,13 @@ export function SupportForm() {
   async function send(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const form = new FormData(event.currentTarget);
-    for (const image of images) form.append("images", image);
     setIsSending(true);
     setError(undefined);
     try {
-      await api.sendSupportMessage(form);
+      await api.sendSupportMessage({
+        subject: String(form.get("subject")), message: String(form.get("message")),
+        email: session?.email ? undefined : String(form.get("email")), images,
+      });
       setSentTo(session?.email ?? String(form.get("email")));
     } catch (reason) {
       setError(reason);

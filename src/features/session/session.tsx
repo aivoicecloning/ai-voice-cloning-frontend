@@ -3,13 +3,13 @@
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { createContext, use, useEffect, useCallback, useMemo, useRef, useState, type ReactNode } from "react";
 import { announceChange } from "@/lib/announce-change";
-import { api, type Session, type SignInMethod, type SignInToken } from "@/lib/api";
-import { OWN, sessionQuery } from "@/lib/queries";
+import { useSessionApi } from "@/lib/client-services";
+import type { Session, SignInMethod, SignInToken } from "@/lib/models";
+import { OWN, SESSION } from "@/lib/queries";
 import { accountOf } from "@/lib/account-scope";
 import { reload, useAccountScope } from "@/lib/query-client";
 import { forgetUnfinished } from "@/lib/unfinished";
 
-const { queryKey: SESSION } = sessionQuery;
 
 type SessionContextValue = {
   /** Null until it is loaded and for visitors who have not done anything yet. */
@@ -39,6 +39,7 @@ export function useSession(): SessionContextValue {
 }
 
 export function SessionProvider({ children }: { children: ReactNode }) {
+  const api = useSessionApi();
   const client = useQueryClient();
   const scope = useAccountScope();
   const pending = useRef<Promise<void> | undefined>(undefined);
@@ -46,7 +47,7 @@ export function SessionProvider({ children }: { children: ReactNode }) {
 
   // Revoke outstanding commands before publishing the next identity, even on a focus refetch.
   const prepare = useCallback((next: Session | null) => {
-    const previous = client.getQueryData(SESSION);
+    const previous = client.getQueryData<Session | null>(SESSION);
     if (previous && (accountOf(previous) !== accountOf(next) || previous.accountId !== next?.accountId)) {
       scope.rotate();
       pending.current = undefined;
@@ -64,9 +65,10 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   }, [client, scope]);
 
   const { data: session = null, isPending } = useQuery({
-    ...sessionQuery,
+    queryKey: SESSION,
+    refetchOnWindowFocus: "always",
     queryFn: async ({ signal }) => {
-      const next = await api.getSession();
+      const next = await api.getSession(signal);
       signal.throwIfAborted();
       return prepare(next);
     },
@@ -85,10 +87,10 @@ export function SessionProvider({ children }: { children: ReactNode }) {
     return {
       refresh: () => client.refetchQueries({ queryKey: SESSION }, { throwOnError: true }),
       ensure: async () => {
-        if (client.getQueryData(SESSION)) return;
+        if (client.getQueryData<Session | null>(SESSION)) return;
         const ticket = scope.current();
         pending.current ??= api.startSession().then(async started => {
-          if (!client.getQueryData(SESSION)) await changeSession(started, ticket);
+          if (!client.getQueryData<Session | null>(SESSION)) await changeSession(started, ticket);
         }).finally(() => {
           if (!ticket.aborted) pending.current = undefined;
         });
@@ -116,7 +118,7 @@ export function SessionProvider({ children }: { children: ReactNode }) {
         await changeSession(null, ticket);
       },
     };
-  }, [client, prepare, scope]);
+  }, [api, client, prepare, scope]);
 
   const value = useMemo(() => ({
     session, isSignedIn: session !== null && !session.isGuest, isLoaded, account, signInError,

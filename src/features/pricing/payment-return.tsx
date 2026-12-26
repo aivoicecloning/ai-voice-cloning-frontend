@@ -7,7 +7,9 @@ import { Icon } from "@/components/icons";
 import { card, iconButton, primaryButton } from "@/components/styles";
 import { useSession } from "@/features/session/session";
 import { announceChange } from "@/lib/announce-change";
-import { api, ApiError, type Order } from "@/lib/api";
+import { useBillingApi } from "@/lib/client-services";
+import { failureCode } from "@/lib/failure";
+import type { Order } from "@/lib/models";
 import { usePaywall } from "./paywall-provider";
 
 const CHECK_EVERY_MS = 2000;
@@ -48,6 +50,7 @@ function forgetOrder() {
 type Props = { id: string; isUnpaid: boolean; onClose: () => void };
 
 function PaymentStatus({ id, isUnpaid, onClose }: Props) {
+  const api = useBillingApi();
   const t = useTranslations("pricing");
   const tAccount = useTranslations("account");
   const tDialog = useTranslations("dialog");
@@ -82,7 +85,7 @@ function PaymentStatus({ id, isUnpaid, onClose }: Props) {
           order = await api.getOrder(id);
         } catch (reason) {
           // The order of another person, or a made-up one.
-          if (reason instanceof ApiError && ["not_found", "sign_in_required"].includes(reason.code)) {
+          if (["not_found", "sign_in_required"].includes(failureCode(reason))) {
             if (!isLeft) close();
             return;
           }
@@ -100,7 +103,7 @@ function PaymentStatus({ id, isUnpaid, onClose }: Props) {
     return () => {
       isLeft = true;
     };
-  }, [id, isUnpaid, isChecking]);
+  }, [api, id, isUnpaid, isChecking]);
 
   useEffect(() => {
     if (state !== "paid") return;

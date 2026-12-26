@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 
-import type { TokenPackage } from "../src/lib/api";
+import type { TokenPackage } from "../src/lib/models";
 
 const person = { isGuest: false, email: "maria@example.com", displayName: "Maria", balance: 10, maxCharacters: 5000, isAdmin: false, subscription: null };
 const packages = [

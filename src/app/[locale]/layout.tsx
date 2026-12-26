@@ -15,6 +15,7 @@ import { PaywallProvider } from "@/features/pricing/paywall-provider";
 import { GoogleOneTap } from "@/features/session/google-one-tap";
 import { SessionProvider } from "@/features/session/session";
 import { directionOf, routing } from "@/i18n/routing";
+import { ClientServices } from "@/lib/client-services";
 import { QueryProvider } from "@/lib/query-client";
 import { absoluteUrl } from "@/lib/seo";
 import { author, site } from "@/lib/site";
@@ -71,6 +72,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[locale]">)
           {t("skip")}
         </a>
         <NextIntlClientProvider messages={{ account, admin, consent, dialog, errors, nav, newVoice, portal, pricing, projects, signIn, studio, training }}>
+          <ClientServices>
           <QueryProvider>
             <SessionProvider>
               <PaywallProvider>
@@ -83,6 +85,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[locale]">)
               </PaywallProvider>
             </SessionProvider>
           </QueryProvider>
+          </ClientServices>
           <Footer />
           <PageViews />
           <ConsentBar />

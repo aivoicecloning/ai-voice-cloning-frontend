@@ -4,8 +4,8 @@ import { useQueryClient } from "@tanstack/react-query";
 import { useLocale, useTranslations } from "next-intl";
 import { use, useEffect, useState } from "react";
 import { useConsent } from "@/features/consent/consent";
-import type { TokenPackage } from "@/lib/api";
-import { packagesQuery } from "@/lib/queries";
+import type { TokenPackage } from "@/lib/models";
+import { useDataQueries } from "@/lib/client-services";
 import { loadPaywall, usePaywall } from "./paywall-provider";
 import { PlanPicker } from "./plan-picker";
 import { suggestCurrency } from "./plans";
@@ -15,6 +15,7 @@ export type Offers = { packages: TokenPackage[] | null; country: string | null }
 
 /** The first page waits for the server. After that the prices are known, and another language shows them at once. */
 export function Packages({ offers }: { offers: Promise<Offers> }) {
+  const { packagesQuery } = useDataQueries();
   const t = useTranslations("pricing");
   const locale = useLocale();
   const openPaywall = usePaywall();

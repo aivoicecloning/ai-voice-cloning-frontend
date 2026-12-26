@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from "react";
-import { api } from "@/lib/api";
+import { createRequest } from "@/lib/http";
 import { createConsentStore, UNKNOWN } from "./consent-store";
 
 const CHOICE_KEY = "consent";
@@ -11,7 +11,7 @@ const store = createConsentStore({
   read: () => localStorage.getItem(CHOICE_KEY),
   save: value => localStorage.setItem(CHOICE_KEY, value),
   forgetVisitor: () => localStorage.removeItem(VISITOR_KEY),
-  region: api.getRegion,
+  region: () => createRequest(fetch)("GET", "region"),
   privacyControl: () => "globalPrivacyControl" in navigator && navigator.globalPrivacyControl === true,
   watch(update) {
     const listener = ({ key }: StorageEvent) => {

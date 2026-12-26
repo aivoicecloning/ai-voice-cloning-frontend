@@ -3,7 +3,7 @@
 import { QueryClient, QueryClientProvider, type QueryKey } from "@tanstack/react-query";
 import { createContext, use, useState, type ReactNode } from "react";
 import { createScope } from "./account-scope";
-import { ApiError } from "./api";
+import { failureCode } from "./failure";
 
 const createClient = () =>
   new QueryClient({
@@ -12,7 +12,7 @@ const createClient = () =>
         staleTime: 5 * 60_000,
         refetchOnWindowFocus: false,
         // The server means what it says, only a connection can come back.
-        retry: (failures, error) => failures < 2 && error instanceof ApiError && error.code === "network",
+        retry: (failures, error) => failures < 2 && failureCode(error) === "network",
       },
     },
   });

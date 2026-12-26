@@ -8,10 +8,11 @@ import { Icon } from "@/components/icons";
 import { Spinner } from "@/components/spinner";
 import { primaryButton, secondaryButton } from "@/components/styles";
 import { PersonalDataCheckbox } from "@/features/consent/personal-data";
-import type { Voice } from "@/lib/api";
+import type { Voice } from "@/lib/models";
 import { SAMPLE_TYPES } from "@/lib/audio";
 import { useLibrary } from "@/lib/use-library";
-import { isTraining, trainingQuery } from "@/lib/queries";
+import { useDataQueries } from "@/lib/client-services";
+import { isTraining } from "@/lib/queries";
 import { useErrorText } from "@/lib/use-error-text";
 
 const MAX_FILE_BYTES = 95 * 1024 * 1024;
@@ -20,6 +21,7 @@ type Props = { voice: Voice; onClose: () => void };
 
 /** Teaches an own voice from a long recording. The work goes on when the window is closed. */
 export function TrainVoiceDialog({ voice, onClose }: Props) {
+  const { trainingQuery } = useDataQueries();
   const library = useLibrary();
   const t = useTranslations("training");
   const tVoice = useTranslations("newVoice");

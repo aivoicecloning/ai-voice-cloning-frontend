@@ -5,11 +5,12 @@ import { useFormatter, useTranslations } from "next-intl";
 import { useState, type FormEvent } from "react";
 import { Dialog } from "@/components/dialog";
 import { field, primaryButton, secondaryButton } from "@/components/styles";
-import { api, type ApiKey } from "@/lib/api";
+import { useKeysApi } from "@/lib/client-services";
+import type { ApiKey, IssuedKey } from "@/lib/models";
 import { OWN } from "@/lib/queries";
 import { useErrorText } from "@/lib/use-error-text";
 
-type IssuedKey = Awaited<ReturnType<typeof api.issueKey>>;
+
 
 type KeyDraft = {
   name: string;
@@ -61,10 +62,11 @@ function CopyButton({
 
 /** Keys for scripts and MCP clients. They are never a second way into the browser account itself. */
 export function ApiKeys() {
+  const api = useKeysApi();
   const t = useTranslations("portal");
   const format = useFormatter();
   const errorText = useErrorText();
-  const keys = useQuery({ queryKey: [...OWN, "api-keys"], queryFn: api.listKeys, staleTime: 0, refetchOnWindowFocus: true });
+  const keys = useQuery({ queryKey: [...OWN, "api-keys"], queryFn: ({ signal }) => api.listKeys(signal), staleTime: 0, refetchOnWindowFocus: true });
   const [draft, setDraft] = useState(EMPTY_DRAFT);
   const [isIssuing, setIsIssuing] = useState(false);
   const [error, setError] = useState<unknown>();

@@ -6,7 +6,7 @@ import { Dropdown } from "@/components/dropdown";
 import { Icon } from "@/components/icons";
 import { NameField } from "@/components/name-field";
 import { iconButton } from "@/components/styles";
-import { NAME_LENGTH, type Project } from "@/lib/api";
+import { NAME_LENGTH, type Project } from "@/lib/models";
 import { NewProject } from "./new-project";
 
 type Props = {

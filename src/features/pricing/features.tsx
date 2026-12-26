@@ -1,6 +1,6 @@
 import { useTranslations } from "next-intl";
 import { Icon } from "@/components/icons";
-import type { PlanLimits } from "@/lib/api";
+import type { PlanLimits } from "@/lib/models";
 
 /** What comes with a plan besides its tokens. The numbers are those the server checks. */
 export function Features({ limits, isFree = false }: { limits: PlanLimits; isFree?: boolean }) {

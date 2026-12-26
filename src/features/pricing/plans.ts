@@ -1,4 +1,4 @@
-import type { TokenPackage } from "@/lib/api";
+import type { TokenPackage } from "@/lib/models";
 
 export type Period = "month" | "year";
 

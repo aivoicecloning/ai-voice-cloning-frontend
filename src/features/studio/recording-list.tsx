@@ -1,6 +1,6 @@
 import { useTranslations } from "next-intl";
 import { secondaryButton } from "@/components/styles";
-import type { Recording } from "@/lib/api";
+import type { Recording } from "@/lib/models";
 import { RecordingItem } from "./recording-item";
 
 type Props = {

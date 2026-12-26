@@ -1,4 +1,4 @@
-import type { SavedText } from "@/lib/api";
+import type { SavedText } from "@/lib/models";
 
 /** Enough to recognise a text: a screen reader should not read all of it. */
 const TITLE_LENGTH = 80;

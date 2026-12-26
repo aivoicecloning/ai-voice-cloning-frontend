@@ -1,11 +1,12 @@
 import { beforeEach, expect, test, vi } from "vitest";
-import { api, type Recording } from "./api";
+import { createApi } from "./api";
+import type { Recording } from "./models";
 import { makeLibrary } from "./library";
-import { projectsQuery, recordingsQuery, textsQuery } from "./queries";
+import { createQueries } from "./queries";
 import { QueryClient } from "@tanstack/react-query";
 import { createScope } from "./account-scope";
 
-const project = { id: "default", name: "Default", isDefault: true };
+const project = { id: "default", name: "Default Project", isDefault: true };
 const book = { id: "book", name: "Book", isDefault: false };
 const recording = (id: string, textId = "text") => ({ id, textId, title: "Text" }) as Recording;
 
@@ -13,13 +14,14 @@ const recording = (id: string, textId = "text") => ({ id, textId, title: "Text" 
 const answers: Record<string, () => unknown> = {};
 const asked: string[] = [];
 
-vi.stubGlobal("fetch", async (url: string, { method = "GET" }: RequestInit = {}) => {
+const api = createApi(async (url: string, { method = "GET" }: RequestInit = {}) => {
   const request = `${method} ${url.replace("/api/", "")}`;
   asked.push(request);
   const answer = await answers[request]();
   return answer instanceof Response ? answer : Response.json(answer);
 });
 
+const { projectsQuery, recordingsQuery, textsQuery } = createQueries(api);
 const client = new QueryClient();
 const library = makeLibrary(client, api, new AbortController().signal);
 const projects = () => client.getQueryData(projectsQuery.queryKey);
@@ -27,6 +29,7 @@ const recordings = () => client.getQueryData(recordingsQuery(project).queryKey);
 
 beforeEach(() => {
   client.clear();
+  for (const key of Object.keys(answers)) delete answers[key];
   asked.length = 0;
   client.setQueryData(projectsQuery.queryKey, [project]);
   client.setQueryData(textsQuery(project).queryKey, [{ id: "text", name: null, text: "Text" }]);
@@ -89,4 +92,16 @@ test("a late response cannot write into another account's default project", asyn
   delayed.resolve(recording("A"));
   await expect(pending).rejects.toMatchObject({ name: "AbortError" });
   expect(recordings()).toEqual(next);
+});
+
+test("renaming invalidates word searches, but not the list of the text", async () => {
+  const words = recordingsQuery(project, { search: "old" }).queryKey;
+  const text = recordingsQuery(project, { textId: "text" }).queryKey;
+  const pages = { pages: [{ total: 1, items: [recording("4")] }], pageParams: [0] };
+  client.setQueryData(words, pages);
+  client.setQueryData(text, pages);
+  answers["PUT speech/4/name"] = () => ({ ...recording("4"), name: "new" });
+  await library.renameRecording(project, "4", "new");
+  expect(client.getQueryState(words)?.isInvalidated).toBe(true);
+  expect(client.getQueryState(text)?.isInvalidated).toBe(false);
 });
