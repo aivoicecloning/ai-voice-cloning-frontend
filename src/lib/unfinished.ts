@@ -1,4 +1,4 @@
-import { useEffect, useEffectEvent } from "react";
+import { useEffect, useEffectEvent, useRef } from "react";
 import { isStringArray, withStorage } from "./storage";
 
 type Fields = {
@@ -10,6 +10,8 @@ type Owner = string | boolean | undefined;
 type Entry = { owner: Owner; project?: string; value: unknown };
 const KEY = "unfinished";
 const sources = new Map<string, () => Entry>();
+/** How many times something was kept since the document was opened. */
+let timesKept = 0;
 const optionalString = (value: unknown) => value === undefined || typeof value === "string";
 
 export function validField<K extends keyof Fields>(name: K, value: unknown): value is Fields[K] {
@@ -27,6 +29,7 @@ export const waitForText = () => sources.has("text") ? Promise.resolve() :
   new Promise<void>(resolve => { ready = resolve; });
 
 export function keepUnfinished() {
+  timesKept++;
   withStorage(() => {
     const fields = Object.fromEntries([...sources].map(([name, get]) => [name, get()]));
     sessionStorage.setItem(KEY, JSON.stringify({ fields, at: Date.now() }));
@@ -59,7 +62,9 @@ export function useUnfinished<K extends keyof Fields>(
 ) {
   const get = useEffectEvent(() => ({ value, owner: account, project }));
   const give = useEffectEvent(restore);
+  const keptBefore = useRef(0);
   useEffect(() => {
+    keptBefore.current = timesKept;
     const source = () => get();
     sources.set(name, source);
     if (name === "text") {
@@ -71,7 +76,8 @@ export function useUnfinished<K extends keyof Fields>(
     };
   }, [name]);
   useEffect(() => {
-    if (!isLoaded) return;
+    // What was kept later is meant for the next page. This one may still be here when the session gets loaded.
+    if (!isLoaded || keptBefore.current !== timesKept) return;
     const kept = take(name, account, project);
     if (kept !== undefined) give(kept);
   }, [name, account, isLoaded, project]);
