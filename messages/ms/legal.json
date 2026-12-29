@@ -1,42 +1,223 @@
 {
-  "privacy": {
-    "metaTitle": "Dasar privasi",
-    "metaDescription": "Data yang disimpan oleh perkhidmatan klon suara, siapa memprosesnya, berapa lama ia disimpan dan cara memadamnya.",
-    "title": "Dasar privasi",
-    "sections": [
-      { "title": "Apa yang kami simpan", "text": "Sampel suara dan namanya, teks yang anda masukkan, rakaman siap, serta baki dan pembelian token. Jika anda log masuk dengan Google, kami juga menerima nama, alamat e-mel dan pengecam akaun anda. Jika anda log masuk dengan Telegram, Telegram menghantar nama, pengecam akaun, nama pengguna dan foto profil anda kepada kami. Daripada data ini, kami hanya menyimpan nama dan pengecam akaun anda. Jika anda menulis kepada sokongan, kami menyimpan mesej, alamat e-mel dan imej yang dilampirkan." },
-      { "title": "Sebabnya", "text": "Untuk membuat rakaman yang anda minta dan menunjukkannya kepada anda. Kami tidak menjual data, tidak memaparkan iklan berdasarkannya dan tidak melatih model dengan suara anda." },
-      { "title": "Suara sebagai data biometrik", "text": "Di sesetengah negara, sampel suara dianggap data biometrik. Kami memprosesnya hanya dengan persetujuan anda, yang diberikan semasa menambah suara, dan hanya untuk menjana pertuturan. Anda boleh menarik balik persetujuan dengan memadam suara itu." },
-      { "title": "Perkhidmatan rakan kongsi", "text": "Jika anda membenarkannya melalui kotak pilihan yang berasingan, sampel suara dan teks dihantar kepada perkhidmatan pertuturan pihak ketiga yang membuat rakaman dengan lebih pantas. Tanpa kebenaran ini ia tidak dihantar, dan rakaman dibuat pada pelayan yang kami kawal, yang sebahagiannya mungkin disewa. Bayaran dikendalikan oleh penyedia pembayaran, dan kami tidak melihat nombor kad." },
-      { "title": "Berapa lama data disimpan", "text": "Data akaun disimpan sehingga anda memadamnya. Suara yang disimpan tanpa log masuk dipadam selepas 30 hari." },
-      { "title": "Statistik", "text": "Kami mengira lawatan dan penggunaan alat sendiri, tanpa pembilang pihak ketiga. Untuk itu kami menggunakan pengecam rawak dalam pelayar anda, alamat halaman, nama laman yang anda datangi, alamat IP dan negara anda. Apabila anda log masuk, statistik ini dikaitkan dengan akaun dan alamat e-mel anda. Di mana undang-undang memerlukannya, kami mengira hanya selepas anda bersetuju. Anda boleh mengubah pilihan anda di “Tetapan kuki” di bahagian bawah halaman." },
-      { "title": "Kuki", "text": "Satu kuki mengekalkan log masuk anda, dan laman tidak berfungsi tanpanya. Tiada kuki pengiklanan." },
-      { "title": "Hak anda", "text": "Anda boleh mendengar dan memuat turun data anda, memadam apa-apa suara atau rakaman, dan memadam seluruh akaun dalam tetapan akaun. Fail dipadam serta-merta." }
-    ]
+  "legal": {
+    "updated": "Kemas kini terakhir: {date}"
   },
   "terms": {
     "metaTitle": "Terma penggunaan",
-    "metaDescription": "Peraturan perkhidmatan klon suara: suara siapa yang boleh diklon, apa yang dilarang, hak ke atas rakaman, token dan bayaran balik.",
+    "metaDescription": "Peraturan perkhidmatan pengklonan suara: hak terhadap suara, pemakluman AI, bayaran, sekatan, tanggungjawab dan pertikaian.",
     "title": "Terma penggunaan",
     "sections": [
-      { "title": "Siapa boleh menggunakan perkhidmatan", "text": "Orang dewasa berumur 18 tahun ke atas. Dengan menggunakan perkhidmatan ini anda menerima terma ini." },
-      { "title": "Suara siapa yang boleh diklon", "text": "Suara anda sendiri, atau suara orang yang telah memberi kebenaran yang jelas. Anda bertanggungjawab memastikan kebenaran itu ada dan perlu dapat membuktikannya." },
-      { "title": "Apa yang dilarang", "text": "Menipu orang atau menyamar sebagai orang lain, penipuan, gangguan, kenyataan palsu bagi pihak orang sebenar, memintas pengenalan suara dan apa-apa yang dilarang undang-undang. Kami memadam rakaman sedemikian, menutup akaun dan menjawab permintaan sah pihak berkuasa." },
-      { "title": "Hak ke atas rakaman", "text": "Rakaman menjadi milik anda setakat yang dibenarkan undang-undang, dan anda boleh menggunakannya secara komersial. Anda bertanggungjawab atas teks dan untuk memberitahu pendengar bahawa suara itu sintetik jika diwajibkan." },
-      { "title": "Token dan bayaran", "text": "Token digunakan untuk aksara teks anda. Jika rakaman gagal, token dipulangkan secara automatik. Pakej yang belum digunakan boleh dibayar balik dalam tempoh 14 hari selepas pembelian. Langganan diperbaharui secara automatik sehingga anda membatalkannya. Token langganan yang tidak digunakan tidak dibawa ke bulan berikutnya." },
-      { "title": "Kualiti", "text": "Penjanaan pertuturan dan terjemahan adalah automatik dan mungkin mengandungi kesilapan. Semak rakaman sebelum menerbitkannya. Perkhidmatan disediakan seadanya, tanpa jaminan beroperasi tanpa gangguan." },
-      { "title": "Perubahan", "text": "Kami mungkin mengubah terma ini dan akan menerbitkan versi baharu di halaman ini." }
+      {
+        "title": "Perjanjian",
+        "text": "Terma ini ialah perjanjian antara anda dengan {seller}, {address} (“kami”), pengendali laman ini dan sambungan pelayar AI Voice Cloning. Dengan menggunakan perkhidmatan, menambah suara atau membuat bayaran, anda menerima terma ini bersama-sama dasar penggunaan yang dibenarkan, dasar bayaran balik dan dasar privasi. Jika anda tidak bersetuju, jangan gunakan perkhidmatan ini."
+      },
+      {
+        "title": "Siapa yang boleh menggunakan perkhidmatan",
+        "text": "Orang dewasa berumur 18 tahun ke atas yang layak di sisi undang-undang untuk membuat perjanjian."
+      },
+      {
+        "title": "Hak anda terhadap suara",
+        "text": "Anda hanya boleh mengklon suara anda sendiri atau suara orang yang telah memberi anda kebenaran yang nyata. Setiap kali anda menambah suara, anda menjamin bahawa anda mempunyai kebenaran itu dan hak untuk menggunakan rakamannya. Simpan bukti kebenaran dan tunjukkan kepada kami jika diminta. Jika orang itu menarik balik kebenarannya, padamkan suara tersebut."
+      },
+      {
+        "title": "Penggunaan yang dibenarkan",
+        "text": "Dasar penggunaan yang dibenarkan ialah sebahagian daripada terma ini. Antara lain, dasar itu melarang pengklonan suara selebriti, ahli politik atau sesiapa sahaja tanpa persetujuan mereka, perbuatan menipu orang, dan perbuatan memintas pemeriksaan suara serta penapis."
+      },
+      {
+        "title": "Memaklumkan bahawa suara itu AI",
+        "text": "Rakaman dibuat oleh kecerdasan buatan. Jika anda menerbitkan atau menghantar rakaman yang boleh disangka pertuturan orang sebenar, anda mesti menyatakan dengan jelas bahawa rakaman itu dijana oleh AI, seperti yang dikehendaki oleh Perkara 50 Akta AI Kesatuan Eropah (AI Act) dan undang-undang yang serupa. Jika rakaman mengandungi tera air, kelayakan kandungan C2PA atau tanda lain tentang asal AI, anda tidak boleh membuang, menyembunyikan atau merosakkannya."
+      },
+      {
+        "title": "Hak terhadap rakaman",
+        "text": "Rakaman menjadi milik anda setakat yang dibenarkan oleh undang-undang, dan anda boleh menggunakannya secara komersial. Anda bertanggungjawab terhadap teks, suara dan cara anda menggunakan hasilnya."
+      },
+      {
+        "title": "Token dan bayaran",
+        "text": "Token digunakan untuk aksara dalam teks anda. Jika rakaman gagal, token dikembalikan secara automatik. Langganan diperbaharui secara automatik sehingga anda membatalkannya, dan token langganan yang tidak digunakan tidak dibawa ke bulan berikutnya. Dasar bayaran balik menerangkan bila wang boleh dikembalikan."
+      },
+      {
+        "title": "Sekatan tanpa bayaran balik",
+        "text": "Jika kami mempunyai sebab yang munasabah untuk percaya bahawa anda melanggar terma ini atau dasar penggunaan yang dibenarkan, atau jika undang-undang menghendakinya, kami boleh dengan serta-merta dan tanpa amaran menyekat akaun anda serta memadam suara dan rakaman. Dalam hal itu, token yang tidak digunakan dan baki tempoh yang telah dibayar tidak dibayar balik, melainkan undang-undang mandatori menetapkan sebaliknya. Jika anda berpendapat ini satu kesilapan, tulis kepada {supportEmail} dan kami akan menyemak semula keputusan itu."
+      },
+      {
+        "title": "Ganti rugi atas tuntutan",
+        "text": "Jika sesiapa membuat tuntutan terhadap kami kerana sampel suara, teks atau rakaman anda, atau kerana anda melanggar terma ini, anda akan membayar ganti rugi atas kerugian kami, termasuk kos guaman yang munasabah. Pengguna hanya bertanggungjawab atas kesalahan sendiri dan hanya setakat yang dibenarkan oleh undang-undang negaranya."
+      },
+      {
+        "title": "Kualiti",
+        "text": "Penjanaan pertuturan dan terjemahan berjalan secara automatik dan mungkin mengandungi kesilapan. Semak rakaman sebelum menerbitkannya. Perkhidmatan disediakan seadanya, tanpa jaminan beroperasi tanpa gangguan atau mencapai tahap persamaan tertentu dengan suara asal."
+      },
+      {
+        "title": "Had tanggungjawab kami",
+        "text": "Setakat yang dibenarkan oleh undang-undang, kami tidak bertanggungjawab atas kerugian tidak langsung, kehilangan keuntungan atau kehilangan data, mahupun atas cara anda atau orang lain menggunakan rakaman. Jumlah tanggungjawab kami terhad kepada amaun yang anda bayar kepada kami dalam 12 bulan sebelum kejadian. Tiada apa-apa dalam terma ini mengehadkan tanggungjawab atas perbuatan sengaja, kecuaian melampau, kematian atau kecederaan, mahupun hak pengguna yang tidak boleh dihadkan melalui perjanjian."
+      },
+      {
+        "title": "Undang-undang dan pertikaian",
+        "text": "Terma ini tertakluk kepada undang-undang berikut: {law}. Pengguna juga kekal dilindungi oleh peraturan mandatori negara tempat mereka tinggal dan boleh membawa perkara itu ke mahkamah di sana. Sila tulis kepada kami dahulu: kebanyakan perkara selesai tanpa pertikaian."
+      },
+      {
+        "title": "Perubahan dan bahasa",
+        "text": "Kami boleh mengubah terma ini dan akan menerbitkan versi baharu beserta tarikhnya di halaman ini. Bagi bayaran yang telah dibuat, versi yang berkuat kuasa pada masa bayaran terpakai. Terma ini diterjemahkan untuk kemudahan. Jika terjemahan berbeza daripada versi bahasa Inggeris, versi bahasa Inggeris terpakai, melainkan undang-undang negara anda menetapkan sebaliknya."
+      },
+      {
+        "title": "Hubungi kami",
+        "text": "Soalan tentang perkhidmatan: {supportEmail}. Laporan penyalahgunaan dan permintaan untuk membuang suara: {abuseEmail}."
+      }
+    ]
+  },
+  "acceptableUse": {
+    "metaTitle": "Dasar penggunaan yang dibenarkan",
+    "metaDescription": "Suara siapa yang tidak boleh diklon, tujuan yang dilarang untuk rakaman, dan cara melaporkan penyalahgunaan.",
+    "title": "Dasar penggunaan yang dibenarkan",
+    "sections": [
+      {
+        "title": "Persetujuan dahulu",
+        "text": "Klon hanya suara anda sendiri atau suara orang yang telah bersetuju secara nyata dan tahu tujuan suaranya digunakan. Rakaman yang dijumpai di internet, ucapan awam, persahabatan atau hubungan keluarga bukan persetujuan."
+      },
+      {
+        "title": "Suara yang tidak boleh diklon tanpa persetujuan",
+        "text": "Ini terpakai kepada semua orang, terutamanya:",
+        "items": [
+          "selebriti, pelakon, penyanyi, blogger dan orang terkenal yang lain",
+          "ahli politik, calon pilihan raya dan pegawai awam",
+          "orang biasa, termasuk saudara-mara, rakan sekerja dan orang yang telah meninggal dunia",
+          "kanak-kanak, yang suaranya tidak boleh diklon sama sekali"
+        ]
+      },
+      {
+        "title": "Tujuan yang dilarang untuk rakaman",
+        "text": "Perkhidmatan ini dilarang digunakan untuk:",
+        "items": [
+          "penipuan, pemerasan, panggilan palsu dan permintaan wang",
+          "menyamar sebagai orang lain atau membuat kenyataan bagi pihaknya",
+          "maklumat palsu politik dan campur tangan dalam pilihan raya",
+          "kandungan seksual, gangguan, ugutan dan hasutan kebencian",
+          "memintas pengenalan suara di bank dan perkhidmatan lain",
+          "apa-apa lagi yang melanggar undang-undang atau hak orang lain"
+        ]
+      },
+      {
+        "title": "Memintas perlindungan",
+        "text": "Anda tidak boleh memperdaya atau memintas pemeriksaan suara (Voice Captcha), penapis kandungan, had atau sekatan, contohnya dengan memainkan suara orang lain atau suara sintetik, mengubah fail atau membuka akaun baharu. Ini terpakai kepada setiap perlindungan yang kami gunakan sekarang atau akan perkenalkan kemudian."
+      },
+      {
+        "title": "Memaklumkan asal AI",
+        "text": "Maklumkan kepada pendengar bahawa suara itu sintetik di mana-mana sahaja mereka mungkin menyangkanya sebenar. Perkara 50 Akta AI Kesatuan Eropah (AI Act) dan undang-undang negara lain menghendakinya. Jangan buang atau rosakkan tera air, kelayakan kandungan C2PA atau tanda lain tentang asal AI."
+      },
+      {
+        "title": "Akibat pelanggaran",
+        "text": "Kami boleh memadam suara dan rakaman, menyekat akaun serta-merta tanpa membayar balik bakinya, menyimpan bukti dan menyerahkannya kepada pihak berkuasa apabila undang-undang menghendaki atau membenarkannya."
+      },
+      {
+        "title": "Laporkan penyalahgunaan atau minta pembuangan",
+        "text": "Jika suara anda diklon tanpa persetujuan anda atau sesuatu rakaman melanggar peraturan ini, tulis kepada {abuseEmail}. Anda tidak memerlukan akaun. Beritahu kami suara siapa itu, di mana anda menemui rakaman tersebut dan cara menghubungi anda. Kami boleh menyekat suara itu sementara laporan disemak."
+      }
     ]
   },
   "refund": {
     "metaTitle": "Dasar bayaran balik",
-    "metaDescription": "Bila wang anda boleh dikembalikan, cara membatalkan langganan dan cara meminta bayaran balik.",
+    "metaDescription": "Bila wang untuk token dan langganan dibayar balik, bila tidak, dan bagaimana hak penarikan diri berfungsi di EU dan UK.",
     "title": "Dasar bayaran balik",
     "sections": [
-      { "title": "Bila kami memulangkan wang", "text": "Dalam tempoh 14 hari selepas pembayaran, jika tokennya belum digunakan. Ini terpakai untuk langganan dan pakej sekali bayar. Hak anda di sisi undang-undang kekal berkuat kuasa." },
-      { "title": "Jika rakaman gagal", "text": "Tokennya kembali ke akaun anda secara automatik, anda tidak perlu menulis kepada kami." },
-      { "title": "Cara membatalkan langganan", "text": "Pilih “Urus langganan” dalam menu akaun, kemudian “Batalkan langganan”. Tiada bayaran lagi akan ditolak, dan langganan berfungsi hingga akhir tempoh yang dibayar." },
-      { "title": "Cara meminta bayaran balik", "text": "Tulis kepada sokongan dari akaun anda dan nyatakan tarikh pembayaran serta e-mel yang digunakan. Selepas bayaran balik, token pembayaran itu dibuang dan langganan yang dibayar balik tamat." }
+      {
+        "title": "Bila kami memulangkan wang",
+        "text": "Dalam tempoh 14 hari selepas pembayaran, jika tiada satu pun tokennya telah digunakan. Ini terpakai untuk langganan dan pakej sekali bayar."
+      },
+      {
+        "title": "Token yang telah digunakan tidak dibayar balik",
+        "text": "Setiap penjanaan menggunakan masa pengkomputeran GPU berbayar yang tidak boleh didapatkan semula. Oleh itu, token, aksara dan minit yang telah digunakan tidak dibayar balik, walaupun anda memadam rakaman atau tidak menggunakannya."
+      },
+      {
+        "title": "Hak penarikan diri di EU dan UK",
+        "text": "Pengguna di Kesatuan Eropah, Kawasan Ekonomi Eropah dan United Kingdom biasanya mempunyai 14 hari untuk menarik diri daripada perjanjian yang dibuat dalam talian tanpa memberi sebab. Sebelum membayar, anda menandakan satu kotak: anda meminta kami menyediakan kandungan digital dengan segera dan mengakui bahawa hak penarikan diri hilang sebaik sahaja penggunaannya bermula, iaitu apabila anda memulakan penjanaan pertama dengan token yang dibeli. Sehingga saat itu anda boleh menarik diri dan mendapat semula semua wang anda."
+      },
+      {
+        "title": "Langganan",
+        "text": "Anda boleh membatalkan langganan pada bila-bila masa: pilih “Urus langganan” dalam menu akaun, kemudian “Batalkan langganan”. Tiada bayaran lagi akan ditolak, dan langganan berfungsi hingga akhir tempoh yang dibayar. Bayaran untuk tempoh yang baru bermula dibayar balik dalam 14 hari jika tiada satu pun tokennya telah digunakan. Jika sebahagiannya telah digunakan, baki tempoh itu tidak dibayar balik. Token yang tidak digunakan tidak dibawa ke bulan berikutnya dan tidak boleh ditukar dengan wang."
+      },
+      {
+        "title": "Perkara yang bukan alasan bayaran balik",
+        "text": "Hasilnya bergantung pada sampel yang anda berikan. Bunyi hingar mikrofon, gema, rakaman yang kurang baik, persamaan, intonasi atau loghat yang anda tidak suka, atau perubahan rancangan selepas token digunakan bukan alasan untuk bayaran balik. Anda boleh mencuba perkhidmatan dengan token percuma sebelum membayar."
+      },
+      {
+        "title": "Jika perkhidmatan gagal",
+        "text": "Jika rakaman gagal dibuat kerana gangguan di pihak kami, tokennya kembali ke akaun anda secara automatik. Jika rakaman siap rosak kerana kesilapan kami, tulis kepada kami dan kami akan mengembalikan tokennya. Kami mengganti gangguan dengan token, bukan wang, melainkan undang-undang memberi anda hak kepada lebih daripada itu."
+      },
+      {
+        "title": "Akaun yang disekat",
+        "text": "Jika akaun disekat kerana melanggar terma atau dasar penggunaan yang dibenarkan, bakinya tidak dibayar balik, melainkan undang-undang mandatori menetapkan sebaliknya."
+      },
+      {
+        "title": "Cara meminta bayaran balik",
+        "text": "Tulis kepada sokongan daripada akaun anda atau kepada {supportEmail}, dan nyatakan tarikh bayaran serta alamat e-mel yang digunakan semasa membayar. Selepas bayaran balik, token bayaran itu dikeluarkan dan langganan yang dibayar balik tamat."
+      },
+      {
+        "title": "Bayaran yang dipertikaikan",
+        "text": "Tulis kepada kami sebelum mempertikaikan bayaran di bank anda: biasanya cara ini lebih cepat. Jika pertikaian dibuka, kami memberikan bank butiran pesanan, masa persetujuan anda dan rekod penggunaan token, dan boleh menggantung akaun sehingga perkara itu selesai."
+      },
+      {
+        "title": "Hak anda di sisi undang-undang",
+        "text": "Dasar ini tidak mengehadkan hak yang diberikan oleh undang-undang kepada pengguna, termasuk hak yang terpakai apabila perkhidmatan digital tidak berfungsi seperti yang dipersetujui."
+      }
+    ]
+  },
+  "privacy": {
+    "metaTitle": "Dasar privasi",
+    "metaDescription": "Data yang disimpan oleh perkhidmatan, cara suara dikendalikan sebagai data biometrik, tempoh simpanan dan cara memadamnya.",
+    "title": "Dasar privasi",
+    "sections": [
+      {
+        "title": "Siapa yang bertanggungjawab terhadap data",
+        "text": "{seller}, {address}. Untuk soalan tentang data anda, tulis kepada {supportEmail}."
+      },
+      {
+        "title": "Apa yang kami simpan",
+        "text": "Sampel suara dan namanya, teks yang anda masukkan, rakaman siap, baki dan pembelian token, serta masa dan kandungan persetujuan anda. Jika anda log masuk dengan Google, kami juga menerima nama, alamat e-mel dan pengecam akaun anda. Jika anda log masuk dengan Telegram, Telegram menghantar nama, pengecam akaun, nama pengguna dan foto profil anda kepada kami. Daripada data ini, kami hanya menyimpan nama dan pengecam akaun. Jika anda menulis kepada sokongan, kami menyimpan mesej, alamat e-mel dan imej yang dilampirkan. Jika anda memberitahu kami sebab anda membuang sambungan pelayar, kami menyimpan jawapan dan bahasanya tanpa mengaitkannya dengan anda."
+      },
+      {
+        "title": "Sebab dan asas undang-undangnya",
+        "text": "Untuk membuat rakaman yang anda minta, mengurus akaun anda dan menerima bayaran: ini perlu untuk melaksanakan perjanjian. Untuk memproses suara dan, di tempat yang dikehendaki undang-undang, mengira lawatan: hanya dengan persetujuan anda. Untuk melindungi perkhidmatan dan orang lain daripada penipuan dan penyalahgunaan: ini kepentingan sah kami. Untuk menyimpan rekod bayaran: undang-undang menghendakinya. Kami tidak menjual data dan tidak memaparkan iklan berdasarkan data itu."
+      },
+      {
+        "title": "Suara sebagai data biometrik",
+        "text": "Sampel suara dan profil suara digital (embedding) yang dikira daripadanya mungkin merupakan data biometrik di bawah GDPR dan undang-undang negeri di AS seperti Illinois, Texas dan Washington. Kami memprosesnya hanya dengan persetujuan nyata, yang anda berikan melalui kotak pilihan sebelum menambah suara. Jika suara itu milik orang lain, anda mengesahkan bahawa orang itu telah bersetuju. Anda boleh menarik balik persetujuan pada bila-bila masa dengan memadam suara itu. Kami tidak menjual, menyewakan atau memperdagangkan data biometrik."
+      },
+      {
+        "title": "Tujuan suara digunakan",
+        "text": "Sampel dan embedding hanya digunakan untuk mencipta profil suara anda, membuat rakaman anda serta mencegah penipuan dan penyalahgunaan. Kami tidak melatih model kongsi dengannya dan tidak akan berbuat demikian tanpa persetujuan anda yang berasingan. Jika anda memesan latihan suara anda sendiri, hanya model peribadi anda yang dilatih."
+      },
+      {
+        "title": "Siapa yang menerima data",
+        "text": "Jika anda membenarkannya secara berasingan, sampel suara dan teks dihantar kepada perkhidmatan pertuturan pihak ketiga. Tanpa kebenaran ini, rakaman dibuat pada pelayan yang kami kawal, yang sebahagiannya mungkin disewa. Bayaran dikendalikan oleh penyedia pembayaran, dan kami tidak melihat nombor kad. Syarikat yang memproses data bagi pihak kami: {subprocessors}. Jika data keluar dari Kawasan Ekonomi Eropah atau United Kingdom, kami menggunakan perlindungan yang dikehendaki undang-undang, seperti klausa kontrak standard."
+      },
+      {
+        "title": "Berapa lama data disimpan",
+        "text": "Data akaun disimpan sehingga anda memadamnya. Suara yang disimpan tanpa log masuk dipadam selepas 30 hari. Log teknikal disimpan paling lama {logDays} hari. Jika kami meminta anda menjalani pemeriksaan suara (Voice Captcha), rakamannya hanya digunakan untuk pemeriksaan itu dan dipadam dalam {voiceCheckDays} hari. Rekod bayaran disimpan selama yang dikehendaki undang-undang cukai."
+      },
+      {
+        "title": "Pemadaman suara serta-merta",
+        "text": "Butang padam menghapuskan suara dengan serta-merta bersama-sama sampel, embedding dan model peribadinya. Rakaman yang telah dibuat kekal sehingga anda memadamnya atau memadam akaun. Salinan sandaran mungkin masih mengandungi rekod yang dipadam sehingga digantikan dengan salinan yang lebih baharu."
+      },
+      {
+        "title": "Tanda asal AI",
+        "text": "Jika rakaman mengandungi tera air atau kelayakan kandungan C2PA, tanda itu hanya menunjukkan bahawa rakaman dibuat oleh AI. Tiada nama, alamat e-mel atau sampel suara di dalamnya."
+      },
+      {
+        "title": "Statistik",
+        "text": "Kami mengira lawatan dan penggunaan alat sendiri, tanpa pembilang pihak ketiga. Untuk itu kami menggunakan pengecam rawak dalam pelayar anda, alamat halaman, nama laman yang anda datangi, alamat IP dan negara anda. Apabila anda log masuk, statistik ini dikaitkan dengan akaun dan alamat e-mel anda. Di mana undang-undang memerlukannya, kami mengira hanya selepas anda bersetuju. Anda boleh mengubah pilihan anda di “Tetapan kuki” di bahagian bawah halaman."
+      },
+      {
+        "title": "Kuki",
+        "text": "Satu kuki mengekalkan log masuk anda, dan laman tidak berfungsi tanpanya. Tiada kuki pengiklanan."
+      },
+      {
+        "title": "Hak anda",
+        "text": "Anda boleh mendengar dan memuat turun data anda, memadam mana-mana suara atau rakaman, dan memadam seluruh akaun dalam tetapan akaun. Anda juga boleh meminta salinan data, pembetulan atau had pemprosesan daripada kami, membantah pemprosesan atau menarik balik persetujuan anda. Anda tidak akan dilayan dengan lebih buruk kerananya. Jika jawapan kami tidak memuaskan, anda boleh membuat aduan kepada pihak berkuasa perlindungan data di negara anda."
+      },
+      {
+        "title": "Umur",
+        "text": "Perkhidmatan ini untuk orang dewasa. Kami tidak memproses suara atau data orang di bawah umur 18 tahun dengan sedar, dan memadamnya sebaik sahaja kami mengetahuinya."
+      }
     ]
   }
 }

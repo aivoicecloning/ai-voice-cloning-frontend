@@ -1,0 +1,35 @@
+{
+  "welcome": {
+    "metaTitle": "Välkommen",
+    "metaDescription": "Fäst {name} i Chrome, välj en röst, skriv din text och generera tal.",
+    "title": "{name} har installerats!",
+    "pin": "Fäst {name} i Chrome",
+    "pinAlt": "Steg 1: öppna menyn Tillägg i Chrome. Steg 2: fäst {name}.",
+    "ready": "Redo att göra din text till tal?",
+    "open": "Öppna {name}",
+    "generate": "Klicka på ikonen, välj en röst, skriv din text och generera tal",
+    "generateAlt": "Steg 4: klicka på ikonen för {name}, välj en röst, skriv din text och klicka på ”Skapa tal”.",
+    "others": "Andra tillägg",
+    "othersLead": "Andra produkter från vårt team: fristående gratisverktyg som inte ingår i {name}",
+    "chrome": {
+      "search": "Sök på Google eller skriv in en webbadress",
+      "extensions": "Tillägg",
+      "access": "Ingen åtkomst behövs",
+      "accessText": "De här tilläggen behöver inte se och ändra information på webbplatsen",
+      "manage": "Hantera tillägg"
+    }
+  },
+  "uninstall": {
+    "metaTitle": "Synpunkter efter avinstallation",
+    "metaDescription": "Berätta varför du tog bort {name}. Dina synpunkter hjälper oss att förbättra tillägget.",
+    "title": "Vad tråkigt att du lämnar oss.",
+    "lead": "Dina synpunkter hjälper oss att förbättra {name}. Tack så mycket för din tid!",
+    "question": "Varför tog du bort {name}?",
+    "placeholder": "Ditt svar",
+    "send": "Skicka",
+    "clear": "Rensa",
+    "thanks": "Tack för att du provade.",
+    "thanksText": "Dina synpunkter hjälper oss att förstå vad som måste fungera bättre. Välkommen tillbaka när du vill.",
+    "store": "Visa {name} i Chrome Web Store"
+  }
+}

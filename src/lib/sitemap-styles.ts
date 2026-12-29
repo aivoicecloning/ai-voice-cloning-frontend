@@ -1,6 +1,5 @@
 import { createHash } from "node:crypto";
 import { LOCALE_NAMES, routing } from "@/i18n/routing";
-import { PUBLIC_PATHS } from "./seo";
 import { drawBranches, SITEMAP_ENTRIES } from "./sitemap";
 
 const BASE = `
@@ -12,14 +11,14 @@ url::before { display: block; margin-top: 1.5rem; font-weight: bold; }
 `;
 
 function drawTree(): string {
-  const branches = drawBranches(PUBLIC_PATHS);
-  const lines = SITEMAP_ENTRIES.map(
-    (_, index) => `url:nth-child(${index + 1}) loc::before { content: "${branches[index % branches.length]}"; }`,
+  const branches = routing.locales.flatMap((locale) =>
+    drawBranches(SITEMAP_ENTRIES.filter((entry) => entry.locale === locale).map(({ path }) => path)),
   );
-  const titles = routing.locales.map(
-    (locale, index) =>
-      `url:nth-child(${index * PUBLIC_PATHS.length + 1})::before { content: "${LOCALE_NAMES[locale]}"; }`,
-  );
+  const lines = branches.map((branch, index) => `url:nth-child(${index + 1}) loc::before { content: "${branch}"; }`);
+  const titles = routing.locales.map((locale) => {
+    const first = SITEMAP_ENTRIES.findIndex((entry) => entry.locale === locale);
+    return `url:nth-child(${first + 1})::before { content: "${LOCALE_NAMES[locale]}"; }`;
+  });
   return [BASE, ...titles, ...lines].join("\n");
 }
 

@@ -17,7 +17,9 @@
     "theme": "Basculer entre clair et sombre",
     "refund": "Remboursements",
     "cookies": "Paramètres des cookies",
-    "optOut": "Ne pas vendre ni partager mes informations personnelles"
+    "optOut": "Ne pas vendre ni partager mes informations personnelles",
+    "acceptableUse": "Utilisation acceptable",
+    "reportAbuse": "Signaler un abus / retrait"
   },
   "dialog": {
     "close": "Fermer",
@@ -128,7 +130,7 @@
     "language": "Langue de l’enregistrement",
     "transcript": "Ce qui est dit dans l’enregistrement",
     "transcriptHint": "Facultatif. Avec les mots exacts, la copie est plus proche de l’original.",
-    "consent": "C’est ma propre voix, ou la personne m’a autorisé à la cloner",
+    "consent": "C’est ma propre voix, ou la personne m’a expressément autorisé à la cloner. J’accepte les <terms>conditions d’utilisation</terms> et la <use>politique d’utilisation acceptable</use>, et je consens au traitement de la voix comme donnée biométrique selon la <privacy>politique de confidentialité</privacy>.",
     "save": "Enregistrer la voix",
     "saving": "Enregistrement…"
   },
@@ -176,7 +178,8 @@
       "activeJobs": "Enregistrements en même temps : {count, number}",
       "severalTexts": "Lecture de plusieurs textes à la fois",
       "trainings": "Entraînements vocaux par 30 jours : {count, number}"
-    }
+    },
+    "agreement": "Je demande que le service commence immédiatement. Je reconnais perdre mon droit de rétractation de 14 jours dès que je lance la première génération avec les jetons achetés, et j’accepte les <terms>conditions d’utilisation</terms> et la <refund>politique de remboursement</refund>."
   },
   "admin": {
     "title": "Statistiques du site",
@@ -206,7 +209,8 @@
     "lastSeen": "Dernière activité",
     "limited": "{shown} sur {total} affichés",
     "userFilter": "E-mail ou ID utilisateur",
-    "ipFilter": "Adresse IP"
+    "ipFilter": "Adresse IP",
+    "uninstalls": "Pourquoi l’extension est supprimée"
   },
   "errors": {
     "unknown": "Une erreur s’est produite. Veuillez réessayer.",
@@ -253,7 +257,8 @@
     "training_in_progress": "Cette voix est déjà en cours d’entraînement.",
     "training_unavailable": "L’entraînement vocal est temporairement indisponible.",
     "training_failed": "La voix n’a pas pu être entraînée. Réessayez plus tard.",
-    "not_enough_speech": "L’enregistrement contient trop peu de parole claire : il en faut au moins 5 minutes."
+    "not_enough_speech": "L’enregistrement contient trop peu de parole claire : il en faut au moins 5 minutes.",
+    "terms_required": "Veuillez confirmer votre accord avant de payer."
   },
   "consent": {
     "title": "Cookies",

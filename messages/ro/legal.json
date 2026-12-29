@@ -1,0 +1,223 @@
+{
+  "legal": {
+    "updated": "Ultima actualizare: {date}"
+  },
+  "terms": {
+    "metaTitle": "Termeni de utilizare",
+    "metaDescription": "Regulile serviciului de clonare a vocii: drepturile asupra vocii, declararea IA, plata, blocarea, răspunderea și litigiile.",
+    "title": "Termeni de utilizare",
+    "sections": [
+      {
+        "title": "Contractul",
+        "text": "Acești termeni reprezintă un contract între dvs. și {seller}, {address} („noi”), care administrează acest site și extensia de browser AI Voice Cloning. Prin folosirea serviciului, adăugarea unei voci sau efectuarea unei plăți acceptați acești termeni împreună cu politica de utilizare acceptabilă, politica de rambursare și politica de confidențialitate. Dacă nu sunteți de acord, nu folosiți serviciul."
+      },
+      {
+        "title": "Cine poate folosi serviciul",
+        "text": "Persoanele majore, de la 18 ani, care pot încheia legal un contract."
+      },
+      {
+        "title": "Drepturile dvs. asupra unei voci",
+        "text": "Puteți clona doar propria voce sau vocea unei persoane care v-a dat permisiunea explicită. De fiecare dată când adăugați o voce, garantați că aveți această permisiune și dreptul de a folosi înregistrarea în sine. Păstrați dovada permisiunii și arătați-ne-o la cerere. Dacă persoana își retrage permisiunea, ștergeți vocea."
+      },
+      {
+        "title": "Utilizare acceptabilă",
+        "text": "Politica de utilizare acceptabilă face parte din acești termeni. Printre altele, ea interzice clonarea celebrităților, a politicienilor sau a oricui altcuiva fără consimțământ, înșelarea oamenilor și ocolirea verificărilor vocale și a filtrelor."
+      },
+      {
+        "title": "Precizarea că vocea este creată de IA",
+        "text": "Înregistrările sunt create de inteligența artificială. Dacă publicați sau trimiteți o înregistrare care ar putea fi luată drept vorbirea unei persoane reale, trebuie să precizați clar că a fost creată de IA, așa cum cer articolul 50 din Regulamentul UE privind inteligența artificială (AI Act) și legile similare. Dacă o înregistrare poartă un filigran, date de proveniență a conținutului C2PA sau alt marcaj al originii IA, nu aveți voie să îl eliminați, să îl ascundeți sau să îl deteriorați."
+      },
+      {
+        "title": "Drepturile asupra înregistrărilor",
+        "text": "Înregistrările vă aparțin în măsura permisă de lege și le puteți folosi în scop comercial. Răspundeți pentru text, pentru voce și pentru modul în care folosiți rezultatul."
+      },
+      {
+        "title": "Tokenuri și plată",
+        "text": "Tokenurile se consumă pentru caracterele textului dvs. Dacă o înregistrare eșuează, ele revin automat. Abonamentul se reînnoiește automat până când îl anulați, iar tokenurile nefolosite ale acestuia nu trec în luna următoare. Politica de rambursare arată când pot fi returnați banii."
+      },
+      {
+        "title": "Blocarea fără rambursare",
+        "text": "Dacă avem motive rezonabile să credem că ați încălcat acești termeni sau politica de utilizare acceptabilă ori dacă legea o cere, putem bloca imediat și fără avertisment contul dvs. și putem șterge voci și înregistrări. În acest caz, tokenurile nefolosite și restul perioadei plătite nu se rambursează, cu excepția cazului în care legea imperativă prevede altfel. Dacă considerați că este o greșeală, scrieți la {supportEmail} și vom reanaliza decizia."
+      },
+      {
+        "title": "Despăgubiri pentru pretenții",
+        "text": "Dacă cineva formulează o pretenție împotriva noastră din cauza mostrelor de voce, a textelor sau a înregistrărilor dvs. ori pentru că ați încălcat acești termeni, ne veți despăgubi pentru pierderi, inclusiv pentru cheltuielile juridice rezonabile. Consumatorii răspund doar pentru propria culpă și doar în măsura permisă de legea țării lor."
+      },
+      {
+        "title": "Calitate",
+        "text": "Generarea vorbirii și traducerea sunt automate și pot conține greșeli. Verificați înregistrările înainte de a le publica. Serviciul este oferit ca atare, fără garanția funcționării neîntrerupte sau a unei anumite asemănări cu vocea originală."
+      },
+      {
+        "title": "Limitele răspunderii noastre",
+        "text": "În măsura permisă de lege, nu răspundem pentru daune indirecte, profit nerealizat sau date pierdute și nici pentru modul în care dvs. sau alții folosiți înregistrările. Răspunderea noastră totală este limitată la suma pe care ne-ați plătit-o în cele 12 luni dinaintea evenimentului. Nimic din acești termeni nu limitează răspunderea pentru intenție, culpă gravă, deces sau vătămare corporală și nici drepturile consumatorilor care nu pot fi limitate prin contract."
+      },
+      {
+        "title": "Legea aplicabilă și litigiile",
+        "text": "Acestor termeni li se aplică următoarea lege: {law}. Consumatorii păstrează și protecția normelor imperative ale țării în care locuiesc și se pot adresa instanțelor de acolo. Vă rugăm să ne scrieți mai întâi nouă: majoritatea problemelor se rezolvă fără litigiu."
+      },
+      {
+        "title": "Modificări și limbi",
+        "text": "Putem modifica acești termeni și vom publica noua versiune, cu data ei, pe această pagină. Plăților deja efectuate li se aplică versiunea în vigoare la momentul plății. Termenii sunt traduși pentru comoditate. Dacă o traducere diferă de versiunea în limba engleză, se aplică versiunea engleză, cu excepția cazului în care legea țării dvs. prevede altfel."
+      },
+      {
+        "title": "Contact",
+        "text": "Întrebări despre serviciu: {supportEmail}. Sesizări de abuz și cereri de eliminare a unei voci: {abuseEmail}."
+      }
+    ]
+  },
+  "acceptableUse": {
+    "metaTitle": "Politica de utilizare acceptabilă",
+    "metaDescription": "Ce voci nu pot fi clonate, la ce nu pot fi folosite înregistrările și cum sesizați un abuz sau cereți eliminarea.",
+    "title": "Politica de utilizare acceptabilă",
+    "sections": [
+      {
+        "title": "Mai întâi consimțământul",
+        "text": "Clonați doar propria voce sau vocea unei persoane care a fost de acord în mod explicit și știe la ce va fi folosită. O înregistrare găsită pe internet, un discurs public, prietenia sau rudenia nu înseamnă consimțământ."
+      },
+      {
+        "title": "Voci care nu pot fi clonate fără consimțământ",
+        "text": "Regula este valabilă pentru toți și mai ales pentru:",
+        "items": [
+          "celebrități, actori, cântăreți, bloggeri și alte persoane cunoscute",
+          "politicieni, candidați și funcționari publici",
+          "persoane private, inclusiv rude, colegi și persoane decedate",
+          "copii, ale căror voci nu pot fi clonate în niciun caz"
+        ]
+      },
+      {
+        "title": "La ce nu pot fi folosite înregistrările",
+        "text": "Este interzis să folosiți serviciul pentru:",
+        "items": [
+          "fraudă, șantaj, apeluri false și cereri de bani",
+          "a vă da drept altă persoană sau a face declarații în numele ei",
+          "dezinformare politică și ingerințe în alegeri",
+          "conținut sexual, hărțuire, amenințări și incitare la ură",
+          "ocolirea identificării vocale la bănci și alte servicii",
+          "orice altceva care încalcă legea sau drepturile altora"
+        ]
+      },
+      {
+        "title": "Ocolirea protecțiilor",
+        "text": "Nu aveți voie să înșelați sau să ocoliți o verificare vocală (Voice Captcha), filtrele de conținut, limitele sau blocările, de exemplu redând vocea altcuiva sau o voce sintetică, modificând fișiere ori deschizând conturi noi. Acest lucru este valabil pentru orice protecție pe care o folosim acum sau o vom introduce ulterior."
+      },
+      {
+        "title": "Declararea originii IA",
+        "text": "Spuneți ascultătorilor că vocea este sintetică oriunde ar putea crede că este reală. Acest lucru este cerut de articolul 50 din Regulamentul UE privind inteligența artificială (AI Act) și de legile altor țări. Nu eliminați și nu deteriorați filigranele, datele de proveniență a conținutului C2PA sau alte marcaje ale originii IA."
+      },
+      {
+        "title": "Ce urmează după o încălcare",
+        "text": "Putem șterge vocea și înregistrările, putem bloca imediat contul fără a rambursa soldul, putem păstra dovezi și le putem preda autorităților atunci când legea o cere sau o permite."
+      },
+      {
+        "title": "Sesizați un abuz sau cereți eliminarea",
+        "text": "Dacă vocea dvs. a fost clonată fără consimțământ sau o înregistrare încalcă aceste reguli, scrieți la {abuseEmail}. Nu aveți nevoie de cont. Spuneți-ne a cui este vocea, unde ați întâlnit înregistrarea și cum vă putem contacta. Putem bloca vocea cât timp analizăm sesizarea."
+      }
+    ]
+  },
+  "refund": {
+    "metaTitle": "Politica de rambursare",
+    "metaDescription": "Când se returnează banii pentru tokenuri și abonamente, când nu și cum funcționează dreptul de retragere în UE și Regatul Unit.",
+    "title": "Politica de rambursare",
+    "sections": [
+      {
+        "title": "Când returnăm banii",
+        "text": "În termen de 14 zile de la plată, dacă niciunul dintre tokenurile ei nu a fost folosit. Regula se aplică abonamentelor și pachetelor cu plată unică."
+      },
+      {
+        "title": "Tokenurile consumate nu se rambursează",
+        "text": "Fiecare generare consumă timp de calcul plătit pe procesoare grafice, care nu poate fi recuperat. De aceea, tokenurile, caracterele și minutele consumate nu se rambursează, nici dacă ștergeți înregistrarea sau nu o folosiți."
+      },
+      {
+        "title": "Dreptul de retragere în UE și Regatul Unit",
+        "text": "Consumatorii din Uniunea Europeană, Spațiul Economic European și Regatul Unit au de obicei 14 zile pentru a se retrage dintr-un contract încheiat online, fără a da un motiv. Înainte de plată bifați o casetă: ne cereți să furnizăm imediat conținutul digital și recunoașteți că pierdeți dreptul de retragere de îndată ce începe folosirea lui, adică atunci când porniți prima generare cu tokenurile cumpărate. Până atunci vă puteți retrage și puteți primi înapoi toți banii."
+      },
+      {
+        "title": "Abonamente",
+        "text": "Puteți anula un abonament oricând: alegeți „Manage subscription” în meniul contului, apoi „Cancel subscription”. Nu vor mai fi alte plăți, iar abonamentul funcționează până la sfârșitul perioadei plătite. Plata pentru o perioadă abia începută se returnează în termen de 14 zile dacă niciunul dintre tokenurile ei nu a fost folosit. Dacă unele au fost folosite, restul perioadei nu se rambursează. Tokenurile nefolosite nu trec în luna următoare și nu se schimbă în bani."
+      },
+      {
+        "title": "Ce nu constituie motiv de rambursare",
+        "text": "Rezultatul depinde de mostra pe care o oferiți. Zgomotul microfonului, ecoul, o înregistrare slabă, o asemănare, o intonație sau un accent care nu vă place ori schimbarea planurilor după consumarea tokenurilor nu constituie motive de rambursare. Înainte de a plăti puteți încerca serviciul cu tokenurile gratuite."
+      },
+      {
+        "title": "Dacă serviciul are o defecțiune",
+        "text": "Dacă o înregistrare nu este creată din cauza unei defecțiuni la noi, tokenurile ei revin automat în contul dvs. Dacă o înregistrare finalizată este deteriorată din vina noastră, scrieți-ne și vom returna tokenurile ei. Compensăm defecțiunile cu tokenuri, nu cu bani, cu excepția cazului în care legea vă dă dreptul la mai mult."
+      },
+      {
+        "title": "Conturi blocate",
+        "text": "Dacă un cont este blocat pentru încălcarea termenilor sau a politicii de utilizare acceptabilă, soldul lui nu se rambursează, cu excepția cazului în care legea imperativă prevede altfel."
+      },
+      {
+        "title": "Cum cereți o rambursare",
+        "text": "Scrieți asistenței din contul dvs. sau la {supportEmail} și indicați data plății și adresa de e-mail folosită la plată. După rambursare, tokenurile acelei plăți sunt retrase, iar abonamentul rambursat încetează."
+      },
+      {
+        "title": "Plăți contestate",
+        "text": "Scrieți-ne înainte de a contesta o plată la bancă: de obicei este mai rapid. Dacă se deschide o contestație, oferim băncii detaliile comenzii, momentul consimțământului dvs. și evidența folosirii tokenurilor și putem suspenda contul până la rezolvare."
+      },
+      {
+        "title": "Drepturile dvs. legale",
+        "text": "Această politică nu limitează drepturile pe care legea le acordă consumatorilor, inclusiv pe cele care se aplică atunci când un serviciu digital nu funcționează conform înțelegerii."
+      }
+    ]
+  },
+  "privacy": {
+    "metaTitle": "Politica de confidențialitate",
+    "metaDescription": "Ce date stochează serviciul, cum tratează vocea ca dată biometrică, cât timp le păstrează și cum le puteți șterge.",
+    "title": "Politica de confidențialitate",
+    "sections": [
+      {
+        "title": "Cine răspunde de date",
+        "text": "{seller}, {address}. Pentru întrebări despre datele dvs. scrieți la {supportEmail}."
+      },
+      {
+        "title": "Ce stocăm",
+        "text": "Mostre de voce și numele lor, textele pe care le introduceți, înregistrările finalizate, soldul și achizițiile de tokenuri, precum și momentul și conținutul consimțămintelor dvs. Dacă vă autentificați cu Google, primim și numele, adresa de e-mail și identificatorul contului. Dacă vă autentificați cu Telegram, acesta ne trimite numele, identificatorul contului, numele de utilizator și fotografia de profil. Dintre acestea stocăm doar numele și identificatorul contului. Dacă scrieți asistenței, stocăm mesajul, adresa de e-mail și imaginile atașate. Dacă ne spuneți de ce ați eliminat extensia de browser, stocăm răspunsul și limba lui fără a le lega de dvs."
+      },
+      {
+        "title": "De ce și pe ce temei juridic",
+        "text": "Pentru a crea înregistrările cerute, a vă administra contul și a primi plăți: este necesar pentru executarea contractului. Pentru a prelucra o voce și, acolo unde legea o cere, pentru a număra vizitele: numai cu consimțământul dvs. Pentru a proteja serviciul și alte persoane de fraudă și abuz: este interesul nostru legitim. Pentru a păstra evidența plăților: legea o cere. Nu vindem date și nu afișăm publicitate bazată pe ele."
+      },
+      {
+        "title": "Vocea ca dată biometrică",
+        "text": "O mostră de voce și profilul vocal digital (embedding) calculat din ea pot fi date biometrice conform GDPR și legilor unor state din SUA, printre care Illinois, Texas și Washington. Le prelucrăm numai cu consimțământ explicit, pe care îl dați prin caseta de bifat înainte de a adăuga o voce. Dacă este vocea altei persoane, confirmați că aceasta și-a dat consimțământul. Îl puteți retrage oricând, ștergând vocea. Nu vindem, nu închiriem și nu comercializăm date biometrice."
+      },
+      {
+        "title": "La ce se folosește o voce",
+        "text": "Mostrele și embeddingurile se folosesc numai pentru a crea profilul vocii dvs., a face înregistrările dvs. și a preveni frauda și abuzul. Nu antrenăm cu ele modele comune și nu o vom face fără consimțământul dvs. separat. Dacă ați comandat antrenarea propriei voci, se antrenează doar modelul dvs. personal."
+      },
+      {
+        "title": "Cine primește datele",
+        "text": "Dacă permiteți acest lucru separat, mostra de voce și textul sunt trimise unui serviciu de vorbire extern. Fără această permisiune, înregistrările se fac pe servere controlate de noi, dintre care unele pot fi închiriate. Plățile sunt procesate de un furnizor de plăți, iar noi nu vedem numerele cardurilor. Companii care prelucrează date în numele nostru: {subprocessors}. Dacă datele părăsesc Spațiul Economic European sau Regatul Unit, aplicăm garanțiile cerute de lege, de exemplu clauze contractuale standard."
+      },
+      {
+        "title": "Cât timp se păstrează datele",
+        "text": "Datele unui cont se păstrează până când le ștergeți. O voce salvată fără autentificare se șterge după 30 de zile. Jurnalele tehnice se păstrează cel mult {logDays} zile. Dacă vă cerem să treceți o verificare vocală (Voice Captcha), înregistrarea ei se folosește numai pentru acea verificare și se șterge în {voiceCheckDays} zile. Evidența plăților se păstrează atât timp cât cere legislația fiscală."
+      },
+      {
+        "title": "Ștergerea imediată a unei voci",
+        "text": "Butonul de ștergere elimină pe loc vocea, împreună cu mostra, embeddingul și modelul ei personal. Înregistrările deja făcute rămân până când le ștergeți pe ele sau contul. Copiile de rezervă pot conține date șterse până când sunt înlocuite de altele mai noi."
+      },
+      {
+        "title": "Marcaje ale originii IA",
+        "text": "Dacă o înregistrare poartă un filigran sau date de proveniență a conținutului C2PA, acestea arată doar că a fost creată de inteligența artificială. Nu conțin nume, adresă de e-mail sau mostră de voce."
+      },
+      {
+        "title": "Statistici",
+        "text": "Numărăm singuri vizitele și folosirea instrumentelor, fără contoare ale unor terți. Pentru aceasta folosim un identificator aleatoriu din browserul dvs., adresa paginii, numele site-ului de pe care ați venit, adresa IP și țara. Când sunteți autentificat, aceste statistici sunt legate de contul și adresa dvs. de e-mail. Acolo unde legea o cere, numărăm numai după ce sunteți de acord. Vă puteți schimba alegerea în partea de jos a paginii, la „Cookie settings”."
+      },
+      {
+        "title": "Cookie-uri",
+        "text": "Un singur cookie vă menține autentificarea, iar site-ul nu funcționează fără el. Nu există cookie-uri publicitare."
+      },
+      {
+        "title": "Drepturile dvs.",
+        "text": "Vă puteți asculta și descărca datele, puteți șterge orice voce sau înregistrare și puteți șterge întregul cont din setările acestuia. Ne puteți cere și o copie a datelor, corectarea lor sau restricționarea prelucrării, vă puteți opune prelucrării sau vă puteți retrage consimțământul. Nu veți fi tratat mai rău din această cauză. Dacă răspunsul nostru nu vă mulțumește, puteți depune o plângere la autoritatea pentru protecția datelor din țara dvs."
+      },
+      {
+        "title": "Vârsta",
+        "text": "Serviciul este destinat adulților. Nu prelucrăm cu bună știință vocile sau datele persoanelor sub 18 ani și le ștergem când aflăm de ele."
+      }
+    ]
+  }
+}

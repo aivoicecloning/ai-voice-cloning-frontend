@@ -1,42 +1,223 @@
 {
-  "privacy": {
-    "metaTitle": "Integritetspolicy",
-    "metaDescription": "Vilka data röstkloningstjänsten lagrar, vem som behandlar dem, hur länge de sparas och hur du raderar dem.",
-    "title": "Integritetspolicy",
-    "sections": [
-      { "title": "Vad vi lagrar", "text": "Röstprov och deras namn, texterna du skriver, färdiga inspelningar samt saldo och köp av tokens. Om du loggar in med Google får vi också ditt namn, din e-postadress och ditt konto-id. Om du loggar in med Telegram skickar Telegram ditt namn, ditt konto-id, ditt användarnamn och din profilbild till oss. Av dessa uppgifter lagrar vi bara namnet och konto-id:t. Om du skriver till support sparar vi ditt meddelande, din e-postadress och de bifogade bilderna." },
-      { "title": "Varför", "text": "För att göra de inspelningar du ber om och visa dem för dig. Vi säljer inte data, visar inte reklam som bygger på dem och tränar inte modeller på din röst." },
-      { "title": "Röst som biometriska data", "text": "I vissa länder räknas ett röstprov som biometriska data. Vi behandlar det bara med ditt samtycke, som du ger när du lägger till en röst, och bara för syntes. Du kan återkalla samtycket genom att radera rösten." },
-      { "title": "Partnertjänster", "text": "Om du tillåter det med den särskilda kryssrutan skickas röstprovet och texten till en extern taltjänst som gör inspelningen snabbare. Utan tillåtelsen skickas de inte, och inspelningen görs på servrar som vi kontrollerar, varav några kan vara hyrda. Betalningar sköts av en betalningsleverantör, och vi ser inte kortnummer." },
-      { "title": "Hur länge data sparas", "text": "Kontots data sparas tills du raderar dem. En röst som sparats utan inloggning raderas efter 30 dagar." },
-      { "title": "Statistik", "text": "Vi räknar själva besök och användning av verktygen, utan tredjepartsräknare. För det använder vi en slumpmässig identifierare i din webbläsare, sidans adress, namnet på webbplatsen du kom från, din IP-adress och ditt land. När du är inloggad kopplas statistiken till ditt konto och din e-postadress. Där lagen kräver det räknar vi först efter ditt samtycke. Du kan ändra ditt val under “Inställningar för kakor” längst ner på sidan." },
-      { "title": "Kakor", "text": "En kaka håller dig inloggad, och webbplatsen fungerar inte utan den. Det finns inga reklamkakor." },
-      { "title": "Dina rättigheter", "text": "Du kan lyssna på och ladda ner dina data, radera valfri röst eller inspelning och radera hela kontot i kontoinställningarna. Filerna raderas direkt." }
-    ]
+  "legal": {
+    "updated": "Senast uppdaterad: {date}"
   },
   "terms": {
     "metaTitle": "Användarvillkor",
-    "metaDescription": "Regler för röstkloningstjänsten: vems röst som får klonas, vad som är förbjudet, rätt till inspelningar, tokens och återbetalning.",
+    "metaDescription": "Regler för röstkloningstjänsten: rätten till en röst, märkning av AI, betalning, avstängning, ansvar och tvister.",
     "title": "Användarvillkor",
     "sections": [
-      { "title": "Vem som får använda tjänsten", "text": "Vuxna från 18 år. Genom att använda tjänsten godkänner du dessa villkor." },
-      { "title": "Vems röst som får klonas", "text": "Din egen, eller rösten hos en person som gett tydlig tillåtelse. Du ansvarar för att ha tillåtelsen och ska kunna styrka den." },
-      { "title": "Vad som är förbjudet", "text": "Att lura människor eller utge sig för att vara någon annan, bedrägeri, trakasserier, falska uttalanden i verkliga personers namn, att kringgå röstidentifiering och allt som lagen förbjuder. Vi raderar sådana inspelningar, stänger kontona och besvarar lagliga förfrågningar från myndigheter." },
-      { "title": "Rätt till inspelningar", "text": "Inspelningarna tillhör dig i den mån lagen tillåter, och du får använda dem kommersiellt. Du ansvarar för texten och för att tala om för lyssnarna att rösten är syntetisk där det krävs." },
-      { "title": "Tokens och betalning", "text": "Tokens används för tecknen i din text. Misslyckas en inspelning återlämnas de automatiskt. Oanvända paket kan återbetalas inom 14 dagar från köpet. Ett abonnemang förnyas automatiskt tills du säger upp det. Dess oanvända tokens följer inte med till nästa månad." },
-      { "title": "Kvalitet", "text": "Syntes och översättning sker automatiskt och kan innehålla fel. Kontrollera inspelningarna innan du publicerar dem. Tjänsten tillhandahålls i befintligt skick, utan garanti för avbrottsfri drift." },
-      { "title": "Ändringar", "text": "Vi kan ändra villkoren och publicerar i så fall den nya versionen på den här sidan." }
+      {
+        "title": "Avtalet",
+        "text": "Dessa villkor är ett avtal mellan dig och {seller}, {address} (”vi”), som driver webbplatsen och webbläsartillägget AI Voice Cloning. Genom att använda tjänsten, lägga till en röst eller betala godkänner du villkoren tillsammans med policyn för godtagbar användning, återbetalningspolicyn och integritetspolicyn. Använd inte tjänsten om du inte samtycker."
+      },
+      {
+        "title": "Vem som får använda tjänsten",
+        "text": "Vuxna från 18 år som enligt lag kan ingå avtal."
+      },
+      {
+        "title": "Din rätt till en röst",
+        "text": "Du får bara klona din egen röst eller rösten hos en person som uttryckligen har gett dig tillåtelse. Varje gång du lägger till en röst garanterar du att du har denna tillåtelse och rätt att använda själva inspelningen. Spara bevis på tillåtelsen och visa det för oss om vi ber om det. Om personen drar tillbaka tillåtelsen ska du ta bort rösten."
+      },
+      {
+        "title": "Godtagbar användning",
+        "text": "Policyn för godtagbar användning är en del av villkoren. Den förbjuder bland annat att klona kändisar, politiker eller någon annan utan samtycke, att vilseleda människor och att kringgå röstkontroller och filter."
+      },
+      {
+        "title": "Tala om att rösten är AI",
+        "text": "Inspelningarna skapas av artificiell intelligens. Om du publicerar eller skickar en inspelning som kan uppfattas som en verklig persons tal måste du tydligt ange att den har skapats av AI, vilket krävs enligt artikel 50 i EU:s AI-förordning (AI Act) och liknande lagar. Om en inspelning har en vattenstämpel, C2PA-innehållsuppgifter eller annan märkning om AI-ursprung får du inte ta bort, dölja eller skada den."
+      },
+      {
+        "title": "Rätten till inspelningar",
+        "text": "Inspelningarna tillhör dig i den mån lagen tillåter, och du får använda dem kommersiellt. Du ansvarar för texten, för rösten och för hur du använder resultatet."
+      },
+      {
+        "title": "Tokens och betalning",
+        "text": "Tokens används för tecknen i din text. Misslyckas en inspelning återlämnas de automatiskt. Ett abonnemang förnyas automatiskt tills du säger upp det, och dess oanvända tokens följer inte med till nästa månad. Återbetalningspolicyn anger när pengar kan betalas tillbaka."
+      },
+      {
+        "title": "Avstängning utan återbetalning",
+        "text": "Om vi har goda skäl att tro att du har brutit mot villkoren eller policyn för godtagbar användning, eller om lagen kräver det, får vi genast och utan förvarning stänga av ditt konto och ta bort röster och inspelningar. Oanvända tokens och resten av en betald period återbetalas då inte, om inte tvingande lag säger något annat. Om du anser att det är ett misstag kan du skriva till {supportEmail}, så omprövar vi beslutet."
+      },
+      {
+        "title": "Ersättning vid krav",
+        "text": "Om någon riktar krav mot oss på grund av dina röstprov, texter eller inspelningar, eller för att du har brutit mot villkoren, ska du ersätta våra förluster, inklusive rimliga juridiska kostnader. Konsumenter ansvarar bara för eget vållande och bara i den mån lagen i deras land tillåter."
+      },
+      {
+        "title": "Kvalitet",
+        "text": "Talsyntes och översättning sker automatiskt och kan innehålla fel. Kontrollera inspelningarna innan du publicerar dem. Tjänsten tillhandahålls i befintligt skick, utan garanti för oavbruten drift eller en viss likhet med originalrösten."
+      },
+      {
+        "title": "Gränser för vårt ansvar",
+        "text": "I den mån lagen tillåter ansvarar vi inte för indirekta skador, utebliven vinst eller förlorade data, eller för hur du eller andra använder inspelningarna. Vårt sammanlagda ansvar är begränsat till det belopp du har betalat oss under de 12 månaderna före händelsen. Inget i villkoren begränsar ansvaret för uppsåt, grov vårdslöshet, dödsfall eller personskada, eller konsumenträttigheter som inte kan begränsas genom avtal."
+      },
+      {
+        "title": "Lag och tvister",
+        "text": "Följande lag gäller för villkoren: {law}. Konsumenter behåller dessutom skyddet enligt tvingande regler i det land där de bor och kan vända sig till domstol där. Skriv gärna till oss först: de flesta frågor går att lösa utan tvist."
+      },
+      {
+        "title": "Ändringar och språk",
+        "text": "Vi kan ändra villkoren och publicerar den nya versionen med datum på den här sidan. För betalningar som redan har gjorts gäller den version som gällde vid betalningen. Villkoren har översatts för att underlätta. Om en översättning avviker från den engelska versionen gäller den engelska, om inte lagen i ditt land säger något annat."
+      },
+      {
+        "title": "Kontakt",
+        "text": "Frågor om tjänsten: {supportEmail}. Anmälningar om missbruk och begäran om att ta bort en röst: {abuseEmail}."
+      }
+    ]
+  },
+  "acceptableUse": {
+    "metaTitle": "Policy för godtagbar användning",
+    "metaDescription": "Vems röst som inte får klonas, vad inspelningar inte får användas till och hur du anmäler missbruk eller begär borttagning.",
+    "title": "Policy för godtagbar användning",
+    "sections": [
+      {
+        "title": "Samtycke först",
+        "text": "Klona bara din egen röst eller rösten hos en person som uttryckligen har samtyckt och vet vad den ska användas till. En inspelning från internet, ett offentligt tal, vänskap eller släktskap är inte ett samtycke."
+      },
+      {
+        "title": "Röster som inte får klonas utan samtycke",
+        "text": "Det gäller alla, och särskilt:",
+        "items": [
+          "kändisar, skådespelare, sångare, bloggare och andra offentliga personer",
+          "politiker, kandidater och tjänstemän",
+          "privatpersoner, även släktingar, kollegor och avlidna",
+          "barn, vars röster inte får klonas alls"
+        ]
+      },
+      {
+        "title": "Vad inspelningar inte får användas till",
+        "text": "Det är förbjudet att använda tjänsten till:",
+        "items": [
+          "bedrägeri, utpressning, falska samtal och begäran om pengar",
+          "att utge sig för att vara någon annan eller uttala sig i dennes namn",
+          "politisk desinformation och inblandning i val",
+          "sexuellt innehåll, trakasserier, hot och hets",
+          "att ta sig förbi röstidentifiering hos banker och andra tjänster",
+          "allt annat som bryter mot lagen eller andras rättigheter"
+        ]
+      },
+      {
+        "title": "Att kringgå skydd",
+        "text": "Du får inte lura eller kringgå en röstkontroll (Voice Captcha), innehållsfilter, gränser eller avstängningar, till exempel genom att spela upp någon annans eller en syntetisk röst, ändra filer eller öppna nya konton. Det gäller alla skyddsåtgärder som vi använder nu eller inför senare."
+      },
+      {
+        "title": "Upplysning om AI-ursprung",
+        "text": "Tala om för lyssnarna att rösten är syntetisk överallt där de kan ta den för äkta. Det krävs enligt artikel 50 i EU:s AI-förordning (AI Act) och lagar i andra länder. Ta inte bort eller skada vattenstämplar, C2PA-innehållsuppgifter eller annan märkning om AI-ursprung."
+      },
+      {
+        "title": "Vad som händer efter en överträdelse",
+        "text": "Vi får ta bort rösten och inspelningarna, genast stänga av kontot utan att återbetala det som finns kvar, spara bevis och lämna dem till myndigheter när lagen kräver eller tillåter det."
+      },
+      {
+        "title": "Anmäl missbruk eller begär borttagning",
+        "text": "Om din röst har klonats utan ditt samtycke eller om en inspelning bryter mot reglerna kan du skriva till {abuseEmail}. Du behöver inget konto. Berätta vems röst det är, var du hittade inspelningen och hur vi når dig. Vi kan spärra en röst medan vi utreder anmälan."
+      }
     ]
   },
   "refund": {
     "metaTitle": "Återbetalningspolicy",
-    "metaDescription": "När du kan få pengarna tillbaka, hur du säger upp ett abonnemang och hur du ber om återbetalning.",
+    "metaDescription": "När pengar betalas tillbaka för tokens och abonnemang, när de inte gör det och hur ångerrätten fungerar i EU och Storbritannien.",
     "title": "Återbetalningspolicy",
     "sections": [
-      { "title": "När vi betalar tillbaka", "text": "Inom 14 dagar från betalningen, om dess tokens inte har använts. Det gäller både abonnemang och engångspaket. Dina rättigheter enligt lag gäller fortfarande." },
-      { "title": "Om en inspelning misslyckas", "text": "Dess tokens kommer automatiskt tillbaka till ditt konto, du behöver inte skriva till oss." },
-      { "title": "Så säger du upp ett abonnemang", "text": "Välj ”Hantera abonnemang” i kontomenyn och sedan ”Säg upp abonnemang”. Inga fler betalningar dras, och abonnemanget fungerar till slutet av den betalda perioden." },
-      { "title": "Så ber du om återbetalning", "text": "Skriv till support från ditt konto och ange betalningsdatum och den e-postadress du betalade med. Efter återbetalningen tas betalningens tokens bort, och ett återbetalat abonnemang upphör." }
+      {
+        "title": "När vi betalar tillbaka",
+        "text": "Inom 14 dagar från betalningen, om inga av dess tokens har använts. Det gäller både abonnemang och engångspaket."
+      },
+      {
+        "title": "Använda tokens återbetalas inte",
+        "text": "Varje generering kräver betald beräkningstid på grafikprocessorer, som inte går att få tillbaka. Därför återbetalas inte använda tokens, tecken och minuter, inte ens om du tar bort inspelningen eller inte använder den."
+      },
+      {
+        "title": "Ångerrätt i EU och Storbritannien",
+        "text": "Konsumenter i Europeiska unionen, Europeiska ekonomiska samarbetsområdet och Storbritannien har normalt 14 dagar på sig att utan motivering ångra ett avtal som ingåtts på internet. Före betalningen kryssar du i en ruta: du ber oss att leverera det digitala innehållet direkt och bekräftar att du förlorar ångerrätten så snart användningen börjar, det vill säga när du startar den första genereringen med de köpta tokens. Fram till dess kan du ångra köpet och få tillbaka alla pengar."
+      },
+      {
+        "title": "Abonnemang",
+        "text": "Du kan säga upp ett abonnemang när som helst: välj ”Hantera abonnemang” i kontomenyn och sedan ”Säg upp abonnemang”. Inga fler betalningar dras, och abonnemanget fungerar till slutet av den betalda perioden. Betalningen för en period som just har börjat återbetalas inom 14 dagar om inga av dess tokens har använts. Om några har använts återbetalas inte resten av perioden. Oanvända tokens följer inte med till nästa månad och byts inte mot pengar."
+      },
+      {
+        "title": "Vad som inte ger rätt till återbetalning",
+        "text": "Resultatet beror på röstprovet du lämnar. Mikrofonbrus, eko, en dålig inspelning, en likhet, betoning eller brytning som du inte gillar, eller ändrade planer efter att tokens har använts ger inte rätt till återbetalning. Du kan prova tjänsten med gratis tokens innan du betalar."
+      },
+      {
+        "title": "Om tjänsten inte fungerar",
+        "text": "Om en inspelning uteblir på grund av ett fel hos oss återförs dess tokens automatiskt till ditt konto. Om en färdig inspelning är skadad genom vårt fel kan du skriva till oss, så lämnar vi tillbaka dess tokens. Vi ersätter fel med tokens, inte med pengar, om inte lagen ger dig rätt till mer."
+      },
+      {
+        "title": "Avstängda konton",
+        "text": "Om ett konto stängs av för brott mot villkoren eller policyn för godtagbar användning återbetalas inte det som finns kvar, om inte tvingande lag säger något annat."
+      },
+      {
+        "title": "Så begär du återbetalning",
+        "text": "Skriv till support från ditt konto eller till {supportEmail} och ange betalningsdatum och den e-postadress du betalade med. Efter återbetalningen tas betalningens tokens bort, och ett återbetalat abonnemang upphör."
+      },
+      {
+        "title": "Bestridda betalningar",
+        "text": "Skriv till oss innan du bestrider en betalning hos banken: det går oftast snabbare. Om ett ärende öppnas lämnar vi uppgifter om beställningen, tidpunkten för ditt samtycke och hur tokens har använts till banken, och vi kan pausa kontot tills ärendet är avgjort."
+      },
+      {
+        "title": "Dina lagstadgade rättigheter",
+        "text": "Den här policyn begränsar inte de rättigheter som lagen ger konsumenter, inte heller dem som gäller när en digital tjänst inte fungerar som avtalat."
+      }
+    ]
+  },
+  "privacy": {
+    "metaTitle": "Integritetspolicy",
+    "metaDescription": "Vilka uppgifter tjänsten sparar, hur den behandlar röster som biometriska uppgifter, hur länge de sparas och hur du tar bort dem.",
+    "title": "Integritetspolicy",
+    "sections": [
+      {
+        "title": "Vem som ansvarar för uppgifterna",
+        "text": "{seller}, {address}. Frågor om dina uppgifter skickar du till {supportEmail}."
+      },
+      {
+        "title": "Vad vi lagrar",
+        "text": "Röstprov och deras namn, texterna du skriver in, färdiga inspelningar, saldo och köp av tokens samt tidpunkt och innehåll för dina samtycken. Om du loggar in med Google får vi också ditt namn, din e-postadress och kontots id. Om du loggar in med Telegram skickar Telegram ditt namn, kontots id, användarnamn och profilbild till oss. Av dem sparar vi bara namnet och kontots id. Om du skriver till support sparar vi ditt meddelande, din e-postadress och de bifogade bilderna. Om du berättar varför du tog bort webbläsartillägget sparar vi svaret och dess språk utan koppling till dig."
+      },
+      {
+        "title": "Varför och på vilken rättslig grund",
+        "text": "För att göra de inspelningar du ber om, sköta ditt konto och ta emot betalningar: det behövs för att fullgöra avtalet. För att behandla en röst och, där lagen kräver det, räkna besök: bara med ditt samtycke. För att skydda tjänsten och andra människor mot bedrägeri och missbruk: det är vårt berättigade intresse. För att spara betalningsunderlag: det kräver lagen. Vi säljer inga uppgifter och visar ingen reklam som bygger på dem."
+      },
+      {
+        "title": "Röst som biometriska data",
+        "text": "Ett röstprov och den digitala röstprofil (embedding) som beräknas från det kan vara biometriska uppgifter enligt GDPR och lagar i amerikanska delstater som Illinois, Texas och Washington. Vi behandlar dem bara med uttryckligt samtycke, som du ger genom att kryssa i rutan innan du lägger till en röst. Om det är någon annans röst intygar du att personen har samtyckt. Du kan när som helst återkalla samtycket genom att ta bort rösten. Vi säljer, hyr ut eller handlar inte med biometriska uppgifter."
+      },
+      {
+        "title": "Vad en röst används till",
+        "text": "Röstprov och embeddings används bara för att skapa din röstprofil, göra dina inspelningar och förhindra bedrägeri och missbruk. Vi tränar inga gemensamma modeller på dem och gör det inte utan ditt särskilda samtycke. Om du beställer träning av din egen röst tränas bara din personliga modell."
+      },
+      {
+        "title": "Vem som får uppgifterna",
+        "text": "Om du ger särskild tillåtelse skickas röstprovet och texten till en extern taltjänst. Utan den tillåtelsen görs inspelningarna på servrar som vi kontrollerar, varav några kan vara hyrda. Betalningar hanteras av en betaltjänst, och vi ser inga kortnummer. Företag som behandlar uppgifter för vår räkning: {subprocessors}. Om uppgifter lämnar Europeiska ekonomiska samarbetsområdet eller Storbritannien använder vi de skyddsåtgärder som lagen kräver, till exempel standardavtalsklausuler."
+      },
+      {
+        "title": "Hur länge uppgifter sparas",
+        "text": "Ett kontos uppgifter sparas tills du tar bort dem. En röst som sparats utan inloggning tas bort efter 30 dagar. Tekniska loggar sparas i högst {logDays} dagar. Om vi ber dig genomgå en röstkontroll (Voice Captcha) används dess inspelning bara för kontrollen och tas bort inom {voiceCheckDays} dagar. Betalningsunderlag sparas så länge skattelagen kräver."
+      },
+      {
+        "title": "Omedelbar borttagning av en röst",
+        "text": "Borttagningsknappen raderar rösten direkt, tillsammans med röstprovet, embeddingen och den personliga modellen. Redan gjorda inspelningar finns kvar tills du tar bort dem eller kontot. Säkerhetskopior kan innehålla borttagna uppgifter tills de ersätts av nyare."
+      },
+      {
+        "title": "Märkning om AI-ursprung",
+        "text": "Om en inspelning har en vattenstämpel eller C2PA-innehållsuppgifter visar de bara att den skapats av artificiell intelligens. De innehåller inget namn, ingen e-postadress och inget röstprov."
+      },
+      {
+        "title": "Statistik",
+        "text": "Vi räknar själva besök och användning av verktygen, utan tredjepartsräknare. För det använder vi en slumpmässig identifierare i din webbläsare, sidans adress, namnet på webbplatsen du kom från, din IP-adress och ditt land. När du är inloggad kopplas statistiken till ditt konto och din e-postadress. Där lagen kräver det räknar vi först efter ditt samtycke. Du kan ändra ditt val under “Inställningar för kakor” längst ner på sidan."
+      },
+      {
+        "title": "Kakor",
+        "text": "En kaka håller dig inloggad, och webbplatsen fungerar inte utan den. Det finns inga reklamkakor."
+      },
+      {
+        "title": "Dina rättigheter",
+        "text": "Du kan lyssna på och ladda ner dina uppgifter, ta bort valfri röst eller inspelning och ta bort hela kontot i kontoinställningarna. Du kan också be oss om en kopia av dina uppgifter, om rättelse eller begränsning av behandlingen, invända mot behandlingen eller återkalla ditt samtycke. Du behandlas inte sämre för det. Om du inte är nöjd med vårt svar kan du klaga hos dataskyddsmyndigheten i ditt land."
+      },
+      {
+        "title": "Ålder",
+        "text": "Tjänsten är för vuxna. Vi behandlar inte medvetet röster eller uppgifter från personer under 18 år och tar bort dem när vi får veta det."
+      }
     ]
   }
 }

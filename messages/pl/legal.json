@@ -1,42 +1,223 @@
 {
-  "privacy": {
-    "metaTitle": "Polityka prywatności",
-    "metaDescription": "Jakie dane przechowuje serwis klonowania głosu, kto je przetwarza, jak długo i jak je usunąć.",
-    "title": "Polityka prywatności",
-    "sections": [
-      { "title": "Co przechowujemy", "text": "Próbki głosu i ich nazwy, wpisane teksty, gotowe nagrania oraz saldo i zakupy tokenów. Jeśli logujesz się przez Google, otrzymujemy też Twoje imię i nazwisko, adres e-mail i identyfikator konta. Jeśli logujesz się przez Telegram, Telegram przekazuje nam Twoje imię i nazwisko, identyfikator konta, nazwę użytkownika i zdjęcie profilowe. Z tych danych przechowujemy tylko imię i nazwisko oraz identyfikator konta. Jeśli piszesz do pomocy, zapisujemy wiadomość, Twój adres e-mail i dołączone obrazy." },
-      { "title": "Po co", "text": "Aby wykonywać zamówione nagrania i Ci je pokazywać. Nie sprzedajemy danych, nie wyświetlamy opartych na nich reklam i nie uczymy modeli na Twoim głosie." },
-      { "title": "Głos jako dane biometryczne", "text": "W niektórych krajach próbka głosu jest uznawana za dane biometryczne. Przetwarzamy ją tylko za Twoją zgodą, udzielaną przy dodawaniu głosu, i tylko na potrzeby syntezy. Zgodę możesz wycofać, usuwając głos." },
-      { "title": "Serwisy partnerskie", "text": "Jeśli zezwolisz na to osobnym polem wyboru, próbka głosu i tekst są wysyłane do zewnętrznego serwisu mowy, który szybciej wykonuje nagranie. Bez tej zgody nie są wysyłane, a nagranie powstaje na serwerach, które kontrolujemy, z których część może być wynajmowana. Płatności obsługuje operator płatności, a my nie widzimy numerów kart." },
-      { "title": "Jak długo przechowujemy dane", "text": "Dane konta przechowujemy, dopóki ich nie usuniesz. Głos zapisany bez logowania jest usuwany po 30 dniach." },
-      { "title": "Statystyki", "text": "Sami zliczamy odwiedziny i korzystanie z narzędzi, bez zewnętrznych liczników. W tym celu używamy losowego identyfikatora w Twojej przeglądarce, adresu strony, nazwy witryny, z której przyszedłeś, Twojego adresu IP i kraju. Gdy jesteś zalogowany, statystyki są powiązane z Twoim kontem i adresem e-mail. Tam, gdzie wymaga tego prawo, zliczamy dopiero po Twojej zgodzie. Możesz zmienić wybór w „Ustawieniach cookie” na dole strony." },
-      { "title": "Pliki cookie", "text": "Jeden plik cookie utrzymuje zalogowanie i bez niego strona nie działa. Nie ma reklamowych plików cookie." },
-      { "title": "Twoje prawa", "text": "Możesz odsłuchać i pobrać swoje dane, usunąć dowolny głos lub nagranie oraz usunąć całe konto w ustawieniach konta. Pliki są usuwane natychmiast." }
-    ]
+  "legal": {
+    "updated": "Ostatnia aktualizacja: {date}"
   },
   "terms": {
     "metaTitle": "Regulamin",
-    "metaDescription": "Zasady serwisu klonowania głosu: czyj głos można klonować, co jest zabronione, prawa do nagrań, tokeny i zwroty.",
+    "metaDescription": "Zasady usługi klonowania głosu: prawa do głosu, oznaczanie AI, płatności, blokady, odpowiedzialność i spory.",
     "title": "Regulamin",
     "sections": [
-      { "title": "Kto może korzystać z serwisu", "text": "Osoby dorosłe, od 18 lat. Korzystając z serwisu, akceptujesz ten regulamin." },
-      { "title": "Czyj głos można klonować", "text": "Własny albo osoby, która wyraźnie się na to zgodziła. Odpowiadasz za posiadanie tej zgody i musisz móc ją wykazać." },
-      { "title": "Co jest zabronione", "text": "Oszukiwanie ludzi lub podszywanie się pod inną osobę, oszustwa, nękanie, fałszywe wypowiedzi w imieniu prawdziwych osób, omijanie identyfikacji głosowej i wszystko, czego zabrania prawo. Usuwamy takie nagrania, zamykamy konta i odpowiadamy na zgodne z prawem wnioski władz." },
-      { "title": "Prawa do nagrań", "text": "Nagrania należą do Ciebie w zakresie, na jaki pozwala prawo, i możesz ich używać komercyjnie. Odpowiadasz za tekst i za informowanie słuchaczy, że głos jest syntetyczny, tam gdzie jest to wymagane." },
-      { "title": "Tokeny i płatności", "text": "Tokeny są wydawane na znaki Twojego tekstu. Jeśli nagranie się nie uda, wracają automatycznie. Niewykorzystane pakiety można zwrócić w ciągu 14 dni od zakupu. Subskrypcja odnawia się automatycznie, dopóki jej nie anulujesz. Jej niewykorzystane tokeny nie przechodzą na następny miesiąc." },
-      { "title": "Jakość", "text": "Synteza i tłumaczenie są automatyczne i mogą zawierać błędy. Sprawdzaj nagrania przed publikacją. Serwis jest udostępniany w obecnym stanie, bez gwarancji nieprzerwanego działania." },
-      { "title": "Zmiany", "text": "Możemy zmienić ten regulamin, a nową wersję opublikujemy na tej stronie." }
+      {
+        "title": "Umowa",
+        "text": "Ten regulamin jest umową między Tobą a {seller}, {address} („my”), operatorem tej strony i rozszerzenia do przeglądarki AI Voice Cloning. Korzystając z usługi, dodając głos lub płacąc, akceptujesz ten regulamin wraz z zasadami dopuszczalnego użytkowania, zasadami zwrotów i polityką prywatności. Jeśli się nie zgadzasz, nie korzystaj z usługi."
+      },
+      {
+        "title": "Kto może korzystać z usługi",
+        "text": "Osoby pełnoletnie, które ukończyły 18 lat i mogą zgodnie z prawem zawierać umowy."
+      },
+      {
+        "title": "Twoje prawa do głosu",
+        "text": "Możesz klonować tylko własny głos albo głos osoby, która wyraźnie Ci na to pozwoliła. Dodając głos, za każdym razem zapewniasz, że masz to pozwolenie i prawo do korzystania z samego nagrania. Zachowaj dowód pozwolenia i pokaż go nam, jeśli poprosimy. Jeśli ta osoba wycofa pozwolenie, usuń głos."
+      },
+      {
+        "title": "Dopuszczalne użytkowanie",
+        "text": "Zasady dopuszczalnego użytkowania są częścią tego regulaminu. Zabraniają między innymi klonowania celebrytów, polityków i kogokolwiek innego bez zgody, wprowadzania ludzi w błąd oraz obchodzenia weryfikacji głosu i filtrów."
+      },
+      {
+        "title": "Informuj, że głos pochodzi z AI",
+        "text": "Nagrania tworzy sztuczna inteligencja. Jeśli publikujesz lub wysyłasz nagranie, które można wziąć za wypowiedź prawdziwej osoby, musisz wyraźnie zaznaczyć, że wygenerowała je AI. Wymagają tego art. 50 unijnego aktu o sztucznej inteligencji (AI Act) i podobne przepisy. Jeśli nagranie zawiera znak wodny, poświadczenia treści C2PA lub inne oznaczenie pochodzenia z AI, nie wolno go usuwać, ukrywać ani uszkadzać."
+      },
+      {
+        "title": "Prawa do nagrań",
+        "text": "Nagrania należą do Ciebie w zakresie, w jakim pozwala na to prawo, i możesz używać ich komercyjnie. Odpowiadasz za tekst, za głos i za sposób wykorzystania wyniku."
+      },
+      {
+        "title": "Tokeny i płatności",
+        "text": "Tokeny są wydawane na znaki Twojego tekstu. Jeśli nagranie się nie uda, wracają automatycznie. Subskrypcja odnawia się automatycznie, dopóki jej nie anulujesz, a jej niewykorzystane tokeny nie przechodzą na następny miesiąc. Zasady zwrotów określają, kiedy można odzyskać pieniądze."
+      },
+      {
+        "title": "Blokada bez zwrotu pieniędzy",
+        "text": "Jeśli mamy uzasadnione podstawy sądzić, że naruszasz ten regulamin lub zasady dopuszczalnego użytkowania, albo wymaga tego prawo, możemy natychmiast i bez ostrzeżenia zablokować konto oraz usunąć głosy i nagrania. Niewykorzystane tokeny i reszta opłaconego okresu nie podlegają wtedy zwrotowi, chyba że bezwzględnie obowiązujące przepisy stanowią inaczej. Jeśli uważasz, że to pomyłka, napisz na {supportEmail}, a ponownie rozpatrzymy decyzję."
+      },
+      {
+        "title": "Pokrycie roszczeń",
+        "text": "Jeśli ktoś wystąpi wobec nas z roszczeniem z powodu Twoich próbek głosu, tekstów lub nagrań albo naruszenia przez Ciebie tego regulaminu, pokryjesz nasze straty, w tym uzasadnione koszty prawne. Konsumenci odpowiadają tylko za własną winę i tylko w zakresie dozwolonym przez prawo ich kraju."
+      },
+      {
+        "title": "Jakość",
+        "text": "Synteza i tłumaczenie są automatyczne i mogą zawierać błędy. Sprawdzaj nagrania przed publikacją. Usługa jest świadczona w takim stanie, w jakim jest, bez gwarancji nieprzerwanego działania ani określonego podobieństwa do oryginalnego głosu."
+      },
+      {
+        "title": "Granice naszej odpowiedzialności",
+        "text": "W zakresie dozwolonym przez prawo nie odpowiadamy za szkody pośrednie, utracone korzyści ani utratę danych, ani za to, jak Ty lub inni wykorzystujecie nagrania. Nasza łączna odpowiedzialność jest ograniczona do kwoty zapłaconej nam w ciągu 12 miesięcy przed zdarzeniem. Nic w tym regulaminie nie ogranicza odpowiedzialności za winę umyślną, rażące niedbalstwo, śmierć lub uszczerbek na zdrowiu ani praw konsumentów, których nie można ograniczyć umową."
+      },
+      {
+        "title": "Prawo i spory",
+        "text": "Do tego regulaminu stosuje się następujące prawo: {law}. Konsumentów chronią ponadto bezwzględnie obowiązujące przepisy kraju, w którym mieszkają, i mogą oni zwrócić się do tamtejszego sądu. Najpierw napisz do nas: większość spraw da się rozwiązać bez sporu."
+      },
+      {
+        "title": "Zmiany i języki",
+        "text": "Możemy zmienić ten regulamin i opublikujemy nową wersję z datą na tej stronie. Dokonanych już płatności dotyczy wersja obowiązująca w chwili zapłaty. Regulamin przetłumaczono dla wygody. Jeśli tłumaczenie różni się od wersji angielskiej, obowiązuje angielska, chyba że prawo Twojego kraju stanowi inaczej."
+      },
+      {
+        "title": "Kontakt",
+        "text": "Pytania o usługę: {supportEmail}. Zgłoszenia nadużyć i prośby o usunięcie głosu: {abuseEmail}."
+      }
+    ]
+  },
+  "acceptableUse": {
+    "metaTitle": "Zasady dopuszczalnego użytkowania",
+    "metaDescription": "Czyich głosów nie wolno klonować, do czego nie wolno używać nagrań oraz jak zgłosić nadużycie lub poprosić o usunięcie.",
+    "title": "Zasady dopuszczalnego użytkowania",
+    "sections": [
+      {
+        "title": "Najpierw zgoda",
+        "text": "Klonuj tylko własny głos albo głos osoby, która wyraźnie się na to zgodziła i wie, do czego zostanie użyty. Nagranie znalezione w internecie, publiczne wystąpienie, przyjaźń czy pokrewieństwo nie są zgodą."
+      },
+      {
+        "title": "Głosy, których nie wolno klonować bez zgody",
+        "text": "Dotyczy to wszystkich, a w szczególności:",
+        "items": [
+          "celebrytów, aktorów, piosenkarzy, blogerów i innych osób publicznych",
+          "polityków, kandydatów i urzędników",
+          "osób prywatnych, w tym krewnych, współpracowników i osób zmarłych",
+          "dzieci, których głosów nie wolno klonować w ogóle"
+        ]
+      },
+      {
+        "title": "Do czego nie wolno używać nagrań",
+        "text": "Zabrania się używania usługi do:",
+        "items": [
+          "oszustw, wymuszeń, fałszywych telefonów i próśb o pieniądze",
+          "podszywania się pod inną osobę lub składania oświadczeń w jej imieniu",
+          "dezinformacji politycznej i ingerowania w wybory",
+          "treści seksualnych, nękania, gróźb i podżegania do nienawiści",
+          "obchodzenia identyfikacji głosowej w bankach i innych usługach",
+          "wszystkiego innego, co narusza prawo lub prawa innych osób"
+        ]
+      },
+      {
+        "title": "Obchodzenie zabezpieczeń",
+        "text": "Nie wolno oszukiwać ani obchodzić weryfikacji głosu (Voice Captcha), filtrów treści, limitów ani blokad, na przykład przez odtwarzanie cudzego lub syntetycznego głosu, modyfikowanie plików czy zakładanie nowych kont. Dotyczy to każdego zabezpieczenia, które stosujemy teraz lub wprowadzimy później."
+      },
+      {
+        "title": "Informowanie o pochodzeniu z AI",
+        "text": "Informuj słuchaczy, że głos jest syntetyczny, wszędzie tam, gdzie mogą wziąć go za prawdziwy. Wymagają tego art. 50 unijnego aktu o sztucznej inteligencji (AI Act) i przepisy innych krajów. Nie usuwaj ani nie uszkadzaj znaków wodnych, poświadczeń treści C2PA ani innych oznaczeń pochodzenia z AI."
+      },
+      {
+        "title": "Co się dzieje po naruszeniu",
+        "text": "Możemy usunąć głos i nagrania, natychmiast zablokować konto bez zwrotu tego, co na nim zostało, zachować dowody i przekazać je władzom, gdy prawo tego wymaga lub na to pozwala."
+      },
+      {
+        "title": "Zgłoszenie nadużycia lub prośba o usunięcie",
+        "text": "Jeśli Twój głos sklonowano bez Twojej zgody albo nagranie narusza te zasady, napisz na {abuseEmail}. Nie potrzebujesz konta. Podaj, czyj to głos, gdzie trafiłeś lub trafiłaś na nagranie i jak się z Tobą skontaktować. Na czas sprawdzania zgłoszenia możemy zablokować głos."
+      }
     ]
   },
   "refund": {
     "metaTitle": "Zasady zwrotów",
-    "metaDescription": "Kiedy możesz odzyskać pieniądze, jak anulować subskrypcję i jak poprosić o zwrot.",
+    "metaDescription": "Kiedy zwracamy pieniądze za tokeny i subskrypcje, kiedy nie, oraz jak działa prawo odstąpienia od umowy w UE i Wielkiej Brytanii.",
     "title": "Zasady zwrotów",
     "sections": [
-      { "title": "Kiedy zwracamy pieniądze", "text": "W ciągu 14 dni od płatności, jeśli jej tokeny nie zostały użyte. Dotyczy to subskrypcji i pakietów jednorazowych. Prawa, które daje Ci ustawa, pozostają w mocy." },
-      { "title": "Jeśli nagranie się nie uda", "text": "Jego tokeny wracają na konto automatycznie, nie musisz do nas pisać." },
-      { "title": "Jak anulować subskrypcję", "text": "W menu konta wybierz „Zarządzaj subskrypcją”, a potem „Anuluj subskrypcję”. Nie pobierzemy kolejnych płatności, a subskrypcja będzie działać do końca opłaconego okresu." },
-      { "title": "Jak poprosić o zwrot", "text": "Napisz do pomocy ze swojego konta i podaj datę płatności oraz użyty przy niej adres e-mail. Po zwrocie tokeny z tej płatności są usuwane, a zwrócona subskrypcja się kończy." }
+      {
+        "title": "Kiedy zwracamy pieniądze",
+        "text": "W ciągu 14 dni od płatności, jeśli żaden z jej tokenów nie został wykorzystany. Dotyczy to subskrypcji i jednorazowych pakietów."
+      },
+      {
+        "title": "Wykorzystane tokeny nie podlegają zwrotowi",
+        "text": "Każde generowanie zużywa opłacony czas obliczeń na procesorach graficznych, którego nie da się odzyskać. Dlatego wykorzystane tokeny, znaki i minuty nie podlegają zwrotowi, nawet jeśli usuniesz nagranie lub go nie użyjesz."
+      },
+      {
+        "title": "Prawo odstąpienia od umowy w UE i Wielkiej Brytanii",
+        "text": "Konsumenci w Unii Europejskiej, Europejskim Obszarze Gospodarczym i Wielkiej Brytanii mają zwykle 14 dni na odstąpienie bez podania przyczyny od umowy zawartej przez internet. Przed zapłatą zaznaczasz pole: prosisz o natychmiastowe dostarczenie treści cyfrowych i przyjmujesz do wiadomości, że tracisz prawo odstąpienia z chwilą rozpoczęcia korzystania z nich, czyli gdy uruchomisz pierwsze generowanie za kupione tokeny. Do tego momentu możesz odstąpić od umowy i odzyskać wszystkie pieniądze."
+      },
+      {
+        "title": "Subskrypcje",
+        "text": "Subskrypcję możesz anulować w każdej chwili: wybierz „Zarządzaj subskrypcją” w menu konta, a potem „Anuluj subskrypcję”. Nie pobierzemy kolejnych płatności, a subskrypcja działa do końca opłaconego okresu. Płatność za okres, który dopiero się zaczął, zwracamy w ciągu 14 dni, jeśli żaden z jego tokenów nie został wykorzystany. Jeśli któreś wykorzystano, reszta okresu nie podlega zwrotowi. Niewykorzystane tokeny nie przechodzą na następny miesiąc i nie są wymieniane na pieniądze."
+      },
+      {
+        "title": "Co nie jest powodem do zwrotu",
+        "text": "Wynik zależy od dostarczonej próbki. Szum mikrofonu, pogłos, słabe nagranie, podobieństwo, intonacja lub akcent, które Ci nie odpowiadają, ani zmiana planów po wykorzystaniu tokenów nie są powodem do zwrotu. Przed zapłatą możesz wypróbować usługę na darmowych tokenach."
+      },
+      {
+        "title": "Jeśli usługa zawiedzie",
+        "text": "Jeśli nagranie nie powstanie z powodu awarii po naszej stronie, jego tokeny automatycznie wrócą na konto. Jeśli gotowe nagranie jest uszkodzone z naszej winy, napisz do nas, a zwrócimy jego tokeny. Awarie rekompensujemy tokenami, a nie pieniędzmi, chyba że prawo daje Ci więcej."
+      },
+      {
+        "title": "Zablokowane konta",
+        "text": "Jeśli konto zostało zablokowane za naruszenie regulaminu lub zasad dopuszczalnego użytkowania, to, co na nim zostało, nie podlega zwrotowi, chyba że bezwzględnie obowiązujące przepisy stanowią inaczej."
+      },
+      {
+        "title": "Jak poprosić o zwrot",
+        "text": "Napisz do pomocy ze swojego konta lub na {supportEmail} i podaj datę płatności oraz użyty przy niej adres e-mail. Po zwrocie tokeny z tej płatności są usuwane, a zwrócona subskrypcja się kończy."
+      },
+      {
+        "title": "Sporne płatności",
+        "text": "Zanim zakwestionujesz płatność w banku, napisz do nas: zwykle tak jest szybciej. Jeśli dojdzie do sporu, przekazujemy bankowi dane zamówienia, czas wyrażenia przez Ciebie zgody i zapis wykorzystania tokenów oraz możemy zawiesić konto do czasu wyjaśnienia."
+      },
+      {
+        "title": "Twoje prawa ustawowe",
+        "text": "Te zasady nie ograniczają praw, które ustawa daje konsumentom, także tych, które przysługują, gdy usługa cyfrowa nie działa zgodnie z umową."
+      }
+    ]
+  },
+  "privacy": {
+    "metaTitle": "Polityka prywatności",
+    "metaDescription": "Jakie dane przechowuje usługa, jak traktuje głos jako dane biometryczne, jak długo przechowuje dane i jak je usunąć.",
+    "title": "Polityka prywatności",
+    "sections": [
+      {
+        "title": "Kto odpowiada za dane",
+        "text": "{seller}, {address}. W sprawach dotyczących Twoich danych pisz na {supportEmail}."
+      },
+      {
+        "title": "Co przechowujemy",
+        "text": "Próbki głosu i ich nazwy, wpisywane przez Ciebie teksty, gotowe nagrania, saldo i zakupy tokenów oraz czas i treść Twoich zgód. Jeśli logujesz się przez Google, otrzymujemy też Twoje imię i nazwisko, adres e-mail i identyfikator konta. Jeśli logujesz się przez Telegram, przesyła nam on Twoje imię i nazwisko, identyfikator konta, nazwę użytkownika i zdjęcie profilowe. Z tego przechowujemy tylko imię i nazwisko oraz identyfikator konta. Jeśli piszesz do pomocy, przechowujemy wiadomość, adres e-mail i załączone obrazy. Jeśli powiesz nam, dlaczego usunięto rozszerzenie, przechowujemy odpowiedź i jej język bez powiązania z Tobą."
+      },
+      {
+        "title": "Po co i na jakiej podstawie prawnej",
+        "text": "Aby tworzyć zamówione nagrania, prowadzić konto i przyjmować płatności: to niezbędne do wykonania umowy. Aby przetwarzać głos i, tam gdzie wymaga tego prawo, liczyć odwiedziny: tylko za Twoją zgodą. Aby chronić usługę i innych ludzi przed oszustwami i nadużyciami: to nasz prawnie uzasadniony interes. Aby przechowywać dokumenty płatności: wymaga tego prawo. Nie sprzedajemy danych i nie wyświetlamy opartych na nich reklam."
+      },
+      {
+        "title": "Głos jako dane biometryczne",
+        "text": "Próbka głosu i obliczony z niej cyfrowy profil głosu (embedding) mogą być danymi biometrycznymi w rozumieniu RODO i prawa stanów USA, takich jak Illinois, Teksas i Waszyngton. Przetwarzamy je tylko za wyraźną zgodą, której udzielasz, zaznaczając pole przed dodaniem głosu. Jeśli to głos innej osoby, potwierdzasz, że wyraziła ona zgodę. Zgodę możesz wycofać w każdej chwili, usuwając głos. Nie sprzedajemy danych biometrycznych, nie wynajmujemy ich ani nimi nie handlujemy."
+      },
+      {
+        "title": "Do czego służy głos",
+        "text": "Próbki i embeddingi służą wyłącznie do tworzenia Twojego profilu głosu, wykonywania Twoich nagrań oraz zapobiegania oszustwom i nadużyciom. Nie trenujemy na nich wspólnych modeli i nie będziemy tego robić bez Twojej osobnej zgody. Jeśli zamówisz trenowanie własnego głosu, trenowany jest tylko Twój osobisty model."
+      },
+      {
+        "title": "Kto otrzymuje dane",
+        "text": "Jeśli osobno na to pozwolisz, próbka głosu i tekst są wysyłane do zewnętrznej usługi mowy. Bez tego pozwolenia nagrania powstają na serwerach, które kontrolujemy, a część z nich może być wynajęta. Płatności obsługuje dostawca płatności i nie widzimy numerów kart. Firmy przetwarzające dane w naszym imieniu: {subprocessors}. Jeśli dane opuszczają Europejski Obszar Gospodarczy lub Wielką Brytanię, stosujemy zabezpieczenia wymagane przez prawo, na przykład standardowe klauzule umowne."
+      },
+      {
+        "title": "Jak długo przechowujemy dane",
+        "text": "Dane konta przechowujemy, dopóki ich nie usuniesz. Głos zapisany bez logowania jest usuwany po 30 dniach. Dzienniki techniczne przechowujemy maksymalnie {logDays} dni. Jeśli poprosimy Cię o weryfikację głosu (Voice Captcha), jej nagranie służy tylko do tej weryfikacji i jest usuwane w ciągu {voiceCheckDays} dni. Dokumenty płatności przechowujemy tak długo, jak wymaga prawo podatkowe."
+      },
+      {
+        "title": "Natychmiastowe usunięcie głosu",
+        "text": "Przycisk usuwania od razu kasuje głos wraz z próbką, embeddingiem i osobistym modelem. Gotowe nagrania pozostają, dopóki nie usuniesz ich lub konta. Kopie zapasowe mogą zawierać usunięte dane, dopóki nie zastąpią ich nowsze."
+      },
+      {
+        "title": "Oznaczenia pochodzenia z AI",
+        "text": "Jeśli nagranie zawiera znak wodny lub poświadczenia treści C2PA, pokazują one tylko, że stworzyła je sztuczna inteligencja. Nie zawierają imienia i nazwiska, adresu e-mail ani próbki głosu."
+      },
+      {
+        "title": "Statystyki",
+        "text": "Sami zliczamy odwiedziny i korzystanie z narzędzi, bez zewnętrznych liczników. W tym celu używamy losowego identyfikatora w Twojej przeglądarce, adresu strony, nazwy witryny, z której przyszedłeś, Twojego adresu IP i kraju. Gdy jesteś zalogowany, statystyki są powiązane z Twoim kontem i adresem e-mail. Tam, gdzie wymaga tego prawo, zliczamy dopiero po Twojej zgodzie. Możesz zmienić wybór w „Ustawieniach cookie” na dole strony."
+      },
+      {
+        "title": "Pliki cookie",
+        "text": "Jeden plik cookie utrzymuje zalogowanie i bez niego strona nie działa. Nie ma reklamowych plików cookie."
+      },
+      {
+        "title": "Twoje prawa",
+        "text": "Możesz odsłuchać i pobrać swoje dane, usunąć dowolny głos lub nagranie, a w ustawieniach konta usunąć całe konto. Możesz też poprosić nas o kopię danych, ich sprostowanie lub ograniczenie przetwarzania, sprzeciwić się przetwarzaniu albo wycofać zgodę. Nie potraktujemy Cię z tego powodu gorzej. Jeśli nasza odpowiedź Cię nie zadowala, możesz złożyć skargę do organu ochrony danych w swoim kraju."
+      },
+      {
+        "title": "Wiek",
+        "text": "Usługa jest przeznaczona dla dorosłych. Nie przetwarzamy świadomie głosów ani danych osób poniżej 18 lat i usuwamy je, gdy się o nich dowiemy."
+      }
     ]
   }
 }

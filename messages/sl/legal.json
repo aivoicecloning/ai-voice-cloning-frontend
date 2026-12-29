@@ -1,0 +1,223 @@
+{
+  "legal": {
+    "updated": "Zadnja posodobitev: {date}"
+  },
+  "terms": {
+    "metaTitle": "Pogoji uporabe",
+    "metaDescription": "Pravila storitve za kloniranje glasu: pravice do glasu, razkritje umetne inteligence, plačilo, blokada, odgovornost in spori.",
+    "title": "Pogoji uporabe",
+    "sections": [
+      {
+        "title": "Pogodba",
+        "text": "Ti pogoji so pogodba med vami in ponudnikom {seller}, {address} (»mi«), ki upravlja to spletno mesto in razširitev za brskalnik AI Voice Cloning. Z uporabo storitve, dodajanjem glasu ali plačilom sprejmete te pogoje skupaj s pravili sprejemljive uporabe, pravili o vračilu denarja in pravilnikom o zasebnosti. Če se ne strinjate, storitve ne uporabljajte."
+      },
+      {
+        "title": "Kdo lahko uporablja storitev",
+        "text": "Polnoletne osebe od 18. leta, ki lahko po zakonu sklenejo pogodbo."
+      },
+      {
+        "title": "Vaše pravice do glasu",
+        "text": "Klonirati smete le svoj glas ali glas osebe, ki vam je za to dala izrecno dovoljenje. Vsakič, ko dodate glas, jamčite, da imate to dovoljenje in pravico uporabljati sam posnetek. Dokazilo o dovoljenju shranite in nam ga na zahtevo pokažite. Če oseba dovoljenje prekliče, glas izbrišite."
+      },
+      {
+        "title": "Sprejemljiva uporaba",
+        "text": "Pravila sprejemljive uporabe so del teh pogojev. Med drugim prepovedujejo kloniranje slavnih oseb, politikov ali kogar koli drugega brez privolitve, zavajanje ljudi ter izogibanje preverjanju glasu in filtrom."
+      },
+      {
+        "title": "Navedba, da je glas ustvarila umetna inteligenca",
+        "text": "Posnetke ustvarja umetna inteligenca. Če objavite ali pošljete posnetek, ki bi ga kdo lahko imel za govor resnične osebe, morate jasno navesti, da ga je ustvarila umetna inteligenca, kot zahtevajo 50. člen Akta EU o umetni inteligenci (AI Act) in podobni zakoni. Če ima posnetek vodni žig, podatke o izvoru vsebine C2PA ali drugo oznako izvora iz umetne inteligence, je ne smete odstraniti, skriti ali poškodovati."
+      },
+      {
+        "title": "Pravice do posnetkov",
+        "text": "Posnetki so vaši v obsegu, ki ga dovoljuje zakon, in smete jih uporabljati tudi komercialno. Odgovorni ste za besedilo, za glas in za to, kako uporabite rezultat."
+      },
+      {
+        "title": "Žetoni in plačilo",
+        "text": "Žetoni se porabljajo za znake vašega besedila. Če posnetek ne uspe, se samodejno vrnejo. Naročnina se samodejno obnavlja, dokler je ne prekličete, njeni neporabljeni žetoni pa se ne prenesejo v naslednji mesec. Kdaj je denar mogoče vrniti, določajo pravila o vračilu denarja."
+      },
+      {
+        "title": "Blokada brez vračila denarja",
+        "text": "Če utemeljeno menimo, da ste kršili te pogoje ali pravila sprejemljive uporabe, ali če to zahteva zakon, lahko takoj in brez opozorila blokiramo vaš račun ter izbrišemo glasove in posnetke. Neporabljeni žetoni in preostanek plačanega obdobja se v tem primeru ne povrnejo, razen če prisilni predpisi določajo drugače. Če menite, da gre za napako, pišite na {supportEmail} in odločitev bomo znova preučili."
+      },
+      {
+        "title": "Povračilo zaradi zahtevkov",
+        "text": "Če nam kdo postavi zahtevek zaradi vaših vzorcev glasu, besedil ali posnetkov ali zato, ker ste kršili te pogoje, nam povrnete škodo, vključno z razumnimi pravnimi stroški. Potrošniki odgovarjajo le za lastno krivdo in le v obsegu, ki ga dovoljuje pravo njihove države."
+      },
+      {
+        "title": "Kakovost",
+        "text": "Ustvarjanje govora in prevajanje potekata samodejno in lahko vsebujeta napake. Posnetke pred objavo preverite. Storitev je na voljo takšna, kakršna je, brez jamstva neprekinjenega delovanja ali določene podobnosti z izvirnim glasom."
+      },
+      {
+        "title": "Meje naše odgovornosti",
+        "text": "V obsegu, ki ga dovoljuje zakon, ne odgovarjamo za posredno škodo, izgubljeni dobiček ali izgubljene podatke niti za to, kako vi ali drugi uporabljate posnetke. Naša skupna odgovornost je omejena na znesek, ki ste nam ga plačali v 12 mesecih pred dogodkom. Nič v teh pogojih ne omejuje odgovornosti za naklep, hudo malomarnost, smrt ali telesno poškodbo niti pravic potrošnikov, ki jih s pogodbo ni mogoče omejiti."
+      },
+      {
+        "title": "Pravo in spori",
+        "text": "Za te pogoje velja naslednje pravo: {law}. Potrošniki poleg tega ohranijo varstvo prisilnih predpisov države, v kateri živijo, in se lahko obrnejo na tamkajšnja sodišča. Najprej pišite nam: večina zadev se reši brez spora."
+      },
+      {
+        "title": "Spremembe in jeziki",
+        "text": "Te pogoje lahko spremenimo, novo različico z datumom pa bomo objavili na tej strani. Za že opravljena plačila velja različica, ki je veljala ob plačilu. Pogoji so prevedeni za lažje branje. Če se prevod razlikuje od angleške različice, velja angleška, razen če pravo vaše države določa drugače."
+      },
+      {
+        "title": "Stik",
+        "text": "Vprašanja o storitvi: {supportEmail}. Prijave zlorab in zahteve za odstranitev glasu: {abuseEmail}."
+      }
+    ]
+  },
+  "acceptableUse": {
+    "metaTitle": "Pravila sprejemljive uporabe",
+    "metaDescription": "Čigavega glasu ni dovoljeno klonirati, za kaj posnetkov ni dovoljeno uporabljati ter kako prijaviti zlorabo ali zahtevati odstranitev.",
+    "title": "Pravila sprejemljive uporabe",
+    "sections": [
+      {
+        "title": "Najprej privolitev",
+        "text": "Klonirajte le svoj glas ali glas osebe, ki je v to izrecno privolila in ve, čemu bo služil. Posnetek z interneta, javni govor, prijateljstvo ali sorodstvo niso privolitev."
+      },
+      {
+        "title": "Glasovi, ki jih brez privolitve ni dovoljeno klonirati",
+        "text": "To velja za vse, še posebej pa za:",
+        "items": [
+          "slavne osebe, igralce, pevce, blogerje in druge znane ljudi",
+          "politike, kandidate in uradne osebe",
+          "zasebne osebe, vključno s sorodniki, sodelavci in pokojnimi",
+          "otroke, katerih glasu ni dovoljeno klonirati v nobenem primeru"
+        ]
+      },
+      {
+        "title": "Za kaj posnetkov ni dovoljeno uporabljati",
+        "text": "Storitev je prepovedano uporabljati za:",
+        "items": [
+          "goljufije, izsiljevanje, lažne klice in zahteve za denar",
+          "izdajanje za drugo osebo ali izjave v njenem imenu",
+          "politične dezinformacije in vmešavanje v volitve",
+          "spolne vsebine, nadlegovanje, grožnje in spodbujanje sovraštva",
+          "izogibanje glasovni identifikaciji v bankah in drugih storitvah",
+          "karkoli drugega, kar krši zakon ali pravice drugih"
+        ]
+      },
+      {
+        "title": "Izogibanje zaščiti",
+        "text": "Preverjanja glasu (Voice Captcha), filtrov vsebine, omejitev ali blokad ne smete preslepiti ali obiti, na primer s predvajanjem tujega ali sintetičnega glasu, spreminjanjem datotek ali odpiranjem novih računov. To velja za vsako zaščito, ki jo uporabljamo zdaj ali jo bomo uvedli pozneje."
+      },
+      {
+        "title": "Razkritje izvora iz umetne inteligence",
+        "text": "Povejte poslušalcem, da je glas sintetičen, povsod, kjer bi ga lahko imeli za resničnega. To zahtevajo 50. člen Akta EU o umetni inteligenci (AI Act) in zakoni drugih držav. Ne odstranjujte in ne poškodujte vodnih žigov, podatkov o izvoru vsebine C2PA ali drugih oznak izvora iz umetne inteligence."
+      },
+      {
+        "title": "Kaj sledi kršitvi",
+        "text": "Lahko izbrišemo glas in posnetke, takoj blokiramo račun brez povračila njegovega stanja, shranimo dokaze in jih predamo organom, kadar zakon to zahteva ali dovoljuje."
+      },
+      {
+        "title": "Prijavite zlorabo ali zahtevajte odstranitev",
+        "text": "Če je bil vaš glas kloniran brez vaše privolitve ali posnetek krši ta pravila, pišite na {abuseEmail}. Računa ne potrebujete. Povejte nam, čigav je glas, kje ste naleteli na posnetek in kako lahko stopimo v stik z vami. Med obravnavo prijave lahko glas blokiramo."
+      }
+    ]
+  },
+  "refund": {
+    "metaTitle": "Pravila o vračilu denarja",
+    "metaDescription": "Kdaj se vrne denar za žetone in naročnine, kdaj ne ter kako deluje pravica do odstopa v EU in Združenem kraljestvu.",
+    "title": "Pravila o vračilu denarja",
+    "sections": [
+      {
+        "title": "Kdaj vrnemo denar",
+        "text": "V 14 dneh po plačilu, če ni bil porabljen noben njegov žeton. To velja za naročnine in enkratne pakete."
+      },
+      {
+        "title": "Porabljeni žetoni se ne povrnejo",
+        "text": "Vsako ustvarjanje posnetka porabi plačan računski čas grafičnih procesorjev, ki ga ni mogoče dobiti nazaj. Zato se porabljeni žetoni, znaki in minute ne povrnejo, tudi če posnetek izbrišete ali ga ne uporabite."
+      },
+      {
+        "title": "Pravica do odstopa v EU in Združenem kraljestvu",
+        "text": "Potrošniki v Evropski uniji, Evropskem gospodarskem prostoru in Združenem kraljestvu imajo običajno 14 dni, da brez navedbe razloga odstopijo od pogodbe, sklenjene prek spleta. Pred plačilom označite potrditveno polje: zahtevate, da digitalno vsebino zagotovimo takoj, in potrjujete, da pravico do odstopa izgubite, ko se začne njena uporaba, torej ko zaženete prvo ustvarjanje s kupljenimi žetoni. Do takrat lahko odstopite in dobite nazaj ves denar."
+      },
+      {
+        "title": "Naročnine",
+        "text": "Naročnino lahko prekličete kadar koli: v meniju računa izberite »Manage subscription« in nato »Cancel subscription«. Novih bremenitev ne bo, naročnina pa deluje do konca plačanega obdobja. Plačilo za pravkar začeto obdobje vrnemo v 14 dneh, če ni bil porabljen noben njegov žeton. Če so bili nekateri porabljeni, se preostanek obdobja ne povrne. Neporabljeni žetoni se ne prenesejo v naslednji mesec in se ne zamenjajo za denar."
+      },
+      {
+        "title": "Kaj ni razlog za vračilo denarja",
+        "text": "Rezultat je odvisen od vzorca, ki ga daste. Šum mikrofona, odmev, slab posnetek, podobnost, intonacija ali naglas, ki vam niso všeč, ali sprememba načrtov po porabi žetonov niso razlog za vračilo denarja. Pred plačilom lahko storitev preizkusite z brezplačnimi žetoni."
+      },
+      {
+        "title": "Če storitev odpove",
+        "text": "Če posnetek ne nastane zaradi okvare na naši strani, se njegovi žetoni samodejno vrnejo na vaš račun. Če je končan posnetek poškodovan po naši krivdi, nam pišite in vrnili bomo njegove žetone. Okvare nadomestimo z žetoni, ne z denarjem, razen če vam zakon daje pravico do več."
+      },
+      {
+        "title": "Blokirani računi",
+        "text": "Če je račun blokiran zaradi kršitve pogojev ali pravil sprejemljive uporabe, se njegovo stanje ne povrne, razen če prisilni predpisi določajo drugače."
+      },
+      {
+        "title": "Kako zahtevati vračilo denarja",
+        "text": "Pišite podpori iz svojega računa ali na {supportEmail} ter navedite datum plačila in e-poštni naslov, s katerim ste plačali. Po vračilu se žetoni iz tega plačila odstranijo, vrnjena naročnina pa se konča."
+      },
+      {
+        "title": "Izpodbijanje plačil",
+        "text": "Preden plačilo izpodbijate pri banki, pišite nam: običajno je to hitreje. Če se spor začne, banki predamo podatke o naročilu, čas vaše privolitve in evidenco porabe žetonov ter lahko račun do rešitve začasno ustavimo."
+      },
+      {
+        "title": "Vaše zakonske pravice",
+        "text": "Ta pravila ne omejujejo pravic, ki jih zakon daje potrošnikom, vključno s tistimi, ki veljajo, kadar digitalna storitev ne deluje, kot je bilo dogovorjeno."
+      }
+    ]
+  },
+  "privacy": {
+    "metaTitle": "Pravilnik o zasebnosti",
+    "metaDescription": "Katere podatke storitev hrani, kako ravna z glasom kot biometričnim podatkom, kako dolgo jih hrani in kako jih izbrisati.",
+    "title": "Pravilnik o zasebnosti",
+    "sections": [
+      {
+        "title": "Kdo je odgovoren za podatke",
+        "text": "{seller}, {address}. Z vprašanji o svojih podatkih pišite na {supportEmail}."
+      },
+      {
+        "title": "Kaj hranimo",
+        "text": "Vzorce glasu in njihova imena, besedila, ki jih vnesete, končane posnetke, stanje in nakupe žetonov ter čas in vsebino vaših privolitev. Če se prijavite z Googlom, prejmemo tudi vaše ime, e-poštni naslov in identifikator računa. Če se prijavite s Telegramom, nam ta pošlje vaše ime, identifikator računa, uporabniško ime in profilno fotografijo. Od tega hranimo le ime in identifikator računa. Če pišete podpori, hranimo vaše sporočilo, e-poštni naslov in priložene slike. Če nam poveste, zakaj ste odstranili razširitev za brskalnik, hranimo odgovor in njegov jezik, ne da bi ju povezali z vami."
+      },
+      {
+        "title": "Zakaj in na kateri pravni podlagi",
+        "text": "Da ustvarjamo posnetke, ki jih želite, vodimo vaš račun in sprejemamo plačila: to je potrebno za izvajanje pogodbe. Da obdelujemo glas in tam, kjer to zahteva zakon, štejemo obiske: le z vašo privolitvijo. Da varujemo storitev in druge ljudi pred goljufijami in zlorabami: to je naš zakoniti interes. Da hranimo podatke o plačilih: to zahteva zakon. Podatkov ne prodajamo in na njihovi podlagi ne prikazujemo oglasov."
+      },
+      {
+        "title": "Glas kot biometrični podatek",
+        "text": "Vzorec glasu in digitalni profil glasu (embedding), izračunan iz njega, sta lahko biometrična podatka po GDPR in zakonih zveznih držav ZDA, med drugim Illinoisa, Teksasa in Washingtona. Obdelujemo ju le z izrecno privolitvijo, ki jo daste s potrditvenim poljem pred dodajanjem glasu. Če gre za glas druge osebe, potrjujete, da je privolila. Privolitev lahko kadar koli prekličete tako, da glas izbrišete. Biometričnih podatkov ne prodajamo, ne dajemo v najem in z njimi ne trgujemo."
+      },
+      {
+        "title": "Za kaj se glas uporablja",
+        "text": "Vzorci in embeddingi se uporabljajo le za izdelavo profila vašega glasu, ustvarjanje vaših posnetkov ter preprečevanje goljufij in zlorab. Z njimi ne učimo skupnih modelov in tega brez vaše ločene privolitve ne bomo počeli. Če naročite učenje lastnega glasu, se uči le vaš osebni model."
+      },
+      {
+        "title": "Kdo prejme podatke",
+        "text": "Če to ločeno dovolite, se vzorec glasu in besedilo pošljeta zunanji govorni storitvi. Brez tega dovoljenja posnetki nastajajo na strežnikih, ki jih upravljamo mi, nekateri od njih pa so lahko najeti. Plačila obdeluje ponudnik plačilnih storitev in številk kartic ne vidimo. Podjetja, ki obdelujejo podatke v našem imenu: {subprocessors}. Če podatki zapustijo Evropski gospodarski prostor ali Združeno kraljestvo, uporabimo zaščitne ukrepe, ki jih zahteva zakon, na primer standardna pogodbena določila."
+      },
+      {
+        "title": "Kako dolgo hranimo podatke",
+        "text": "Podatke računa hranimo, dokler jih ne izbrišete. Glas, shranjen brez prijave, se izbriše po 30 dneh. Tehnične dnevnike hranimo največ {logDays} dni. Če vas prosimo za preverjanje glasu (Voice Captcha), se njegov posnetek uporabi le za to preverjanje in izbriše v {voiceCheckDays} dneh. Podatke o plačilih hranimo tako dolgo, kot zahtevajo davčni predpisi."
+      },
+      {
+        "title": "Takojšen izbris glasu",
+        "text": "Gumb za izbris glas takoj odstrani skupaj z vzorcem, embeddingom in osebnim modelom. Že ustvarjeni posnetki ostanejo, dokler ne izbrišete njih ali računa. Varnostne kopije lahko vsebujejo izbrisane zapise, dokler jih ne nadomestijo novejše."
+      },
+      {
+        "title": "Oznake izvora iz umetne inteligence",
+        "text": "Če ima posnetek vodni žig ali podatke o izvoru vsebine C2PA, ti kažejo le, da ga je ustvarila umetna inteligenca. Ne vsebujejo imena, e-poštnega naslova ali vzorca glasu."
+      },
+      {
+        "title": "Statistika",
+        "text": "Obiske in uporabo orodij štejemo sami, brez števcev tretjih oseb. Za to uporabljamo naključni identifikator v vašem brskalniku, naslov strani, ime spletnega mesta, s katerega ste prišli, vaš naslov IP in državo. Ko ste prijavljeni, je ta statistika povezana z vašim računom in e-poštnim naslovom. Kjer to zahteva zakon, štejemo šele po vaši privolitvi. Izbiro lahko spremenite na dnu strani pod »Cookie settings«."
+      },
+      {
+        "title": "Piškotki",
+        "text": "En piškotek ohranja vašo prijavo in brez njega spletno mesto ne deluje. Oglaševalskih piškotkov ni."
+      },
+      {
+        "title": "Vaše pravice",
+        "text": "Svoje podatke lahko poslušate in prenesete, izbrišete kateri koli glas ali posnetek ter v nastavitvah računa izbrišete celoten račun. Od nas lahko zahtevate tudi kopijo svojih podatkov, popravek ali omejitev obdelave, obdelavi ugovarjate ali prekličete privolitev. Zaradi tega z vami ne bomo ravnali slabše. Če z našim odgovorom niste zadovoljni, se lahko pritožite organu za varstvo podatkov svoje države."
+      },
+      {
+        "title": "Starost",
+        "text": "Storitev je namenjena polnoletnim. Glasov ali podatkov oseb, mlajših od 18 let, zavestno ne obdelujemo in jih izbrišemo, ko zanje izvemo."
+      }
+    ]
+  }
+}

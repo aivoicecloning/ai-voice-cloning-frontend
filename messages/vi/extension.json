@@ -1,0 +1,35 @@
+{
+  "welcome": {
+    "metaTitle": "Chào mừng bạn",
+    "metaDescription": "Ghim {name} vào Chrome, chọn giọng, viết văn bản và tạo giọng đọc.",
+    "title": "Đã cài đặt {name}!",
+    "pin": "Ghim {name} vào Chrome",
+    "pinAlt": "Bước 1: mở menu Tiện ích trong Chrome. Bước 2: ghim {name}.",
+    "ready": "Sẵn sàng biến văn bản thành giọng đọc?",
+    "open": "Mở {name}",
+    "generate": "Nhấp vào biểu tượng, chọn giọng, viết văn bản và tạo giọng đọc",
+    "generateAlt": "Bước 4: nhấp vào biểu tượng {name}, chọn giọng, viết văn bản và nhấn “Tạo giọng đọc”.",
+    "others": "Tiện ích khác",
+    "othersLead": "Các sản phẩm khác của nhóm chúng tôi: công cụ miễn phí, độc lập, không thuộc {name}",
+    "chrome": {
+      "search": "Tìm kiếm trên Google hoặc nhập một URL",
+      "extensions": "Tiện ích",
+      "access": "Không cần quyền truy cập",
+      "accessText": "Các tiện ích này không cần xem và thay đổi thông tin trên trang web này",
+      "manage": "Quản lý tiện ích"
+    }
+  },
+  "uninstall": {
+    "metaTitle": "Góp ý sau khi gỡ",
+    "metaDescription": "Hãy cho chúng tôi biết vì sao bạn gỡ {name}. Góp ý của bạn giúp chúng tôi cải thiện tiện ích.",
+    "title": "Rất tiếc khi bạn rời đi.",
+    "lead": "Góp ý của bạn giúp chúng tôi cải thiện {name}. Cảm ơn bạn rất nhiều vì đã dành thời gian!",
+    "question": "Vì sao bạn gỡ {name}?",
+    "placeholder": "Câu trả lời của bạn",
+    "send": "Gửi",
+    "clear": "Xóa nội dung",
+    "thanks": "Cảm ơn bạn đã dùng thử.",
+    "thanksText": "Góp ý của bạn giúp chúng tôi hiểu điều gì cần hoạt động tốt hơn. Chúng tôi luôn vui khi bạn quay lại.",
+    "store": "Xem {name} trên Cửa hàng Chrome trực tuyến"
+  }
+}

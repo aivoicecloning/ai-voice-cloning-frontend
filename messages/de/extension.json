@@ -1,0 +1,35 @@
+{
+  "welcome": {
+    "metaTitle": "Willkommen",
+    "metaDescription": "Heften Sie {name} in Chrome an, wählen Sie eine Stimme, geben Sie Ihren Text ein und erzeugen Sie Sprache.",
+    "title": "{name} ist installiert!",
+    "pin": "{name} in Chrome anheften",
+    "pinAlt": "Schritt 1: Öffnen Sie in Chrome das Menü „Erweiterungen“. Schritt 2: Heften Sie {name} an.",
+    "ready": "Bereit, Ihren Text zu vertonen?",
+    "open": "{name} öffnen",
+    "generate": "Klicken Sie auf das Symbol, wählen Sie eine Stimme, geben Sie Text ein und erzeugen Sie Sprache",
+    "generateAlt": "Schritt 4: Klicken Sie auf das Symbol von {name}, wählen Sie eine Stimme, geben Sie Ihren Text ein und klicken Sie auf „Vertonen“.",
+    "others": "Weitere Erweiterungen",
+    "othersLead": "Andere Produkte unseres Teams: kostenlose, eigenständige Werkzeuge, kein Teil von {name}",
+    "chrome": {
+      "search": "Mit Google suchen oder eine URL eingeben",
+      "extensions": "Erweiterungen",
+      "access": "Kein Zugriff erforderlich",
+      "accessText": "Diese Erweiterungen müssen Informationen auf dieser Website nicht sehen oder ändern",
+      "manage": "Erweiterungen verwalten"
+    }
+  },
+  "uninstall": {
+    "metaTitle": "Feedback zur Deinstallation",
+    "metaDescription": "Sagen Sie uns, warum Sie {name} entfernt haben. Ihr Feedback hilft uns, die Erweiterung zu verbessern.",
+    "title": "Schade, dass Sie gehen.",
+    "lead": "Ihr Feedback hilft uns, {name} zu verbessern. Vielen Dank für Ihre Zeit!",
+    "question": "Warum haben Sie {name} entfernt?",
+    "placeholder": "Ihre Antwort",
+    "send": "Senden",
+    "clear": "Leeren",
+    "thanks": "Danke, dass Sie uns ausprobiert haben.",
+    "thanksText": "Ihr Feedback zeigt uns, was besser funktionieren muss. Wir freuen uns, wenn Sie wiederkommen, sobald Sie so weit sind.",
+    "store": "{name} im Chrome Web Store ansehen"
+  }
+}

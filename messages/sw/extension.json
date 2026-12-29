@@ -1,0 +1,35 @@
+{
+  "welcome": {
+    "metaTitle": "Karibu",
+    "metaDescription": "Bandika {name} kwenye Chrome, chagua sauti, andika maandishi yako na utengeneze usemi.",
+    "title": "{name} imesakinishwa!",
+    "pin": "Bandika {name} kwenye Chrome",
+    "pinAlt": "Hatua ya 1: fungua menyu ya Viendelezi kwenye Chrome. Hatua ya 2: bandika {name}.",
+    "ready": "Uko tayari kugeuza maandishi yako kuwa usemi?",
+    "open": "Fungua {name}",
+    "generate": "Bofya aikoni, chagua sauti, andika maandishi yako na utengeneze usemi",
+    "generateAlt": "Hatua ya 4: bofya aikoni ya {name}, chagua sauti, andika maandishi yako na ubonyeze “Tengeneza usemi”.",
+    "others": "Viendelezi vingine",
+    "othersLead": "Bidhaa nyingine za timu yetu: zana za bure zinazojitegemea, ambazo si sehemu ya {name}",
+    "chrome": {
+      "search": "Tafuta kwenye Google au andika URL",
+      "extensions": "Viendelezi",
+      "access": "Hakuna ufikiaji unaohitajika",
+      "accessText": "Viendelezi hivi havihitaji kuona na kubadilisha maelezo kwenye tovuti hii",
+      "manage": "Dhibiti viendelezi"
+    }
+  },
+  "uninstall": {
+    "metaTitle": "Maoni baada ya kuondoa",
+    "metaDescription": "Tuambie kwa nini uliondoa {name}. Maoni yako yanatusaidia kuboresha kiendelezi.",
+    "title": "Tunasikitika kwamba unaondoka.",
+    "lead": "Maoni yako yanatusaidia kuboresha {name}. Asante sana kwa muda wako!",
+    "question": "Kwa nini uliondoa {name}?",
+    "placeholder": "Jibu lako",
+    "send": "Tuma",
+    "clear": "Futa",
+    "thanks": "Asante kwa kutujaribu.",
+    "thanksText": "Maoni yako yanatusaidia kuelewa kinachopaswa kufanya kazi vizuri zaidi. Karibu tena wakati wowote.",
+    "store": "Tazama {name} kwenye Chrome Web Store"
+  }
+}

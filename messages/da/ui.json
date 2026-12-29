@@ -17,7 +17,9 @@
     "theme": "Skift mellem lyst og mørkt",
     "refund": "Refusion",
     "cookies": "Cookieindstillinger",
-    "optOut": "Sælg eller del ikke mine personoplysninger"
+    "optOut": "Sælg eller del ikke mine personoplysninger",
+    "acceptableUse": "Acceptabel brug",
+    "reportAbuse": "Anmeld misbrug / fjernelse"
   },
   "dialog": {
     "close": "Luk",
@@ -128,7 +130,7 @@
     "language": "Optagelsens sprog",
     "transcript": "Hvad der siges i optagelsen",
     "transcriptHint": "Valgfrit. Med de præcise ord kommer kopien tættere på originalen.",
-    "consent": "Det er min egen stemme, eller jeg har personens tilladelse til at klone den",
+    "consent": "Det er min egen stemme, eller jeg har personens udtrykkelige tilladelse til at klone den. Jeg accepterer <terms>brugsvilkårene</terms> og <use>politikken for acceptabel brug</use> og giver samtykke til, at stemmen behandles som biometriske data efter <privacy>privatlivspolitikken</privacy>.",
     "save": "Gem stemmen",
     "saving": "Gemmer…"
   },
@@ -176,7 +178,8 @@
       "activeJobs": "Optagelser på samme tid: {count, number}",
       "severalTexts": "Indtaling af flere tekster på én gang",
       "trainings": "Stemmetræninger pr. 30 dage: {count, number}"
-    }
+    },
+    "agreement": "Jeg beder om, at tjenesten starter med det samme. Jeg er klar over, at jeg mister min fortrydelsesret på 14 dage, så snart jeg starter den første generering med de købte tokens, og jeg accepterer <terms>brugsvilkårene</terms> og <refund>refusionspolitikken</refund>."
   },
   "admin": {
     "title": "Webstedets statistik",
@@ -206,7 +209,8 @@
     "lastSeen": "Sidst aktiv",
     "limited": "Viser {shown} af {total}",
     "userFilter": "E-mail eller bruger-id",
-    "ipFilter": "IP-adresse"
+    "ipFilter": "IP-adresse",
+    "uninstalls": "Hvorfor udvidelsen fjernes"
   },
   "errors": {
     "unknown": "Noget gik galt. Prøv igen.",
@@ -253,7 +257,8 @@
     "training_in_progress": "Denne stemme trænes allerede.",
     "training_unavailable": "Stemmetræning er midlertidigt utilgængelig.",
     "training_failed": "Stemmen kunne ikke trænes. Prøv igen senere.",
-    "not_enough_speech": "Der er for lidt tydelig tale i optagelsen: der skal være mindst 5 minutter."
+    "not_enough_speech": "Der er for lidt tydelig tale i optagelsen: der skal være mindst 5 minutter.",
+    "terms_required": "Bekræft, at du accepterer, før du betaler."
   },
   "consent": {
     "title": "Cookies",

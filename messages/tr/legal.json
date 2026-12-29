@@ -1,42 +1,223 @@
 {
-  "privacy": {
-    "metaTitle": "Gizlilik politikası",
-    "metaDescription": "Ses klonlama hizmeti hangi verileri saklar, bunları kim işler, ne kadar tutulur ve nasıl silinir.",
-    "title": "Gizlilik politikası",
-    "sections": [
-      { "title": "Neleri saklıyoruz", "text": "Ses örnekleri ve adları, girdiğiniz metinler, tamamlanan kayıtlar, token bakiyesi ve satın alımları. Google ile giriş yaparsanız adınızı, e-posta adresinizi ve hesap kimliğinizi de alırız. Telegram ile giriş yaparsanız Telegram bize adınızı, hesap kimliğinizi, kullanıcı adınızı ve profil fotoğrafınızı iletir. Bu verilerden yalnızca adınızı ve hesap kimliğinizi saklarız. Desteğe yazarsanız mesajınızı, e-posta adresinizi ve eklediğiniz görselleri saklarız." },
-      { "title": "Neden", "text": "İstediğiniz kayıtları yapmak ve size göstermek için. Verileri satmayız, onlara dayalı reklam göstermeyiz ve sesinizle model eğitmeyiz." },
-      { "title": "Biyometrik veri olarak ses", "text": "Bazı ülkelerde ses örneği biyometrik veri sayılır. Onu yalnızca ses eklerken verdiğiniz onayla ve yalnızca sentez için işleriz. Sesi silerek onayınızı geri çekebilirsiniz." },
-      { "title": "İş ortağı hizmetler", "text": "Ayrı onay kutusuyla izin verirseniz ses örneği ve metin, kaydı daha hızlı yapan üçüncü taraf bir ses hizmetine gönderilir. Bu izin olmadan gönderilmezler ve kayıt, bazıları kiralık olabilen, bizim denetlediğimiz sunucularda yapılır. Ödemeleri bir ödeme sağlayıcısı işler ve biz kart numaralarını görmeyiz." },
-      { "title": "Veriler ne kadar saklanır", "text": "Hesap verileri siz silene kadar saklanır. Giriş yapmadan kaydedilen ses 30 gün sonra silinir." },
-      { "title": "İstatistikler", "text": "Ziyaretleri ve araçların kullanımını üçüncü taraf sayaçlar olmadan kendimiz sayıyoruz. Bunun için tarayıcınızdaki rastgele bir tanımlayıcıyı, sayfa adresini, geldiğiniz sitenin adını, IP adresinizi ve ülkenizi kullanıyoruz. Oturum açtığınızda bu istatistikler hesabınız ve e-posta adresinizle ilişkilendirilir. Yasaların gerektirdiği yerlerde yalnızca onayınızdan sonra sayarız. Seçiminizi sayfanın altındaki “Çerez ayarları” bölümünden değiştirebilirsiniz." },
-      { "title": "Çerezler", "text": "Bir çerez oturumunuzu açık tutar ve site onsuz çalışmaz. Reklam çerezi yoktur." },
-      { "title": "Haklarınız", "text": "Verilerinizi dinleyip indirebilir, herhangi bir sesi veya kaydı silebilir ve hesap ayarlarından tüm hesabı silebilirsiniz. Dosyalar hemen silinir." }
-    ]
+  "legal": {
+    "updated": "Son güncelleme: {date}"
   },
   "terms": {
     "metaTitle": "Kullanım koşulları",
-    "metaDescription": "Ses klonlama hizmetinin kuralları: kimin sesi klonlanabilir, neler yasaktır, kayıt hakları, tokenlar ve iadeler.",
+    "metaDescription": "Ses klonlama hizmetinin kuralları: ses üzerindeki haklar, yapay zekâ bildirimi, ödeme, engelleme, sorumluluk ve uyuşmazlıklar.",
     "title": "Kullanım koşulları",
     "sections": [
-      { "title": "Hizmeti kimler kullanabilir", "text": "18 yaş ve üzeri yetişkinler. Hizmeti kullanarak bu koşulları kabul edersiniz." },
-      { "title": "Kimin sesi klonlanabilir", "text": "Kendi sesiniz veya açıkça izin vermiş bir kişinin sesi. Bu izni almak sizin sorumluluğunuzdadır ve kanıtlayabilmeniz gerekir." },
-      { "title": "Neler yasaktır", "text": "İnsanları aldatmak veya başkası gibi davranmak, dolandırıcılık, taciz, gerçek kişiler adına yalan beyan, sesle kimlik doğrulamayı aşmak ve yasanın yasakladığı her şey. Böyle kayıtları siler, hesapları kapatır ve yetkililerin yasal taleplerini yanıtlarız." },
-      { "title": "Kayıtların hakları", "text": "Kayıtlar yasanın izin verdiği ölçüde size aittir ve bunları ticari olarak kullanabilirsiniz. Metinden ve gerektiğinde dinleyicilere sesin sentetik olduğunu bildirmekten siz sorumlusunuz." },
-      { "title": "Tokenlar ve ödeme", "text": "Tokenlar metninizin karakterlerine harcanır. Bir kayıt başarısız olursa otomatik olarak iade edilir. Kullanılmayan paketler satın alımdan sonraki 14 gün içinde iade edilebilir. Abonelik, siz iptal edene kadar otomatik olarak yenilenir. Aboneliğin kullanılmayan tokenları sonraki aya devretmez." },
-      { "title": "Kalite", "text": "Sentez ve çeviri otomatiktir ve hata içerebilir. Yayımlamadan önce kayıtları kontrol edin. Hizmet, kesintisiz çalışma garantisi olmadan olduğu gibi sunulur." },
-      { "title": "Değişiklikler", "text": "Bu koşulları değiştirebiliriz; yeni sürümü bu sayfada yayımlarız." }
+      {
+        "title": "Sözleşme",
+        "text": "Bu koşullar, siz ile bu sitenin ve AI Voice Cloning tarayıcı uzantısının işletmecisi {seller}, {address} (“biz”) arasında bir sözleşmedir. Hizmeti kullanarak, bir ses ekleyerek veya ödeme yaparak bu koşulları kabul edilebilir kullanım politikası, iade politikası ve gizlilik politikasıyla birlikte kabul etmiş olursunuz. Kabul etmiyorsanız hizmeti kullanmayın."
+      },
+      {
+        "title": "Hizmeti kimler kullanabilir",
+        "text": "Yasal olarak sözleşme yapabilen, 18 yaşını doldurmuş kişiler."
+      },
+      {
+        "title": "Bir ses üzerindeki haklarınız",
+        "text": "Yalnızca kendi sesinizi ya da size bunun için açıkça izin vermiş bir kişinin sesini klonlayabilirsiniz. Her ses eklediğinizde bu izne ve kaydın kendisini kullanma hakkına sahip olduğunuzu garanti edersiniz. İznin kanıtını saklayın ve istersek bize gösterin. Kişi iznini geri çekerse sesi silin."
+      },
+      {
+        "title": "Kabul edilebilir kullanım",
+        "text": "Kabul edilebilir kullanım politikası bu koşulların bir parçasıdır. Ünlülerin, siyasetçilerin veya başka birinin sesini rızası olmadan klonlamayı, insanları aldatmayı ve ses doğrulamalarını ve filtreleri atlatmayı, diğerleriyle birlikte, yasaklar."
+      },
+      {
+        "title": "Sesin yapay zekâ olduğunu belirtin",
+        "text": "Kayıtları yapay zekâ üretir. Gerçek bir kişinin konuşması sanılabilecek bir kaydı yayımlar veya gönderirseniz, bunun yapay zekâ ile üretildiğini açıkça belirtmeniz gerekir. AB Yapay Zekâ Yasası’nın (AI Act) 50. maddesi ve benzer yasalar bunu zorunlu kılar. Kayıtta filigran, C2PA içerik kimlik bilgileri veya yapay zekâ kaynağını gösteren başka bir işaret varsa onu kaldıramaz, gizleyemez veya bozamazsınız."
+      },
+      {
+        "title": "Kayıtlar üzerindeki haklar",
+        "text": "Kayıtlar, yasanın izin verdiği ölçüde size aittir ve onları ticari olarak kullanabilirsiniz. Metinden, sesten ve sonucu nasıl kullandığınızdan siz sorumlusunuz."
+      },
+      {
+        "title": "Tokenlar ve ödeme",
+        "text": "Tokenlar metninizin karakterlerine harcanır. Bir kayıt başarısız olursa otomatik olarak iade edilir. Abonelik, siz iptal edene kadar otomatik olarak yenilenir ve kullanılmayan tokenları sonraki aya devretmez. Paranın ne zaman iade edilebileceği iade politikasında yazar."
+      },
+      {
+        "title": "Para iadesi olmadan engelleme",
+        "text": "Bu koşulları veya kabul edilebilir kullanım politikasını ihlal ettiğinize inanmak için haklı nedenlerimiz varsa ya da yasa gerektiriyorsa, hesabınızı derhal ve uyarmadan engelleyebilir, sesleri ve kayıtları silebiliriz. Emredici hukuk aksini söylemedikçe bu durumda kullanılmayan tokenlar ve ödenmiş dönemin kalanı iade edilmez. Bunun bir hata olduğunu düşünüyorsanız {supportEmail} adresine yazın, kararı yeniden inceleriz."
+      },
+      {
+        "title": "Taleplerin karşılanması",
+        "text": "Ses örnekleriniz, metinleriniz veya kayıtlarınız yüzünden ya da bu koşulları ihlal ettiğiniz için biri bize karşı talepte bulunursa, makul hukuki masraflar dahil zararımızı karşılarsınız. Tüketiciler yalnızca kendi kusurlarından ve yalnızca ülkelerinin yasasının izin verdiği ölçüde sorumludur."
+      },
+      {
+        "title": "Kalite",
+        "text": "Seslendirme ve çeviri otomatiktir ve hata içerebilir. Kayıtları yayımlamadan önce kontrol edin. Hizmet, kesintisiz çalışma veya özgün sese belirli bir benzerlik garantisi olmadan, olduğu gibi sunulur."
+      },
+      {
+        "title": "Sorumluluğumuzun sınırları",
+        "text": "Yasanın izin verdiği ölçüde, dolaylı zararlardan, kâr kaybından, veri kaybından ve sizin ya da başkalarının kayıtları nasıl kullandığından sorumlu değiliz. Toplam sorumluluğumuz, olaydan önceki 12 ayda bize ödediğiniz tutarla sınırlıdır. Bu koşullardaki hiçbir hüküm; kasıt, ağır kusur, ölüm veya yaralanma nedeniyle doğan sorumluluğu ya da sözleşmeyle sınırlanamayan tüketici haklarını sınırlamaz."
+      },
+      {
+        "title": "Hukuk ve uyuşmazlıklar",
+        "text": "Bu koşullara şu hukuk uygulanır: {law}. Tüketiciler ayrıca yaşadıkları ülkenin emredici kurallarının korumasından yararlanır ve oradaki mahkemelere başvurabilir. Lütfen önce bize yazın: soruların çoğu uyuşmazlığa gerek kalmadan çözülür."
+      },
+      {
+        "title": "Değişiklikler ve diller",
+        "text": "Bu koşulları değiştirebiliriz; yeni sürümü tarihiyle birlikte bu sayfada yayımlarız. Yapılmış ödemelere, ödeme anında yürürlükte olan sürüm uygulanır. Koşullar kolaylık için çevrilmiştir. Bir çeviri İngilizce sürümden farklıysa, ülkenizin yasası aksini söylemedikçe İngilizce sürüm geçerlidir."
+      },
+      {
+        "title": "İletişim",
+        "text": "Hizmetle ilgili sorular: {supportEmail}. Kötüye kullanım bildirimleri ve ses kaldırma talepleri: {abuseEmail}."
+      }
+    ]
+  },
+  "acceptableUse": {
+    "metaTitle": "Kabul edilebilir kullanım politikası",
+    "metaDescription": "Kimlerin sesi klonlanamaz, kayıtlar ne için kullanılamaz, kötüye kullanım nasıl bildirilir ve kaldırma nasıl istenir.",
+    "title": "Kabul edilebilir kullanım politikası",
+    "sections": [
+      {
+        "title": "Önce rıza",
+        "text": "Yalnızca kendi sesinizi ya da bunu açıkça kabul etmiş ve ne için kullanılacağını bilen bir kişinin sesini klonlayın. İnternette bulunan bir kayıt, halka açık bir konuşma, arkadaşlık veya akrabalık rıza sayılmaz."
+      },
+      {
+        "title": "Rıza olmadan klonlanamayacak sesler",
+        "text": "Bu herkes için, özellikle de şu kişiler için geçerlidir:",
+        "items": [
+          "ünlüler, oyuncular, şarkıcılar, blog yazarları ve tanınmış diğer kişiler",
+          "siyasetçiler, adaylar ve kamu görevlileri",
+          "akrabalar, iş arkadaşları ve hayatını kaybetmiş kişiler dahil özel kişiler",
+          "çocuklar; onların sesleri hiçbir durumda klonlanamaz"
+        ]
+      },
+      {
+        "title": "Kayıtlar ne için kullanılamaz",
+        "text": "Hizmetin şunlar için kullanılması yasaktır:",
+        "items": [
+          "dolandırıcılık, şantaj, sahte aramalar ve para talepleri",
+          "kendini başka biri gibi göstermek veya onun adına açıklama yapmak",
+          "siyasi dezenformasyon ve seçimlere müdahale",
+          "cinsel içerik, taciz, tehdit ve nefrete kışkırtma",
+          "bankalarda ve diğer hizmetlerde sesle kimlik doğrulamayı atlatmak",
+          "yasayı veya başkalarının haklarını ihlal eden diğer her şey"
+        ]
+      },
+      {
+        "title": "Korumaları atlatma",
+        "text": "Ses doğrulamasını (Voice Captcha), içerik filtrelerini, sınırları veya engelleri, örneğin başkasının sesini ya da sentetik bir sesi çalarak, dosyaları değiştirerek veya yeni hesaplar açarak kandıramaz ve atlatamazsınız. Bu, şimdi kullandığımız veya sonradan getireceğimiz her koruma önlemi için geçerlidir."
+      },
+      {
+        "title": "Yapay zekâ kaynağını bildirme",
+        "text": "Dinleyicilerin sesi gerçek sanabileceği her yerde sesin sentetik olduğunu söyleyin. AB Yapay Zekâ Yasası’nın (AI Act) 50. maddesi ve başka ülkelerin yasaları bunu gerektirir. Filigranları, C2PA içerik kimlik bilgilerini veya yapay zekâ kaynağını gösteren diğer işaretleri kaldırmayın ve bozmayın."
+      },
+      {
+        "title": "İhlalden sonra ne olur",
+        "text": "Sesi ve kayıtları silebilir, kalanı iade etmeden hesabı derhal engelleyebilir, kanıtları saklayabilir ve yasa gerektirdiğinde veya izin verdiğinde yetkililere iletebiliriz."
+      },
+      {
+        "title": "Kötüye kullanımı bildirin veya kaldırma isteyin",
+        "text": "Sesiniz rızanız olmadan klonlandıysa veya bir kayıt bu kuralları ihlal ediyorsa {abuseEmail} adresine yazın. Hesap gerekmez. Sesin kime ait olduğunu, kayda nerede rastladığınızı ve size nasıl ulaşabileceğimizi belirtin. Bildirimi incelerken sesi engelleyebiliriz."
+      }
     ]
   },
   "refund": {
     "metaTitle": "İade politikası",
-    "metaDescription": "Paranızı ne zaman geri alabileceğiniz, aboneliği nasıl iptal edeceğiniz ve iadeyi nasıl isteyeceğiniz.",
+    "metaDescription": "Tokenlar ve abonelikler için para ne zaman iade edilir, ne zaman edilmez, AB ve Birleşik Krallık’ta cayma hakkı nasıl işler.",
     "title": "İade politikası",
     "sections": [
-      { "title": "Parayı ne zaman iade ederiz", "text": "Ödemeden sonraki 14 gün içinde, o ödemenin tokenları kullanılmadıysa. Bu, abonelikler ve tek seferlik paketler için geçerlidir. Yasanın size tanıdığı haklar saklıdır." },
-      { "title": "Kayıt başarısız olursa", "text": "Tokenları hesabınıza otomatik olarak döner, bize yazmanız gerekmez." },
-      { "title": "Abonelik nasıl iptal edilir", "text": "Hesap menüsünde “Aboneliği yönet”, ardından “Aboneliği iptal et” seçeneğini seçin. Başka ödeme alınmaz ve abonelik ödenen dönemin sonuna kadar çalışır." },
-      { "title": "İade nasıl istenir", "text": "Hesabınızdan desteğe yazın, ödeme tarihini ve ödemede kullandığınız e-posta adresini belirtin. İadeden sonra o ödemenin tokenları silinir ve iade edilen abonelik sona erer." }
+      {
+        "title": "Parayı ne zaman iade ederiz",
+        "text": "Ödemenin tokenlarından hiçbiri kullanılmadıysa ödemeden sonraki 14 gün içinde. Bu, abonelikler ve tek seferlik paketler için geçerlidir."
+      },
+      {
+        "title": "Harcanan tokenlar iade edilmez",
+        "text": "Her üretim, grafik işlemcilerde geri alınamayan ücretli hesaplama süresi harcar. Bu yüzden harcanan tokenlar, karakterler ve dakikalar, kaydı silseniz veya kullanmasanız bile iade edilmez."
+      },
+      {
+        "title": "AB ve Birleşik Krallık’ta cayma hakkı",
+        "text": "Avrupa Birliği, Avrupa Ekonomik Alanı ve Birleşik Krallık’taki tüketiciler, internet üzerinden yapılan bir sözleşmeden normalde 14 gün içinde gerekçe göstermeden cayabilir. Ödemeden önce bir kutuyu işaretlersiniz: dijital içeriği hemen sunmamızı ister ve kullanımı başladığı anda, yani satın alınan tokenlarla ilk üretimi başlattığınızda cayma hakkınızı kaybedeceğinizi kabul edersiniz. O ana kadar cayabilir ve paranızın tamamını geri alabilirsiniz."
+      },
+      {
+        "title": "Abonelikler",
+        "text": "Aboneliği istediğiniz zaman iptal edebilirsiniz: hesap menüsünde “Aboneliği yönet”, ardından “Aboneliği iptal et” seçeneğini seçin. Başka ödeme alınmaz ve abonelik ödenmiş dönemin sonuna kadar çalışır. Yeni başlamış bir dönemin ödemesi, tokenlarından hiçbiri kullanılmadıysa 14 gün içinde iade edilir. Bir kısmı kullanıldıysa dönemin kalanı iade edilmez. Kullanılmayan tokenlar sonraki aya devretmez ve paraya çevrilmez."
+      },
+      {
+        "title": "Hangi durumlar iade nedeni değildir",
+        "text": "Sonuç, verdiğiniz örneğe bağlıdır. Mikrofon gürültüsü, yankı, kötü bir kayıt, beğenmediğiniz benzerlik, tonlama veya aksan ya da tokenlar kullanıldıktan sonra planların değişmesi iade nedeni değildir. Ödemeden önce hizmeti ücretsiz tokenlarla deneyebilirsiniz."
+      },
+      {
+        "title": "Hizmet aksarsa",
+        "text": "Bizden kaynaklanan bir arıza yüzünden kayıt yapılamazsa tokenları hesabınıza otomatik olarak döner. Tamamlanmış bir kayıt bizim hatamız yüzünden bozuksa bize yazın, tokenlarını iade ederiz. Yasa size daha fazlasını tanımadıkça arızaları parayla değil, tokenla telafi ederiz."
+      },
+      {
+        "title": "Engellenen hesaplar",
+        "text": "Bir hesap, koşulları veya kabul edilebilir kullanım politikasını ihlal ettiği için engellenirse, emredici hukuk aksini söylemedikçe hesapta kalan iade edilmez."
+      },
+      {
+        "title": "İade nasıl istenir",
+        "text": "Hesabınızdan desteğe veya {supportEmail} adresine yazın, ödeme tarihini ve ödemede kullandığınız e-posta adresini belirtin. İadeden sonra o ödemenin tokenları silinir ve iade edilen abonelik sona erer."
+      },
+      {
+        "title": "İtiraz edilen ödemeler",
+        "text": "Bankanızda bir ödemeye itiraz etmeden önce bize yazın: bu genellikle daha hızlıdır. İtiraz açılırsa bankaya sipariş bilgilerini, onayınızın zamanını ve tokenların nasıl kullanıldığının kaydını veririz ve sorun çözülene kadar hesabı askıya alabiliriz."
+      },
+      {
+        "title": "Yasal haklarınız",
+        "text": "Bu politika, bir dijital hizmet kararlaştırıldığı gibi çalışmadığında geçerli olanlar dahil, yasanın tüketicilere tanıdığı hakları sınırlamaz."
+      }
+    ]
+  },
+  "privacy": {
+    "metaTitle": "Gizlilik politikası",
+    "metaDescription": "Hizmet hangi verileri saklar, sesi biyometrik veri olarak nasıl işler, verileri ne kadar tutar ve bunlar nasıl silinir.",
+    "title": "Gizlilik politikası",
+    "sections": [
+      {
+        "title": "Verilerden kim sorumlu",
+        "text": "{seller}, {address}. Verilerinizle ilgili sorular için {supportEmail} adresine yazın."
+      },
+      {
+        "title": "Neleri saklıyoruz",
+        "text": "Ses örnekleri ve adları, girdiğiniz metinler, tamamlanmış kayıtlar, token bakiyesi ve satın alımları ile onaylarınızın zamanı ve içeriği. Google ile giriş yaparsanız adınızı, e-posta adresinizi ve hesap kimliğinizi de alırız. Telegram ile giriş yaparsanız Telegram bize adınızı, hesap kimliğinizi, kullanıcı adınızı ve profil fotoğrafınızı gönderir. Bunlardan yalnızca adınızı ve hesap kimliğinizi saklarız. Desteğe yazarsanız mesajınızı, e-posta adresinizi ve eklediğiniz görselleri saklarız. Tarayıcı uzantısını neden kaldırdığınızı söylerseniz yanıtı ve dilini sizinle ilişkilendirmeden saklarız."
+      },
+      {
+        "title": "Neden ve hangi hukuki dayanakla",
+        "text": "İstediğiniz kayıtları yapmak, hesabınızı yürütmek ve ödeme almak için: bu, sözleşmenin yerine getirilmesi için gereklidir. Bir sesi işlemek ve yasanın gerektirdiği yerlerde ziyaretleri saymak için: yalnızca rızanızla. Hizmeti ve diğer insanları dolandırıcılıktan ve kötüye kullanımdan korumak için: bu bizim meşru menfaatimizdir. Ödeme kayıtlarını saklamak için: yasa bunu gerektirir. Verileri satmayız ve onlara dayalı reklam göstermeyiz."
+      },
+      {
+        "title": "Biyometrik veri olarak ses",
+        "text": "Bir ses örneği ve ondan hesaplanan dijital ses profili (embedding), GDPR’a ve Illinois, Teksas ve Washington gibi ABD eyaletlerinin yasalarına göre biyometrik veri sayılabilir. Bunları yalnızca, ses eklemeden önce kutuyu işaretleyerek verdiğiniz açık rızayla işleriz. Ses başka birine aitse o kişinin rıza verdiğini onaylarsınız. Sesi silerek rızanızı istediğiniz zaman geri çekebilirsiniz. Biyometrik verileri satmayız, kiralamayız ve ticaretini yapmayız."
+      },
+      {
+        "title": "Ses ne için kullanılır",
+        "text": "Örnekler ve embedding’ler yalnızca ses profilinizi oluşturmak, kayıtlarınızı yapmak, dolandırıcılığı ve kötüye kullanımı önlemek için kullanılır. Bunlarla ortak modeller eğitmeyiz ve ayrı rızanız olmadan eğitmeyeceğiz. Kendi sesinizin eğitilmesini isterseniz yalnızca kişisel modeliniz eğitilir."
+      },
+      {
+        "title": "Verileri kim alır",
+        "text": "Ayrıca izin verirseniz ses örneği ve metin üçüncü taraf bir konuşma hizmetine gönderilir. Bu izin olmadan kayıtlar, bazıları kiralık olabilecek, bizim denetimimizdeki sunucularda yapılır. Ödemeleri bir ödeme sağlayıcısı yürütür ve kart numaralarını görmeyiz. Verileri bizim adımıza işleyen şirketler: {subprocessors}. Veriler Avrupa Ekonomik Alanı’nın veya Birleşik Krallık’ın dışına çıkarsa, standart sözleşme maddeleri gibi yasanın gerektirdiği güvenceleri kullanırız."
+      },
+      {
+        "title": "Veriler ne kadar saklanır",
+        "text": "Bir hesabın verileri siz silene kadar saklanır. Giriş yapmadan kaydedilen ses 30 gün sonra silinir. Teknik günlükler en fazla {logDays} gün saklanır. Sizden ses doğrulaması (Voice Captcha) istersek kaydı yalnızca bu doğrulama için kullanılır ve {voiceCheckDays} gün içinde silinir. Ödeme kayıtları vergi yasasının gerektirdiği sürece saklanır."
+      },
+      {
+        "title": "Bir sesin anında silinmesi",
+        "text": "Silme düğmesi sesi; örneği, embedding’i ve kişisel modeliyle birlikte hemen siler. Yapılmış kayıtlar, siz onları veya hesabı silene kadar kalır. Yedek kopyalar, yenileriyle değiştirilene kadar silinmiş kayıtlar içerebilir."
+      },
+      {
+        "title": "Yapay zekâ kaynağı işaretleri",
+        "text": "Bir kayıtta filigran veya C2PA içerik kimlik bilgileri varsa bunlar yalnızca kaydın yapay zekâ tarafından üretildiğini gösterir. Ad, e-posta adresi veya ses örneği içermezler."
+      },
+      {
+        "title": "İstatistikler",
+        "text": "Ziyaretleri ve araçların kullanımını üçüncü taraf sayaçlar olmadan kendimiz sayıyoruz. Bunun için tarayıcınızdaki rastgele bir tanımlayıcıyı, sayfa adresini, geldiğiniz sitenin adını, IP adresinizi ve ülkenizi kullanıyoruz. Oturum açtığınızda bu istatistikler hesabınız ve e-posta adresinizle ilişkilendirilir. Yasaların gerektirdiği yerlerde yalnızca onayınızdan sonra sayarız. Seçiminizi sayfanın altındaki “Çerez ayarları” bölümünden değiştirebilirsiniz."
+      },
+      {
+        "title": "Çerezler",
+        "text": "Bir çerez oturumunuzu açık tutar ve site onsuz çalışmaz. Reklam çerezi yoktur."
+      },
+      {
+        "title": "Haklarınız",
+        "text": "Verilerinizi dinleyip indirebilir, istediğiniz sesi veya kaydı silebilir ve hesap ayarlarında hesabın tamamını silebilirsiniz. Bizden verilerinizin bir kopyasını, düzeltilmesini veya işlemenin kısıtlanmasını isteyebilir, işlemeye itiraz edebilir ya da rızanızı geri çekebilirsiniz. Bu yüzden size daha kötü davranılmaz. Yanıtımız sizi tatmin etmezse ülkenizin veri koruma kurumuna şikâyette bulunabilirsiniz."
+      },
+      {
+        "title": "Yaş",
+        "text": "Hizmet yetişkinler içindir. 18 yaşından küçüklerin seslerini veya verilerini bilerek işlemeyiz ve öğrendiğimizde sileriz."
+      }
     ]
   }
 }

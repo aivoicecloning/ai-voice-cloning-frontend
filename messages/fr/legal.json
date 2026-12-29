@@ -1,42 +1,223 @@
 {
-  "privacy": {
-    "metaTitle": "Politique de confidentialité",
-    "metaDescription": "Quelles données le service de clonage de voix conserve, qui les traite, combien de temps elles sont gardées et comment les supprimer.",
-    "title": "Politique de confidentialité",
-    "sections": [
-      { "title": "Ce que nous conservons", "text": "Les échantillons de voix et leurs noms, les textes que vous saisissez, les enregistrements terminés, ainsi que le solde et les achats de jetons. Si vous vous connectez avec Google, nous recevons aussi votre nom, votre adresse e-mail et l’identifiant de votre compte. Si vous vous connectez avec Telegram, Telegram nous transmet votre nom, l’identifiant de votre compte, votre nom d’utilisateur et votre photo de profil. Parmi ces données, nous ne conservons que votre nom et l’identifiant de votre compte. Si vous écrivez à l’assistance, nous conservons votre message, votre adresse e-mail et les images jointes." },
-      { "title": "Pourquoi", "text": "Pour faire les enregistrements que vous demandez et vous les montrer. Nous ne vendons pas de données, n’affichons pas de publicité fondée sur elles et n’entraînons pas de modèles sur votre voix." },
-      { "title": "La voix comme donnée biométrique", "text": "Dans certains pays, un échantillon de voix est considéré comme une donnée biométrique. Nous ne le traitons qu’avec votre consentement, donné lors de l’ajout d’une voix, et uniquement pour la synthèse. Vous pouvez retirer ce consentement en supprimant la voix." },
-      { "title": "Services partenaires", "text": "Si vous l’autorisez avec la case prévue à cet effet, l’échantillon de voix et le texte sont envoyés à un service vocal tiers, qui fait l’enregistrement plus vite. Sans cette autorisation, ils ne sont pas envoyés, et l’enregistrement est fait sur des serveurs que nous contrôlons, dont certains peuvent être loués. Les paiements sont traités par un prestataire de paiement, et nous ne voyons pas les numéros de carte." },
-      { "title": "Durée de conservation", "text": "Les données d’un compte sont conservées jusqu’à ce que vous les supprimiez. Une voix enregistrée sans connexion est supprimée au bout de 30 jours." },
-      { "title": "Statistiques", "text": "Nous comptons nous-mêmes les visites et l’utilisation des outils, sans compteur tiers. Pour cela, nous utilisons un identifiant aléatoire dans votre navigateur, l’adresse de la page, le nom du site depuis lequel vous êtes arrivé, votre adresse IP et votre pays. Lorsque vous êtes connecté, ces statistiques sont liées à votre compte et à votre adresse e-mail. Lorsque la loi l’exige, nous ne comptons qu’après votre accord. Vous pouvez modifier votre choix dans « Paramètres des cookies » en bas de la page." },
-      { "title": "Cookies", "text": "Un cookie vous garde connecté, et le site ne fonctionne pas sans lui. Il n’y a pas de cookies publicitaires." },
-      { "title": "Vos droits", "text": "Vous pouvez écouter et télécharger vos données, supprimer toute voix ou tout enregistrement, et supprimer le compte entier dans les paramètres du compte. Les fichiers sont supprimés immédiatement." }
-    ]
+  "legal": {
+    "updated": "Dernière mise à jour : {date}"
   },
   "terms": {
     "metaTitle": "Conditions d’utilisation",
-    "metaDescription": "Règles du service de clonage de voix : quelle voix peut être clonée, ce qui est interdit, droits sur les enregistrements, jetons et remboursements.",
+    "metaDescription": "Règles du service de clonage de voix : droits sur la voix, mention de l’IA, paiement, blocage, responsabilité et litiges.",
     "title": "Conditions d’utilisation",
     "sections": [
-      { "title": "Qui peut utiliser le service", "text": "Les adultes de 18 ans et plus. En utilisant le service, vous acceptez ces conditions." },
-      { "title": "Quelle voix peut être clonée", "text": "La vôtre, ou celle d’une personne qui a donné une autorisation claire. Vous êtes responsable de cette autorisation et devez pouvoir la prouver." },
-      { "title": "Ce qui est interdit", "text": "Tromper les gens ou se faire passer pour une autre personne, la fraude, le harcèlement, les fausses déclarations au nom de personnes réelles, le contournement de l’identification vocale et tout ce que la loi interdit. Nous supprimons ces enregistrements, fermons les comptes et répondons aux demandes légales des autorités." },
-      { "title": "Droits sur les enregistrements", "text": "Les enregistrements vous appartiennent dans la mesure permise par la loi, et vous pouvez les utiliser commercialement. Vous êtes responsable du texte et devez informer les auditeurs que la voix est synthétique lorsque c’est exigé." },
-      { "title": "Jetons et paiement", "text": "Les jetons sont dépensés pour les caractères de votre texte. Si un enregistrement échoue, ils sont rendus automatiquement. Les forfaits non utilisés peuvent être remboursés dans les 14 jours suivant l’achat. L’abonnement se renouvelle automatiquement jusqu’à sa résiliation. Ses jetons non utilisés ne sont pas reportés au mois suivant." },
-      { "title": "Qualité", "text": "La synthèse et la traduction sont automatiques et peuvent contenir des erreurs. Vérifiez les enregistrements avant de les publier. Le service est fourni tel quel, sans garantie de fonctionnement ininterrompu." },
-      { "title": "Modifications", "text": "Nous pouvons modifier ces conditions et publierons la nouvelle version sur cette page." }
+      {
+        "title": "Le contrat",
+        "text": "Ces conditions forment un contrat entre vous et {seller}, {address} (« nous »), exploitant de ce site et de l’extension de navigateur AI Voice Cloning. En utilisant le service, en ajoutant une voix ou en payant, vous acceptez ces conditions ainsi que la politique d’utilisation acceptable, la politique de remboursement et la politique de confidentialité. Si vous n’êtes pas d’accord, n’utilisez pas le service."
+      },
+      {
+        "title": "Qui peut utiliser le service",
+        "text": "Les personnes majeures, âgées de 18 ans ou plus, juridiquement capables de conclure un contrat."
+      },
+      {
+        "title": "Vos droits sur une voix",
+        "text": "Vous ne pouvez cloner que votre propre voix ou celle d’une personne qui vous y a expressément autorisé. Chaque fois que vous ajoutez une voix, vous garantissez disposer de cette autorisation et du droit d’utiliser l’enregistrement lui-même. Conservez la preuve de l’autorisation et présentez-la-nous si nous la demandons. Si la personne retire son autorisation, supprimez la voix."
+      },
+      {
+        "title": "Utilisation acceptable",
+        "text": "La politique d’utilisation acceptable fait partie de ces conditions. Elle interdit notamment de cloner des célébrités, des personnalités politiques ou toute autre personne sans son consentement, de tromper autrui et de contourner les vérifications vocales et les filtres."
+      },
+      {
+        "title": "Indiquez que la voix vient d’une IA",
+        "text": "Les enregistrements sont produits par une intelligence artificielle. Si vous publiez ou envoyez un enregistrement qui pourrait passer pour la parole d’une personne réelle, vous devez indiquer clairement qu’il a été généré par IA, comme l’exigent l’article 50 du règlement européen sur l’IA (AI Act) et des lois similaires. Si un enregistrement porte un filigrane, des métadonnées C2PA ou une autre marque d’origine IA, vous ne devez ni la supprimer, ni la masquer, ni l’altérer."
+      },
+      {
+        "title": "Droits sur les enregistrements",
+        "text": "Les enregistrements vous appartiennent dans la mesure permise par la loi, et vous pouvez les utiliser à des fins commerciales. Vous êtes responsable du texte, de la voix et de l’usage que vous faites du résultat."
+      },
+      {
+        "title": "Jetons et paiement",
+        "text": "Les jetons sont dépensés pour les caractères de votre texte. Si un enregistrement échoue, ils sont rendus automatiquement. L’abonnement se renouvelle automatiquement jusqu’à sa résiliation, et ses jetons non utilisés ne sont pas reportés au mois suivant. La politique de remboursement précise quand l’argent peut être rendu."
+      },
+      {
+        "title": "Blocage sans remboursement",
+        "text": "Si nous avons de bonnes raisons de penser que vous avez enfreint ces conditions ou la politique d’utilisation acceptable, ou si la loi l’exige, nous pouvons immédiatement et sans préavis bloquer votre compte et supprimer des voix et des enregistrements. Les jetons non utilisés et le reste de la période payée ne sont alors pas remboursés, sauf disposition impérative contraire. Si vous pensez qu’il s’agit d’une erreur, écrivez à {supportEmail} et nous réexaminerons la décision."
+      },
+      {
+        "title": "Indemnisation",
+        "text": "Si un tiers nous adresse une réclamation à cause de vos échantillons de voix, de vos textes ou de vos enregistrements, ou parce que vous avez enfreint ces conditions, vous nous indemniserez de nos pertes, y compris les frais de justice raisonnables. Les consommateurs ne répondent que de leur propre faute et dans les limites prévues par la loi de leur pays."
+      },
+      {
+        "title": "Qualité",
+        "text": "La synthèse et la traduction sont automatiques et peuvent contenir des erreurs. Vérifiez les enregistrements avant de les publier. Le service est fourni en l’état, sans garantie de fonctionnement ininterrompu ni de ressemblance particulière avec la voix d’origine."
+      },
+      {
+        "title": "Limites de notre responsabilité",
+        "text": "Dans la mesure permise par la loi, nous ne répondons pas des dommages indirects, du manque à gagner, de la perte de données ni de l’usage que vous ou d’autres faites des enregistrements. Notre responsabilité totale est limitée au montant que vous nous avez payé au cours des 12 mois précédant l’événement. Rien dans ces conditions ne limite la responsabilité en cas de faute intentionnelle, de faute lourde, de décès ou de dommage corporel, ni les droits des consommateurs auxquels un contrat ne peut déroger."
+      },
+      {
+        "title": "Droit applicable et litiges",
+        "text": "Ces conditions sont soumises au droit suivant : {law}. Les consommateurs conservent en outre la protection des règles impératives du pays où ils vivent et peuvent y saisir la justice. Écrivez-nous d’abord : la plupart des questions se règlent sans litige."
+      },
+      {
+        "title": "Modifications et langues",
+        "text": "Nous pouvons modifier ces conditions et publierons la nouvelle version, avec sa date, sur cette page. Les paiements déjà effectués restent soumis à la version en vigueur au moment du paiement. Les conditions sont traduites pour votre commodité. Si une traduction diffère de la version anglaise, celle-ci s’applique, sauf si la loi de votre pays en dispose autrement."
+      },
+      {
+        "title": "Contacts",
+        "text": "Questions sur le service : {supportEmail}. Signalements d’abus et demandes de retrait d’une voix : {abuseEmail}."
+      }
+    ]
+  },
+  "acceptableUse": {
+    "metaTitle": "Politique d’utilisation acceptable",
+    "metaDescription": "Quelles voix il ne faut pas cloner, à quoi les enregistrements ne doivent pas servir, et comment signaler un abus ou demander un retrait.",
+    "title": "Politique d’utilisation acceptable",
+    "sections": [
+      {
+        "title": "Le consentement d’abord",
+        "text": "Ne clonez que votre propre voix ou celle d’une personne qui y a expressément consenti et qui sait à quoi elle servira. Un enregistrement trouvé sur internet, un discours public, l’amitié ou les liens familiaux ne valent pas consentement."
+      },
+      {
+        "title": "Voix à ne pas cloner sans consentement",
+        "text": "Cela vaut pour tout le monde, et en particulier pour :",
+        "items": [
+          "les célébrités, acteurs, chanteurs, blogueurs et autres personnalités publiques",
+          "les responsables politiques, les candidats et les agents publics",
+          "les particuliers, y compris les proches, les collègues et les personnes décédées",
+          "les enfants, dont la voix ne doit être clonée en aucun cas"
+        ]
+      },
+      {
+        "title": "Ce à quoi les enregistrements ne doivent pas servir",
+        "text": "Il est interdit d’utiliser le service pour :",
+        "items": [
+          "la fraude, l’extorsion, les faux appels et les demandes d’argent",
+          "se faire passer pour quelqu’un d’autre ou parler en son nom",
+          "la désinformation politique et l’ingérence dans les élections",
+          "les contenus sexuels, le harcèlement, les menaces et l’incitation à la haine",
+          "tromper l’identification vocale des banques et d’autres services",
+          "tout ce qui enfreint la loi ou les droits d’autrui"
+        ]
+      },
+      {
+        "title": "Contourner les protections",
+        "text": "Vous ne devez ni tromper ni contourner une vérification vocale (Voice Captcha), les filtres de contenu, les limites ou les blocages, par exemple en diffusant la voix d’autrui ou une voix de synthèse, en modifiant des fichiers ou en ouvrant de nouveaux comptes. Cela vaut pour toute mesure de protection actuelle ou future."
+      },
+      {
+        "title": "Mention de l’origine IA",
+        "text": "Dites à vos auditeurs que la voix est synthétique partout où ils pourraient la croire réelle. L’article 50 du règlement européen sur l’IA (AI Act) et les lois d’autres pays l’exigent. Ne supprimez pas et n’altérez pas les filigranes, les métadonnées C2PA ou d’autres marques d’origine IA."
+      },
+      {
+        "title": "En cas d’infraction",
+        "text": "Nous pouvons supprimer la voix et les enregistrements, bloquer immédiatement le compte sans rembourser ce qu’il en reste, conserver les preuves et les transmettre aux autorités lorsque la loi l’exige ou le permet."
+      },
+      {
+        "title": "Signaler un abus ou demander un retrait",
+        "text": "Si votre voix a été clonée sans votre consentement ou si un enregistrement enfreint ces règles, écrivez à {abuseEmail}. Aucun compte n’est nécessaire. Dites-nous de qui est la voix, où vous avez trouvé l’enregistrement et comment vous joindre. Nous pouvons bloquer une voix pendant l’examen du signalement."
+      }
     ]
   },
   "refund": {
     "metaTitle": "Politique de remboursement",
-    "metaDescription": "Quand vous pouvez être remboursé, comment résilier un abonnement et comment demander un remboursement.",
+    "metaDescription": "Quand les jetons et les abonnements sont remboursés, quand ils ne le sont pas, et comment s’applique le droit de rétractation dans l’UE et au Royaume-Uni.",
     "title": "Politique de remboursement",
     "sections": [
-      { "title": "Quand nous remboursons", "text": "Dans les 14 jours suivant le paiement, si ses jetons n’ont pas été utilisés. Cela vaut pour les abonnements et les forfaits à paiement unique. Les droits que la loi vous accorde restent valables." },
-      { "title": "Si un enregistrement échoue", "text": "Ses jetons reviennent automatiquement sur votre compte, vous n’avez pas à nous écrire." },
-      { "title": "Comment résilier un abonnement", "text": "Choisissez « Gérer l’abonnement » dans le menu du compte, puis « Résilier l’abonnement ». Plus rien ne sera prélevé et l’abonnement reste valable jusqu’à la fin de la période payée." },
-      { "title": "Comment demander un remboursement", "text": "Écrivez à l’assistance depuis votre compte en indiquant la date du paiement et l’adresse e-mail utilisée. Après le remboursement, les jetons de ce paiement sont retirés et l’abonnement remboursé prend fin." }
+      {
+        "title": "Quand nous remboursons",
+        "text": "Dans les 14 jours suivant le paiement, si aucun de ses jetons n’a été utilisé. Cela vaut pour les abonnements et pour les forfaits uniques."
+      },
+      {
+        "title": "Les jetons dépensés ne sont pas remboursés",
+        "text": "Chaque génération consomme du temps de calcul payant sur des processeurs graphiques, qui ne peut être récupéré. Les jetons, caractères et minutes dépensés ne sont donc pas remboursés, même si vous supprimez l’enregistrement ou ne l’utilisez pas."
+      },
+      {
+        "title": "Droit de rétractation dans l’UE et au Royaume-Uni",
+        "text": "Les consommateurs de l’Union européenne, de l’Espace économique européen et du Royaume-Uni disposent normalement de 14 jours pour se rétracter sans motif d’un contrat conclu en ligne. Avant de payer, vous cochez une case : vous nous demandez de fournir immédiatement le contenu numérique et reconnaissez perdre votre droit de rétractation dès que son utilisation commence, c’est-à-dire lorsque vous lancez la première génération avec les jetons achetés. Jusque-là, vous pouvez vous rétracter et récupérer la totalité de votre argent."
+      },
+      {
+        "title": "Abonnements",
+        "text": "Vous pouvez résilier un abonnement à tout moment : choisissez « Gérer l’abonnement » dans le menu du compte, puis « Résilier l’abonnement ». Aucun autre paiement ne sera prélevé et l’abonnement reste actif jusqu’à la fin de la période payée. Le paiement d’une période qui vient de commencer est rendu dans les 14 jours si aucun de ses jetons n’a été utilisé. Si certains l’ont été, le reste de la période n’est pas remboursé. Les jetons non utilisés ne sont ni reportés au mois suivant ni échangés contre de l’argent."
+      },
+      {
+        "title": "Ce qui ne justifie pas un remboursement",
+        "text": "Le résultat dépend de l’échantillon que vous fournissez. Le bruit du microphone, l’écho, un mauvais enregistrement, une ressemblance, une intonation ou un accent qui ne vous plaisent pas, ou un changement de projet après l’utilisation de jetons ne justifient pas un remboursement. Vous pouvez essayer le service avec les jetons gratuits avant de payer."
+      },
+      {
+        "title": "En cas de panne du service",
+        "text": "Si un enregistrement n’aboutit pas à cause d’une panne de notre côté, ses jetons reviennent automatiquement sur votre compte. Si un enregistrement terminé est abîmé par notre faute, écrivez-nous et nous rendrons ses jetons. Nous compensons les pannes en jetons, et non en argent, sauf si la loi vous donne droit à davantage."
+      },
+      {
+        "title": "Comptes bloqués",
+        "text": "Si un compte est bloqué pour infraction aux conditions ou à la politique d’utilisation acceptable, ce qu’il en reste n’est pas remboursé, sauf disposition impérative contraire."
+      },
+      {
+        "title": "Comment demander un remboursement",
+        "text": "Écrivez à l’assistance depuis votre compte ou à {supportEmail} en indiquant la date du paiement et l’adresse e-mail utilisée. Après le remboursement, les jetons de ce paiement sont retirés et l’abonnement remboursé prend fin."
+      },
+      {
+        "title": "Paiements contestés",
+        "text": "Écrivez-nous avant de contester un paiement auprès de votre banque : c’est généralement plus rapide. Si une contestation est ouverte, nous transmettons à la banque les détails de la commande, l’heure de votre consentement et l’historique d’utilisation des jetons, et pouvons suspendre le compte jusqu’à son règlement."
+      },
+      {
+        "title": "Vos droits légaux",
+        "text": "Cette politique ne limite pas les droits que la loi accorde aux consommateurs, y compris lorsqu’un service numérique ne fonctionne pas comme convenu."
+      }
+    ]
+  },
+  "privacy": {
+    "metaTitle": "Politique de confidentialité",
+    "metaDescription": "Quelles données le service conserve, comment il traite la voix comme donnée biométrique, combien de temps il les garde et comment les supprimer.",
+    "title": "Politique de confidentialité",
+    "sections": [
+      {
+        "title": "Qui est responsable des données",
+        "text": "{seller}, {address}. Pour toute question sur vos données, écrivez à {supportEmail}."
+      },
+      {
+        "title": "Ce que nous conservons",
+        "text": "Les échantillons de voix et leurs noms, les textes que vous saisissez, les enregistrements terminés, le solde et les achats de jetons, ainsi que la date et le contenu de vos consentements. Si vous vous connectez avec Google, nous recevons aussi votre nom, votre adresse e-mail et l’identifiant du compte. Si vous vous connectez avec Telegram, il nous transmet votre nom, l’identifiant du compte, votre nom d’utilisateur et votre photo de profil. Nous n’en conservons que le nom et l’identifiant du compte. Si vous écrivez à l’assistance, nous conservons votre message, votre adresse e-mail et les images jointes. Si vous nous dites pourquoi vous avez supprimé l’extension, nous conservons la réponse et sa langue sans les relier à vous."
+      },
+      {
+        "title": "Pourquoi et sur quelle base légale",
+        "text": "Pour réaliser les enregistrements demandés, gérer votre compte et encaisser les paiements : c’est nécessaire à l’exécution du contrat. Pour traiter une voix et, lorsque la loi l’exige, compter les visites : uniquement avec votre consentement. Pour protéger le service et autrui contre la fraude et les abus : c’est notre intérêt légitime. Pour conserver les justificatifs de paiement : la loi l’impose. Nous ne vendons pas de données et n’affichons pas de publicité fondée sur elles."
+      },
+      {
+        "title": "La voix comme donnée biométrique",
+        "text": "Un échantillon de voix et le profil vocal numérique (embedding) calculé à partir de celui-ci peuvent être des données biométriques au sens du RGPD et des lois d’États américains comme l’Illinois, le Texas et Washington. Nous ne les traitons qu’avec un consentement explicite, que vous donnez en cochant la case avant d’ajouter une voix. S’il s’agit de la voix d’une autre personne, vous confirmez qu’elle a consenti. Vous pouvez retirer votre consentement à tout moment en supprimant la voix. Nous ne vendons pas, ne louons pas et ne monnayons pas de données biométriques."
+      },
+      {
+        "title": "À quoi sert une voix",
+        "text": "Les échantillons et les embeddings servent uniquement à créer votre profil vocal, à réaliser vos enregistrements et à prévenir la fraude et les abus. Nous n’entraînons pas de modèles communs avec ces données et ne le ferons pas sans votre consentement distinct. Si vous commandez l’entraînement de votre voix, seul votre modèle personnel est entraîné."
+      },
+      {
+        "title": "Qui reçoit les données",
+        "text": "Si vous l’autorisez séparément, l’échantillon de voix et le texte sont envoyés à un service vocal tiers. Sans cette autorisation, les enregistrements sont réalisés sur des serveurs que nous contrôlons, dont certains peuvent être loués. Les paiements sont gérés par un prestataire de paiement et nous ne voyons pas les numéros de carte. Entreprises qui traitent des données pour notre compte : {subprocessors}. Si des données quittent l’Espace économique européen ou le Royaume-Uni, nous appliquons les garanties exigées par la loi, comme les clauses contractuelles types."
+      },
+      {
+        "title": "Durée de conservation",
+        "text": "Les données d’un compte sont conservées jusqu’à ce que vous les supprimiez. Une voix enregistrée sans connexion est supprimée après 30 jours. Les journaux techniques sont conservés jusqu’à {logDays} jours. Si nous vous demandons une vérification vocale (Voice Captcha), son enregistrement ne sert qu’à cette vérification et est supprimé dans les {voiceCheckDays} jours. Les justificatifs de paiement sont conservés aussi longtemps que l’exige la loi fiscale."
+      },
+      {
+        "title": "Suppression immédiate d’une voix",
+        "text": "Le bouton de suppression efface aussitôt la voix, avec son échantillon, son embedding et son modèle personnel. Les enregistrements déjà réalisés restent jusqu’à ce que vous les supprimiez ou supprimiez le compte. Les sauvegardes peuvent contenir des données supprimées jusqu’à leur remplacement par de plus récentes."
+      },
+      {
+        "title": "Marques d’origine IA",
+        "text": "Si un enregistrement porte un filigrane ou des métadonnées C2PA, ceux-ci indiquent seulement qu’il a été produit par une intelligence artificielle. Ils ne contiennent ni nom, ni adresse e-mail, ni échantillon de voix."
+      },
+      {
+        "title": "Statistiques",
+        "text": "Nous comptons nous-mêmes les visites et l’utilisation des outils, sans compteur tiers. Pour cela, nous utilisons un identifiant aléatoire dans votre navigateur, l’adresse de la page, le nom du site depuis lequel vous êtes arrivé, votre adresse IP et votre pays. Lorsque vous êtes connecté, ces statistiques sont liées à votre compte et à votre adresse e-mail. Lorsque la loi l’exige, nous ne comptons qu’après votre accord. Vous pouvez modifier votre choix dans « Paramètres des cookies » en bas de la page."
+      },
+      {
+        "title": "Cookies",
+        "text": "Un cookie vous garde connecté, et le site ne fonctionne pas sans lui. Il n’y a pas de cookies publicitaires."
+      },
+      {
+        "title": "Vos droits",
+        "text": "Vous pouvez écouter et télécharger vos données, supprimer toute voix ou tout enregistrement, et supprimer le compte entier dans ses paramètres. Vous pouvez aussi nous demander une copie de vos données, leur rectification ou la limitation du traitement, vous opposer au traitement ou retirer votre consentement. Cela n’aura aucune conséquence défavorable pour vous. Si notre réponse ne vous satisfait pas, vous pouvez saisir l’autorité de protection des données de votre pays."
+      },
+      {
+        "title": "Âge",
+        "text": "Le service est réservé aux adultes. Nous ne traitons pas sciemment la voix ou les données de personnes de moins de 18 ans et les supprimons dès que nous en avons connaissance."
+      }
     ]
   }
 }

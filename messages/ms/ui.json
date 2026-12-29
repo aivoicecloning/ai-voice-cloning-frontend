@@ -17,7 +17,9 @@
     "theme": "Tukar antara cerah dan gelap",
     "refund": "Bayaran balik",
     "cookies": "Tetapan kuki",
-    "optOut": "Jangan jual atau kongsi maklumat peribadi saya"
+    "optOut": "Jangan jual atau kongsi maklumat peribadi saya",
+    "acceptableUse": "Penggunaan yang dibenarkan",
+    "reportAbuse": "Laporkan penyalahgunaan / minta pembuangan"
   },
   "dialog": {
     "close": "Tutup",
@@ -128,7 +130,7 @@
     "language": "Bahasa rakaman",
     "transcript": "Apa yang disebut dalam rakaman",
     "transcriptHint": "Pilihan. Perkataan yang tepat menjadikan salinan lebih hampir dengan yang asal.",
-    "consent": "Ini suara saya sendiri, atau saya mendapat kebenaran penuturnya untuk mengklonnya",
+    "consent": "Ini suara saya sendiri, atau saya mendapat kebenaran nyata daripada penuturnya untuk mengklonnya. Saya menerima <terms>terma penggunaan</terms> dan <use>dasar penggunaan yang dibenarkan</use>, serta bersetuju suara itu diproses sebagai data biometrik mengikut <privacy>dasar privasi</privacy>.",
     "save": "Simpan suara",
     "saving": "Menyimpan…"
   },
@@ -176,7 +178,8 @@
       "activeJobs": "Rakaman serentak: {count, number}",
       "severalTexts": "Menyuarakan beberapa teks sekali gus",
       "trainings": "Latihan suara setiap 30 hari: {count, number}"
-    }
+    },
+    "agreement": "Saya meminta perkhidmatan dimulakan dengan segera. Saya faham bahawa hak penarikan diri selama 14 hari hilang sebaik sahaja saya memulakan penjanaan pertama dengan token yang dibeli, dan saya menerima <terms>terma penggunaan</terms> serta <refund>dasar bayaran balik</refund>."
   },
   "admin": {
     "title": "Statistik laman",
@@ -206,7 +209,8 @@
     "lastSeen": "Terakhir aktif",
     "limited": "Memaparkan {shown} daripada {total}",
     "userFilter": "E-mel atau ID pengguna",
-    "ipFilter": "Alamat IP"
+    "ipFilter": "Alamat IP",
+    "uninstalls": "Sebab sambungan dibuang"
   },
   "errors": {
     "unknown": "Ada sesuatu yang tidak kena. Sila cuba lagi.",
@@ -253,7 +257,8 @@
     "training_in_progress": "Suara ini sedang dilatih.",
     "training_unavailable": "Latihan suara tidak tersedia buat sementara.",
     "training_failed": "Suara tidak dapat dilatih. Sila cuba lagi nanti.",
-    "not_enough_speech": "Pertuturan yang jelas dalam rakaman terlalu sedikit: sekurang-kurangnya 5 minit diperlukan."
+    "not_enough_speech": "Pertuturan yang jelas dalam rakaman terlalu sedikit: sekurang-kurangnya 5 minit diperlukan.",
+    "terms_required": "Sila sahkan persetujuan anda sebelum membayar."
   },
   "consent": {
     "title": "Kuki",

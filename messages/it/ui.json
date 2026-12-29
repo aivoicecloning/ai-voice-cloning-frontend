@@ -17,7 +17,9 @@
     "theme": "Passa dal chiaro allo scuro",
     "refund": "Rimborsi",
     "cookies": "Impostazioni cookie",
-    "optOut": "Non vendere né condividere le mie informazioni personali"
+    "optOut": "Non vendere né condividere le mie informazioni personali",
+    "acceptableUse": "Uso accettabile",
+    "reportAbuse": "Segnala abuso / rimozione"
   },
   "dialog": {
     "close": "Chiudi",
@@ -128,7 +130,7 @@
     "language": "Lingua della registrazione",
     "transcript": "Che cosa si dice nella registrazione",
     "transcriptHint": "Facoltativo. Con le parole esatte la copia è più vicina all’originale.",
-    "consent": "È la mia voce, oppure ho il permesso della persona per clonarla",
+    "consent": "È la mia voce, oppure ho il permesso esplicito della persona per clonarla. Accetto le <terms>condizioni d’uso</terms> e la <use>politica di uso accettabile</use> e acconsento al trattamento della voce come dato biometrico secondo l’<privacy>informativa sulla privacy</privacy>.",
     "save": "Salva la voce",
     "saving": "Salvataggio…"
   },
@@ -176,7 +178,8 @@
       "activeJobs": "Registrazioni in contemporanea: {count, number}",
       "severalTexts": "Lettura di più testi insieme",
       "trainings": "Addestramenti vocali per 30 giorni: {count, number}"
-    }
+    },
+    "agreement": "Chiedo che il servizio inizi subito. Sono consapevole di perdere il diritto di recesso di 14 giorni non appena avvio la prima generazione con i token acquistati, e accetto le <terms>condizioni d’uso</terms> e la <refund>politica di rimborso</refund>."
   },
   "admin": {
     "title": "Statistiche del sito",
@@ -206,7 +209,8 @@
     "lastSeen": "Ultima attività",
     "limited": "Mostrati {shown} di {total}",
     "userFilter": "Email o ID utente",
-    "ipFilter": "Indirizzo IP"
+    "ipFilter": "Indirizzo IP",
+    "uninstalls": "Perché l’estensione viene rimossa"
   },
   "errors": {
     "unknown": "Qualcosa è andato storto. Riprova.",
@@ -253,7 +257,8 @@
     "training_in_progress": "Questa voce è già in fase di addestramento.",
     "training_unavailable": "L’addestramento vocale è temporaneamente non disponibile.",
     "training_failed": "Non è stato possibile addestrare la voce. Riprova più tardi.",
-    "not_enough_speech": "Nella registrazione c’è troppo poco parlato chiaro: servono almeno 5 minuti."
+    "not_enough_speech": "Nella registrazione c’è troppo poco parlato chiaro: servono almeno 5 minuti.",
+    "terms_required": "Conferma il tuo consenso prima di pagare."
   },
   "consent": {
     "title": "Cookie",

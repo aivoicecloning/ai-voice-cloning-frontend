@@ -17,7 +17,9 @@
     "theme": "Wisselen tussen licht en donker",
     "refund": "Terugbetaling",
     "cookies": "Cookie-instellingen",
-    "optOut": "Mijn persoonsgegevens niet verkopen of delen"
+    "optOut": "Mijn persoonsgegevens niet verkopen of delen",
+    "acceptableUse": "Aanvaardbaar gebruik",
+    "reportAbuse": "Misbruik melden / verwijdering"
   },
   "dialog": {
     "close": "Sluiten",
@@ -128,7 +130,7 @@
     "language": "Taal van de opname",
     "transcript": "Wat er in de opname wordt gezegd",
     "transcriptHint": "Niet verplicht. Met de exacte woorden lijkt de kopie meer op het origineel.",
-    "consent": "Dit is mijn eigen stem, of ik heb toestemming van de spreker om die te klonen",
+    "consent": "Dit is mijn eigen stem, of ik heb uitdrukkelijke toestemming van de spreker om die te klonen. Ik accepteer de <terms>gebruiksvoorwaarden</terms> en het <use>beleid voor aanvaardbaar gebruik</use> en stem in met de verwerking van de stem als biometrische gegevens volgens het <privacy>privacybeleid</privacy>.",
     "save": "Stem opslaan",
     "saving": "Opslaan…"
   },
@@ -176,7 +178,8 @@
       "activeJobs": "Opnames tegelijk: {count, number}",
       "severalTexts": "Meerdere teksten tegelijk laten voorlezen",
       "trainings": "Stemtrainingen per 30 dagen: {count, number}"
-    }
+    },
+    "agreement": "Ik vraag om de dienst meteen te starten. Ik begrijp dat ik mijn herroepingsrecht van 14 dagen verlies zodra ik de eerste generatie met de gekochte tokens start, en ik accepteer de <terms>gebruiksvoorwaarden</terms> en het <refund>terugbetalingsbeleid</refund>."
   },
   "admin": {
     "title": "Statistieken van de site",
@@ -206,7 +209,8 @@
     "lastSeen": "Laatst actief",
     "limited": "{shown} van {total} weergegeven",
     "userFilter": "E-mail of gebruikers-ID",
-    "ipFilter": "IP-adres"
+    "ipFilter": "IP-adres",
+    "uninstalls": "Waarom mensen de extensie verwijderen"
   },
   "errors": {
     "unknown": "Er ging iets mis. Probeer het opnieuw.",
@@ -253,7 +257,8 @@
     "training_in_progress": "Deze stem wordt al getraind.",
     "training_unavailable": "Stemtraining is tijdelijk niet beschikbaar.",
     "training_failed": "De stem kon niet worden getraind. Probeer het later opnieuw.",
-    "not_enough_speech": "De opname bevat te weinig duidelijke spraak: er is minstens 5 minuten nodig."
+    "not_enough_speech": "De opname bevat te weinig duidelijke spraak: er is minstens 5 minuten nodig.",
+    "terms_required": "Bevestig vóór het betalen dat je akkoord gaat."
   },
   "consent": {
     "title": "Cookies",

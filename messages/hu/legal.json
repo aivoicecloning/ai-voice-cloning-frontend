@@ -1,0 +1,223 @@
+{
+  "legal": {
+    "updated": "Utolsó frissítés: {date}"
+  },
+  "terms": {
+    "metaTitle": "Felhasználási feltételek",
+    "metaDescription": "A hangklónozó szolgáltatás szabályai: jogok a hanghoz, az MI jelzése, fizetés, letiltás, felelősség és jogviták.",
+    "title": "Felhasználási feltételek",
+    "sections": [
+      {
+        "title": "A szerződés",
+        "text": "Ezek a feltételek szerződést jelentenek Ön és a következő üzemeltető között: {seller}, {address} („mi”), aki ezt a webhelyet és az AI Voice Cloning böngészőbővítményt működteti. A szolgáltatás használatával, hang hozzáadásával vagy fizetéssel Ön elfogadja ezeket a feltételeket az elfogadható használat szabályaival, a visszatérítési szabályzattal és az adatvédelmi szabályzattal együtt. Ha nem ért egyet, ne használja a szolgáltatást."
+      },
+      {
+        "title": "Ki használhatja a szolgáltatást",
+        "text": "Olyan, legalább 18 éves nagykorúak, akik a törvény szerint szerződést köthetnek."
+      },
+      {
+        "title": "Az Ön jogai a hanghoz",
+        "text": "Csak a saját hangját vagy olyan ember hangját klónozhatja, aki erre kifejezett engedélyt adott Önnek. Minden alkalommal, amikor hangot ad hozzá, szavatolja, hogy rendelkezik ezzel az engedéllyel, és magát a felvételt is joga van használni. Őrizze meg az engedély igazolását, és kérésünkre mutassa be. Ha az illető visszavonja az engedélyt, törölje a hangot."
+      },
+      {
+        "title": "Elfogadható használat",
+        "text": "Az elfogadható használat szabályai e feltételek részét képezik. Többek között tiltják hírességek, politikusok vagy bárki más klónozását a beleegyezése nélkül, az emberek megtévesztését, valamint a hangellenőrzések és szűrők megkerülését."
+      },
+      {
+        "title": "Annak jelzése, hogy a hangot MI hozta létre",
+        "text": "A felvételeket mesterséges intelligencia készíti. Ha olyan felvételt tesz közzé vagy küld el, amelyet valódi ember beszédének lehet vélni, egyértelműen jeleznie kell, hogy MI hozta létre, ahogy azt az EU mesterséges intelligenciáról szóló rendeletének (AI Act) 50. cikke és más hasonló jogszabályok előírják. Ha a felvétel vízjelet, C2PA tartalomhitelesítő adatot vagy az MI-eredetre utaló más jelölést hordoz, azt nem távolíthatja el, nem rejtheti el és nem ronthatja el."
+      },
+      {
+        "title": "Jogok a felvételekhez",
+        "text": "A felvételek a törvény által megengedett mértékben Önt illetik, és kereskedelmi célra is használhatja őket. Ön felel a szövegért, a hangért és azért, hogyan használja az eredményt."
+      },
+      {
+        "title": "Tokenek és fizetés",
+        "text": "A tokenek a szöveg karaktereire fogynak. Ha egy felvétel nem sikerül, automatikusan visszakerülnek. Az előfizetés automatikusan megújul, amíg le nem mondja, és a fel nem használt tokenjei nem vihetők át a következő hónapra. A visszatérítési szabályzat írja le, mikor adható vissza a pénz."
+      },
+      {
+        "title": "Letiltás visszatérítés nélkül",
+        "text": "Ha alapos okunk van azt hinni, hogy Ön megszegte ezeket a feltételeket vagy az elfogadható használat szabályait, illetve ha a törvény előírja, azonnal és figyelmeztetés nélkül letilthatjuk a fiókját, és törölhetjük a hangokat és a felvételeket. Ilyenkor a fel nem használt tokenek és a kifizetett időszak hátralévő része után nem jár visszatérítés, kivéve, ha kötelező jogszabály másként rendelkezik. Ha úgy gondolja, hogy tévedés történt, írjon a {supportEmail} címre, és újra megvizsgáljuk a döntést."
+      },
+      {
+        "title": "Megtérítés követelések esetén",
+        "text": "Ha valaki az Ön hangmintái, szövegei vagy felvételei miatt, illetve azért támaszt velünk szemben követelést, mert Ön megszegte ezeket a feltételeket, Ön megtéríti a kárunkat, beleértve az ésszerű jogi költségeket. A fogyasztók csak a saját vétkességükért felelnek, és csak az országuk joga által megengedett mértékben."
+      },
+      {
+        "title": "Minőség",
+        "text": "A beszéd előállítása és a fordítás automatikus, és hibákat tartalmazhat. Közzététel előtt ellenőrizze a felvételeket. A szolgáltatást a jelenlegi állapotában nyújtjuk, és nem garantáljuk a megszakítás nélküli működést vagy az eredeti hanghoz való meghatározott hasonlóságot."
+      },
+      {
+        "title": "Felelősségünk határai",
+        "text": "A törvény által megengedett mértékben nem felelünk a közvetett károkért, az elmaradt haszonért vagy az elveszett adatokért, sem azért, hogyan használja Ön vagy más a felvételeket. Teljes felelősségünk arra az összegre korlátozódik, amelyet Ön az eseményt megelőző 12 hónapban nekünk fizetett. E feltételek nem korlátozzák a szándékosságért, a súlyos gondatlanságért, a halálért vagy testi sérülésért viselt felelősséget, sem azokat a fogyasztói jogokat, amelyeket szerződés nem korlátozhat."
+      },
+      {
+        "title": "Jog és jogviták",
+        "text": "E feltételekre a következő jog vonatkozik: {law}. A fogyasztókat emellett védik a lakóhelyük szerinti ország kötelező szabályai, és az ottani bírósághoz is fordulhatnak. Kérjük, először nekünk írjon: a legtöbb ügy jogvita nélkül megoldódik."
+      },
+      {
+        "title": "Változások és nyelvek",
+        "text": "Ezeket a feltételeket módosíthatjuk, és az új változatot a dátumával együtt ezen az oldalon tesszük közzé. A már teljesített fizetésekre a fizetéskor hatályos változat vonatkozik. A feltételeket a kényelem kedvéért lefordítottuk. Ha a fordítás eltér az angol változattól, az angol az irányadó, kivéve, ha az Ön országának joga másként rendelkezik."
+      },
+      {
+        "title": "Kapcsolat",
+        "text": "Kérdések a szolgáltatásról: {supportEmail}. Visszaélések bejelentése és hang eltávolításának kérése: {abuseEmail}."
+      }
+    ]
+  },
+  "acceptableUse": {
+    "metaTitle": "Az elfogadható használat szabályai",
+    "metaDescription": "Kinek a hangja nem klónozható, mire nem használhatók a felvételek, és hogyan jelenthető visszaélés vagy kérhető eltávolítás.",
+    "title": "Az elfogadható használat szabályai",
+    "sections": [
+      {
+        "title": "Először a beleegyezés",
+        "text": "Csak a saját hangját vagy olyan ember hangját klónozza, aki ebbe kifejezetten beleegyezett, és tudja, mire fogják használni. Az interneten talált felvétel, a nyilvános beszéd, a barátság vagy a rokonság nem beleegyezés."
+      },
+      {
+        "title": "Hangok, amelyek beleegyezés nélkül nem klónozhatók",
+        "text": "Ez mindenkire vonatkozik, különösen a következőkre:",
+        "items": [
+          "hírességek, színészek, énekesek, bloggerek és más ismert emberek",
+          "politikusok, jelöltek és közhivatalt betöltők",
+          "magánszemélyek, köztük rokonok, munkatársak és elhunytak",
+          "gyermekek, akiknek a hangja egyáltalán nem klónozható"
+        ]
+      },
+      {
+        "title": "Mire nem használhatók a felvételek",
+        "text": "A szolgáltatást tilos a következőkre használni:",
+        "items": [
+          "csalás, zsarolás, hamis telefonhívások és pénzkérés",
+          "más személynek kiadni magát vagy a nevében nyilatkozni",
+          "politikai dezinformáció és a választások befolyásolása",
+          "szexuális tartalom, zaklatás, fenyegetés és gyűlöletkeltés",
+          "a hangalapú azonosítás kijátszása bankoknál és más szolgáltatásoknál",
+          "bármi más, ami törvényt vagy mások jogait sérti"
+        ]
+      },
+      {
+        "title": "A védelem megkerülése",
+        "text": "A hangellenőrzést (Voice Captcha), a tartalomszűrőket, a korlátokat és a letiltást nem szabad kijátszani vagy megkerülni, például idegen vagy szintetikus hang lejátszásával, fájlok módosításával vagy új fiókok nyitásával. Ez minden olyan védelemre vonatkozik, amelyet most használunk vagy később vezetünk be."
+      },
+      {
+        "title": "Az MI-eredet jelzése",
+        "text": "Mondja el a hallgatóknak, hogy a hang szintetikus, mindenhol, ahol valódinak hihetnék. Ezt írják elő az EU mesterséges intelligenciáról szóló rendeletének (AI Act) 50. cikke és más országok törvényei. Ne távolítson el és ne rontson el vízjelet, C2PA tartalomhitelesítő adatot vagy az MI-eredetre utaló más jelölést."
+      },
+      {
+        "title": "Mi történik szabályszegés után",
+        "text": "Törölhetjük a hangot és a felvételeket, azonnal letilthatjuk a fiókot az egyenlege visszatérítése nélkül, megőrizhetjük a bizonyítékokat, és átadhatjuk őket a hatóságoknak, ha a törvény ezt előírja vagy megengedi."
+      },
+      {
+        "title": "Visszaélés bejelentése vagy eltávolítás kérése",
+        "text": "Ha a hangját a beleegyezése nélkül klónozták, vagy egy felvétel megsérti ezeket a szabályokat, írjon a {abuseEmail} címre. Fiókra nincs szükség. Írja meg, kinek a hangjáról van szó, hol találkozott a felvétellel, és hogyan érhetjük el Önt. A bejelentés vizsgálata alatt letilthatjuk a hangot."
+      }
+    ]
+  },
+  "refund": {
+    "metaTitle": "Visszatérítési szabályzat",
+    "metaDescription": "Mikor jár vissza a tokenek és előfizetések ára, mikor nem, és hogyan működik az elállási jog az EU-ban és az Egyesült Királyságban.",
+    "title": "Visszatérítési szabályzat",
+    "sections": [
+      {
+        "title": "Mikor adunk vissza pénzt",
+        "text": "A fizetéstől számított 14 napon belül, ha egyetlen tokenjét sem használták fel. Ez az előfizetésekre és az egyszeri csomagokra vonatkozik."
+      },
+      {
+        "title": "A felhasznált tokenek után nem jár visszatérítés",
+        "text": "Minden felvétel elkészítése fizetett számítási időt fogyaszt grafikus processzorokon, és ez nem nyerhető vissza. Ezért a felhasznált tokenek, karakterek és percek után akkor sem jár visszatérítés, ha a felvételt törli vagy nem használja."
+      },
+      {
+        "title": "Elállási jog az EU-ban és az Egyesült Királyságban",
+        "text": "Az Európai Unió, az Európai Gazdasági Térség és az Egyesült Királyság fogyasztói általában 14 napon belül indokolás nélkül elállhatnak az online kötött szerződéstől. Fizetés előtt Ön bejelöl egy négyzetet: kéri, hogy a digitális tartalmat azonnal szolgáltassuk, és tudomásul veszi, hogy elveszíti az elállási jogát, amint a használat megkezdődik, vagyis amikor elindítja az első létrehozást a megvásárolt tokenekkel. Addig elállhat, és a teljes összeget visszakapja."
+      },
+      {
+        "title": "Előfizetések",
+        "text": "Az előfizetést bármikor lemondhatja: a fiók menüjében válassza a „Manage subscription”, majd a „Cancel subscription” lehetőséget. További terhelés nem lesz, és az előfizetés a kifizetett időszak végéig működik. Az éppen megkezdett időszak díját 14 napon belül visszatérítjük, ha egyetlen tokenjét sem használták fel. Ha néhányat már felhasználtak, az időszak hátralévő része után nem jár visszatérítés. A fel nem használt tokenek nem vihetők át a következő hónapra, és pénzre sem válthatók."
+      },
+      {
+        "title": "Mi nem ad okot visszatérítésre",
+        "text": "Az eredmény az Ön által adott mintától függ. A mikrofon zaja, a visszhang, a rossz felvétel, a nem tetsző hasonlóság, hanglejtés vagy akcentus, illetve a tervek megváltozása a tokenek elhasználása után nem ad okot visszatérítésre. Fizetés előtt az ingyenes tokenekkel kipróbálhatja a szolgáltatást."
+      },
+      {
+        "title": "Ha a szolgáltatás hibázik",
+        "text": "Ha egy felvétel a mi hibánkból nem készül el, a tokenjei automatikusan visszakerülnek a fiókjába. Ha egy kész felvétel a mi hibánkból sérült, írjon nekünk, és visszaadjuk a tokenjeit. A hibákat tokenekkel és nem pénzzel pótoljuk, kivéve, ha a törvény ennél többre jogosítja Önt."
+      },
+      {
+        "title": "Letiltott fiókok",
+        "text": "Ha egy fiókot a feltételek vagy az elfogadható használat szabályainak megszegése miatt tiltunk le, az egyenlege után nem jár visszatérítés, kivéve, ha kötelező jogszabály másként rendelkezik."
+      },
+      {
+        "title": "Hogyan kérhet visszatérítést",
+        "text": "Írjon az ügyfélszolgálatnak a fiókjából vagy a {supportEmail} címre, és adja meg a fizetés dátumát és a fizetéskor használt e-mail-címet. A visszatérítés után a fizetéshez tartozó tokeneket levonjuk, a visszatérített előfizetés pedig megszűnik."
+      },
+      {
+        "title": "Vitatott fizetések",
+        "text": "Mielőtt a bankjánál vitatná a fizetést, írjon nekünk: ez általában gyorsabb. Ha vita indul, átadjuk a banknak a rendelés adatait, a hozzájárulása időpontját és a tokenek felhasználásának naplóját, és a rendezésig felfüggeszthetjük a fiókot."
+      },
+      {
+        "title": "Törvényes jogai",
+        "text": "Ez a szabályzat nem korlátozza a fogyasztókat törvény szerint megillető jogokat, beleértve azokat, amelyek akkor érvényesek, ha a digitális szolgáltatás nem a megállapodás szerint működik."
+      }
+    ]
+  },
+  "privacy": {
+    "metaTitle": "Adatvédelmi szabályzat",
+    "metaDescription": "Milyen adatokat tárol a szolgáltatás, hogyan kezeli a hangot biometrikus adatként, meddig őrzi meg és hogyan törölhetők.",
+    "title": "Adatvédelmi szabályzat",
+    "sections": [
+      {
+        "title": "Ki felel az adatokért",
+        "text": "{seller}, {address}. Az adataival kapcsolatos kérdésekkel írjon a {supportEmail} címre."
+      },
+      {
+        "title": "Mit tárolunk",
+        "text": "A hangmintákat és a nevüket, a beírt szövegeket, a kész felvételeket, a tokenegyenleget és a vásárlásokat, valamint a hozzájárulásai idejét és tartalmát. Ha Google-fiókkal jelentkezik be, megkapjuk a nevét, az e-mail-címét és a fiókazonosítóját is. Ha Telegrammal jelentkezik be, az elküldi nekünk a nevét, a fiókazonosítóját, a felhasználónevét és a profilképét. Ezek közül csak a nevet és a fiókazonosítót tároljuk. Ha az ügyfélszolgálatnak ír, tároljuk az üzenetét, az e-mail-címét és a csatolt képeket. Ha elmondja, miért távolította el a böngészőbővítményt, a választ és annak nyelvét úgy tároljuk, hogy nem kapcsoljuk Önhöz."
+      },
+      {
+        "title": "Miért és milyen jogalapon",
+        "text": "Hogy elkészítsük a kért felvételeket, kezeljük a fiókját és fizetést fogadjunk: ez a szerződés teljesítéséhez szükséges. Hogy hangot dolgozzunk fel, és ahol a törvény előírja, megszámoljuk a látogatásokat: csak az Ön hozzájárulásával. Hogy megvédjük a szolgáltatást és másokat a csalástól és a visszaéléstől: ez a jogos érdekünk. Hogy megőrizzük a fizetési adatokat: ezt a törvény írja elő. Nem adunk el adatokat, és nem jelenítünk meg rajtuk alapuló hirdetéseket."
+      },
+      {
+        "title": "A hang mint biometrikus adat",
+        "text": "A hangminta és a belőle kiszámított digitális hangprofil (embedding) biometrikus adat lehet a GDPR és egyes amerikai tagállamok, például Illinois, Texas és Washington törvényei szerint. Csak kifejezett hozzájárulással kezeljük őket, amelyet Ön a hang hozzáadása előtt a jelölőnégyzettel ad meg. Ha más ember hangjáról van szó, Ön megerősíti, hogy az illető hozzájárult. A hozzájárulást a hang törlésével bármikor visszavonhatja. A biometrikus adatokat nem adjuk el, nem adjuk bérbe és nem kereskedünk velük."
+      },
+      {
+        "title": "Mire használjuk a hangot",
+        "text": "A mintákat és az embeddingeket csak arra használjuk, hogy létrehozzuk az Ön hangprofilját, elkészítsük a felvételeit, és megelőzzük a csalást és a visszaélést. Nem tanítunk rajtuk közös modelleket, és az Ön külön hozzájárulása nélkül nem is fogunk. Ha a saját hangja betanítását rendeli meg, csak az Ön személyes modellje tanul."
+      },
+      {
+        "title": "Ki kapja meg az adatokat",
+        "text": "Ha ezt külön engedélyezi, a hangmintát és a szöveget egy külső beszédszolgáltatásnak küldjük el. Ezen engedély nélkül a felvételek az általunk felügyelt kiszolgálókon készülnek, amelyek egy része bérelt lehet. A fizetéseket fizetési szolgáltató kezeli, a kártyaszámokat nem látjuk. A nevünkben adatokat kezelő cégek: {subprocessors}. Ha az adatok elhagyják az Európai Gazdasági Térséget vagy az Egyesült Királyságot, a törvény által előírt garanciákat alkalmazzuk, például általános szerződési feltételeket."
+      },
+      {
+        "title": "Meddig őrizzük meg az adatokat",
+        "text": "A fiók adatait addig őrizzük, amíg Ön nem törli őket. A bejelentkezés nélkül mentett hangot 30 nap után töröljük. A technikai naplókat legfeljebb {logDays} napig őrizzük. Ha hangellenőrzést (Voice Captcha) kérünk, a felvételét csak ehhez az ellenőrzéshez használjuk, és {voiceCheckDays} napon belül töröljük. A fizetési adatokat addig őrizzük, ameddig az adójogszabályok előírják."
+      },
+      {
+        "title": "Hang azonnali törlése",
+        "text": "A törlés gomb azonnal eltávolítja a hangot a mintájával, az embeddingjével és a személyes modelljével együtt. A már elkészült felvételek megmaradnak, amíg Ön nem törli őket vagy a fiókot. A biztonsági másolatok tartalmazhatnak törölt adatokat, amíg újabbak nem váltják fel őket."
+      },
+      {
+        "title": "Az MI-eredet jelölései",
+        "text": "Ha egy felvétel vízjelet vagy C2PA tartalomhitelesítő adatot hordoz, az csak azt mutatja, hogy mesterséges intelligencia készítette. Nem tartalmaz nevet, e-mail-címet vagy hangmintát."
+      },
+      {
+        "title": "Statisztika",
+        "text": "A látogatásokat és az eszközök használatát magunk számoljuk, harmadik fél számlálói nélkül. Ehhez egy véletlenszerű azonosítót használunk az Ön böngészőjében, továbbá az oldal címét, annak a webhelynek a nevét, ahonnan érkezett, az IP-címét és az országát. Ha be van jelentkezve, ez a statisztika a fiókjához és az e-mail-címéhez kapcsolódik. Ahol a törvény előírja, csak a hozzájárulása után számolunk. A választását az oldal alján, a „Cookie settings” pontban módosíthatja."
+      },
+      {
+        "title": "Sütik",
+        "text": "Egyetlen süti tartja fenn a bejelentkezését, és enélkül a webhely nem működik. Hirdetési sütik nincsenek."
+      },
+      {
+        "title": "Az Ön jogai",
+        "text": "Meghallgathatja és letöltheti az adatait, törölhet bármely hangot vagy felvételt, és a fiók beállításaiban törölheti a teljes fiókot. Kérhet tőlünk másolatot az adatairól, kérheti a helyesbítésüket vagy a kezelésük korlátozását, tiltakozhat az adatkezelés ellen, vagy visszavonhatja a hozzájárulását. Emiatt nem bánunk Önnel rosszabbul. Ha nem elégedett a válaszunkkal, panaszt tehet országa adatvédelmi hatóságánál."
+      },
+      {
+        "title": "Életkor",
+        "text": "A szolgáltatás nagykorúaknak szól. 18 év alattiak hangját vagy adatait tudatosan nem kezeljük, és ha tudomást szerzünk róluk, töröljük őket."
+      }
+    ]
+  }
+}

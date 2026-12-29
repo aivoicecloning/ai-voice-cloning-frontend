@@ -1,0 +1,35 @@
+{
+  "welcome": {
+    "metaTitle": "Welkom",
+    "metaDescription": "Zet {name} vast in Chrome, kies een stem, typ je tekst en genereer spraak.",
+    "title": "{name} is geïnstalleerd!",
+    "pin": "Zet {name} vast in Chrome",
+    "pinAlt": "Stap 1: open het menu Extensies in Chrome. Stap 2: zet {name} vast.",
+    "ready": "Klaar om je tekst te laten uitspreken?",
+    "open": "{name} openen",
+    "generate": "Klik op het pictogram, kies een stem, typ je tekst en genereer spraak",
+    "generateAlt": "Stap 4: klik op het pictogram van {name}, kies een stem, typ je tekst en klik op ‘Audio maken’.",
+    "others": "Andere extensies",
+    "othersLead": "Andere producten van ons team: gratis losse hulpmiddelen, geen onderdeel van {name}",
+    "chrome": {
+      "search": "Zoek met Google of typ een URL",
+      "extensions": "Extensies",
+      "access": "Geen toegang nodig",
+      "accessText": "Deze extensies hoeven geen informatie op deze site te bekijken en te wijzigen",
+      "manage": "Extensies beheren"
+    }
+  },
+  "uninstall": {
+    "metaTitle": "Feedback na verwijdering",
+    "metaDescription": "Vertel ons waarom je {name} hebt verwijderd. Je feedback helpt ons de extensie te verbeteren.",
+    "title": "Jammer dat je weggaat.",
+    "lead": "Je feedback helpt ons {name} te verbeteren. Heel erg bedankt voor je tijd!",
+    "question": "Waarom heb je {name} verwijderd?",
+    "placeholder": "Je antwoord",
+    "send": "Verzenden",
+    "clear": "Wissen",
+    "thanks": "Bedankt dat je ons hebt geprobeerd.",
+    "thanksText": "Je feedback helpt ons te begrijpen wat er beter moet werken. We zien je graag terug wanneer je er klaar voor bent.",
+    "store": "{name} bekijken in de Chrome Web Store"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "welcome": {
+    "metaTitle": "환영합니다",
+    "metaDescription": "{name}을(를) Chrome에 고정하고, 목소리를 고르고, 텍스트를 입력해 음성을 만드세요.",
+    "title": "{name} 설치 완료!",
+    "pin": "Chrome에 {name} 고정하기",
+    "pinAlt": "1단계: Chrome에서 확장 프로그램 메뉴를 엽니다. 2단계: {name}을(를) 고정합니다.",
+    "ready": "텍스트를 음성으로 바꿀 준비가 되셨나요?",
+    "open": "{name} 열기",
+    "generate": "아이콘을 클릭하고, 목소리를 고르고, 텍스트를 입력해 음성을 만드세요",
+    "generateAlt": "4단계: {name} 아이콘을 클릭하고, 목소리를 고르고, 텍스트를 입력한 다음 ‘음성 만들기’를 누르세요.",
+    "others": "다른 확장 프로그램",
+    "othersLead": "저희 팀의 다른 제품: {name}에 포함되지 않는 무료 독립 도구입니다",
+    "chrome": {
+      "search": "Google에서 검색하거나 URL을 입력하세요",
+      "extensions": "확장 프로그램",
+      "access": "액세스 필요 없음",
+      "accessText": "이 확장 프로그램은 이 사이트의 정보를 보거나 변경할 필요가 없습니다",
+      "manage": "확장 프로그램 관리"
+    }
+  },
+  "uninstall": {
+    "metaTitle": "삭제 후 의견",
+    "metaDescription": "{name}을(를) 삭제한 이유를 알려 주세요. 보내 주신 의견은 확장 프로그램을 개선하는 데 도움이 됩니다.",
+    "title": "떠나신다니 아쉽습니다.",
+    "lead": "보내 주신 의견은 {name}을(를) 개선하는 데 도움이 됩니다. 시간을 내 주셔서 감사합니다!",
+    "question": "{name}을(를) 삭제한 이유가 무엇인가요?",
+    "placeholder": "답변",
+    "send": "보내기",
+    "clear": "지우기",
+    "thanks": "사용해 주셔서 감사합니다.",
+    "thanksText": "보내 주신 의견 덕분에 무엇이 더 잘 작동해야 하는지 알 수 있습니다. 언제든 다시 찾아 주세요.",
+    "store": "Chrome 웹 스토어에서 {name} 보기"
+  }
+}

@@ -8,6 +8,12 @@ export const site = {
   telegramClientId: process.env.NEXT_PUBLIC_TELEGRAM_CLIENT_ID || "",
 };
 
+/** The browser extension. The store gives the identifier. */
+export const extension = {
+  name: "AI Voice Cloning",
+  storeUrl: "https://chromewebstore.google.com/detail/hgokaclcmmgklkhoojpniamomgbmmgfb",
+};
+
 /** The person behind the service: shown on the About page and described to search engines. */
 export const author = {
   name: "Vladimir Chernetsov",

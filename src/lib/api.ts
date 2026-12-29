@@ -22,6 +22,7 @@ import type {
   AnalyticsUsersFilter,
   AnalyticsUsersSummary,
   SupportMessage,
+  UninstallFeedback,
   IssuedKey,
 } from "./models";
 import { RECORDINGS_PAGE } from "./models";
@@ -140,6 +141,9 @@ export function createApi(fetcher: Fetch): ClientApi {
     },
     getSupportMessages: (signal) => request<SupportMessage[]>("GET", "support", undefined, signal),
     supportImageUrl: (id: string, index: number) => `/api/support/${id}/images/${index}`,
+
+    sendUninstallFeedback: (text: string, locale: string) => empty("POST", "uninstall-feedback", { text, locale }),
+    getUninstallFeedback: (signal) => request<UninstallFeedback[]>("GET", "uninstall-feedback", undefined, signal),
 
     /** Two letters, or null when it is not known. */
     getRegion: (signal) => request<{ country: string | null }>("GET", "region", undefined, signal),

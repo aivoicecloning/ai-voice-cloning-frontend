@@ -1,0 +1,35 @@
+{
+  "welcome": {
+    "metaTitle": "Selamat datang",
+    "metaDescription": "Sematkan {name} ke Chrome, pilih suara, tulis teks Anda, dan buat ucapan.",
+    "title": "{name} sudah terpasang!",
+    "pin": "Sematkan {name} ke Chrome",
+    "pinAlt": "Langkah 1: buka menu Ekstensi di Chrome. Langkah 2: sematkan {name}.",
+    "ready": "Siap mengubah teks Anda menjadi ucapan?",
+    "open": "Buka {name}",
+    "generate": "Klik ikonnya, pilih suara, tulis teks Anda, dan buat ucapan",
+    "generateAlt": "Langkah 4: klik ikon {name}, pilih suara, tulis teks Anda, lalu tekan “Buat ucapan”.",
+    "others": "Ekstensi lainnya",
+    "othersLead": "Produk lain dari tim kami: alat gratis yang berdiri sendiri dan bukan bagian dari {name}",
+    "chrome": {
+      "search": "Telusuri Google atau ketik URL",
+      "extensions": "Ekstensi",
+      "access": "Tidak perlu akses",
+      "accessText": "Ekstensi ini tidak perlu melihat dan mengubah informasi di situs ini",
+      "manage": "Kelola ekstensi"
+    }
+  },
+  "uninstall": {
+    "metaTitle": "Masukan setelah penghapusan",
+    "metaDescription": "Beri tahu kami alasan Anda menghapus {name}. Masukan Anda membantu kami menyempurnakan ekstensi ini.",
+    "title": "Sayang sekali Anda pergi.",
+    "lead": "Masukan Anda membantu kami menyempurnakan {name}. Terima kasih banyak atas waktu Anda!",
+    "question": "Mengapa Anda menghapus {name}?",
+    "placeholder": "Jawaban Anda",
+    "send": "Kirim",
+    "clear": "Hapus isian",
+    "thanks": "Terima kasih sudah mencoba.",
+    "thanksText": "Masukan Anda membantu kami memahami apa yang perlu berjalan lebih baik. Kami senang jika Anda kembali kapan pun Anda siap.",
+    "store": "Lihat {name} di Chrome Web Store"
+  }
+}

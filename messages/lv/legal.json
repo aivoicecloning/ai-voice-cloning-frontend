@@ -1,0 +1,223 @@
+{
+  "legal": {
+    "updated": "Pēdējo reizi atjaunināts: {date}"
+  },
+  "terms": {
+    "metaTitle": "Lietošanas noteikumi",
+    "metaDescription": "Balss klonēšanas pakalpojuma noteikumi: tiesības uz balsi, MI norādīšana, maksājumi, bloķēšana, atbildība un strīdi.",
+    "title": "Lietošanas noteikumi",
+    "sections": [
+      {
+        "title": "Līgums",
+        "text": "Šie noteikumi ir līgums starp jums un {seller}, {address} (“mēs”), kas uztur šo vietni un pārlūka paplašinājumu AI Voice Cloning. Lietojot pakalpojumu, pievienojot balsi vai maksājot, jūs piekrītat šiem noteikumiem kopā ar pieļaujamās lietošanas noteikumiem, naudas atmaksas politiku un privātuma politiku. Ja nepiekrītat, nelietojiet pakalpojumu."
+      },
+      {
+        "title": "Kas drīkst lietot pakalpojumu",
+        "text": "Pilngadīgas personas no 18 gadu vecuma, kuras saskaņā ar likumu var noslēgt līgumu."
+      },
+      {
+        "title": "Jūsu tiesības uz balsi",
+        "text": "Klonēt drīkst tikai savu balsi vai tāda cilvēka balsi, kurš jums devis nepārprotamu atļauju. Katru reizi, kad pievienojat balsi, jūs garantējat, ka jums ir šī atļauja un tiesības izmantot pašu ierakstu. Saglabājiet atļaujas pierādījumu un parādiet to mums pēc pieprasījuma. Ja cilvēks atļauju atsauc, dzēsiet balsi."
+      },
+      {
+        "title": "Pieļaujamā lietošana",
+        "text": "Pieļaujamās lietošanas noteikumi ir šo noteikumu daļa. Cita starpā tie aizliedz klonēt slavenības, politiķus vai jebkuru citu bez piekrišanas, maldināt cilvēkus un apiet balss pārbaudes un filtrus."
+      },
+      {
+        "title": "Norāde, ka balsi radījis MI",
+        "text": "Ierakstus rada mākslīgais intelekts. Ja publicējat vai nosūtāt ierakstu, ko varētu uzskatīt par īsta cilvēka runu, jums skaidri jānorāda, ka to radījis MI, kā to prasa ES Mākslīgā intelekta akta (AI Act) 50. pants un līdzīgi likumi. Ja ierakstam ir ūdenszīme, satura izcelsmes dati C2PA vai cita norāde par MI izcelsmi, to nedrīkst noņemt, slēpt vai bojāt."
+      },
+      {
+        "title": "Tiesības uz ierakstiem",
+        "text": "Ieraksti pieder jums, ciktāl to atļauj likums, un jūs drīkstat tos izmantot komerciāli. Jūs atbildat par tekstu, par balsi un par to, kā izmantojat rezultātu."
+      },
+      {
+        "title": "Marķieri un maksājumi",
+        "text": "Marķieri tiek tērēti jūsu teksta rakstzīmēm. Ja ieraksts neizdodas, tie tiek atgriezti automātiski. Abonements tiek automātiski pagarināts, līdz jūs to atceļat, un tā neizmantotie marķieri nepāriet uz nākamo mēnesi. Kad naudu var atgriezt, norādīts naudas atmaksas politikā."
+      },
+      {
+        "title": "Bloķēšana bez naudas atmaksas",
+        "text": "Ja mums ir pamatots iemesls uzskatīt, ka esat pārkāpis šos noteikumus vai pieļaujamās lietošanas noteikumus, vai ja to prasa likums, mēs varam nekavējoties un bez brīdinājuma bloķēt jūsu kontu un dzēst balsis un ierakstus. Tādā gadījumā nauda par neizmantotajiem marķieriem un apmaksātā perioda atlikumu netiek atmaksāta, ja vien obligātās tiesību normas nenosaka citādi. Ja uzskatāt, ka tā ir kļūda, rakstiet uz {supportEmail}, un mēs lēmumu pārskatīsim."
+      },
+      {
+        "title": "Zaudējumu atlīdzināšana",
+        "text": "Ja kāds vēršas pret mums ar prasību jūsu balss paraugu, tekstu vai ierakstu dēļ vai tāpēc, ka esat pārkāpis šos noteikumus, jūs atlīdzināt mūsu zaudējumus, tostarp saprātīgus juridiskos izdevumus. Patērētāji atbild tikai par savu vainu un tikai tiktāl, ciktāl to atļauj viņu valsts tiesības."
+      },
+      {
+        "title": "Kvalitāte",
+        "text": "Runas veidošana un tulkošana notiek automātiski un var saturēt kļūdas. Pirms publicēšanas pārbaudiet ierakstus. Pakalpojums tiek sniegts tāds, kāds tas ir, bez garantijas, ka tas darbosies nepārtraukti vai sasniegs noteiktu līdzību ar oriģinālo balsi."
+      },
+      {
+        "title": "Mūsu atbildības robežas",
+        "text": "Ciktāl to atļauj likums, mēs neatbildam par netiešiem zaudējumiem, neiegūto peļņu vai zaudētiem datiem, kā arī par to, kā jūs vai citi izmantojat ierakstus. Mūsu kopējā atbildība nepārsniedz summu, ko esat mums samaksājis 12 mēnešos pirms notikuma. Nekas šajos noteikumos neierobežo atbildību par ļaunu nolūku, rupju neuzmanību, nāvi vai miesas bojājumiem, kā arī patērētāju tiesības, kuras ar līgumu nevar ierobežot."
+      },
+      {
+        "title": "Tiesības un strīdi",
+        "text": "Šiem noteikumiem piemēro šādas tiesības: {law}. Patērētājus papildus aizsargā viņu dzīvesvietas valsts obligātās normas, un viņi var vērsties tās tiesās. Lūdzu, vispirms rakstiet mums: lielākā daļa jautājumu atrisinās bez strīda."
+      },
+      {
+        "title": "Izmaiņas un valodas",
+        "text": "Mēs varam mainīt šos noteikumus un publicēsim jauno versiju ar datumu šajā lapā. Jau veiktiem maksājumiem piemēro versiju, kas bija spēkā maksājuma brīdī. Noteikumi ir tulkoti ērtībai. Ja tulkojums atšķiras no versijas angļu valodā, spēkā ir angļu versija, ja vien jūsu valsts tiesības nenosaka citādi."
+      },
+      {
+        "title": "Saziņa",
+        "text": "Jautājumi par pakalpojumu: {supportEmail}. Ziņojumi par ļaunprātīgu izmantošanu un lūgumi noņemt balsi: {abuseEmail}."
+      }
+    ]
+  },
+  "acceptableUse": {
+    "metaTitle": "Pieļaujamās lietošanas noteikumi",
+    "metaDescription": "Kā balsi nedrīkst klonēt, kam nedrīkst izmantot ierakstus un kā ziņot par ļaunprātīgu izmantošanu vai lūgt noņemšanu.",
+    "title": "Pieļaujamās lietošanas noteikumi",
+    "sections": [
+      {
+        "title": "Vispirms piekrišana",
+        "text": "Klonējiet tikai savu balsi vai tāda cilvēka balsi, kurš tam nepārprotami piekritis un zina, kam tā tiks izmantota. Internetā atrasts ieraksts, publiska runa, draudzība vai radniecība nav piekrišana."
+      },
+      {
+        "title": "Balsis, kuras bez piekrišanas nedrīkst klonēt",
+        "text": "Tas attiecas uz visiem un īpaši uz:",
+        "items": [
+          "slavenībām, aktieriem, dziedātājiem, blogeriem un citiem pazīstamiem cilvēkiem",
+          "politiķiem, kandidātiem un amatpersonām",
+          "privātpersonām, tostarp radiniekiem, kolēģiem un mirušajiem",
+          "bērniem, kuru balsis nedrīkst klonēt vispār"
+        ]
+      },
+      {
+        "title": "Kam nedrīkst izmantot ierakstus",
+        "text": "Pakalpojumu aizliegts izmantot šādiem mērķiem:",
+        "items": [
+          "krāpšana, šantāža, viltus zvani un naudas prasīšana",
+          "uzdošanās par citu cilvēku vai paziņojumi viņa vārdā",
+          "politiska dezinformācija un iejaukšanās vēlēšanās",
+          "seksuāls saturs, aizskaršana, draudi un naida kurināšana",
+          "balss identifikācijas apiešana bankās un citos pakalpojumos",
+          "jebkas cits, kas pārkāpj likumu vai citu cilvēku tiesības"
+        ]
+      },
+      {
+        "title": "Aizsardzības apiešana",
+        "text": "Balss pārbaudi (Voice Captcha), satura filtrus, ierobežojumus un bloķēšanu nedrīkst maldināt vai apiet, piemēram, atskaņojot svešu vai sintētisku balsi, mainot failus vai atverot jaunus kontus. Tas attiecas uz katru aizsardzības līdzekli, ko izmantojam tagad vai ieviesīsim vēlāk."
+      },
+      {
+        "title": "MI izcelsmes norādīšana",
+        "text": "Pasakiet klausītājiem, ka balss ir sintētiska, visur, kur viņi to varētu uzskatīt par īstu. To prasa ES Mākslīgā intelekta akta (AI Act) 50. pants un citu valstu likumi. Nenoņemiet un nebojājiet ūdenszīmes, satura izcelsmes datus C2PA vai citas norādes par MI izcelsmi."
+      },
+      {
+        "title": "Kas notiek pēc pārkāpuma",
+        "text": "Mēs varam dzēst balsi un ierakstus, nekavējoties bloķēt kontu, neatmaksājot tā atlikumu, saglabāt pierādījumus un nodot tos iestādēm, ja likums to prasa vai atļauj."
+      },
+      {
+        "title": "Ziņojiet par ļaunprātīgu izmantošanu vai lūdziet noņemšanu",
+        "text": "Ja jūsu balss ir klonēta bez jūsu piekrišanas vai ieraksts pārkāpj šos noteikumus, rakstiet uz {abuseEmail}. Konts nav vajadzīgs. Norādiet, kā balss tā ir, kur sastapāties ar ierakstu un kā ar jums sazināties. Kamēr izskatām ziņojumu, varam balsi bloķēt."
+      }
+    ]
+  },
+  "refund": {
+    "metaTitle": "Naudas atmaksas politika",
+    "metaDescription": "Kad tiek atmaksāta nauda par marķieriem un abonementiem, kad ne un kā darbojas atteikuma tiesības ES un Apvienotajā Karalistē.",
+    "title": "Naudas atmaksas politika",
+    "sections": [
+      {
+        "title": "Kad mēs atmaksājam naudu",
+        "text": "14 dienu laikā pēc maksājuma, ja nav izmantots neviens tā marķieris. Tas attiecas uz abonementiem un vienreizējām pakotnēm."
+      },
+      {
+        "title": "Nauda par iztērētiem marķieriem netiek atmaksāta",
+        "text": "Katra ieraksta izveide patērē apmaksātu grafisko procesoru skaitļošanas laiku, ko nevar atgūt. Tāpēc nauda par iztērētiem marķieriem, rakstzīmēm un minūtēm netiek atmaksāta arī tad, ja ierakstu dzēšat vai neizmantojat."
+      },
+      {
+        "title": "Atteikuma tiesības ES un Apvienotajā Karalistē",
+        "text": "Patērētājiem Eiropas Savienībā, Eiropas Ekonomikas zonā un Apvienotajā Karalistē parasti ir 14 dienas, lai atteiktos no tiešsaistē noslēgta līguma, nenorādot iemeslu. Pirms maksāšanas jūs atzīmējat izvēles rūtiņu: lūdzat mūs nekavējoties nodrošināt digitālo saturu un apliecināt, ka zaudējat atteikuma tiesības, tiklīdz sākas tā lietošana, proti, kad ar nopirktajiem marķieriem sākat pirmo ģenerēšanu. Līdz tam varat atteikties un saņemt atpakaļ visu naudu."
+      },
+      {
+        "title": "Abonementi",
+        "text": "Abonementu varat atcelt jebkurā laikā: konta izvēlnē izvēlieties “Manage subscription” un pēc tam “Cancel subscription”. Jaunu maksājumu nebūs, un abonements darbosies līdz apmaksātā perioda beigām. Maksājums par tikko sākušos periodu tiek atmaksāts 14 dienu laikā, ja nav izmantots neviens tā marķieris. Ja daļa ir izmantota, nauda par perioda atlikumu netiek atmaksāta. Neizmantotie marķieri nepāriet uz nākamo mēnesi un netiek apmainīti pret naudu."
+      },
+      {
+        "title": "Kas nav iemesls naudas atmaksai",
+        "text": "Rezultāts ir atkarīgs no parauga, ko iesniedzat. Mikrofona troksnis, atbalss, slikts ieraksts, līdzība, intonācija vai akcents, kas jums nepatīk, vai plānu maiņa pēc marķieru iztērēšanas nav iemesls naudas atmaksai. Pirms maksāšanas pakalpojumu varat izmēģināt ar bezmaksas marķieriem."
+      },
+      {
+        "title": "Ja pakalpojumam rodas kļūme",
+        "text": "Ja ieraksts netiek izveidots mūsu kļūmes dēļ, tā marķieri automātiski atgriežas jūsu kontā. Ja gatavs ieraksts ir bojāts mūsu vainas dēļ, rakstiet mums, un mēs atgriezīsim tā marķierus. Kļūmes kompensējam ar marķieriem, nevis naudu, ja vien likums jums nedod tiesības uz vairāk."
+      },
+      {
+        "title": "Bloķēti konti",
+        "text": "Ja konts tiek bloķēts par noteikumu vai pieļaujamās lietošanas noteikumu pārkāpumu, tā atlikums netiek atmaksāts, ja vien obligātās tiesību normas nenosaka citādi."
+      },
+      {
+        "title": "Kā pieprasīt naudas atmaksu",
+        "text": "Rakstiet atbalsta dienestam no sava konta vai uz {supportEmail} un norādiet maksājuma datumu un e-pasta adresi, ar kuru maksājāt. Pēc atmaksas šī maksājuma marķieri tiek noņemti un atmaksātais abonements beidzas."
+      },
+      {
+        "title": "Apstrīdēti maksājumi",
+        "text": "Pirms apstrīdat maksājumu bankā, rakstiet mums: parasti tā ir ātrāk. Ja strīds tiek sākts, mēs sniedzam bankai pasūtījuma datus, jūsu piekrišanas laiku un marķieru izmantošanas vēsturi un varam apturēt kontu līdz atrisinājumam."
+      },
+      {
+        "title": "Jūsu likumiskās tiesības",
+        "text": "Šī politika neierobežo tiesības, ko likums piešķir patērētājiem, tostarp tās, kuras ir spēkā, ja digitālais pakalpojums nedarbojas, kā norunāts."
+      }
+    ]
+  },
+  "privacy": {
+    "metaTitle": "Privātuma politika",
+    "metaDescription": "Kādus datus pakalpojums glabā, kā apstrādā balsi kā biometriskos datus, cik ilgi tos glabā un kā tos dzēst.",
+    "title": "Privātuma politika",
+    "sections": [
+      {
+        "title": "Kas atbild par datiem",
+        "text": "{seller}, {address}. Ar jautājumiem par saviem datiem rakstiet uz {supportEmail}."
+      },
+      {
+        "title": "Ko mēs glabājam",
+        "text": "Balss paraugus un to nosaukumus, jūsu ievadītos tekstus, gatavos ierakstus, marķieru atlikumu un pirkumus, kā arī jūsu piekrišanu laiku un saturu. Ja pierakstāties ar Google, saņemam arī jūsu vārdu, e-pasta adresi un konta identifikatoru. Ja pierakstāties ar Telegram, tas mums nosūta jūsu vārdu, konta identifikatoru, lietotājvārdu un profila fotoattēlu. No tiem glabājam tikai vārdu un konta identifikatoru. Ja rakstāt atbalsta dienestam, glabājam jūsu ziņojumu, e-pasta adresi un pievienotos attēlus. Ja pastāstāt, kāpēc noņēmāt pārlūka paplašinājumu, glabājam atbildi un tās valodu, nesaistot tās ar jums."
+      },
+      {
+        "title": "Kāpēc un uz kāda juridiska pamata",
+        "text": "Lai veidotu jūsu pasūtītos ierakstus, uzturētu kontu un pieņemtu maksājumus: tas vajadzīgs līguma izpildei. Lai apstrādātu balsi un, kur to prasa likums, skaitītu apmeklējumus: tikai ar jūsu piekrišanu. Lai aizsargātu pakalpojumu un citus cilvēkus no krāpšanas un ļaunprātīgas izmantošanas: tās ir mūsu leģitīmās intereses. Lai glabātu maksājumu datus: to prasa likums. Mēs nepārdodam datus un nerādām uz tiem balstītu reklāmu."
+      },
+      {
+        "title": "Balss kā biometriskie dati",
+        "text": "Balss paraugs un no tā aprēķinātais digitālais balss profils (embedding) var būt biometriskie dati saskaņā ar VDAR (GDPR) un ASV štatu, tostarp Ilinoisas, Teksasas un Vašingtonas, likumiem. Mēs tos apstrādājam tikai ar nepārprotamu piekrišanu, ko dodat ar izvēles rūtiņu pirms balss pievienošanas. Ja tā ir cita cilvēka balss, jūs apstiprināt, ka viņš ir piekritis. Piekrišanu varat atsaukt jebkurā laikā, dzēšot balsi. Mēs nepārdodam, neiznomājam biometriskos datus un ar tiem netirgojamies."
+      },
+      {
+        "title": "Kam balss tiek izmantota",
+        "text": "Paraugi un embedding tiek izmantoti tikai jūsu balss profila izveidei, jūsu ierakstu veidošanai un krāpšanas un ļaunprātīgas izmantošanas novēršanai. Mēs ar tiem neapmācām kopīgus modeļus un nedarīsim to bez jūsu atsevišķas piekrišanas. Ja pasūtāt savas balss apmācību, tiek apmācīts tikai jūsu personīgais modelis."
+      },
+      {
+        "title": "Kas saņem datus",
+        "text": "Ja to atsevišķi atļaujat, balss paraugs un teksts tiek nosūtīts ārējam runas pakalpojumam. Bez šīs atļaujas ieraksti tiek veidoti serveros, kurus pārvaldām mēs un no kuriem daži var būt nomāti. Maksājumus apstrādā maksājumu pakalpojumu sniedzējs, un karšu numurus mēs neredzam. Uzņēmumi, kas apstrādā datus mūsu vārdā: {subprocessors}. Ja dati atstāj Eiropas Ekonomikas zonu vai Apvienoto Karalisti, izmantojam likumā prasītās garantijas, piemēram, līguma standartklauzulas."
+      },
+      {
+        "title": "Cik ilgi dati tiek glabāti",
+        "text": "Konta dati tiek glabāti, līdz jūs tos dzēšat. Balss, kas saglabāta bez pierakstīšanās, tiek dzēsta pēc 30 dienām. Tehniskie žurnāli tiek glabāti ne ilgāk kā {logDays} dienas. Ja lūdzam jums iziet balss pārbaudi (Voice Captcha), tās ieraksts tiek izmantots tikai šai pārbaudei un dzēsts {voiceCheckDays} dienu laikā. Maksājumu dati tiek glabāti tik ilgi, cik prasa nodokļu likumi."
+      },
+      {
+        "title": "Tūlītēja balss dzēšana",
+        "text": "Dzēšanas poga balsi noņem uzreiz kopā ar paraugu, embedding un personīgo modeli. Jau izveidotie ieraksti paliek, līdz dzēšat tos vai kontu. Rezerves kopijās var būt dzēsti ieraksti, līdz tās aizstāj jaunākas."
+      },
+      {
+        "title": "Norādes par MI izcelsmi",
+        "text": "Ja ierakstam ir ūdenszīme vai satura izcelsmes dati C2PA, tie parāda tikai to, ka to radījis mākslīgais intelekts. Tajos nav vārda, e-pasta adreses vai balss parauga."
+      },
+      {
+        "title": "Statistika",
+        "text": "Apmeklējumus un rīku lietošanu skaitām paši, bez trešo pušu skaitītājiem. Šim nolūkam izmantojam nejaušu identifikatoru jūsu pārlūkā, lapas adresi, tās vietnes nosaukumu, no kuras atnācāt, jūsu IP adresi un valsti. Kad esat pierakstījies, šī statistika ir saistīta ar jūsu kontu un e-pasta adresi. Kur to prasa likums, skaitām tikai pēc jūsu piekrišanas. Izvēli varat mainīt lapas apakšā sadaļā “Cookie settings”."
+      },
+      {
+        "title": "Sīkdatnes",
+        "text": "Viena sīkdatne uztur jūsu pierakstīšanos, un bez tās vietne nedarbojas. Reklāmas sīkdatņu nav."
+      },
+      {
+        "title": "Jūsu tiesības",
+        "text": "Savus datus varat noklausīties un lejupielādēt, dzēst jebkuru balsi vai ierakstu un konta iestatījumos dzēst visu kontu. Varat arī lūgt mums savu datu kopiju, to labošanu vai apstrādes ierobežošanu, iebilst pret apstrādi vai atsaukt piekrišanu. Attieksme pret jums tāpēc nepasliktināsies. Ja mūsu atbilde jūs neapmierina, varat iesniegt sūdzību savas valsts datu aizsardzības iestādē."
+      },
+      {
+        "title": "Vecums",
+        "text": "Pakalpojums ir paredzēts pieaugušajiem. Mēs apzināti neapstrādājam par 18 gadiem jaunāku personu balsis vai datus un dzēšam tos, kad par tiem uzzinām."
+      }
+    ]
+  }
+}

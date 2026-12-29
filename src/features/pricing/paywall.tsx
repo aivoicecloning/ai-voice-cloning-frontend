@@ -13,6 +13,7 @@ import { SignInButtons } from "@/features/session/sign-in-buttons";
 import { getPathname } from "@/i18n/navigation";
 import { useBillingApi } from "@/lib/client-services";
 import { failureCode } from "@/lib/failure";
+import { LEGAL_VERSION } from "@/lib/legal";
 import { useDataQueries } from "@/lib/client-services";
 import { forgetUnfinished, keepUnfinished } from "@/lib/unfinished";
 import { useErrorText } from "@/lib/use-error-text";
@@ -75,7 +76,7 @@ export function Paywall({ choice, onClose }: Props) {
     const number = ++attempt.current;
     const isCancelled = () => number !== attempt.current;
     try {
-      const { url } = await api.createOrder({ ...chosen, returnPath: getReturnPath(locale), email, locale });
+      const { url } = await api.createOrder({ ...chosen, returnPath: getReturnPath(locale), email, locale, termsVersion: LEGAL_VERSION });
       if (isCancelled()) return;
       track("package_ordered");
       keepUnfinished();

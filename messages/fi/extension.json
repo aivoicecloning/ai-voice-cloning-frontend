@@ -1,0 +1,35 @@
+{
+  "welcome": {
+    "metaTitle": "Tervetuloa",
+    "metaDescription": "Kiinnitä {name} Chromeen, valitse ääni, kirjoita teksti ja luo puhe.",
+    "title": "{name} on asennettu!",
+    "pin": "Kiinnitä {name} Chromeen",
+    "pinAlt": "Vaihe 1: avaa Chromen Laajennukset-valikko. Vaihe 2: kiinnitä {name}.",
+    "ready": "Valmis muuttamaan tekstisi puheeksi?",
+    "open": "Avaa {name}",
+    "generate": "Napsauta kuvaketta, valitse ääni, kirjoita teksti ja luo puhe",
+    "generateAlt": "Vaihe 4: napsauta kuvaketta {name}, valitse ääni, kirjoita teksti ja napsauta ”Luo puhe”.",
+    "others": "Muita laajennuksia",
+    "othersLead": "Tiimimme muita tuotteita: ilmaisia, erillisiä työkaluja, jotka eivät kuulu tuotteeseen {name}",
+    "chrome": {
+      "search": "Hae Googlesta tai kirjoita URL-osoite",
+      "extensions": "Laajennukset",
+      "access": "Pääsyä ei tarvita",
+      "accessText": "Näiden laajennusten ei tarvitse nähdä eikä muuttaa tämän sivuston tietoja",
+      "manage": "Hallinnoi laajennuksia"
+    }
+  },
+  "uninstall": {
+    "metaTitle": "Palaute poistamisesta",
+    "metaDescription": "Kerro meille, miksi poistit laajennuksen {name}. Palautteesi auttaa meitä parantamaan sitä.",
+    "title": "Harmi, että lähdet.",
+    "lead": "Palautteesi auttaa meitä parantamaan laajennusta {name}. Kiitos paljon ajastasi!",
+    "question": "Miksi poistit laajennuksen {name}?",
+    "placeholder": "Vastauksesi",
+    "send": "Lähetä",
+    "clear": "Tyhjennä",
+    "thanks": "Kiitos, että kokeilit.",
+    "thanksText": "Palautteesi auttaa meitä ymmärtämään, minkä pitää toimia paremmin. Olet tervetullut takaisin, kun siltä tuntuu.",
+    "store": "Katso {name} Chrome Web Storessa"
+  }
+}

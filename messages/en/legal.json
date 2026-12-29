@@ -1,42 +1,223 @@
 {
-  "privacy": {
-    "metaTitle": "Privacy policy",
-    "metaDescription": "Which data the voice cloning service stores, who processes it, how long it is kept and how to delete it.",
-    "title": "Privacy policy",
-    "sections": [
-      { "title": "What we store", "text": "Voice samples and their names, the texts you enter, finished recordings, and the balance and purchases of tokens. If you sign in with Google, we also receive your name, email address and account identifier. If you sign in with Telegram, Telegram sends us your name, account identifier, username and profile photo. Of these, we store only your name and account identifier. If you write to support, we store your message, your email address and the attached images." },
-      { "title": "Why", "text": "To make the recordings you ask for and show them to you. We do not sell data, do not show advertising based on it and do not train models on your voice." },
-      { "title": "Voice as biometric data", "text": "In some countries a voice sample is considered biometric data. We process it only with your consent, which you give when adding a voice, and only for synthesis. You can withdraw consent by deleting the voice." },
-      { "title": "Partner services", "text": "If you allow it with the separate checkbox, the voice sample and the text are sent to a third-party speech service, which makes the recording faster. Without this permission they are not sent, and the recording is made on servers that we control, some of which may be rented. Payments are handled by a payment provider, and we do not see card numbers." },
-      { "title": "How long data is kept", "text": "Data of an account is kept until you delete it. A voice saved without signing in is deleted after 30 days." },
-      { "title": "Statistics", "text": "We count visits and use of the tools ourselves, without third-party counters. For this we use a random identifier in your browser, the page address, the name of the site you came from, your IP address and your country. When you are signed in, these statistics are linked to your account and email address. Where the law requires it, we count only after you agree. You can change your choice under “Cookie settings” at the bottom of the page." },
-      { "title": "Cookies", "text": "One cookie keeps you signed in, and the site does not work without it. There are no advertising cookies." },
-      { "title": "Your rights", "text": "You can listen to and download your data, delete any voice or recording, and delete the whole account in the account settings. The files are deleted at once." }
-    ]
+  "legal": {
+    "updated": "Last updated: {date}"
   },
   "terms": {
-    "metaTitle": "Terms of use",
-    "metaDescription": "Rules of the voice cloning service: whose voice may be cloned, what is forbidden, rights to recordings, tokens and refunds.",
-    "title": "Terms of use",
+    "metaTitle": "Terms and conditions",
+    "metaDescription": "Rules of the voice cloning service: your rights to a voice, AI disclosure, payment, blocking, liability and disputes.",
+    "title": "Terms and conditions",
     "sections": [
-      { "title": "Who can use the service", "text": "Adults aged 18 and over. By using the service you accept these terms." },
-      { "title": "Whose voice may be cloned", "text": "Your own, or that of a person who has given clear permission. You are responsible for having that permission and should be able to prove it." },
-      { "title": "What is forbidden", "text": "Deceiving people or passing oneself off as another person, fraud, harassment, false statements on behalf of real people, getting past voice identification, and anything the law forbids. We delete such recordings, close the accounts and answer lawful requests of the authorities." },
-      { "title": "Rights to recordings", "text": "Recordings belong to you to the extent that the law allows, and you may use them commercially. You are responsible for the text and for telling listeners that the voice is synthetic where this is required." },
-      { "title": "Tokens and payment", "text": "Tokens are spent on the characters of your text. If a recording fails, they are returned automatically. Unused packages can be refunded within 14 days of purchase. A subscription renews automatically until you cancel it. Its unused tokens do not carry over to the next month." },
-      { "title": "Quality", "text": "Synthesis and translation are automatic and can contain mistakes. Check recordings before publishing them. The service is provided as is, without a guarantee of uninterrupted operation." },
-      { "title": "Changes", "text": "We may change these terms and will publish the new version on this page." }
+      {
+        "title": "The agreement",
+        "text": "These terms are a contract between you and {seller}, {address} (“we”), the operator of this website and of the AI Voice Cloning browser extension. By using the service, adding a voice or paying, you accept these terms together with the Acceptable Use Policy, the Refund Policy and the Privacy Policy. If you do not agree, do not use the service."
+      },
+      {
+        "title": "Who can use the service",
+        "text": "Adults aged 18 and over who are legally able to enter into a contract."
+      },
+      {
+        "title": "Your rights to a voice",
+        "text": "You may clone only your own voice or the voice of a person who has given you explicit permission for this. Each time you add a voice, you guarantee that you have this permission and the right to use the recording itself. Keep proof of the permission and show it to us if we ask. If the person withdraws the permission, delete the voice."
+      },
+      {
+        "title": "Acceptable use",
+        "text": "The Acceptable Use Policy is part of these terms. Among other things, it forbids cloning celebrities, politicians or anyone else without their consent, deceiving people, and getting around voice checks and filters."
+      },
+      {
+        "title": "Say that the voice is AI",
+        "text": "Recordings are made by artificial intelligence. If you publish or send a recording that could be taken for the speech of a real person, you must clearly say that it was generated by AI, as Article 50 of the EU AI Act and similar laws require. If a recording carries a watermark, C2PA content credentials or another mark of AI origin, you must not remove, hide or damage it."
+      },
+      {
+        "title": "Rights to recordings",
+        "text": "Recordings belong to you to the extent that the law allows, and you may use them commercially. You are responsible for the text, for the voice and for the way you use the result."
+      },
+      {
+        "title": "Tokens and payment",
+        "text": "Tokens are spent on the characters of your text. If a recording fails, they are returned automatically. A subscription renews automatically until you cancel it, and its unused tokens do not carry over to the next month. The Refund Policy says when money can be returned."
+      },
+      {
+        "title": "Blocking without a refund",
+        "text": "If we have good reason to believe that you have broken these terms or the Acceptable Use Policy, or if the law requires it, we may immediately and without warning block your account and delete voices and recordings. Unused tokens and the rest of a paid period are then not refunded, unless mandatory law says otherwise. If you think this was a mistake, write to {supportEmail}, and we will review the decision."
+      },
+      {
+        "title": "Compensation for claims",
+        "text": "If someone makes a claim against us because of your voice samples, texts or recordings, or because you have broken these terms, you will compensate our losses, including reasonable legal costs. Consumers are liable only for their own fault and only to the extent that the law of their country allows."
+      },
+      {
+        "title": "Quality",
+        "text": "Synthesis and translation are automatic and can contain mistakes. Check recordings before publishing them. The service is provided as is, without a guarantee of uninterrupted operation or of a particular likeness to the original voice."
+      },
+      {
+        "title": "Limits of our liability",
+        "text": "To the extent that the law allows, we are not liable for indirect losses, lost profit or lost data, or for how you or others use recordings. Our total liability is limited to the amount you paid us in the 12 months before the event. Nothing in these terms limits liability for intent, gross negligence, death or injury, or the rights of consumers that cannot be limited by contract."
+      },
+      {
+        "title": "Law and disputes",
+        "text": "The law of {law} applies to these terms. Consumers also keep the protection of the mandatory rules of the country they live in and may go to court there. Please write to us first: most questions can be settled without a dispute."
+      },
+      {
+        "title": "Changes and languages",
+        "text": "We may change these terms and will publish the new version with its date on this page. Payments already made stay under the version that was in force when you paid. The terms are translated for convenience. If a translation differs from the English version, the English one applies, unless the law of your country says otherwise."
+      },
+      {
+        "title": "Contacts",
+        "text": "Questions about the service: {supportEmail}. Reports of abuse and requests to remove a voice: {abuseEmail}."
+      }
+    ]
+  },
+  "acceptableUse": {
+    "metaTitle": "Acceptable use policy",
+    "metaDescription": "Whose voice must not be cloned, what recordings must not be used for, and how to report abuse or ask for a takedown.",
+    "title": "Acceptable use policy",
+    "sections": [
+      {
+        "title": "Consent comes first",
+        "text": "Clone only your own voice or the voice of a person who has explicitly agreed to it and knows what it will be used for. A recording found on the internet, a public speech, or friendship and family ties are not consent."
+      },
+      {
+        "title": "Voices that must not be cloned without consent",
+        "text": "This applies to everyone, and in particular to:",
+        "items": [
+          "celebrities, actors, singers, bloggers and other public figures",
+          "politicians, candidates and officials",
+          "private persons, including relatives, colleagues and people who have died",
+          "children, whose voices must not be cloned at all"
+        ]
+      },
+      {
+        "title": "What recordings must not be used for",
+        "text": "It is forbidden to use the service for:",
+        "items": [
+          "fraud, extortion, false calls and requests for money",
+          "passing oneself off as another person or making statements on their behalf",
+          "political disinformation and interference in elections",
+          "sexual content, harassment, threats and incitement to hatred",
+          "getting past voice identification in banks and other services",
+          "anything else that breaks the law or the rights of others"
+        ]
+      },
+      {
+        "title": "Getting around protection",
+        "text": "You must not deceive or bypass a voice check (Voice Captcha), content filters, limits or blocks, for example by playing someone else’s or a synthetic voice, changing files or opening new accounts. This applies to every protective measure we use now or introduce later."
+      },
+      {
+        "title": "Disclosure of AI origin",
+        "text": "Tell listeners that the voice is synthetic wherever they could take it for real. This is required by Article 50 of the EU AI Act and by the laws of other countries. Do not remove or damage watermarks, C2PA content credentials or other marks of AI origin."
+      },
+      {
+        "title": "What happens after a violation",
+        "text": "We may delete the voice and the recordings, block the account immediately without refunding what is left on it, keep the evidence and pass it to the authorities where the law requires or allows this."
+      },
+      {
+        "title": "Report abuse or ask for a takedown",
+        "text": "If your voice has been cloned without your consent or a recording breaks these rules, write to {abuseEmail}. You do not need an account. Tell us whose voice it is, where you came across the recording and how to reach you. We can block a voice while we look into the report."
+      }
     ]
   },
   "refund": {
     "metaTitle": "Refund policy",
-    "metaDescription": "When you can get your money back, how to cancel a subscription and how to ask for a refund.",
+    "metaDescription": "When money is returned for tokens and subscriptions, when it is not, and how the right of withdrawal in the EU and the UK works.",
     "title": "Refund policy",
     "sections": [
-      { "title": "When we return money", "text": "Within 14 days of the payment, if its tokens have not been used. This applies to subscriptions and one-time packages. The rights the law gives you remain in force." },
-      { "title": "If a recording fails", "text": "Its tokens return to your account automatically, you do not have to write to us." },
-      { "title": "How to cancel a subscription", "text": "Choose “Manage subscription” in the account menu, then “Cancel subscription”. No more payments will be taken, and the subscription works until the end of the paid period." },
-      { "title": "How to ask for a refund", "text": "Write to support from your account and give the date of the payment and the email address used for it. After the refund the tokens of that payment are removed, and a refunded subscription ends." }
+      {
+        "title": "When we return money",
+        "text": "Within 14 days of the payment, if none of its tokens have been used. This applies to subscriptions and one-time packages."
+      },
+      {
+        "title": "Spent tokens are not refunded",
+        "text": "Every generation uses paid computing time on graphics processors, which cannot be taken back. Tokens, characters and minutes that have been spent are therefore not refunded, even if you delete the recording or do not use it."
+      },
+      {
+        "title": "Right of withdrawal in the EU and the UK",
+        "text": "Consumers in the European Union, the European Economic Area and the United Kingdom normally have 14 days to withdraw from a contract made online without giving a reason. Before paying, you tick a box: you ask us to provide the digital content immediately and acknowledge that you lose the right of withdrawal as soon as its use begins, that is, when you start the first generation with the purchased tokens. Until then you can withdraw and get all your money back."
+      },
+      {
+        "title": "Subscriptions",
+        "text": "You can cancel a subscription at any time: choose “Manage subscription” in the account menu, then “Cancel subscription”. No more payments will be taken, and the subscription works until the end of the paid period. The payment for a period that has just begun is returned within 14 days if none of its tokens have been used. If some have been used, the rest of the period is not refunded. Unused tokens do not carry over to the next month and are not exchanged for money."
+      },
+      {
+        "title": "What is not a reason for a refund",
+        "text": "The result depends on the sample you provide. Microphone noise, echo, a poor recording, a likeness, intonation or accent that you do not like, or a change of plans after tokens have been used are not reasons for a refund. You can try the service with the free tokens before paying."
+      },
+      {
+        "title": "If the service fails",
+        "text": "If a recording is not made because of a failure on our side, its tokens return to your account automatically. If a finished recording is damaged through our fault, write to us, and we will return its tokens. We compensate failures with tokens, not money, unless the law gives you the right to more."
+      },
+      {
+        "title": "Blocked accounts",
+        "text": "If an account is blocked for breaking the terms or the Acceptable Use Policy, what is left on it is not refunded, unless mandatory law says otherwise."
+      },
+      {
+        "title": "How to ask for a refund",
+        "text": "Write to support from your account or to {supportEmail} and give the date of the payment and the email address used for it. After the refund the tokens of that payment are removed, and a refunded subscription ends."
+      },
+      {
+        "title": "Disputed payments",
+        "text": "Please write to us before you dispute a payment with your bank: this is usually faster. If a dispute is opened, we give the bank the details of the order, the time of your consent and the record of how the tokens were used, and may suspend the account until it is settled."
+      },
+      {
+        "title": "Your legal rights",
+        "text": "This policy does not limit the rights that the law gives consumers, including those that apply when a digital service does not work as agreed."
+      }
+    ]
+  },
+  "privacy": {
+    "metaTitle": "Privacy policy",
+    "metaDescription": "Which data the voice cloning service stores, how it treats voice as biometric data, how long it keeps data and how to delete it.",
+    "title": "Privacy policy",
+    "sections": [
+      {
+        "title": "Who is responsible for the data",
+        "text": "{seller}, {address}. For questions about your data write to {supportEmail}."
+      },
+      {
+        "title": "What we store",
+        "text": "Voice samples and their names, the texts you enter, finished recordings, the balance and purchases of tokens, and the time and content of your consents. If you sign in with Google, we also receive your name, email address and account identifier. If you sign in with Telegram, Telegram sends us your name, account identifier, username and profile photo. Of these, we store only your name and account identifier. If you write to support, we store your message, your email address and the attached images. If you tell us why you removed the browser extension, we store the answer and its language without linking them to you."
+      },
+      {
+        "title": "Why, and on what legal basis",
+        "text": "To make the recordings you ask for, keep your account and accept payments: this is needed to perform the contract. To process a voice and, where the law requires it, to count visits: only with your consent. To protect the service and other people from fraud and abuse: this is our legitimate interest. To keep payment records: the law requires this. We do not sell data and do not show advertising based on it."
+      },
+      {
+        "title": "Voice as biometric data",
+        "text": "A voice sample and the digital voice profile (embedding) computed from it can be biometric data under the GDPR and the laws of US states, including Illinois, Texas and Washington. We process them only with explicit consent, which you give with the checkbox before adding a voice. If it is the voice of another person, you confirm that this person has consented. You can withdraw consent at any time by deleting the voice. We do not sell, lease or trade biometric data."
+      },
+      {
+        "title": "What a voice is used for",
+        "text": "Samples and embeddings are used only to create your voice profile, to make your recordings and to prevent fraud and abuse. We do not train shared models on them and will not do so without your separate consent. If you order the training of your own voice, only your personal model is trained."
+      },
+      {
+        "title": "Who receives the data",
+        "text": "If you allow it with a separate permission, the voice sample and the text are sent to a third-party speech service. Without this permission recordings are made on servers that we control, some of which may be rented. Payments are handled by a payment provider, and we do not see card numbers. Companies that process data on our behalf: {subprocessors}. If data leaves the European Economic Area or the United Kingdom, we use the safeguards that the law requires, such as standard contractual clauses."
+      },
+      {
+        "title": "How long data is kept",
+        "text": "Data of an account is kept until you delete it. A voice saved without signing in is deleted after 30 days. Technical logs are kept for up to {logDays} days. If we ask you to pass a voice check (Voice Captcha), its recording is used only for that check and is deleted within {voiceCheckDays} days. Payment records are kept for as long as tax law requires."
+      },
+      {
+        "title": "Immediate deletion of a voice",
+        "text": "The delete button removes the voice at once, together with its sample, embedding and personal model. Recordings already made stay until you delete them or the account. Backup copies can contain deleted records until they are replaced by newer ones."
+      },
+      {
+        "title": "Marks of AI origin",
+        "text": "If a recording carries a watermark or C2PA content credentials, they only show that it was made by artificial intelligence. They contain no name, email address or voice sample."
+      },
+      {
+        "title": "Statistics",
+        "text": "We count visits and use of the tools ourselves, without third-party counters. For this we use a random identifier in your browser, the page address, the name of the site you came from, your IP address and your country. When you are signed in, these statistics are linked to your account and email address. Where the law requires it, we count only after you agree. You can change your choice under “Cookie settings” at the bottom of the page."
+      },
+      {
+        "title": "Cookies",
+        "text": "One cookie keeps you signed in, and the site does not work without it. There are no advertising cookies."
+      },
+      {
+        "title": "Your rights",
+        "text": "You can listen to and download your data, delete any voice or recording, and delete the whole account in the account settings. You can also ask us for a copy of your data, for a correction or a restriction of processing, object to processing, or withdraw consent. You will not be treated worse for this. If you are not satisfied with our answer, you can complain to the data protection authority of your country."
+      },
+      {
+        "title": "Age",
+        "text": "The service is for adults. We do not knowingly process the voices or data of people under 18 and delete them when we learn about them."
+      }
     ]
   }
 }

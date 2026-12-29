@@ -14,6 +14,7 @@ import { useLibrary } from "@/lib/use-library";
 import { useDataQueries } from "@/lib/client-services";
 import { isTraining } from "@/lib/queries";
 import { useErrorText } from "@/lib/use-error-text";
+import { VoiceConsent } from "./voice-consent";
 
 const MAX_FILE_BYTES = 95 * 1024 * 1024;
 
@@ -114,10 +115,7 @@ export function TrainVoiceDialog({ voice, onClose }: Props) {
                 className="sr-only"
               />
             </label>
-            <label className="flex gap-3 text-[15px]">
-              <input type="checkbox" name="consent" required className="mt-1 size-4 shrink-0 accent-accent" />
-              {tVoice("consent")}
-            </label>
+            <VoiceConsent />
             <PersonalDataCheckbox />
             <button type="submit" disabled={!recording || isTooLarge || isSending} className={primaryButton}>
               {isSending ? t("sending") : t("start")}

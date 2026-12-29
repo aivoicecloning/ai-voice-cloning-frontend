@@ -1,0 +1,35 @@
+{
+  "welcome": {
+    "metaTitle": "Maligayang pagdating",
+    "metaDescription": "I-pin ang {name} sa Chrome, pumili ng boses, isulat ang teksto mo, at gumawa ng pagsasalita.",
+    "title": "Naka-install na ang {name}!",
+    "pin": "I-pin ang {name} sa Chrome",
+    "pinAlt": "Hakbang 1: buksan ang menu ng Mga Extension sa Chrome. Hakbang 2: i-pin ang {name}.",
+    "ready": "Handa ka na bang gawing pagsasalita ang teksto mo?",
+    "open": "Buksan ang {name}",
+    "generate": "I-click ang icon, pumili ng boses, isulat ang teksto mo, at gumawa ng pagsasalita",
+    "generateAlt": "Hakbang 4: i-click ang icon ng {name}, pumili ng boses, isulat ang teksto mo, at pindutin ang “Gumawa ng pagsasalita”.",
+    "others": "Iba pang extension",
+    "othersLead": "Iba pang produkto ng team namin: mga libre at hiwalay na tool na hindi bahagi ng {name}",
+    "chrome": {
+      "search": "Maghanap sa Google o mag-type ng URL",
+      "extensions": "Mga Extension",
+      "access": "Walang kailangang access",
+      "accessText": "Hindi kailangan ng mga extension na ito na makita at baguhin ang impormasyon sa site na ito",
+      "manage": "Pamahalaan ang mga extension"
+    }
+  },
+  "uninstall": {
+    "metaTitle": "Feedback pagkatapos alisin",
+    "metaDescription": "Sabihin sa amin kung bakit mo inalis ang {name}. Nakakatulong ang feedback mo para mapahusay namin ang extension.",
+    "title": "Nalulungkot kaming aalis ka.",
+    "lead": "Nakakatulong ang feedback mo para mapahusay namin ang {name}. Maraming salamat sa oras mo!",
+    "question": "Bakit mo inalis ang {name}?",
+    "placeholder": "Sagot mo",
+    "send": "Ipadala",
+    "clear": "I-clear",
+    "thanks": "Salamat sa pagsubok.",
+    "thanksText": "Nakakatulong ang feedback mo para maintindihan namin kung ano ang dapat gumana nang mas mahusay. Bumalik ka kahit kailan mo gusto.",
+    "store": "Tingnan ang {name} sa Chrome Web Store"
+  }
+}

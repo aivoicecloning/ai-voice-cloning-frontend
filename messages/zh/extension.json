@@ -1,0 +1,35 @@
+{
+  "welcome": {
+    "metaTitle": "欢迎",
+    "metaDescription": "将 {name} 固定到 Chrome，选择声音，输入文本，然后生成语音，几步即可开始使用。",
+    "title": "{name} 已安装！",
+    "pin": "将 {name} 固定到 Chrome",
+    "pinAlt": "第 1 步：打开 Chrome 的扩展程序菜单。第 2 步：固定 {name}。",
+    "ready": "准备好把文本变成语音了吗？",
+    "open": "打开 {name}",
+    "generate": "点击图标，选择声音，输入文本，然后生成语音",
+    "generateAlt": "第 4 步：点击 {name} 图标，选择声音，输入文本，然后点击“生成语音”。",
+    "others": "其他扩展程序",
+    "othersLead": "我们团队的其他产品：免费的独立工具，不属于 {name}",
+    "chrome": {
+      "search": "在 Google 中搜索，或者输入网址",
+      "extensions": "扩展程序",
+      "access": "无需访问权限",
+      "accessText": "这些扩展程序不需要查看和更改此网站上的信息",
+      "manage": "管理扩展程序"
+    }
+  },
+  "uninstall": {
+    "metaTitle": "移除后的反馈",
+    "metaDescription": "告诉我们你为什么移除 {name}。你的反馈有助于我们改进这款扩展程序。",
+    "title": "很遗憾你要离开。",
+    "lead": "你的反馈有助于我们改进 {name}。非常感谢你抽出时间！",
+    "question": "你为什么移除 {name}？",
+    "placeholder": "你的回答",
+    "send": "发送",
+    "clear": "清除",
+    "thanks": "感谢你的试用。",
+    "thanksText": "你的反馈帮助我们了解哪些地方需要改进。欢迎随时回来。",
+    "store": "在 Chrome 应用商店中查看 {name}"
+  }
+}

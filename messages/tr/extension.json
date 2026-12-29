@@ -1,0 +1,35 @@
+{
+  "welcome": {
+    "metaTitle": "Hoş geldiniz",
+    "metaDescription": "{name} uzantısını Chrome’a sabitleyin, bir ses seçin, metninizi yazın ve konuşma oluşturun.",
+    "title": "{name} yüklendi!",
+    "pin": "{name} uzantısını Chrome’a sabitleyin",
+    "pinAlt": "1. adım: Chrome’da Uzantılar menüsünü açın. 2. adım: {name} uzantısını sabitleyin.",
+    "ready": "Metninizi sese dönüştürmeye hazır mısınız?",
+    "open": "{name} uygulamasını aç",
+    "generate": "Simgeye tıklayın, bir ses seçin, metninizi yazın ve konuşma oluşturun",
+    "generateAlt": "4. adım: {name} simgesine tıklayın, bir ses seçin, metninizi yazın ve “Seslendir” düğmesine basın.",
+    "others": "Diğer uzantılar",
+    "othersLead": "Ekibimizin diğer ürünleri: {name} uzantısının parçası olmayan, ücretsiz ve bağımsız araçlar",
+    "chrome": {
+      "search": "Google’da arayın veya URL yazın",
+      "extensions": "Uzantılar",
+      "access": "Erişim gerekmiyor",
+      "accessText": "Bu uzantıların bu sitedeki bilgileri görmesi ve değiştirmesi gerekmez",
+      "manage": "Uzantıları yönet"
+    }
+  },
+  "uninstall": {
+    "metaTitle": "Kaldırma sonrası geri bildirim",
+    "metaDescription": "{name} uzantısını neden kaldırdığınızı bize anlatın. Geri bildiriminiz uzantıyı geliştirmemize yardımcı olur.",
+    "title": "Gitmenize üzüldük.",
+    "lead": "Geri bildiriminiz {name} uzantısını geliştirmemize yardımcı olur. Zaman ayırdığınız için çok teşekkürler!",
+    "question": "{name} uzantısını neden kaldırdınız?",
+    "placeholder": "Yanıtınız",
+    "send": "Gönder",
+    "clear": "Temizle",
+    "thanks": "Bizi denediğiniz için teşekkürler.",
+    "thanksText": "Geri bildiriminiz neyin daha iyi çalışması gerektiğini anlamamıza yardımcı olur. Hazır olduğunuzda sizi yeniden görmekten mutluluk duyarız.",
+    "store": "{name} uzantısını Chrome Web Mağazası’nda gör"
+  }
+}

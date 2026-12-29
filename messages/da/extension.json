@@ -1,0 +1,35 @@
+{
+  "welcome": {
+    "metaTitle": "Velkommen",
+    "metaDescription": "Fastgør {name} i Chrome, vælg en stemme, skriv din tekst, og generér tale.",
+    "title": "{name} er installeret!",
+    "pin": "Fastgør {name} i Chrome",
+    "pinAlt": "Trin 1: åbn menuen Udvidelser i Chrome. Trin 2: fastgør {name}.",
+    "ready": "Klar til at gøre din tekst til tale?",
+    "open": "Åbn {name}",
+    "generate": "Klik på ikonet, vælg en stemme, skriv din tekst, og generér tale",
+    "generateAlt": "Trin 4: klik på ikonet for {name}, vælg en stemme, skriv din tekst, og klik på “Lav tale”.",
+    "others": "Andre udvidelser",
+    "othersLead": "Andre produkter fra vores team: gratis, selvstændige værktøjer, som ikke er en del af {name}",
+    "chrome": {
+      "search": "Søg på Google, eller indtast en webadresse",
+      "extensions": "Udvidelser",
+      "access": "Ingen adgang nødvendig",
+      "accessText": "Disse udvidelser behøver ikke at se og ændre oplysninger på dette websted",
+      "manage": "Administrer udvidelser"
+    }
+  },
+  "uninstall": {
+    "metaTitle": "Feedback efter afinstallation",
+    "metaDescription": "Fortæl os, hvorfor du fjernede {name}. Din feedback hjælper os med at forbedre udvidelsen.",
+    "title": "Vi er kede af, at du går.",
+    "lead": "Din feedback hjælper os med at forbedre {name}. Mange tak for din tid!",
+    "question": "Hvorfor fjernede du {name}?",
+    "placeholder": "Dit svar",
+    "send": "Send",
+    "clear": "Ryd",
+    "thanks": "Tak, fordi du prøvede os.",
+    "thanksText": "Din feedback hjælper os med at forstå, hvad der skal fungere bedre. Du er altid velkommen tilbage, når du er klar.",
+    "store": "Se {name} i Chrome Web Store"
+  }
+}

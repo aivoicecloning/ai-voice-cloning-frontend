@@ -79,6 +79,11 @@ Addresses, the sitemap and links between translations are made from that list.
 
 **Add a use case page:** add its address to `src/lib/use-cases.ts` and its texts to `content.json` of every language.
 
+**Change the terms or a policy:** they are in `legal.json` of every language, twelve of which have only this file
+(`src/lib/legal.ts`). Change `LEGAL_VERSION` there too, and in `src/shared/config.ts` of the extension: every order
+remembers the version that the buyer has agreed to. The seller and the other details come from the `LEGAL_…` settings;
+what is not set is shown as `[LEGAL_SELLER]`.
+
 ## Checks
 
 ```bash

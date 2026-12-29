@@ -1,0 +1,35 @@
+{
+  "welcome": {
+    "metaTitle": "Bienvenue",
+    "metaDescription": "Épinglez {name} dans Chrome, choisissez une voix, saisissez votre texte et générez la parole.",
+    "title": "{name} est installé !",
+    "pin": "Épinglez {name} dans Chrome",
+    "pinAlt": "Étape 1 : ouvrez le menu Extensions de Chrome. Étape 2 : épinglez {name}.",
+    "ready": "Prêt à donner une voix à votre texte ?",
+    "open": "Ouvrir {name}",
+    "generate": "Cliquez sur l’icône, choisissez une voix, saisissez votre texte et générez la parole",
+    "generateAlt": "Étape 4 : cliquez sur l’icône de {name}, choisissez une voix, saisissez votre texte et cliquez sur « Générer l’audio ».",
+    "others": "Autres extensions",
+    "othersLead": "D’autres produits de notre équipe : des outils gratuits et indépendants, qui ne font pas partie de {name}",
+    "chrome": {
+      "search": "Rechercher sur Google ou saisir une URL",
+      "extensions": "Extensions",
+      "access": "Aucun accès requis",
+      "accessText": "Ces extensions n’ont pas besoin de consulter ni de modifier des informations sur ce site",
+      "manage": "Gérer les extensions"
+    }
+  },
+  "uninstall": {
+    "metaTitle": "Avis après désinstallation",
+    "metaDescription": "Dites-nous pourquoi vous avez supprimé {name}. Votre avis nous aide à améliorer l’extension.",
+    "title": "Dommage que vous partiez.",
+    "lead": "Votre avis nous aide à améliorer {name}. Merci beaucoup pour votre temps !",
+    "question": "Pourquoi avez-vous supprimé {name} ?",
+    "placeholder": "Votre réponse",
+    "send": "Envoyer",
+    "clear": "Effacer",
+    "thanks": "Merci d’avoir essayé.",
+    "thanksText": "Votre avis nous aide à comprendre ce qui doit mieux fonctionner. Nous serons ravis de vous revoir quand vous le souhaiterez.",
+    "store": "Voir {name} dans le Chrome Web Store"
+  }
+}

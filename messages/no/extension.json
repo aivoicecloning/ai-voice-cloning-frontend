@@ -1,0 +1,35 @@
+{
+  "welcome": {
+    "metaTitle": "Velkommen",
+    "metaDescription": "Fest {name} i Chrome, velg en stemme, skriv teksten din og generer tale.",
+    "title": "{name} er installert!",
+    "pin": "Fest {name} i Chrome",
+    "pinAlt": "Trinn 1: åpne menyen Utvidelser i Chrome. Trinn 2: fest {name}.",
+    "ready": "Klar til å gjøre teksten din om til tale?",
+    "open": "Åpne {name}",
+    "generate": "Klikk på ikonet, velg en stemme, skriv teksten din og generer tale",
+    "generateAlt": "Trinn 4: klikk på ikonet for {name}, velg en stemme, skriv teksten din og klikk på «Lag tale».",
+    "others": "Andre utvidelser",
+    "othersLead": "Andre produkter fra teamet vårt: gratis, frittstående verktøy som ikke er en del av {name}",
+    "chrome": {
+      "search": "Søk på Google eller skriv inn en nettadresse",
+      "extensions": "Utvidelser",
+      "access": "Ingen tilgang nødvendig",
+      "accessText": "Disse utvidelsene trenger ikke å se og endre informasjon på dette nettstedet",
+      "manage": "Administrer utvidelser"
+    }
+  },
+  "uninstall": {
+    "metaTitle": "Tilbakemelding etter avinstallering",
+    "metaDescription": "Fortell oss hvorfor du fjernet {name}. Tilbakemeldingen din hjelper oss med å forbedre utvidelsen.",
+    "title": "Synd at du forlater oss.",
+    "lead": "Tilbakemeldingen din hjelper oss med å forbedre {name}. Tusen takk for tiden din!",
+    "question": "Hvorfor fjernet du {name}?",
+    "placeholder": "Svaret ditt",
+    "send": "Send",
+    "clear": "Tøm",
+    "thanks": "Takk for at du prøvde oss.",
+    "thanksText": "Tilbakemeldingen din hjelper oss med å forstå hva som må fungere bedre. Du er velkommen tilbake når du er klar.",
+    "store": "Se {name} i Chrome Web Store"
+  }
+}

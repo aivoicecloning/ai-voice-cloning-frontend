@@ -21,9 +21,14 @@ const PATHS = {
   more: "M12 5v.01M12 12v.01M12 19v.01",
   triangle: "M12 8l6.5 9h-13z",
   arrow: "M5 12h14M13 6l6 6-6 6",
+  reload: "M19 12a7 7 0 1 1-2.2-5.1M19 4v4.5h-4.5",
+  puzzle:
+    "M10 4.8a2 2 0 1 1 4 0V6h3.5A1.5 1.5 0 0 1 19 7.5V11h.8a2 2 0 1 1 0 4H19v3.5a1.5 1.5 0 0 1-1.5 1.5H14v-1a2 2 0 1 0-4 0v1H6.5A1.5 1.5 0 0 1 5 18.500V15h-.8a2 2 0 1 1 0-4H5V7.500A1.5 1.5 0 0 1 6.5 6H10Z",
+  pin: "M8.5 4h7l-1 6.5 3 2.500v2h-11v-2l3-2.500ZM12 15v6",
+  settings: "M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.600l2.1 2.100M16.3 16.300l2.1 2.100M5.6 18.400l2.1-2.100M16.3 7.700l2.1-2.1",
 };
 
-const FILLED = new Set<keyof typeof PATHS>(["play"]);
+const FILLED = new Set<keyof typeof PATHS>(["play", "puzzle", "pin"]);
 
 export function Icon({ name, className = "size-5" }: { name: keyof typeof PATHS; className?: string }) {
   return (

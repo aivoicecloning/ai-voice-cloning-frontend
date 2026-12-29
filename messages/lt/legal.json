@@ -1,0 +1,223 @@
+{
+  "legal": {
+    "updated": "Paskutinį kartą atnaujinta: {date}"
+  },
+  "terms": {
+    "metaTitle": "Naudojimo sąlygos",
+    "metaDescription": "Balso klonavimo paslaugos taisyklės: teisės į balsą, DI nurodymas, mokėjimas, blokavimas, atsakomybė ir ginčai.",
+    "title": "Naudojimo sąlygos",
+    "sections": [
+      {
+        "title": "Sutartis",
+        "text": "Šios sąlygos yra sutartis tarp jūsų ir {seller}, {address} („mes“), valdančio šią svetainę ir naršyklės plėtinį AI Voice Cloning. Naudodamiesi paslauga, pridėdami balsą arba mokėdami, sutinkate su šiomis sąlygomis, taip pat su leistino naudojimo taisyklėmis, pinigų grąžinimo politika ir privatumo politika. Jei nesutinkate, paslauga nesinaudokite."
+      },
+      {
+        "title": "Kas gali naudotis paslauga",
+        "text": "Pilnamečiai nuo 18 metų, pagal įstatymą galintys sudaryti sutartį."
+      },
+      {
+        "title": "Jūsų teisės į balsą",
+        "text": "Klonuoti galite tik savo balsą arba balsą žmogaus, kuris jums davė aiškų leidimą. Kiekvieną kartą pridėdami balsą garantuojate, kad turite šį leidimą ir teisę naudoti patį įrašą. Saugokite leidimo įrodymą ir paprašius jį mums parodykite. Jei žmogus leidimą atšaukia, balsą ištrinkite."
+      },
+      {
+        "title": "Leistinas naudojimas",
+        "text": "Leistino naudojimo taisyklės yra šių sąlygų dalis. Be kita ko, jos draudžia klonuoti įžymybes, politikus ar bet ką kitą be sutikimo, apgaudinėti žmones ir apeiti balso patikras bei filtrus."
+      },
+      {
+        "title": "Nurodymas, kad balsą sukūrė DI",
+        "text": "Įrašus kuria dirbtinis intelektas. Jei skelbiate ar siunčiate įrašą, kurį galima palaikyti tikro žmogaus kalba, turite aiškiai nurodyti, kad jį sukūrė DI, kaip reikalauja ES Dirbtinio intelekto akto (AI Act) 50 straipsnis ir panašūs įstatymai. Jei įraše yra vandens ženklas, turinio kilmės duomenys C2PA ar kitas DI kilmės ženklas, jo negalima pašalinti, slėpti ar gadinti."
+      },
+      {
+        "title": "Teisės į įrašus",
+        "text": "Įrašai priklauso jums tiek, kiek leidžia įstatymas, ir galite juos naudoti komerciniais tikslais. Jūs atsakote už tekstą, už balsą ir už tai, kaip naudojate rezultatą."
+      },
+      {
+        "title": "Žetonai ir mokėjimas",
+        "text": "Žetonai naudojami jūsų teksto ženklams. Jei įrašas nepavyksta, jie grąžinami automatiškai. Prenumerata automatiškai pratęsiama, kol jos neatšaukiate, o nepanaudoti jos žetonai į kitą mėnesį neperkeliami. Kada pinigai gali būti grąžinti, nurodyta pinigų grąžinimo politikoje."
+      },
+      {
+        "title": "Blokavimas negrąžinant pinigų",
+        "text": "Jei turime pagrįstą priežastį manyti, kad pažeidėte šias sąlygas ar leistino naudojimo taisykles, arba jei to reikalauja įstatymas, galime nedelsdami ir be įspėjimo užblokuoti jūsų paskyrą ir ištrinti balsus bei įrašus. Tokiu atveju pinigai už nepanaudotus žetonus ir likusį apmokėtą laikotarpį negrąžinami, nebent imperatyvios teisės normos numato kitaip. Jei manote, kad tai klaida, rašykite {supportEmail} ir sprendimą peržiūrėsime iš naujo."
+      },
+      {
+        "title": "Žalos atlyginimas dėl pretenzijų",
+        "text": "Jei kas nors pareikš mums pretenziją dėl jūsų balso pavyzdžių, tekstų ar įrašų arba dėl to, kad pažeidėte šias sąlygas, atlyginsite mūsų nuostolius, įskaitant pagrįstas teisines išlaidas. Vartotojai atsako tik už savo kaltę ir tik tiek, kiek leidžia jų šalies teisė."
+      },
+      {
+        "title": "Kokybė",
+        "text": "Kalba kuriama ir verčiama automatiškai, todėl gali pasitaikyti klaidų. Prieš skelbdami įrašus patikrinkite. Paslauga teikiama tokia, kokia yra, negarantuojant nepertraukiamo veikimo ar tam tikro panašumo į originalų balsą."
+      },
+      {
+        "title": "Mūsų atsakomybės ribos",
+        "text": "Kiek leidžia įstatymas, neatsakome už netiesioginę žalą, negautą pelną ar prarastus duomenis, taip pat už tai, kaip jūs ar kiti naudojate įrašus. Visa mūsų atsakomybė ribojama suma, kurią mums sumokėjote per 12 mėnesių iki įvykio. Niekas šiose sąlygose neriboja atsakomybės už tyčią, didelį neatsargumą, mirtį ar sužalojimą, taip pat vartotojų teisių, kurių negalima apriboti sutartimi."
+      },
+      {
+        "title": "Teisė ir ginčai",
+        "text": "Šioms sąlygoms taikoma ši teisė: {law}. Vartotojus papildomai saugo šalies, kurioje jie gyvena, imperatyvios normos, ir jie gali kreiptis į tos šalies teismus. Pirmiausia parašykite mums: dauguma klausimų išsprendžiami be ginčo."
+      },
+      {
+        "title": "Pakeitimai ir kalbos",
+        "text": "Galime keisti šias sąlygas ir naują versiją su data paskelbsime šiame puslapyje. Jau atliktiems mokėjimams taikoma versija, galiojusi mokėjimo metu. Sąlygos išverstos patogumui. Jei vertimas skiriasi nuo versijos anglų kalba, taikoma anglų kalbos versija, nebent jūsų šalies teisė numato kitaip."
+      },
+      {
+        "title": "Kontaktai",
+        "text": "Klausimai apie paslaugą: {supportEmail}. Pranešimai apie piktnaudžiavimą ir prašymai pašalinti balsą: {abuseEmail}."
+      }
+    ]
+  },
+  "acceptableUse": {
+    "metaTitle": "Leistino naudojimo taisyklės",
+    "metaDescription": "Kieno balso negalima klonuoti, kam negalima naudoti įrašų ir kaip pranešti apie piktnaudžiavimą ar prašyti pašalinimo.",
+    "title": "Leistino naudojimo taisyklės",
+    "sections": [
+      {
+        "title": "Pirmiausia sutikimas",
+        "text": "Klonuokite tik savo balsą arba balsą žmogaus, kuris su tuo aiškiai sutiko ir žino, kam jis bus naudojamas. Internete rastas įrašas, vieša kalba, draugystė ar giminystė nėra sutikimas."
+      },
+      {
+        "title": "Balsai, kurių negalima klonuoti be sutikimo",
+        "text": "Tai taikoma visiems, o ypač:",
+        "items": [
+          "įžymybėms, aktoriams, dainininkams, tinklaraštininkams ir kitiems žinomiems žmonėms",
+          "politikams, kandidatams ir pareigūnams",
+          "privatiems asmenims, įskaitant giminaičius, kolegas ir mirusiuosius",
+          "vaikams, kurių balsų negalima klonuoti jokiais atvejais"
+        ]
+      },
+      {
+        "title": "Kam negalima naudoti įrašų",
+        "text": "Paslaugą draudžiama naudoti šiems tikslams:",
+        "items": [
+          "sukčiavimui, šantažui, netikriems skambučiams ir pinigų prašymui",
+          "apsimetimui kitu žmogumi ar pareiškimams jo vardu",
+          "politinei dezinformacijai ir kišimuisi į rinkimus",
+          "seksualiniam turiniui, priekabiavimui, grasinimams ir neapykantos kurstymui",
+          "balso atpažinimo apėjimui bankuose ir kitose paslaugose",
+          "viskam, kas dar pažeidžia įstatymą ar kitų teises"
+        ]
+      },
+      {
+        "title": "Apsaugos apėjimas",
+        "text": "Negalima apgauti ar apeiti balso patikros (Voice Captcha), turinio filtrų, apribojimų ar blokavimo, pavyzdžiui, leidžiant svetimą ar sintetinį balsą, keičiant failus ar atidarant naujas paskyras. Tai taikoma kiekvienai apsaugos priemonei, kurią naudojame dabar ar įdiegsime vėliau."
+      },
+      {
+        "title": "DI kilmės nurodymas",
+        "text": "Pasakykite klausytojams, kad balsas sintetinis, visur, kur jie galėtų palaikyti jį tikru. To reikalauja ES Dirbtinio intelekto akto (AI Act) 50 straipsnis ir kitų šalių įstatymai. Nešalinkite ir negadinkite vandens ženklų, turinio kilmės duomenų C2PA ar kitų DI kilmės ženklų."
+      },
+      {
+        "title": "Kas nutinka po pažeidimo",
+        "text": "Galime ištrinti balsą ir įrašus, nedelsdami užblokuoti paskyrą negrąžindami jos likučio, saugoti įrodymus ir perduoti juos institucijoms, kai įstatymas to reikalauja arba tai leidžia."
+      },
+      {
+        "title": "Praneškite apie piktnaudžiavimą arba prašykite pašalinti",
+        "text": "Jei jūsų balsas buvo klonuotas be jūsų sutikimo arba įrašas pažeidžia šias taisykles, rašykite {abuseEmail}. Paskyros nereikia. Nurodykite, kieno tai balsas, kur aptikote įrašą ir kaip su jumis susisiekti. Kol nagrinėjame pranešimą, galime balsą užblokuoti."
+      }
+    ]
+  },
+  "refund": {
+    "metaTitle": "Pinigų grąžinimo politika",
+    "metaDescription": "Kada grąžinami pinigai už žetonus ir prenumeratas, kada ne ir kaip veikia teisė atsisakyti sutarties ES ir Jungtinėje Karalystėje.",
+    "title": "Pinigų grąžinimo politika",
+    "sections": [
+      {
+        "title": "Kada grąžiname pinigus",
+        "text": "Per 14 dienų nuo mokėjimo, jei nepanaudotas nė vienas jo žetonas. Tai taikoma prenumeratoms ir vienkartiniams paketams."
+      },
+      {
+        "title": "Už panaudotus žetonus pinigai negrąžinami",
+        "text": "Kiekvienam įrašui sukurti sunaudojamas mokamas grafikos procesorių skaičiavimo laikas, kurio susigrąžinti neįmanoma. Todėl pinigai už panaudotus žetonus, ženklus ir minutes negrąžinami, net jei įrašą ištrinate ar jo nenaudojate."
+      },
+      {
+        "title": "Teisė atsisakyti sutarties ES ir Jungtinėje Karalystėje",
+        "text": "Europos Sąjungos, Europos ekonominės erdvės ir Jungtinės Karalystės vartotojai paprastai turi 14 dienų atsisakyti internetu sudarytos sutarties nenurodydami priežasties. Prieš mokėdami pažymite langelį: prašote skaitmeninį turinį pateikti iš karto ir pripažįstate, kad prarandate teisę atsisakyti sutarties, kai tik pradedamas jo naudojimas, tai yra kai paleidžiate pirmą generavimą su įsigytais žetonais. Iki tol galite atsisakyti ir atgauti visus pinigus."
+      },
+      {
+        "title": "Prenumeratos",
+        "text": "Prenumeratą galite atšaukti bet kada: paskyros meniu pasirinkite „Manage subscription“, tada „Cancel subscription“. Daugiau mokėjimų nebus, o prenumerata veiks iki apmokėto laikotarpio pabaigos. Mokėjimas už ką tik prasidėjusį laikotarpį grąžinamas per 14 dienų, jei nepanaudotas nė vienas jo žetonas. Jei dalis panaudota, pinigai už likusį laikotarpį negrąžinami. Nepanaudoti žetonai į kitą mėnesį neperkeliami ir į pinigus nekeičiami."
+      },
+      {
+        "title": "Kas nėra priežastis grąžinti pinigus",
+        "text": "Rezultatas priklauso nuo jūsų pateikto pavyzdžio. Mikrofono triukšmas, aidas, prastas įrašas, nepatinkantis panašumas, intonacija ar akcentas arba pasikeitę planai panaudojus žetonus nėra priežastis grąžinti pinigus. Prieš mokėdami paslaugą galite išbandyti su nemokamais žetonais."
+      },
+      {
+        "title": "Jei paslauga sutrinka",
+        "text": "Jei įrašas nesukuriamas dėl gedimo mūsų pusėje, jo žetonai automatiškai grįžta į jūsų paskyrą. Jei baigtas įrašas sugadintas dėl mūsų kaltės, parašykite mums ir grąžinsime jo žetonus. Gedimus kompensuojame žetonais, o ne pinigais, nebent įstatymas suteikia jums teisę į daugiau."
+      },
+      {
+        "title": "Užblokuotos paskyros",
+        "text": "Jei paskyra užblokuojama dėl sąlygų ar leistino naudojimo taisyklių pažeidimo, jos likutis negrąžinamas, nebent imperatyvios teisės normos numato kitaip."
+      },
+      {
+        "title": "Kaip prašyti grąžinti pinigus",
+        "text": "Rašykite pagalbos tarnybai iš savo paskyros arba {supportEmail} ir nurodykite mokėjimo datą bei el. pašto adresą, kurį naudojote mokėdami. Grąžinus pinigus, to mokėjimo žetonai nuimami, o grąžinta prenumerata baigiasi."
+      },
+      {
+        "title": "Ginčijami mokėjimai",
+        "text": "Prieš ginčydami mokėjimą banke, parašykite mums: paprastai taip greičiau. Jei ginčas pradedamas, bankui pateikiame užsakymo duomenis, jūsų sutikimo laiką ir žetonų naudojimo įrašus ir galime sustabdyti paskyrą, kol jis bus išspręstas."
+      },
+      {
+        "title": "Jūsų teisės pagal įstatymą",
+        "text": "Ši politika neriboja teisių, kurias įstatymas suteikia vartotojams, įskaitant tas, kurios taikomos, kai skaitmeninė paslauga veikia ne taip, kaip sutarta."
+      }
+    ]
+  },
+  "privacy": {
+    "metaTitle": "Privatumo politika",
+    "metaDescription": "Kokius duomenis paslauga saugo, kaip elgiasi su balsu kaip biometriniais duomenimis, kiek laiko juos laiko ir kaip juos ištrinti.",
+    "title": "Privatumo politika",
+    "sections": [
+      {
+        "title": "Kas atsako už duomenis",
+        "text": "{seller}, {address}. Klausimus apie savo duomenis siųskite {supportEmail}."
+      },
+      {
+        "title": "Ką saugome",
+        "text": "Balso pavyzdžius ir jų pavadinimus, jūsų įvestus tekstus, baigtus įrašus, žetonų likutį ir pirkimus, taip pat jūsų sutikimų laiką ir turinį. Jei prisijungiate su „Google“, gauname ir jūsų vardą, el. pašto adresą bei paskyros identifikatorių. Jei prisijungiate su „Telegram“, ji mums atsiunčia jūsų vardą, paskyros identifikatorių, naudotojo vardą ir profilio nuotrauką. Iš jų saugome tik vardą ir paskyros identifikatorių. Jei rašote pagalbos tarnybai, saugome jūsų žinutę, el. pašto adresą ir pridėtus paveikslėlius. Jei pasakote, kodėl pašalinote naršyklės plėtinį, saugome atsakymą ir jo kalbą, nesiedami jų su jumis."
+      },
+      {
+        "title": "Kodėl ir kokiu teisiniu pagrindu",
+        "text": "Kad kurtume jūsų užsakytus įrašus, tvarkytume paskyrą ir priimtume mokėjimus: to reikia sutarčiai vykdyti. Kad apdorotume balsą ir, kur to reikalauja įstatymas, skaičiuotume apsilankymus: tik jums sutikus. Kad saugotume paslaugą ir kitus žmones nuo sukčiavimo ir piktnaudžiavimo: tai mūsų teisėtas interesas. Kad saugotume mokėjimų duomenis: to reikalauja įstatymas. Duomenų neparduodame ir jais grindžiamos reklamos nerodome."
+      },
+      {
+        "title": "Balsas kaip biometriniai duomenys",
+        "text": "Balso pavyzdys ir iš jo apskaičiuotas skaitmeninis balso profilis (embedding) gali būti biometriniai duomenys pagal BDAR (GDPR) ir JAV valstijų, tarp jų Ilinojaus, Teksaso ir Vašingtono, įstatymus. Juos tvarkome tik gavę aiškų sutikimą, kurį duodate pažymėdami langelį prieš pridėdami balsą. Jei tai kito žmogaus balsas, patvirtinate, kad jis sutiko. Sutikimą galite bet kada atšaukti ištrindami balsą. Biometrinių duomenų neparduodame, nenuomojame ir jais neprekiaujame."
+      },
+      {
+        "title": "Kam naudojamas balsas",
+        "text": "Pavyzdžiai ir embedding naudojami tik jūsų balso profiliui sukurti, jūsų įrašams daryti ir sukčiavimui bei piktnaudžiavimui užkirsti. Jais nemokome bendrų modelių ir to nedarysime be atskiro jūsų sutikimo. Jei užsakote savo balso mokymą, mokomas tik jūsų asmeninis modelis."
+      },
+      {
+        "title": "Kas gauna duomenis",
+        "text": "Jei tai atskirai leidžiate, balso pavyzdys ir tekstas siunčiami išorinei kalbos paslaugai. Be šio leidimo įrašai kuriami serveriuose, kuriuos valdome mes, o dalis jų gali būti nuomojami. Mokėjimus tvarko mokėjimo paslaugų teikėjas, kortelių numerių nematome. Įmonės, kurios tvarko duomenis mūsų vardu: {subprocessors}. Jei duomenys palieka Europos ekonominę erdvę ar Jungtinę Karalystę, taikome įstatymo reikalaujamas apsaugos priemones, pavyzdžiui, standartines sutarčių sąlygas."
+      },
+      {
+        "title": "Kiek laiko saugomi duomenys",
+        "text": "Paskyros duomenys saugomi, kol juos ištrinate. Neprisijungus išsaugotas balsas ištrinamas po 30 dienų. Techniniai žurnalai saugomi ne ilgiau kaip {logDays} d. Jei paprašysime atlikti balso patikrą (Voice Captcha), jos įrašas naudojamas tik šiai patikrai ir ištrinamas per {voiceCheckDays} d. Mokėjimų duomenys saugomi tiek, kiek reikalauja mokesčių teisės aktai."
+      },
+      {
+        "title": "Balso ištrynimas iš karto",
+        "text": "Ištrynimo mygtukas iš karto pašalina balsą kartu su pavyzdžiu, embedding ir asmeniniu modeliu. Jau sukurti įrašai lieka, kol ištrinate juos arba paskyrą. Atsarginėse kopijose ištrinti duomenys gali likti, kol jas pakeis naujesnės."
+      },
+      {
+        "title": "DI kilmės ženklai",
+        "text": "Jei įraše yra vandens ženklas ar turinio kilmės duomenys C2PA, jie rodo tik tai, kad jį sukūrė dirbtinis intelektas. Juose nėra vardo, el. pašto adreso ar balso pavyzdžio."
+      },
+      {
+        "title": "Statistika",
+        "text": "Apsilankymus ir įrankių naudojimą skaičiuojame patys, be trečiųjų šalių skaitiklių. Tam naudojame atsitiktinį identifikatorių jūsų naršyklėje, puslapio adresą, svetainės, iš kurios atėjote, pavadinimą, jūsų IP adresą ir šalį. Kai esate prisijungę, ši statistika susieta su jūsų paskyra ir el. pašto adresu. Kur to reikalauja įstatymas, skaičiuojame tik jums sutikus. Pasirinkimą galite pakeisti puslapio apačioje, skiltyje „Cookie settings“."
+      },
+      {
+        "title": "Slapukai",
+        "text": "Vienas slapukas išlaiko jūsų prisijungimą ir be jo svetainė neveikia. Reklaminių slapukų nėra."
+      },
+      {
+        "title": "Jūsų teisės",
+        "text": "Savo duomenis galite išklausyti ir atsisiųsti, ištrinti bet kurį balsą ar įrašą ir paskyros nustatymuose ištrinti visą paskyrą. Taip pat galite paprašyti savo duomenų kopijos, juos ištaisyti ar apriboti jų tvarkymą, nesutikti su tvarkymu arba atšaukti sutikimą. Dėl to su jumis nebus elgiamasi blogiau. Jei mūsų atsakymas jūsų netenkina, galite pateikti skundą savo šalies duomenų apsaugos institucijai."
+      },
+      {
+        "title": "Amžius",
+        "text": "Paslauga skirta suaugusiesiems. Sąmoningai netvarkome jaunesnių nei 18 metų asmenų balsų ar duomenų ir sužinoję juos ištriname."
+      }
+    ]
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "legal": {
+    "updated": "Poslední aktualizace: {date}"
+  },
+  "terms": {
+    "metaTitle": "Podmínky používání",
+    "metaDescription": "Pravidla služby pro klonování hlasu: práva k hlasu, označení AI, platby, zablokování, odpovědnost a spory.",
+    "title": "Podmínky používání",
+    "sections": [
+      {
+        "title": "Smlouva",
+        "text": "Tyto podmínky jsou smlouvou mezi vámi a {seller}, {address} („my“), provozovatelem tohoto webu a rozšíření prohlížeče AI Voice Cloning. Používáním služby, přidáním hlasu nebo zaplacením přijímáte tyto podmínky spolu se zásadami přijatelného používání, zásadami vracení peněz a zásadami ochrany osobních údajů. Pokud nesouhlasíte, službu nepoužívejte."
+      },
+      {
+        "title": "Kdo může službu používat",
+        "text": "Dospělí od 18 let, kteří mohou podle zákona uzavřít smlouvu."
+      },
+      {
+        "title": "Vaše práva k hlasu",
+        "text": "Klonovat smíte jen vlastní hlas nebo hlas člověka, který vám k tomu dal výslovné svolení. Pokaždé, když přidáte hlas, zaručujete, že toto svolení máte a že smíte použít i samotnou nahrávku. Doklad o svolení si uschovejte a na požádání nám ho ukažte. Pokud daný člověk svolení odvolá, hlas smažte."
+      },
+      {
+        "title": "Přijatelné používání",
+        "text": "Zásady přijatelného používání jsou součástí těchto podmínek. Zakazují mimo jiné klonovat celebrity, politiky nebo kohokoli jiného bez jeho souhlasu, klamat lidi a obcházet hlasové kontroly a filtry."
+      },
+      {
+        "title": "Označení, že hlas vytvořila AI",
+        "text": "Nahrávky vytváří umělá inteligence. Pokud zveřejníte nebo odešlete nahrávku, kterou by někdo mohl považovat za řeč skutečného člověka, musíte jasně uvést, že ji vytvořila AI, jak vyžaduje článek 50 nařízení EU o umělé inteligenci (AI Act) a podobné zákony. Pokud nahrávka nese vodoznak, údaje o původu obsahu C2PA nebo jiné označení původu z AI, nesmíte je odstranit, skrýt ani poškodit."
+      },
+      {
+        "title": "Práva k nahrávkám",
+        "text": "Nahrávky patří vám v rozsahu, který dovoluje zákon, a smíte je používat i komerčně. Odpovídáte za text, za hlas i za to, jak výsledek použijete."
+      },
+      {
+        "title": "Tokeny a platby",
+        "text": "Tokeny se spotřebovávají podle počtu znaků vašeho textu. Pokud se nahrávka nepodaří, vrátí se automaticky. Předplatné se automaticky obnovuje, dokud ho nezrušíte, a jeho nevyužité tokeny se do dalšího měsíce nepřevádějí. Kdy lze peníze vrátit, stanoví zásady vracení peněz."
+      },
+      {
+        "title": "Zablokování bez vrácení peněz",
+        "text": "Pokud máme rozumný důvod domnívat se, že jste porušili tyto podmínky nebo zásady přijatelného používání, nebo pokud to vyžaduje zákon, můžeme okamžitě a bez varování zablokovat váš účet a smazat hlasy a nahrávky. Nevyužité tokeny a zbytek zaplaceného období se v takovém případě neproplácejí, ledaže kogentní právní předpisy stanoví jinak. Pokud jde podle vás o omyl, napište na {supportEmail} a rozhodnutí znovu posoudíme."
+      },
+      {
+        "title": "Náhrada při nárocích třetích osob",
+        "text": "Pokud vůči nám někdo vznese nárok kvůli vašim hlasovým vzorkům, textům nebo nahrávkám, nebo proto, že jste porušili tyto podmínky, nahradíte nám škodu včetně přiměřených nákladů na právní zastoupení. Spotřebitelé odpovídají jen za vlastní zavinění a jen v rozsahu, který dovoluje právo jejich země."
+      },
+      {
+        "title": "Kvalita",
+        "text": "Tvorba řeči i překlad probíhají automaticky a mohou obsahovat chyby. Nahrávky před zveřejněním zkontrolujte. Služba se poskytuje tak, jak je, bez záruky nepřetržitého provozu nebo určité podobnosti s původním hlasem."
+      },
+      {
+        "title": "Meze naší odpovědnosti",
+        "text": "V rozsahu, který dovoluje zákon, neodpovídáme za nepřímé škody, ušlý zisk ani ztrátu dat, ani za to, jak vy nebo jiní nahrávky používáte. Naše celková odpovědnost je omezena částkou, kterou jste nám zaplatili za 12 měsíců před událostí. Nic v těchto podmínkách neomezuje odpovědnost za úmysl, hrubou nedbalost, smrt nebo újmu na zdraví ani práva spotřebitelů, která smlouvou omezit nelze."
+      },
+      {
+        "title": "Právo a spory",
+        "text": "Tyto podmínky se řídí tímto právem: {law}. Spotřebitelé mají navíc ochranu kogentních předpisů země, ve které žijí, a mohou se obrátit na tamní soudy. Napište prosím nejdřív nám: většina záležitostí se vyřeší bez sporu."
+      },
+      {
+        "title": "Změny a jazyky",
+        "text": "Tyto podmínky můžeme změnit a novou verzi s datem zveřejníme na této stránce. Pro již provedené platby platí verze účinná v okamžiku platby. Podmínky překládáme pro vaše pohodlí. Pokud se překlad liší od anglické verze, platí anglická, ledaže právo vaší země stanoví jinak."
+      },
+      {
+        "title": "Kontakt",
+        "text": "Dotazy ke službě: {supportEmail}. Hlášení zneužití a žádosti o odstranění hlasu: {abuseEmail}."
+      }
+    ]
+  },
+  "acceptableUse": {
+    "metaTitle": "Zásady přijatelného používání",
+    "metaDescription": "Čí hlas se nesmí klonovat, k čemu se nahrávky nesmějí používat a jak nahlásit zneužití nebo požádat o odstranění.",
+    "title": "Zásady přijatelného používání",
+    "sections": [
+      {
+        "title": "Nejdřív souhlas",
+        "text": "Klonujte jen vlastní hlas nebo hlas člověka, který s tím výslovně souhlasil a ví, k čemu bude sloužit. Nahrávka nalezená na internetu, veřejný projev, přátelství ani příbuzenství nejsou souhlas."
+      },
+      {
+        "title": "Hlasy, které se bez souhlasu klonovat nesmějí",
+        "text": "Platí to pro všechny a zejména pro:",
+        "items": [
+          "celebrity, herce, zpěváky, blogery a další známé osobnosti",
+          "politiky, kandidáty a úřední osoby",
+          "soukromé osoby včetně příbuzných, kolegů a zesnulých",
+          "děti, jejichž hlas se nesmí klonovat vůbec"
+        ]
+      },
+      {
+        "title": "K čemu se nahrávky nesmějí používat",
+        "text": "Službu je zakázáno používat k:",
+        "items": [
+          "podvodům, vydírání, falešným telefonátům a žádostem o peníze",
+          "vydávání se za jiného člověka nebo výrokům jeho jménem",
+          "politickým dezinformacím a zasahování do voleb",
+          "sexuálnímu obsahu, obtěžování, vyhrožování a podněcování nenávisti",
+          "obcházení hlasového ověření v bankách a jiných službách",
+          "čemukoli dalšímu, co porušuje zákon nebo práva jiných"
+        ]
+      },
+      {
+        "title": "Obcházení ochrany",
+        "text": "Hlasovou kontrolu (Voice Captcha), filtry obsahu, limity ani zablokování nesmíte oklamat ani obcházet, například přehráváním cizího nebo syntetického hlasu, úpravou souborů nebo zakládáním nových účtů. Platí to pro každou ochranu, kterou používáme teď nebo zavedeme později."
+      },
+      {
+        "title": "Oznámení původu z AI",
+        "text": "Řekněte posluchačům, že je hlas syntetický, všude, kde by ho mohli považovat za skutečný. Vyžaduje to článek 50 nařízení EU o umělé inteligenci (AI Act) a zákony dalších zemí. Neodstraňujte ani nepoškozujte vodoznaky, údaje o původu obsahu C2PA ani jiná označení původu z AI."
+      },
+      {
+        "title": "Co následuje po porušení",
+        "text": "Můžeme smazat hlas a nahrávky, okamžitě zablokovat účet bez proplacení zůstatku, uchovat důkazy a předat je úřadům, když to zákon vyžaduje nebo dovoluje."
+      },
+      {
+        "title": "Nahlaste zneužití nebo požádejte o odstranění",
+        "text": "Pokud byl váš hlas naklonován bez vašeho souhlasu nebo nahrávka porušuje tato pravidla, napište na {abuseEmail}. Účet k tomu nepotřebujete. Uveďte, čí je to hlas, kde jste na nahrávku narazili a jak vás můžeme kontaktovat. Během prověřování můžeme hlas zablokovat."
+      }
+    ]
+  },
+  "refund": {
+    "metaTitle": "Zásady vracení peněz",
+    "metaDescription": "Kdy vracíme peníze za tokeny a předplatné, kdy ne a jak funguje právo na odstoupení od smlouvy v EU a Spojeném království.",
+    "title": "Zásady vracení peněz",
+    "sections": [
+      {
+        "title": "Kdy peníze vracíme",
+        "text": "Do 14 dnů od platby, pokud nebyl použit žádný z jejích tokenů. Platí to pro předplatné i jednorázové balíčky."
+      },
+      {
+        "title": "Použité tokeny se neproplácejí",
+        "text": "Každé vytvoření nahrávky spotřebuje placený výpočetní čas grafických procesorů, který nelze získat zpět. Použité tokeny, znaky a minuty proto neproplácíme, ani když nahrávku smažete nebo nepoužijete."
+      },
+      {
+        "title": "Právo na odstoupení v EU a Spojeném království",
+        "text": "Spotřebitelé v Evropské unii, Evropském hospodářském prostoru a Spojeném království mají obvykle 14 dnů na odstoupení od smlouvy uzavřené online bez udání důvodu. Před zaplacením zaškrtnete políčko: žádáte nás o okamžité poskytnutí digitálního obsahu a berete na vědomí, že právo na odstoupení ztrácíte, jakmile začne jeho užívání, tedy když spustíte první generování se zakoupenými tokeny. Do té doby můžete odstoupit a dostat zpět všechny peníze."
+      },
+      {
+        "title": "Předplatné",
+        "text": "Předplatné můžete kdykoli zrušit: v nabídce účtu zvolte „Manage subscription“ a potom „Cancel subscription“. Další platby se nestrhnou a předplatné funguje do konce zaplaceného období. Platbu za právě začaté období vrátíme do 14 dnů, pokud nebyl použit žádný z jeho tokenů. Pokud už byly některé použity, zbytek období se neproplácí. Nevyužité tokeny se nepřevádějí do dalšího měsíce ani se nevyměňují za peníze."
+      },
+      {
+        "title": "Co není důvodem k vrácení peněz",
+        "text": "Výsledek závisí na vzorku, který dodáte. Šum mikrofonu, ozvěna, špatná nahrávka, podobnost, intonace nebo přízvuk, které se vám nelíbí, ani změna plánů po spotřebování tokenů nejsou důvodem k vrácení peněz. Než zaplatíte, můžete si službu vyzkoušet s bezplatnými tokeny."
+      },
+      {
+        "title": "Když služba selže",
+        "text": "Pokud nahrávka nevznikne kvůli poruše na naší straně, její tokeny se automaticky vrátí na váš účet. Pokud je hotová nahrávka poškozená naší vinou, napište nám a tokeny vrátíme. Poruchy nahrazujeme tokeny, ne penězi, ledaže vám zákon dává právo na víc."
+      },
+      {
+        "title": "Zablokované účty",
+        "text": "Pokud je účet zablokován za porušení podmínek nebo zásad přijatelného používání, jeho zůstatek se neproplácí, ledaže kogentní právní předpisy stanoví jinak."
+      },
+      {
+        "title": "Jak požádat o vrácení peněz",
+        "text": "Napište podpoře ze svého účtu nebo na {supportEmail} a uveďte datum platby a e-mail, se kterým jste platili. Po vrácení peněz se tokeny z této platby odeberou a proplacené předplatné skončí."
+      },
+      {
+        "title": "Zpochybnění platby",
+        "text": "Než platbu zpochybníte u banky, napište nám: obvykle je to rychlejší. Pokud je reklamace platby zahájena, předáme bance údaje o objednávce, čas vašeho souhlasu a záznam o použití tokenů a můžeme účet do vyřešení pozastavit."
+      },
+      {
+        "title": "Vaše zákonná práva",
+        "text": "Tyto zásady neomezují práva, která zákon dává spotřebitelům, včetně těch, která platí, když digitální služba nefunguje podle dohody."
+      }
+    ]
+  },
+  "privacy": {
+    "metaTitle": "Zásady ochrany osobních údajů",
+    "metaDescription": "Jaké údaje služba ukládá, jak zachází s hlasem jako s biometrickým údajem, jak dlouho údaje uchovává a jak je smazat.",
+    "title": "Zásady ochrany osobních údajů",
+    "sections": [
+      {
+        "title": "Kdo za údaje odpovídá",
+        "text": "{seller}, {address}. S dotazy ke svým údajům pište na {supportEmail}."
+      },
+      {
+        "title": "Co ukládáme",
+        "text": "Hlasové vzorky a jejich názvy, texty, které zadáváte, hotové nahrávky, zůstatek a nákupy tokenů a také čas a obsah vašich souhlasů. Pokud se přihlásíte přes Google, získáme i vaše jméno, e-mailovou adresu a identifikátor účtu. Pokud se přihlásíte přes Telegram, pošle nám vaše jméno, identifikátor účtu, uživatelské jméno a profilovou fotku. Z nich ukládáme jen jméno a identifikátor účtu. Když napíšete podpoře, uložíme vaši zprávu, e-mailovou adresu a přiložené obrázky. Když nám sdělíte, proč jste odebrali rozšíření prohlížeče, uložíme odpověď a její jazyk, aniž bychom je spojovali s vámi."
+      },
+      {
+        "title": "Proč a na jakém právním základě",
+        "text": "Abychom vytvářeli nahrávky, které chcete, vedli váš účet a přijímali platby: je to nutné ke splnění smlouvy. Abychom zpracovávali hlas a tam, kde to zákon vyžaduje, počítali návštěvy: jen s vaším souhlasem. Abychom chránili službu a jiné lidi před podvody a zneužitím: je to náš oprávněný zájem. Abychom uchovávali záznamy o platbách: vyžaduje to zákon. Údaje neprodáváme a nezobrazujeme reklamu, která z nich vychází."
+      },
+      {
+        "title": "Hlas jako biometrický údaj",
+        "text": "Hlasový vzorek a z něj vypočtený digitální profil hlasu (embedding) mohou být biometrickými údaji podle GDPR a zákonů států USA, například Illinois, Texasu a Washingtonu. Zpracováváme je jen s výslovným souhlasem, který dáváte zaškrtnutím políčka před přidáním hlasu. Pokud jde o hlas jiného člověka, potvrzujete, že souhlasil. Souhlas můžete kdykoli odvolat smazáním hlasu. Biometrické údaje neprodáváme, nepronajímáme ani s nimi neobchodujeme."
+      },
+      {
+        "title": "K čemu se hlas používá",
+        "text": "Vzorky a embeddingy slouží jen k vytvoření profilu vašeho hlasu, k tvorbě vašich nahrávek a k předcházení podvodům a zneužití. Netrénujeme na nich společné modely a bez vašeho zvláštního souhlasu to ani dělat nebudeme. Pokud si objednáte trénink vlastního hlasu, trénuje se jen váš osobní model."
+      },
+      {
+        "title": "Kdo údaje dostává",
+        "text": "Pokud to zvlášť povolíte, hlasový vzorek a text se odešlou externí hlasové službě. Bez tohoto povolení se nahrávky vytvářejí na serverech, které ovládáme a z nichž některé mohou být pronajaté. Platby zajišťuje poskytovatel plateb a čísla karet nevidíme. Firmy, které zpracovávají údaje naším jménem: {subprocessors}. Pokud údaje opustí Evropský hospodářský prostor nebo Spojené království, použijeme záruky, které vyžaduje zákon, například standardní smluvní doložky."
+      },
+      {
+        "title": "Jak dlouho údaje uchováváme",
+        "text": "Údaje účtu uchováváme, dokud je nesmažete. Hlas uložený bez přihlášení se smaže po 30 dnech. Technické protokoly uchováváme nejvýše {logDays} dní. Pokud vás požádáme o hlasovou kontrolu (Voice Captcha), její nahrávka slouží jen k této kontrole a smaže se do {voiceCheckDays} dní. Záznamy o platbách uchováváme tak dlouho, jak to vyžadují daňové předpisy."
+      },
+      {
+        "title": "Okamžité smazání hlasu",
+        "text": "Tlačítko pro smazání hlas ihned odstraní, a to i se vzorkem, embeddingem a osobním modelem. Už vytvořené nahrávky zůstanou, dokud nesmažete je nebo účet. Záložní kopie mohou smazané záznamy obsahovat, dokud je nenahradí novější."
+      },
+      {
+        "title": "Označení původu z AI",
+        "text": "Pokud nahrávka nese vodoznak nebo údaje o původu obsahu C2PA, ukazují jen to, že ji vytvořila umělá inteligence. Neobsahují jméno, e-mailovou adresu ani hlasový vzorek."
+      },
+      {
+        "title": "Statistika",
+        "text": "Návštěvy a používání nástrojů počítáme sami, bez počítadel třetích stran. Používáme k tomu náhodný identifikátor ve vašem prohlížeči, adresu stránky, název webu, ze kterého jste přišli, vaši IP adresu a zemi. Když jste přihlášeni, je tato statistika spojena s vaším účtem a e-mailovou adresou. Kde to zákon vyžaduje, počítáme až po vašem souhlasu. Volbu můžete změnit dole na stránce v části „Cookie settings“."
+      },
+      {
+        "title": "Cookies",
+        "text": "Jedna cookie udržuje vaše přihlášení a bez ní web nefunguje. Reklamní cookies nepoužíváme."
+      },
+      {
+        "title": "Vaše práva",
+        "text": "Své údaje si můžete poslechnout a stáhnout, smazat kterýkoli hlas nebo nahrávku a v nastavení účtu smazat celý účet. Můžete nás také požádat o kopii svých údajů, o jejich opravu nebo omezení zpracování, vznést proti zpracování námitku nebo odvolat souhlas. Nebudeme s vámi kvůli tomu zacházet hůř. Pokud vás naše odpověď neuspokojí, můžete podat stížnost u úřadu pro ochranu osobních údajů své země."
+      },
+      {
+        "title": "Věk",
+        "text": "Služba je určena dospělým. Vědomě nezpracováváme hlasy ani údaje osob mladších 18 let, a když se o nich dozvíme, smažeme je."
+      }
+    ]
+  }
+}

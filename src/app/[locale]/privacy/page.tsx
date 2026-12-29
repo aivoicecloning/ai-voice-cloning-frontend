@@ -1,15 +1,13 @@
 import type { Metadata } from "next";
-import { useMessages } from "next-intl";
-import { getLocale, getTranslations } from "next-intl/server";
-import { TextPage } from "@/components/text-page";
-import { pageMetadata } from "@/lib/seo";
+import { useLocale, useMessages } from "next-intl";
+import { getLocale, getMessages } from "next-intl/server";
+import { LegalPage, legalMetadata } from "@/app/_shell/legal-page";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const t = await getTranslations("privacy");
-  return pageMetadata(await getLocale(), "/privacy", t("metaTitle"), t("metaDescription"));
+  const language = await getLocale();
+  return legalMetadata(language, { document: "privacy", messages: await getMessages(), language });
 }
 
 export default function PrivacyPage() {
-  const { privacy } = useMessages();
-  return <TextPage title={privacy.title} sections={privacy.sections} />;
+  return <LegalPage document="privacy" messages={useMessages()} language={useLocale()} />;
 }

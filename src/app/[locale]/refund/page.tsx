@@ -1,15 +1,13 @@
 import type { Metadata } from "next";
-import { useMessages } from "next-intl";
-import { getLocale, getTranslations } from "next-intl/server";
-import { TextPage } from "@/components/text-page";
-import { pageMetadata } from "@/lib/seo";
+import { useLocale, useMessages } from "next-intl";
+import { getLocale, getMessages } from "next-intl/server";
+import { LegalPage, legalMetadata } from "@/app/_shell/legal-page";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const t = await getTranslations("refund");
-  return pageMetadata(await getLocale(), "/refund", t("metaTitle"), t("metaDescription"));
+  const language = await getLocale();
+  return legalMetadata(language, { document: "refund", messages: await getMessages(), language });
 }
 
 export default function RefundPage() {
-  const { refund } = useMessages();
-  return <TextPage title={refund.title} sections={refund.sections} />;
+  return <LegalPage document="refund" messages={useMessages()} language={useLocale()} />;
 }

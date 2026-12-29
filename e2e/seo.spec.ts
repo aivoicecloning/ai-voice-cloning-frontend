@@ -1,10 +1,14 @@
 import { expect, test } from "@playwright/test";
 import { directionOf, routing } from "../src/i18n/routing";
+import { LEGAL_ONLY_LANGUAGES, LEGAL_PATHS } from "../src/lib/legal";
 
-const PATHS = ["", "/pricing", "/use-cases", "/use-cases/audiobooks", "/guide", "/developers", "/about", "/privacy", "/terms", "/refund"];
+const PATHS = ["", "/pricing", "/use-cases", "/use-cases/audiobooks", "/guide", "/developers", "/about", ...Object.values(LEGAL_PATHS)];
 
 /** Every page is checked in these languages, one of them is written from right to left. The rest get the home page. */
 const FULLY_CHECKED = ["en", "ru", "ar"];
+
+const legalOnly = Object.keys(LEGAL_ONLY_LANGUAGES);
+const isLegal = (path: string) => (Object.values(LEGAL_PATHS) as string[]).includes(path);
 
 for (const locale of routing.locales) {
   for (const path of FULLY_CHECKED.includes(locale) ? PATHS : [""]) {
@@ -18,7 +22,7 @@ for (const locale of routing.locales) {
       await expect(page.locator("html")).toHaveAttribute("dir", directionOf(locale));
       await expect(page.locator("h1")).toHaveCount(1);
       await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", new RegExp(`^https?://[^/]+${address}/?$`));
-      await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(routing.locales.length + 1);
+      await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(routing.locales.length + 1 + (isLegal(path) ? legalOnly.length : 0));
       await expect(page.locator('meta[property="og:image"]')).toHaveCount(1);
       const description = await page.locator('meta[name="description"]').getAttribute("content");
       expect(description!.length).toBeGreaterThan(["ja", "ko", "zh"].includes(locale) ? 30 : 60);
@@ -110,8 +114,17 @@ test("the sitemap lists every page and looks like a tree", async ({ page }) => {
       return branch + new URL(element.textContent!).pathname;
     }),
   );
-  expect(lines).toHaveLength(15 * routing.locales.length);
-  expect(lines).toEqual(expect.arrayContaining(["/", "├─ /pricing", "│  ├─ /use-cases/audiobooks", "/ru", "├─ /ru/terms", "└─ /ru/refund"]));
+  expect(lines).toHaveLength(16 * routing.locales.length + Object.keys(LEGAL_PATHS).length * legalOnly.length);
+  expect(lines).toEqual(expect.arrayContaining(["/", "├─ /pricing", "│  ├─ /use-cases/audiobooks", "/ru", "├─ /ru/terms", "│  ├─ /terms/cs", "└─ /ru/privacy"]));
+});
+
+test("the documents have more languages than the website", async ({ page }) => {
+  for (const path of Object.values(LEGAL_PATHS)) {
+    await page.goto(`${path}/cs`);
+    await expect(page.locator("main [lang=cs] h1")).toHaveCount(1);
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", new RegExp(`${path}/cs$`));
+  }
+  expect((await page.goto("/terms/xx"))?.status()).toBe(404);
 });
 
 test("every icon of the website exists", async ({ page, request }) => {

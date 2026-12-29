@@ -1,0 +1,35 @@
+{
+  "welcome": {
+    "metaTitle": "Welcome",
+    "metaDescription": "Pin {name} in Chrome, choose a voice, type your text and generate speech.",
+    "title": "{name} has been installed!",
+    "pin": "Pin {name} in Chrome",
+    "pinAlt": "Step 1: open the Extensions menu in Chrome. Step 2: pin {name}.",
+    "ready": "Ready to turn your text into speech?",
+    "open": "Open {name}",
+    "generate": "Click the icon, choose a voice, type your text and generate speech",
+    "generateAlt": "Step 4: click the icon of {name}, choose a voice, type your text and press “Generate speech”.",
+    "others": "Other extensions",
+    "othersLead": "Different products from our team: free standalone tools, not part of {name}",
+    "chrome": {
+      "search": "Search Google or type a URL",
+      "extensions": "Extensions",
+      "access": "No access needed",
+      "accessText": "These extensions don't need to see and change information on this site",
+      "manage": "Manage extensions"
+    }
+  },
+  "uninstall": {
+    "metaTitle": "Uninstall feedback",
+    "metaDescription": "Tell us why you removed {name}. Your feedback helps us improve the extension.",
+    "title": "We’re sorry to see you go.",
+    "lead": "Your feedback helps us improve {name}. Thank you very much for your time!",
+    "question": "Why did you remove {name}?",
+    "placeholder": "Your answer",
+    "send": "Send",
+    "clear": "Clear",
+    "thanks": "Thank you for giving us a try.",
+    "thanksText": "Your feedback helps us understand what needs to work better. We’d love to welcome you back whenever you’re ready.",
+    "store": "See {name} in the Chrome Web Store"
+  }
+}

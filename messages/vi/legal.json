@@ -1,42 +1,223 @@
 {
-  "privacy": {
-    "metaTitle": "Chính sách quyền riêng tư",
-    "metaDescription": "Dịch vụ nhân bản giọng nói lưu dữ liệu gì, ai xử lý, lưu trong bao lâu và cách xóa dữ liệu.",
-    "title": "Chính sách quyền riêng tư",
-    "sections": [
-      { "title": "Chúng tôi lưu gì", "text": "Mẫu giọng và tên của chúng, văn bản bạn nhập, bản ghi hoàn thành, số dư và các lần mua token. Nếu bạn đăng nhập bằng Google, chúng tôi còn nhận tên, địa chỉ email và mã định danh tài khoản của bạn. Nếu bạn đăng nhập bằng Telegram, Telegram gửi cho chúng tôi tên, mã định danh tài khoản, tên người dùng và ảnh hồ sơ của bạn. Trong số những dữ liệu này, chúng tôi chỉ lưu tên và mã định danh tài khoản. Nếu bạn viết cho bộ phận hỗ trợ, chúng tôi lưu tin nhắn, địa chỉ email và hình ảnh đính kèm." },
-      { "title": "Để làm gì", "text": "Để tạo các bản ghi bạn yêu cầu và hiển thị chúng cho bạn. Chúng tôi không bán dữ liệu, không hiển thị quảng cáo dựa trên dữ liệu và không huấn luyện mô hình bằng giọng của bạn." },
-      { "title": "Giọng nói là dữ liệu sinh trắc học", "text": "Ở một số nước, mẫu giọng được coi là dữ liệu sinh trắc học. Chúng tôi chỉ xử lý khi có sự đồng ý của bạn, được đưa ra khi thêm giọng, và chỉ để tạo giọng đọc. Bạn có thể rút lại sự đồng ý bằng cách xóa giọng đó." },
-      { "title": "Dịch vụ đối tác", "text": "Nếu bạn cho phép bằng một ô đánh dấu riêng, mẫu giọng và văn bản sẽ được gửi đến dịch vụ giọng nói của bên thứ ba, nơi tạo bản ghi nhanh hơn. Không có sự cho phép này, chúng không được gửi đi và bản ghi được tạo trên các máy chủ do chúng tôi kiểm soát, một phần có thể là máy thuê. Thanh toán do nhà cung cấp thanh toán xử lý, và chúng tôi không thấy số thẻ." },
-      { "title": "Lưu trong bao lâu", "text": "Dữ liệu tài khoản được lưu đến khi bạn xóa. Giọng nói lưu khi chưa đăng nhập bị xóa sau 30 ngày." },
-      { "title": "Thống kê", "text": "Chúng tôi tự đếm lượt truy cập và mức sử dụng công cụ, không dùng bộ đếm của bên thứ ba. Để làm việc này, chúng tôi sử dụng một mã định danh ngẫu nhiên trong trình duyệt của bạn, địa chỉ trang, tên trang web bạn đến từ đó, địa chỉ IP và quốc gia của bạn. Khi bạn đăng nhập, số liệu thống kê này được liên kết với tài khoản và địa chỉ email của bạn. Ở những nơi luật yêu cầu, chúng tôi chỉ đếm sau khi bạn đồng ý. Bạn có thể thay đổi lựa chọn trong “Cài đặt cookie” ở cuối trang." },
-      { "title": "Cookie", "text": "Một cookie giữ trạng thái đăng nhập của bạn, và trang không hoạt động nếu thiếu nó. Không có cookie quảng cáo." },
-      { "title": "Quyền của bạn", "text": "Bạn có thể nghe và tải dữ liệu của mình, xóa bất kỳ giọng nói hay bản ghi nào và xóa toàn bộ tài khoản trong cài đặt tài khoản. Các tệp bị xóa ngay lập tức." }
-    ]
+  "legal": {
+    "updated": "Cập nhật lần cuối: {date}"
   },
   "terms": {
     "metaTitle": "Điều khoản sử dụng",
-    "metaDescription": "Quy tắc của dịch vụ nhân bản giọng nói: được nhân bản giọng của ai, điều gì bị cấm, quyền với bản ghi, token và hoàn tiền.",
+    "metaDescription": "Quy tắc của dịch vụ nhân bản giọng nói: quyền đối với giọng, công bố AI, thanh toán, khóa tài khoản, trách nhiệm và tranh chấp.",
     "title": "Điều khoản sử dụng",
     "sections": [
-      { "title": "Ai được dùng dịch vụ", "text": "Người trưởng thành từ 18 tuổi trở lên. Khi dùng dịch vụ, bạn chấp nhận các điều khoản này." },
-      { "title": "Được nhân bản giọng của ai", "text": "Giọng của chính bạn, hoặc giọng của người đã cho phép rõ ràng. Bạn chịu trách nhiệm có sự cho phép đó và phải chứng minh được." },
-      { "title": "Điều gì bị cấm", "text": "Lừa dối người khác hoặc mạo danh, lừa đảo, quấy rối, phát ngôn giả thay cho người thật, vượt qua nhận dạng giọng nói và mọi điều pháp luật cấm. Chúng tôi xóa những bản ghi như vậy, đóng tài khoản và trả lời yêu cầu hợp pháp của cơ quan chức năng." },
-      { "title": "Quyền với bản ghi", "text": "Bản ghi thuộc về bạn trong phạm vi pháp luật cho phép, và bạn có thể dùng cho mục đích thương mại. Bạn chịu trách nhiệm về văn bản và về việc cho người nghe biết giọng là tổng hợp khi có yêu cầu." },
-      { "title": "Token và thanh toán", "text": "Token được dùng cho số ký tự văn bản của bạn. Nếu tạo bản ghi thất bại, token được hoàn tự động. Gói chưa dùng có thể được hoàn tiền trong vòng 14 ngày sau khi mua. Gói đăng ký tự động gia hạn cho đến khi bạn hủy. Token chưa dùng của gói đăng ký không chuyển sang tháng sau." },
-      { "title": "Chất lượng", "text": "Việc tạo giọng đọc và dịch là tự động và có thể có lỗi. Hãy kiểm tra bản ghi trước khi xuất bản. Dịch vụ được cung cấp nguyên trạng, không bảo đảm hoạt động liên tục." },
-      { "title": "Thay đổi", "text": "Chúng tôi có thể thay đổi các điều khoản này và sẽ đăng phiên bản mới trên trang này." }
+      {
+        "title": "Thỏa thuận",
+        "text": "Các điều khoản này là thỏa thuận giữa bạn và {seller}, {address} (“chúng tôi”), đơn vị vận hành trang web này và tiện ích trình duyệt AI Voice Cloning. Khi dùng dịch vụ, thêm giọng hoặc thanh toán, bạn chấp nhận các điều khoản này cùng với chính sách sử dụng được chấp nhận, chính sách hoàn tiền và chính sách quyền riêng tư. Nếu không đồng ý, vui lòng không dùng dịch vụ."
+      },
+      {
+        "title": "Ai có thể dùng dịch vụ",
+        "text": "Người trưởng thành từ 18 tuổi trở lên, có đủ năng lực pháp lý để ký kết thỏa thuận."
+      },
+      {
+        "title": "Quyền của bạn đối với giọng nói",
+        "text": "Bạn chỉ được nhân bản giọng của chính mình hoặc giọng của người đã cho phép bạn một cách rõ ràng. Mỗi lần thêm giọng, bạn cam đoan rằng mình có sự cho phép đó và có quyền dùng chính bản ghi âm. Hãy giữ bằng chứng về sự cho phép và đưa cho chúng tôi xem khi được yêu cầu. Nếu người đó rút lại sự cho phép, hãy xóa giọng."
+      },
+      {
+        "title": "Sử dụng được chấp nhận",
+        "text": "Chính sách sử dụng được chấp nhận là một phần của các điều khoản này. Trong số những điều khác, chính sách đó cấm nhân bản giọng của người nổi tiếng, chính trị gia hay bất kỳ ai khác khi chưa có sự đồng ý của họ, cấm lừa dối người khác và cấm né tránh các bước kiểm tra giọng nói và bộ lọc."
+      },
+      {
+        "title": "Nói rõ giọng nói là do AI tạo",
+        "text": "Bản ghi do trí tuệ nhân tạo tạo ra. Nếu bạn công bố hoặc gửi một bản ghi có thể bị nhầm là lời nói của người thật, bạn phải nói rõ rằng nó do AI tạo, theo yêu cầu của Điều 50 Đạo luật AI của EU (AI Act) và các luật tương tự. Nếu bản ghi có hình mờ kỹ thuật số, thông tin xác thực nội dung C2PA hoặc dấu hiệu khác về nguồn gốc AI, bạn không được gỡ bỏ, che giấu hoặc làm hỏng."
+      },
+      {
+        "title": "Quyền đối với bản ghi",
+        "text": "Bản ghi thuộc về bạn trong phạm vi pháp luật cho phép, và bạn có thể dùng cho mục đích thương mại. Bạn chịu trách nhiệm về văn bản, về giọng nói và về cách bạn dùng kết quả."
+      },
+      {
+        "title": "Token và thanh toán",
+        "text": "Token được dùng cho các ký tự trong văn bản của bạn. Nếu bản ghi thất bại, token tự động trở lại. Gói đăng ký tự động gia hạn cho đến khi bạn hủy, và token chưa dùng của gói không chuyển sang tháng sau. Chính sách hoàn tiền nêu rõ khi nào tiền có thể được trả lại."
+      },
+      {
+        "title": "Khóa tài khoản không hoàn tiền",
+        "text": "Nếu chúng tôi có lý do hợp lý để tin rằng bạn đã vi phạm các điều khoản này hoặc chính sách sử dụng được chấp nhận, hoặc nếu pháp luật yêu cầu, chúng tôi có thể khóa tài khoản và xóa các giọng, bản ghi ngay lập tức mà không báo trước. Khi đó, token chưa dùng và phần còn lại của thời hạn đã trả không được hoàn tiền, trừ khi luật bắt buộc quy định khác. Nếu bạn cho rằng đây là nhầm lẫn, hãy viết tới {supportEmail}, chúng tôi sẽ xem xét lại quyết định."
+      },
+      {
+        "title": "Bồi thường khi có khiếu nại",
+        "text": "Nếu có người khiếu nại chúng tôi vì mẫu giọng, văn bản hoặc bản ghi của bạn, hoặc vì bạn vi phạm các điều khoản này, bạn sẽ bồi thường tổn thất của chúng tôi, bao gồm chi phí pháp lý hợp lý. Người tiêu dùng chỉ chịu trách nhiệm về lỗi của chính mình và chỉ trong phạm vi pháp luật nước họ cho phép."
+      },
+      {
+        "title": "Chất lượng",
+        "text": "Việc tạo giọng đọc và dịch diễn ra tự động và có thể có lỗi. Hãy kiểm tra bản ghi trước khi công bố. Dịch vụ được cung cấp nguyên trạng, không bảo đảm hoạt động liên tục hay đạt một mức độ giống giọng gốc nhất định."
+      },
+      {
+        "title": "Giới hạn trách nhiệm của chúng tôi",
+        "text": "Trong phạm vi pháp luật cho phép, chúng tôi không chịu trách nhiệm về thiệt hại gián tiếp, lợi nhuận bị mất, dữ liệu bị mất, cũng như về cách bạn hoặc người khác dùng bản ghi. Tổng trách nhiệm của chúng tôi giới hạn ở số tiền bạn đã trả cho chúng tôi trong 12 tháng trước sự việc. Không nội dung nào trong các điều khoản này giới hạn trách nhiệm do cố ý, do sơ suất nghiêm trọng, đối với tử vong hoặc thương tích, hay các quyền của người tiêu dùng mà hợp đồng không được phép giới hạn."
+      },
+      {
+        "title": "Luật áp dụng và tranh chấp",
+        "text": "Các điều khoản này áp dụng luật sau: {law}. Người tiêu dùng vẫn được các quy định bắt buộc của nước nơi họ sinh sống bảo vệ và có thể khởi kiện tại tòa án ở đó. Hãy viết cho chúng tôi trước: phần lớn vấn đề được giải quyết mà không cần tranh chấp."
+      },
+      {
+        "title": "Thay đổi và ngôn ngữ",
+        "text": "Chúng tôi có thể thay đổi các điều khoản này và sẽ công bố phiên bản mới kèm ngày trên trang này. Với các khoản thanh toán đã thực hiện, phiên bản có hiệu lực vào lúc thanh toán được áp dụng. Bản dịch chỉ để thuận tiện. Nếu bản dịch khác với bản tiếng Anh, bản tiếng Anh được áp dụng, trừ khi pháp luật nước bạn quy định khác."
+      },
+      {
+        "title": "Liên hệ",
+        "text": "Câu hỏi về dịch vụ: {supportEmail}. Báo cáo lạm dụng và yêu cầu gỡ giọng nói: {abuseEmail}."
+      }
+    ]
+  },
+  "acceptableUse": {
+    "metaTitle": "Chính sách sử dụng được chấp nhận",
+    "metaDescription": "Không được nhân bản giọng của ai, không được dùng bản ghi vào việc gì, và cách báo cáo lạm dụng hoặc yêu cầu gỡ bỏ.",
+    "title": "Chính sách sử dụng được chấp nhận",
+    "sections": [
+      {
+        "title": "Trước hết là sự đồng ý",
+        "text": "Chỉ nhân bản giọng của chính bạn hoặc giọng của người đã đồng ý rõ ràng và biết giọng sẽ được dùng vào việc gì. Bản ghi âm tìm thấy trên mạng, bài phát biểu công khai, tình bạn hay quan hệ họ hàng không phải là sự đồng ý."
+      },
+      {
+        "title": "Những giọng không được nhân bản khi chưa có sự đồng ý",
+        "text": "Điều này áp dụng cho mọi người, đặc biệt là:",
+        "items": [
+          "người nổi tiếng, diễn viên, ca sĩ, blogger và những nhân vật được công chúng biết đến",
+          "chính trị gia, ứng cử viên và quan chức",
+          "người bình thường, kể cả họ hàng, đồng nghiệp và người đã mất",
+          "trẻ em, giọng của các em không được nhân bản trong mọi trường hợp"
+        ]
+      },
+      {
+        "title": "Không được dùng bản ghi vào việc gì",
+        "text": "Cấm dùng dịch vụ để:",
+        "items": [
+          "lừa đảo, tống tiền, gọi điện giả mạo và đòi tiền",
+          "mạo danh người khác hoặc phát ngôn thay cho họ",
+          "tung tin giả về chính trị và can thiệp bầu cử",
+          "tạo nội dung tình dục, quấy rối, đe dọa và kích động thù hận",
+          "vượt qua nhận dạng giọng nói ở ngân hàng và các dịch vụ khác",
+          "làm bất cứ điều gì khác vi phạm pháp luật hoặc quyền của người khác"
+        ]
+      },
+      {
+        "title": "Né tránh các biện pháp bảo vệ",
+        "text": "Bạn không được đánh lừa hoặc né tránh bước kiểm tra giọng nói (Voice Captcha), bộ lọc nội dung, giới hạn hoặc việc khóa tài khoản, chẳng hạn bằng cách phát giọng của người khác hay giọng tổng hợp, chỉnh sửa tệp hoặc mở tài khoản mới. Điều này áp dụng cho mọi biện pháp bảo vệ mà chúng tôi đang dùng hoặc sẽ áp dụng sau này."
+      },
+      {
+        "title": "Công bố nguồn gốc AI",
+        "text": "Hãy cho người nghe biết giọng nói là giọng tổng hợp ở mọi nơi họ có thể tưởng là giọng thật. Điều 50 Đạo luật AI của EU (AI Act) và luật của các nước khác yêu cầu như vậy. Đừng gỡ bỏ hoặc làm hỏng hình mờ kỹ thuật số, thông tin xác thực nội dung C2PA hay các dấu hiệu khác về nguồn gốc AI."
+      },
+      {
+        "title": "Hậu quả khi vi phạm",
+        "text": "Chúng tôi có thể xóa giọng và bản ghi, khóa tài khoản ngay lập tức mà không hoàn lại số dư, lưu giữ bằng chứng và chuyển cho cơ quan chức năng khi pháp luật yêu cầu hoặc cho phép."
+      },
+      {
+        "title": "Báo cáo lạm dụng hoặc yêu cầu gỡ bỏ",
+        "text": "Nếu giọng của bạn bị nhân bản khi chưa có sự đồng ý của bạn hoặc một bản ghi vi phạm các quy tắc này, hãy viết tới {abuseEmail}. Bạn không cần có tài khoản. Hãy cho biết đó là giọng của ai, bạn thấy bản ghi ở đâu và cách liên hệ với bạn. Chúng tôi có thể khóa giọng đó trong lúc xem xét báo cáo."
+      }
     ]
   },
   "refund": {
     "metaTitle": "Chính sách hoàn tiền",
-    "metaDescription": "Khi nào bạn được hoàn tiền, cách hủy gói đăng ký và cách yêu cầu hoàn tiền.",
+    "metaDescription": "Khi nào tiền mua token và gói đăng ký được hoàn, khi nào không, và quyền rút khỏi hợp đồng ở EU và Vương quốc Anh.",
     "title": "Chính sách hoàn tiền",
     "sections": [
-      { "title": "Khi nào chúng tôi hoàn tiền", "text": "Trong vòng 14 ngày sau khi thanh toán, nếu token của lần thanh toán đó chưa được dùng. Điều này áp dụng cho gói đăng ký và gói mua một lần. Các quyền mà pháp luật trao cho bạn vẫn có hiệu lực." },
-      { "title": "Nếu tạo bản ghi thất bại", "text": "Token của bản ghi tự động trở lại tài khoản, bạn không cần viết cho chúng tôi." },
-      { "title": "Cách hủy gói đăng ký", "text": "Chọn “Quản lý gói đăng ký” trong menu tài khoản, rồi “Hủy đăng ký”. Sẽ không thu thêm tiền, và gói vẫn dùng được đến hết thời hạn đã trả." },
-      { "title": "Cách yêu cầu hoàn tiền", "text": "Viết cho bộ phận hỗ trợ từ tài khoản của bạn, ghi ngày thanh toán và email đã dùng. Sau khi hoàn tiền, token của lần thanh toán đó bị thu hồi và gói đăng ký được hoàn tiền sẽ kết thúc." }
+      {
+        "title": "Khi nào chúng tôi hoàn tiền",
+        "text": "Trong vòng 14 ngày sau khi thanh toán, nếu chưa dùng token nào của lần thanh toán đó. Điều này áp dụng cho gói đăng ký và gói mua một lần."
+      },
+      {
+        "title": "Token đã dùng không được hoàn tiền",
+        "text": "Mỗi lần tạo bản ghi đều tiêu tốn thời gian tính toán GPU phải trả tiền và không thể lấy lại. Vì vậy, token, ký tự và số phút đã dùng không được hoàn tiền, kể cả khi bạn xóa bản ghi hoặc không dùng đến nó."
+      },
+      {
+        "title": "Quyền rút khỏi hợp đồng ở EU và Vương quốc Anh",
+        "text": "Người tiêu dùng ở Liên minh châu Âu, Khu vực Kinh tế châu Âu và Vương quốc Anh thường có 14 ngày để rút khỏi hợp đồng ký kết trực tuyến mà không cần nêu lý do. Trước khi thanh toán, bạn đánh dấu vào một ô: bạn yêu cầu chúng tôi cung cấp nội dung số ngay lập tức và thừa nhận rằng quyền rút khỏi hợp đồng sẽ mất khi việc sử dụng bắt đầu, tức là khi bạn bắt đầu lần tạo đầu tiên bằng token đã mua. Cho đến lúc đó, bạn có thể rút khỏi hợp đồng và nhận lại toàn bộ số tiền."
+      },
+      {
+        "title": "Gói đăng ký",
+        "text": "Bạn có thể hủy gói đăng ký bất cứ lúc nào: chọn “Quản lý gói đăng ký” trong menu tài khoản, rồi “Hủy đăng ký”. Sẽ không thu thêm tiền, và gói vẫn dùng được đến hết thời hạn đã trả. Khoản thanh toán cho kỳ vừa bắt đầu được hoàn trong vòng 14 ngày nếu chưa dùng token nào của kỳ đó. Nếu đã dùng một phần, thời gian còn lại của kỳ không được hoàn tiền. Token chưa dùng không chuyển sang tháng sau và không được đổi thành tiền."
+      },
+      {
+        "title": "Những gì không phải là lý do hoàn tiền",
+        "text": "Kết quả phụ thuộc vào mẫu giọng bạn cung cấp. Tiếng ồn của micrô, tiếng vang, bản ghi âm kém, độ giống, ngữ điệu hoặc giọng vùng miền mà bạn không thích, hay việc đổi kế hoạch sau khi đã dùng token không phải là lý do hoàn tiền. Bạn có thể dùng thử dịch vụ bằng token miễn phí trước khi thanh toán."
+      },
+      {
+        "title": "Nếu dịch vụ gặp sự cố",
+        "text": "Nếu bản ghi không được tạo do sự cố ở phía chúng tôi, token của bản ghi tự động trở lại tài khoản. Nếu bản ghi hoàn thành bị hỏng do lỗi của chúng tôi, hãy viết cho chúng tôi và chúng tôi sẽ trả lại token. Chúng tôi bù đắp sự cố bằng token, không bằng tiền, trừ khi pháp luật cho bạn quyền được hưởng nhiều hơn."
+      },
+      {
+        "title": "Tài khoản bị khóa",
+        "text": "Nếu tài khoản bị khóa vì vi phạm điều khoản hoặc chính sách sử dụng được chấp nhận, số dư không được hoàn tiền, trừ khi luật bắt buộc quy định khác."
+      },
+      {
+        "title": "Cách yêu cầu hoàn tiền",
+        "text": "Hãy viết cho bộ phận hỗ trợ từ tài khoản của bạn hoặc tới {supportEmail}, ghi rõ ngày thanh toán và địa chỉ email đã dùng khi thanh toán. Sau khi hoàn tiền, token của lần thanh toán đó bị thu hồi và gói đăng ký đã hoàn tiền kết thúc."
+      },
+      {
+        "title": "Khoản thanh toán bị tranh chấp",
+        "text": "Hãy viết cho chúng tôi trước khi khiếu nại khoản thanh toán với ngân hàng: cách này thường nhanh hơn. Nếu tranh chấp được mở, chúng tôi cung cấp cho ngân hàng chi tiết đơn hàng, thời điểm bạn đồng ý và lịch sử dùng token, và có thể tạm ngưng tài khoản cho đến khi giải quyết xong."
+      },
+      {
+        "title": "Quyền theo luật của bạn",
+        "text": "Chính sách này không giới hạn các quyền mà pháp luật trao cho người tiêu dùng, kể cả những quyền áp dụng khi dịch vụ số không hoạt động như đã thỏa thuận."
+      }
+    ]
+  },
+  "privacy": {
+    "metaTitle": "Chính sách quyền riêng tư",
+    "metaDescription": "Dịch vụ lưu những dữ liệu nào, xử lý giọng nói như dữ liệu sinh trắc học ra sao, lưu trong bao lâu và cách xóa dữ liệu.",
+    "title": "Chính sách quyền riêng tư",
+    "sections": [
+      {
+        "title": "Ai chịu trách nhiệm về dữ liệu",
+        "text": "{seller}, {address}. Nếu có câu hỏi về dữ liệu của bạn, hãy viết tới {supportEmail}."
+      },
+      {
+        "title": "Chúng tôi lưu gì",
+        "text": "Mẫu giọng và tên của chúng, văn bản bạn nhập, bản ghi hoàn thành, số dư và các lần mua token, cùng thời điểm và nội dung những lần bạn đồng ý. Nếu bạn đăng nhập bằng Google, chúng tôi còn nhận tên, địa chỉ email và mã định danh tài khoản của bạn. Nếu bạn đăng nhập bằng Telegram, Telegram gửi cho chúng tôi tên, mã định danh tài khoản, tên người dùng và ảnh hồ sơ của bạn. Trong số đó, chúng tôi chỉ lưu tên và mã định danh tài khoản. Nếu bạn viết cho bộ phận hỗ trợ, chúng tôi lưu tin nhắn, địa chỉ email và các hình ảnh đính kèm. Nếu bạn cho biết vì sao gỡ tiện ích trình duyệt, chúng tôi lưu câu trả lời và ngôn ngữ của nó mà không gắn với bạn."
+      },
+      {
+        "title": "Để làm gì và trên cơ sở pháp lý nào",
+        "text": "Để tạo bản ghi bạn yêu cầu, duy trì tài khoản và nhận thanh toán: việc này cần thiết để thực hiện hợp đồng. Để xử lý giọng nói và, ở nơi pháp luật yêu cầu, đếm lượt truy cập: chỉ khi bạn đồng ý. Để bảo vệ dịch vụ và người khác khỏi gian lận và lạm dụng: đây là lợi ích chính đáng của chúng tôi. Để lưu hồ sơ thanh toán: pháp luật yêu cầu. Chúng tôi không bán dữ liệu và không hiển thị quảng cáo dựa trên dữ liệu đó."
+      },
+      {
+        "title": "Giọng nói là dữ liệu sinh trắc học",
+        "text": "Mẫu giọng và hồ sơ giọng nói số (embedding) được tính từ mẫu đó có thể là dữ liệu sinh trắc học theo GDPR và luật của các bang ở Hoa Kỳ như Illinois, Texas và Washington. Chúng tôi chỉ xử lý khi có sự đồng ý rõ ràng mà bạn đưa ra bằng ô đánh dấu trước khi thêm giọng. Nếu đó là giọng của người khác, bạn xác nhận rằng người đó đã đồng ý. Bạn có thể rút lại sự đồng ý bất cứ lúc nào bằng cách xóa giọng. Chúng tôi không bán, cho thuê hay trao đổi dữ liệu sinh trắc học."
+      },
+      {
+        "title": "Giọng nói được dùng vào việc gì",
+        "text": "Mẫu giọng và embedding chỉ được dùng để tạo hồ sơ giọng của bạn, tạo bản ghi của bạn và ngăn chặn gian lận, lạm dụng. Chúng tôi không dùng chúng để huấn luyện mô hình dùng chung và sẽ không làm vậy nếu bạn chưa đồng ý riêng. Nếu bạn đặt huấn luyện giọng của chính mình, chỉ mô hình cá nhân của bạn được huấn luyện."
+      },
+      {
+        "title": "Ai nhận dữ liệu",
+        "text": "Nếu bạn cho phép riêng, mẫu giọng và văn bản được gửi đến dịch vụ giọng nói của bên thứ ba. Không có sự cho phép này, bản ghi được tạo trên các máy chủ do chúng tôi kiểm soát, một phần có thể là máy thuê. Thanh toán do nhà cung cấp thanh toán xử lý, và chúng tôi không thấy số thẻ. Các công ty xử lý dữ liệu thay mặt chúng tôi: {subprocessors}. Nếu dữ liệu rời khỏi Khu vực Kinh tế châu Âu hoặc Vương quốc Anh, chúng tôi áp dụng các biện pháp bảo vệ theo yêu cầu của pháp luật, chẳng hạn các điều khoản hợp đồng tiêu chuẩn."
+      },
+      {
+        "title": "Dữ liệu được lưu trong bao lâu",
+        "text": "Dữ liệu tài khoản được lưu đến khi bạn xóa. Giọng nói lưu khi chưa đăng nhập bị xóa sau 30 ngày. Nhật ký kỹ thuật được lưu tối đa {logDays} ngày. Nếu chúng tôi yêu cầu bạn kiểm tra giọng nói (Voice Captcha), bản ghi âm đó chỉ được dùng cho lần kiểm tra và bị xóa trong vòng {voiceCheckDays} ngày. Hồ sơ thanh toán được lưu trong thời gian luật thuế yêu cầu."
+      },
+      {
+        "title": "Xóa giọng nói ngay lập tức",
+        "text": "Nút xóa sẽ xóa ngay giọng nói cùng với mẫu, embedding và mô hình cá nhân của giọng đó. Các bản ghi đã tạo vẫn còn cho đến khi bạn xóa chúng hoặc xóa tài khoản. Bản sao lưu có thể còn chứa dữ liệu đã xóa cho đến khi được thay bằng bản mới hơn."
+      },
+      {
+        "title": "Dấu hiệu về nguồn gốc AI",
+        "text": "Nếu bản ghi có hình mờ kỹ thuật số hoặc thông tin xác thực nội dung C2PA, chúng chỉ cho biết bản ghi do AI tạo ra. Chúng không chứa tên, địa chỉ email hay mẫu giọng."
+      },
+      {
+        "title": "Thống kê",
+        "text": "Chúng tôi tự đếm lượt truy cập và mức sử dụng công cụ, không dùng bộ đếm của bên thứ ba. Để làm việc này, chúng tôi sử dụng một mã định danh ngẫu nhiên trong trình duyệt của bạn, địa chỉ trang, tên trang web bạn đến từ đó, địa chỉ IP và quốc gia của bạn. Khi bạn đăng nhập, số liệu thống kê này được liên kết với tài khoản và địa chỉ email của bạn. Ở những nơi luật yêu cầu, chúng tôi chỉ đếm sau khi bạn đồng ý. Bạn có thể thay đổi lựa chọn trong “Cài đặt cookie” ở cuối trang."
+      },
+      {
+        "title": "Cookie",
+        "text": "Một cookie giữ trạng thái đăng nhập của bạn, và trang không hoạt động nếu thiếu nó. Không có cookie quảng cáo."
+      },
+      {
+        "title": "Quyền của bạn",
+        "text": "Bạn có thể nghe và tải dữ liệu của mình, xóa bất kỳ giọng hay bản ghi nào, và xóa toàn bộ tài khoản trong phần cài đặt tài khoản. Bạn cũng có thể yêu cầu chúng tôi cung cấp bản sao dữ liệu, chỉnh sửa hoặc hạn chế việc xử lý, phản đối việc xử lý hoặc rút lại sự đồng ý. Bạn sẽ không bị đối xử kém hơn vì điều đó. Nếu câu trả lời của chúng tôi chưa thỏa đáng, bạn có thể khiếu nại với cơ quan bảo vệ dữ liệu của nước mình."
+      },
+      {
+        "title": "Độ tuổi",
+        "text": "Dịch vụ dành cho người trưởng thành. Chúng tôi không cố ý xử lý giọng nói hoặc dữ liệu của người dưới 18 tuổi và sẽ xóa khi biết được."
+      }
     ]
   }
 }

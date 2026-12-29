@@ -1,6 +1,7 @@
 import { useTranslations } from "next-intl";
 import { ConsentLinks } from "@/features/consent/consent-links";
 import { Link } from "@/i18n/navigation";
+import { LEGAL_DETAILS } from "@/lib/legal-details";
 import { site } from "@/lib/site";
 import { USE_CASES } from "@/lib/use-cases";
 import { LanguageLinks } from "@/components/language-links";
@@ -10,9 +11,10 @@ const PAGES = [
   { key: "pricing", href: "/pricing" },
   { key: "guide", href: "/guide" },
   { key: "about", href: "/about" },
-  { key: "privacy", href: "/privacy" },
   { key: "terms", href: "/terms" },
+  { key: "acceptableUse", href: "/acceptable-use" },
   { key: "refund", href: "/refund" },
+  { key: "privacy", href: "/privacy" },
 ] as const;
 
 export function Footer() {
@@ -38,7 +40,7 @@ export function Footer() {
             </a>
           )}
         </div>
-        <ul className="grid gap-2">
+        <ul className="grid content-start gap-2">
           {USE_CASES.map((slug) => (
             <li key={slug}>
               <Link href={`/use-cases/${slug}`} {...link}>
@@ -55,6 +57,11 @@ export function Footer() {
               </Link>
             </li>
           ))}
+          <li>
+            <a href={`mailto:${LEGAL_DETAILS.abuseEmail}?subject=Report%20Abuse%20%2F%20Takedown`} className={text}>
+              {t("reportAbuse")}
+            </a>
+          </li>
           <li>
             <Link href="/developers" {...link}>REST API · MCP</Link>
           </li>

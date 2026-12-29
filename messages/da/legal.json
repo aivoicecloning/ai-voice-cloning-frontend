@@ -1,42 +1,223 @@
 {
-  "privacy": {
-    "metaTitle": "Privatlivspolitik",
-    "metaDescription": "Hvilke data stemmekloningstjenesten gemmer, hvem der behandler dem, hvor længe de gemmes, og hvordan du sletter dem.",
-    "title": "Privatlivspolitik",
-    "sections": [
-      { "title": "Hvad vi gemmer", "text": "Stemmeprøver og deres navne, de tekster, du skriver, færdige optagelser samt saldo og køb af tokens. Hvis du logger ind med Google, får vi også dit navn, din e-mailadresse og dit konto-id. Hvis du logger ind med Telegram, sender Telegram dit navn, dit konto-id, dit brugernavn og dit profilbillede. Af disse oplysninger gemmer vi kun navnet og konto-id’et. Hvis du skriver til support, gemmer vi din besked, din e-mailadresse og de vedhæftede billeder." },
-      { "title": "Hvorfor", "text": "For at lave de optagelser, du beder om, og vise dig dem. Vi sælger ikke data, viser ikke reklamer baseret på dem og træner ikke modeller på din stemme." },
-      { "title": "Stemmen som biometriske data", "text": "I nogle lande regnes en stemmeprøve for biometriske data. Vi behandler den kun med dit samtykke, som du giver, når du tilføjer en stemme, og kun til talesyntese. Du kan trække samtykket tilbage ved at slette stemmen." },
-      { "title": "Partnertjenester", "text": "Hvis du tillader det med det særskilte afkrydsningsfelt, sendes stemmeprøven og teksten til en ekstern taletjeneste, som laver optagelsen hurtigere. Uden tilladelsen sendes de ikke, og optagelsen laves på servere, vi kontrollerer, hvoraf nogle kan være lejede. Betalinger håndteres af en betalingsudbyder, og vi ser ikke kortnumre." },
-      { "title": "Hvor længe data gemmes", "text": "En kontos data gemmes, indtil du sletter dem. En stemme gemt uden login slettes efter 30 dage." },
-      { "title": "Statistik", "text": "Vi tæller selv besøg og brug af værktøjerne uden tredjepartsstatistik. Dertil bruger vi et tilfældigt id i din browser, sideadressen, navnet på det websted, du kom fra, din IP-adresse og dit land. Når du er logget ind, knyttes statistikken til din konto og e-mailadresse. Hvor loven kræver det, tæller vi først, når du har accepteret. Du kan ændre dit valg under »Cookieindstillinger« nederst på siden." },
-      { "title": "Cookies", "text": "Én cookie holder dig logget ind, og webstedet virker ikke uden den. Der er ingen reklamecookies." },
-      { "title": "Dine rettigheder", "text": "Du kan lytte til og downloade dine data, slette enhver stemme eller optagelse og slette hele kontoen i kontoindstillingerne. Filerne slettes med det samme." }
-    ]
+  "legal": {
+    "updated": "Senest opdateret: {date}"
   },
   "terms": {
     "metaTitle": "Brugsvilkår",
-    "metaDescription": "Regler for stemmekloningstjenesten: hvis stemme må klones, hvad der er forbudt, rettigheder til optagelser, tokens og refusion.",
+    "metaDescription": "Regler for tjenesten til stemmekloning: retten til en stemme, oplysning om AI, betaling, spærring, ansvar og tvister.",
     "title": "Brugsvilkår",
     "sections": [
-      { "title": "Hvem må bruge tjenesten", "text": "Voksne fra 18 år. Ved at bruge tjenesten accepterer du disse vilkår." },
-      { "title": "Hvis stemme må klones", "text": "Din egen, eller stemmen fra en person, der har givet klar tilladelse. Du har ansvaret for at have tilladelsen og skal kunne dokumentere den." },
-      { "title": "Hvad der er forbudt", "text": "At narre folk eller udgive sig for en anden, svindel, chikane, falske udtalelser på vegne af virkelige personer, omgåelse af stemmegenkendelse og alt, hvad loven forbyder. Vi sletter den slags optagelser, lukker kontiene og besvarer lovlige henvendelser fra myndigheder." },
-      { "title": "Rettigheder til optagelser", "text": "Optagelserne tilhører dig i det omfang, loven tillader det, og du må bruge dem kommercielt. Du har ansvaret for teksten og for at fortælle lytterne, at stemmen er syntetisk, hvor det kræves." },
-      { "title": "Tokens og betaling", "text": "Tokens bruges på tegnene i din tekst. Mislykkes en optagelse, returneres de automatisk. Ubrugte pakker kan refunderes inden for 14 dage efter købet. Et abonnement fornyes automatisk, indtil du opsiger det. Ubrugte tokens fra abonnementet overføres ikke til næste måned." },
-      { "title": "Kvalitet", "text": "Talesyntese og oversættelse sker automatisk og kan indeholde fejl. Tjek optagelserne, før du udgiver dem. Tjenesten leveres, som den er, uden garanti for uafbrudt drift." },
-      { "title": "Ændringer", "text": "Vi kan ændre disse vilkår og offentliggør den nye version på denne side." }
+      {
+        "title": "Aftalen",
+        "text": "Disse vilkår er en aftale mellem dig og {seller}, {address} (“vi”), som driver dette websted og browserudvidelsen AI Voice Cloning. Når du bruger tjenesten, tilføjer en stemme eller betaler, accepterer du vilkårene sammen med politikken for acceptabel brug, refusionspolitikken og privatlivspolitikken. Hvis du ikke er enig, må du ikke bruge tjenesten."
+      },
+      {
+        "title": "Hvem må bruge tjenesten",
+        "text": "Voksne fra 18 år, som efter loven kan indgå en aftale."
+      },
+      {
+        "title": "Din ret til en stemme",
+        "text": "Du må kun klone din egen stemme eller stemmen hos en person, der udtrykkeligt har givet dig tilladelse. Hver gang du tilføjer en stemme, garanterer du, at du har denne tilladelse og ret til at bruge selve optagelsen. Gem beviset for tilladelsen, og vis os det, hvis vi beder om det. Hvis personen trækker tilladelsen tilbage, skal du slette stemmen."
+      },
+      {
+        "title": "Acceptabel brug",
+        "text": "Politikken for acceptabel brug er en del af vilkårene. Den forbyder blandt andet at klone kendte personer, politikere eller andre uden deres samtykke, at vildlede folk og at omgå stemmekontroller og filtre."
+      },
+      {
+        "title": "Oplys, at stemmen er AI",
+        "text": "Optagelserne laves af kunstig intelligens. Hvis du offentliggør eller sender en optagelse, der kan forveksles med en virkelig persons tale, skal du tydeligt oplyse, at den er skabt af AI, som artikel 50 i EU’s AI-forordning (AI Act) og lignende love kræver. Hvis en optagelse har et vandmærke, C2PA-indholdsoplysninger eller et andet mærke for AI-oprindelse, må du ikke fjerne, skjule eller beskadige det."
+      },
+      {
+        "title": "Rettigheder til optagelser",
+        "text": "Optagelserne tilhører dig, i det omfang loven tillader det, og du må bruge dem kommercielt. Du har ansvaret for teksten, for stemmen og for, hvordan du bruger resultatet."
+      },
+      {
+        "title": "Tokens og betaling",
+        "text": "Tokens bruges på tegnene i din tekst. Mislykkes en optagelse, returneres de automatisk. Et abonnement fornyes automatisk, indtil du opsiger det, og ubrugte tokens fra det overføres ikke til næste måned. Refusionspolitikken fortæller, hvornår penge kan betales tilbage."
+      },
+      {
+        "title": "Spærring uden refusion",
+        "text": "Hvis vi har god grund til at tro, at du har overtrådt vilkårene eller politikken for acceptabel brug, eller hvis loven kræver det, må vi straks og uden varsel spærre din konto og slette stemmer og optagelser. Ubrugte tokens og resten af en betalt periode refunderes i så fald ikke, medmindre ufravigelig lovgivning siger andet. Mener du, at det er en fejl, så skriv til {supportEmail}, og vi ser på afgørelsen igen."
+      },
+      {
+        "title": "Erstatning ved krav",
+        "text": "Hvis nogen rejser krav mod os på grund af dine stemmeprøver, tekster eller optagelser, eller fordi du har overtrådt vilkårene, skal du dække vores tab, herunder rimelige advokatudgifter. Forbrugere hæfter kun for egen skyld og kun i det omfang, loven i deres land tillader det."
+      },
+      {
+        "title": "Kvalitet",
+        "text": "Talesyntese og oversættelse sker automatisk og kan indeholde fejl. Tjek optagelserne, før du offentliggør dem. Tjenesten leveres, som den er, uden garanti for uafbrudt drift eller for en bestemt lighed med den oprindelige stemme."
+      },
+      {
+        "title": "Grænser for vores ansvar",
+        "text": "I det omfang loven tillader det, hæfter vi ikke for indirekte tab, tabt fortjeneste eller tabte data eller for, hvordan du eller andre bruger optagelserne. Vores samlede ansvar er begrænset til det beløb, du har betalt os i de 12 måneder før hændelsen. Intet i vilkårene begrænser ansvaret for forsæt, grov uagtsomhed, død eller personskade eller de forbrugerrettigheder, der ikke kan begrænses ved aftale."
+      },
+      {
+        "title": "Lov og tvister",
+        "text": "Følgende ret gælder for vilkårene: {law}. Forbrugere bevarer desuden beskyttelsen efter de ufravigelige regler i det land, hvor de bor, og kan gå til domstolene dér. Skriv til os først: de fleste spørgsmål kan løses uden en tvist."
+      },
+      {
+        "title": "Ændringer og sprog",
+        "text": "Vi kan ændre vilkårene og offentliggør den nye version med dato på denne side. For betalinger, der allerede er foretaget, gælder den version, der var gældende ved betalingen. Vilkårene er oversat for at gøre det nemmere. Hvis en oversættelse afviger fra den engelske version, gælder den engelske, medmindre loven i dit land siger andet."
+      },
+      {
+        "title": "Kontakt",
+        "text": "Spørgsmål om tjenesten: {supportEmail}. Anmeldelser af misbrug og anmodninger om at fjerne en stemme: {abuseEmail}."
+      }
+    ]
+  },
+  "acceptableUse": {
+    "metaTitle": "Politik for acceptabel brug",
+    "metaDescription": "Hvis stemme der ikke må klones, hvad optagelser ikke må bruges til, og hvordan du anmelder misbrug eller beder om fjernelse.",
+    "title": "Politik for acceptabel brug",
+    "sections": [
+      {
+        "title": "Samtykke først",
+        "text": "Klon kun din egen stemme eller stemmen hos en person, der udtrykkeligt har sagt ja og ved, hvad den skal bruges til. En optagelse fra internettet, en offentlig tale, venskab eller familiebånd er ikke et samtykke."
+      },
+      {
+        "title": "Stemmer, der ikke må klones uden samtykke",
+        "text": "Det gælder alle og især:",
+        "items": [
+          "kendte personer, skuespillere, sangere, bloggere og andre offentlige personer",
+          "politikere, kandidater og embedsfolk",
+          "privatpersoner, også slægtninge, kolleger og afdøde",
+          "børn, hvis stemmer slet ikke må klones"
+        ]
+      },
+      {
+        "title": "Hvad optagelser ikke må bruges til",
+        "text": "Det er forbudt at bruge tjenesten til:",
+        "items": [
+          "bedrageri, afpresning, falske opkald og anmodninger om penge",
+          "at udgive sig for en anden eller udtale sig på vedkommendes vegne",
+          "politisk desinformation og indblanding i valg",
+          "seksuelt indhold, chikane, trusler og opfordring til had",
+          "at omgå stemmegenkendelse i banker og andre tjenester",
+          "alt andet, der er i strid med loven eller andres rettigheder"
+        ]
+      },
+      {
+        "title": "Omgåelse af beskyttelse",
+        "text": "Du må ikke narre eller omgå en stemmekontrol (Voice Captcha), indholdsfiltre, grænser eller spærringer, for eksempel ved at afspille en andens eller en syntetisk stemme, ændre filer eller oprette nye konti. Det gælder alle beskyttelsesforanstaltninger, som vi bruger nu eller indfører senere."
+      },
+      {
+        "title": "Oplysning om AI-oprindelse",
+        "text": "Fortæl lytterne, at stemmen er syntetisk, alle steder hvor de kan tro, at den er ægte. Det kræver artikel 50 i EU’s AI-forordning (AI Act) og lovene i andre lande. Fjern eller beskadig ikke vandmærker, C2PA-indholdsoplysninger eller andre mærker for AI-oprindelse."
+      },
+      {
+        "title": "Hvad der sker efter en overtrædelse",
+        "text": "Vi må slette stemmen og optagelserne, straks spærre kontoen uden at refundere det, der er tilbage på den, gemme beviserne og give dem til myndighederne, når loven kræver eller tillader det."
+      },
+      {
+        "title": "Anmeld misbrug, eller bed om fjernelse",
+        "text": "Hvis din stemme er klonet uden dit samtykke, eller en optagelse bryder reglerne, så skriv til {abuseEmail}. Du behøver ikke en konto. Fortæl, hvis stemme det er, hvor du stødte på optagelsen, og hvordan vi får fat i dig. Vi kan spærre en stemme, mens vi undersøger anmeldelsen."
+      }
     ]
   },
   "refund": {
     "metaTitle": "Refusionspolitik",
-    "metaDescription": "Hvornår du kan få pengene tilbage, hvordan du opsiger et abonnement, og hvordan du beder om refusion.",
+    "metaDescription": "Hvornår penge for tokens og abonnementer betales tilbage, hvornår de ikke gør, og hvordan fortrydelsesretten virker i EU og Storbritannien.",
     "title": "Refusionspolitik",
     "sections": [
-      { "title": "Hvornår vi betaler tilbage", "text": "Inden for 14 dage efter betalingen, hvis dens tokens ikke er brugt. Det gælder både abonnementer og engangspakker. De rettigheder, loven giver dig, gælder fortsat." },
-      { "title": "Hvis en optagelse mislykkes", "text": "Dens tokens kommer automatisk tilbage på din konto, du behøver ikke skrive til os." },
-      { "title": "Sådan opsiger du et abonnement", "text": "Vælg »Administrer abonnement« i kontomenuen og derefter »Opsig abonnement«. Der trækkes ikke flere betalinger, og abonnementet virker til slutningen af den betalte periode." },
-      { "title": "Sådan beder du om refusion", "text": "Skriv til support fra din konto, og angiv betalingsdatoen og den e-mailadresse, du betalte med. Efter refusionen fjernes betalingens tokens, og et refunderet abonnement ophører." }
+      {
+        "title": "Hvornår vi betaler tilbage",
+        "text": "Inden for 14 dage efter betalingen, hvis ingen af dens tokens er brugt. Det gælder både abonnementer og engangspakker."
+      },
+      {
+        "title": "Brugte tokens refunderes ikke",
+        "text": "Hver generering bruger betalt regnetid på grafikprocessorer, som ikke kan fås tilbage. Derfor refunderes brugte tokens, tegn og minutter ikke, heller ikke hvis du sletter optagelsen eller ikke bruger den."
+      },
+      {
+        "title": "Fortrydelsesret i EU og Storbritannien",
+        "text": "Forbrugere i Den Europæiske Union, Det Europæiske Økonomiske Samarbejdsområde og Storbritannien har normalt 14 dage til uden begrundelse at fortryde en aftale, der er indgået på nettet. Før du betaler, sætter du et flueben: du beder os levere det digitale indhold med det samme og anerkender, at du mister fortrydelsesretten, så snart brugen af det begynder, altså når du starter den første generering med de købte tokens. Indtil da kan du fortryde og få alle dine penge tilbage."
+      },
+      {
+        "title": "Abonnementer",
+        "text": "Du kan opsige et abonnement når som helst: vælg “Administrer abonnement” i kontomenuen og derefter “Opsig abonnement”. Der trækkes ikke flere betalinger, og abonnementet virker til slutningen af den betalte periode. Betalingen for en periode, der lige er begyndt, refunderes inden for 14 dage, hvis ingen af dens tokens er brugt. Er nogle af dem brugt, refunderes resten af perioden ikke. Ubrugte tokens overføres ikke til næste måned og ombyttes ikke til penge."
+      },
+      {
+        "title": "Hvad der ikke giver ret til refusion",
+        "text": "Resultatet afhænger af den stemmeprøve, du leverer. Mikrofonstøj, ekko, en dårlig optagelse, en lighed, betoning eller accent, du ikke synes om, eller ændrede planer efter brug af tokens giver ikke ret til refusion. Du kan prøve tjenesten med de gratis tokens, før du betaler."
+      },
+      {
+        "title": "Hvis tjenesten svigter",
+        "text": "Hvis en optagelse ikke bliver lavet på grund af en fejl hos os, kommer dens tokens automatisk tilbage på din konto. Hvis en færdig optagelse er beskadiget ved vores skyld, så skriv til os, og vi giver dens tokens tilbage. Vi kompenserer fejl med tokens, ikke med penge, medmindre loven giver dig ret til mere."
+      },
+      {
+        "title": "Spærrede konti",
+        "text": "Hvis en konto spærres for overtrædelse af vilkårene eller politikken for acceptabel brug, refunderes det, der er tilbage på den, ikke, medmindre ufravigelig lovgivning siger andet."
+      },
+      {
+        "title": "Sådan beder du om refusion",
+        "text": "Skriv til support fra din konto eller til {supportEmail}, og angiv betalingsdatoen og den e-mailadresse, du betalte med. Efter refusionen fjernes betalingens tokens, og et refunderet abonnement ophører."
+      },
+      {
+        "title": "Omtvistede betalinger",
+        "text": "Skriv til os, før du gør indsigelse mod en betaling i banken: det går som regel hurtigere. Hvis der åbnes en indsigelsessag, giver vi banken oplysninger om ordren, tidspunktet for dit samtykke og oversigten over brugte tokens, og vi kan sætte kontoen i bero, til sagen er afgjort."
+      },
+      {
+        "title": "Dine lovbestemte rettigheder",
+        "text": "Denne politik begrænser ikke de rettigheder, loven giver forbrugere, heller ikke dem, der gælder, når en digital tjeneste ikke virker som aftalt."
+      }
+    ]
+  },
+  "privacy": {
+    "metaTitle": "Privatlivspolitik",
+    "metaDescription": "Hvilke data tjenesten gemmer, hvordan den behandler stemmer som biometriske data, hvor længe de gemmes, og hvordan du sletter dem.",
+    "title": "Privatlivspolitik",
+    "sections": [
+      {
+        "title": "Hvem der har ansvaret for data",
+        "text": "{seller}, {address}. Har du spørgsmål om dine data, så skriv til {supportEmail}."
+      },
+      {
+        "title": "Hvad vi gemmer",
+        "text": "Stemmeprøver og deres navne, de tekster, du skriver, færdige optagelser, saldo og køb af tokens samt tidspunkt og indhold for dine samtykker. Hvis du logger ind med Google, modtager vi også dit navn, din e-mailadresse og kontoens id. Hvis du logger ind med Telegram, sender Telegram os dit navn, kontoens id, brugernavn og profilbillede. Af dem gemmer vi kun navnet og kontoens id. Hvis du skriver til support, gemmer vi din besked, din e-mailadresse og de vedhæftede billeder. Hvis du fortæller os, hvorfor du fjernede browserudvidelsen, gemmer vi svaret og dets sprog uden at knytte dem til dig."
+      },
+      {
+        "title": "Hvorfor og på hvilket retsgrundlag",
+        "text": "For at lave de optagelser, du beder om, føre din konto og modtage betalinger: det er nødvendigt for at opfylde aftalen. For at behandle en stemme og, hvor loven kræver det, tælle besøg: kun med dit samtykke. For at beskytte tjenesten og andre mod bedrageri og misbrug: det er vores legitime interesse. For at gemme betalingsbilag: det kræver loven. Vi sælger ikke data og viser ikke reklamer baseret på dem."
+      },
+      {
+        "title": "Stemmen som biometriske data",
+        "text": "En stemmeprøve og den digitale stemmeprofil (embedding), der beregnes ud fra den, kan være biometriske data efter GDPR og lovene i amerikanske delstater som Illinois, Texas og Washington. Vi behandler dem kun med udtrykkeligt samtykke, som du giver med afkrydsningsfeltet, før du tilføjer en stemme. Er det en anden persons stemme, bekræfter du, at personen har givet samtykke. Du kan altid trække samtykket tilbage ved at slette stemmen. Vi sælger, udlejer eller handler ikke med biometriske data."
+      },
+      {
+        "title": "Hvad en stemme bruges til",
+        "text": "Stemmeprøver og embeddings bruges kun til at oprette din stemmeprofil, lave dine optagelser og forebygge bedrageri og misbrug. Vi træner ikke fælles modeller på dem og gør det ikke uden dit særskilte samtykke. Hvis du bestiller træning af din egen stemme, trænes kun din personlige model."
+      },
+      {
+        "title": "Hvem der modtager data",
+        "text": "Hvis du giver særskilt tilladelse, sendes stemmeprøven og teksten til en ekstern taletjeneste. Uden denne tilladelse laves optagelserne på servere, som vi kontrollerer, og hvoraf nogle kan være lejede. Betalinger håndteres af en betalingstjeneste, og vi ser ikke kortnumre. Virksomheder, der behandler data for os: {subprocessors}. Hvis data forlader Det Europæiske Økonomiske Samarbejdsområde eller Storbritannien, bruger vi de garantier, loven kræver, for eksempel standardkontraktbestemmelser."
+      },
+      {
+        "title": "Hvor længe data gemmes",
+        "text": "En kontos data gemmes, til du sletter dem. En stemme, der er gemt uden login, slettes efter 30 dage. Tekniske logfiler gemmes i højst {logDays} dage. Hvis vi beder dig gennemføre en stemmekontrol (Voice Captcha), bruges optagelsen kun til kontrollen og slettes inden for {voiceCheckDays} dage. Betalingsbilag gemmes, så længe skattelovgivningen kræver det."
+      },
+      {
+        "title": "Øjeblikkelig sletning af en stemme",
+        "text": "Sletteknappen fjerner stemmen med det samme sammen med stemmeprøven, embeddingen og den personlige model. Optagelser, der allerede er lavet, bliver liggende, til du sletter dem eller kontoen. Sikkerhedskopier kan indeholde slettede data, til de erstattes af nyere."
+      },
+      {
+        "title": "Mærker for AI-oprindelse",
+        "text": "Hvis en optagelse har et vandmærke eller C2PA-indholdsoplysninger, viser de kun, at den er lavet af kunstig intelligens. De indeholder hverken navn, e-mailadresse eller stemmeprøve."
+      },
+      {
+        "title": "Statistik",
+        "text": "Vi tæller selv besøg og brug af værktøjerne uden tredjepartsstatistik. Dertil bruger vi et tilfældigt id i din browser, sideadressen, navnet på det websted, du kom fra, din IP-adresse og dit land. Når du er logget ind, knyttes statistikken til din konto og e-mailadresse. Hvor loven kræver det, tæller vi først, når du har accepteret. Du kan ændre dit valg under »Cookieindstillinger« nederst på siden."
+      },
+      {
+        "title": "Cookies",
+        "text": "Én cookie holder dig logget ind, og webstedet virker ikke uden den. Der er ingen reklamecookies."
+      },
+      {
+        "title": "Dine rettigheder",
+        "text": "Du kan lytte til og hente dine data, slette enhver stemme eller optagelse og slette hele kontoen i kontoindstillingerne. Du kan også bede os om en kopi af dine data, om rettelse eller begrænsning af behandlingen, gøre indsigelse mod behandlingen eller trække samtykket tilbage. Du bliver ikke behandlet dårligere af den grund. Er du ikke tilfreds med vores svar, kan du klage til databeskyttelsesmyndigheden i dit land."
+      },
+      {
+        "title": "Alder",
+        "text": "Tjenesten er for voksne. Vi behandler ikke bevidst stemmer eller data fra personer under 18 år og sletter dem, når vi bliver opmærksomme på dem."
+      }
     ]
   }
 }

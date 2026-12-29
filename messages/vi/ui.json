@@ -17,7 +17,9 @@
     "theme": "Đổi giao diện sáng hoặc tối",
     "refund": "Hoàn tiền",
     "cookies": "Cài đặt cookie",
-    "optOut": "Không bán hoặc chia sẻ thông tin cá nhân của tôi"
+    "optOut": "Không bán hoặc chia sẻ thông tin cá nhân của tôi",
+    "acceptableUse": "Sử dụng được chấp nhận",
+    "reportAbuse": "Báo cáo lạm dụng / yêu cầu gỡ bỏ"
   },
   "dialog": {
     "close": "Đóng",
@@ -128,7 +130,7 @@
     "language": "Ngôn ngữ của bản thu",
     "transcript": "Nội dung nói trong bản thu",
     "transcriptHint": "Không bắt buộc. Lời chính xác giúp bản sao giống giọng gốc hơn.",
-    "consent": "Đây là giọng của chính tôi, hoặc tôi được người nói cho phép nhân bản",
+    "consent": "Đây là giọng của chính tôi, hoặc tôi được người nói cho phép rõ ràng để nhân bản. Tôi chấp nhận <terms>điều khoản sử dụng</terms> và <use>chính sách sử dụng được chấp nhận</use>, đồng thời đồng ý cho xử lý giọng nói như dữ liệu sinh trắc học theo <privacy>chính sách quyền riêng tư</privacy>.",
     "save": "Lưu giọng nói",
     "saving": "Đang lưu…"
   },
@@ -176,7 +178,8 @@
       "activeJobs": "Bản ghi cùng lúc: {count, number}",
       "severalTexts": "Đọc nhiều văn bản cùng lúc",
       "trainings": "Lượt huấn luyện giọng mỗi 30 ngày: {count, number}"
-    }
+    },
+    "agreement": "Tôi yêu cầu bắt đầu dịch vụ ngay lập tức. Tôi hiểu rằng mình sẽ mất quyền rút khỏi hợp đồng trong 14 ngày khi bắt đầu lần tạo đầu tiên bằng token đã mua, và tôi chấp nhận <terms>điều khoản sử dụng</terms> cùng <refund>chính sách hoàn tiền</refund>."
   },
   "admin": {
     "title": "Thống kê trang",
@@ -206,7 +209,8 @@
     "lastSeen": "Hoạt động gần nhất",
     "limited": "Đang hiển thị {shown} trong tổng số {total}",
     "userFilter": "Email hoặc ID người dùng",
-    "ipFilter": "Địa chỉ IP"
+    "ipFilter": "Địa chỉ IP",
+    "uninstalls": "Vì sao tiện ích bị gỡ"
   },
   "errors": {
     "unknown": "Đã xảy ra lỗi. Vui lòng thử lại.",
@@ -253,7 +257,8 @@
     "training_in_progress": "Giọng nói này đang được huấn luyện rồi.",
     "training_unavailable": "Tính năng huấn luyện giọng nói tạm thời không khả dụng.",
     "training_failed": "Không thể huấn luyện giọng nói. Vui lòng thử lại sau.",
-    "not_enough_speech": "Bản ghi có quá ít lời nói rõ ràng: cần ít nhất 5 phút."
+    "not_enough_speech": "Bản ghi có quá ít lời nói rõ ràng: cần ít nhất 5 phút.",
+    "terms_required": "Vui lòng xác nhận bạn đồng ý trước khi thanh toán."
   },
   "consent": {
     "title": "Cookie",

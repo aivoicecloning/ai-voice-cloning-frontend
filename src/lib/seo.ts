@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { routing, type Locale } from "@/i18n/routing";
+import { LEGAL_ONLY_LANGUAGES, LEGAL_PATHS } from "./legal";
 import { site } from "./site";
 import { USE_CASES } from "./use-cases";
 
@@ -12,17 +13,22 @@ export const PUBLIC_PATHS = [
   "/guide",
   "/developers",
   "/about",
-  "/privacy",
-  "/terms",
-  "/refund",
+  ...Object.values(LEGAL_PATHS),
 ];
+
+/** The address of a document in a language that the rest of the site does not have. */
+export const legalPath = (path: string, language: string) => `${path}/${language}`;
 
 const languagePrefix = (locale: Locale) => (locale === routing.defaultLocale ? "" : `/${locale}`);
 
 export const absoluteUrl = (locale: Locale, path: string) => `${site.url}${languagePrefix(locale)}${path}`;
 
 function languageAlternates(path: string): Record<string, string> {
+  const legal = Object.values(LEGAL_PATHS).find((one) => path === one || path.startsWith(`${one}/`));
+  if (legal) path = legal;
+  const extra = legal ? Object.keys(LEGAL_ONLY_LANGUAGES) : [];
   return {
+    ...Object.fromEntries(extra.map((language) => [language, absoluteUrl(routing.defaultLocale, legalPath(path, language))])),
     ...Object.fromEntries(routing.locales.map((locale) => [locale, absoluteUrl(locale, path)])),
     "x-default": absoluteUrl(routing.defaultLocale, path),
   };

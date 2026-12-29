@@ -1,42 +1,223 @@
 {
-  "privacy": {
-    "metaTitle": "Informativa sulla privacy",
-    "metaDescription": "Quali dati conserva il servizio di clonazione della voce, chi li tratta, per quanto tempo restano e come eliminarli.",
-    "title": "Informativa sulla privacy",
-    "sections": [
-      { "title": "Che cosa conserviamo", "text": "I campioni di voce e i loro nomi, i testi che inserisci, le registrazioni finite, il saldo e gli acquisti di token. Se accedi con Google, riceviamo anche il tuo nome, l’indirizzo email e l’identificativo dell’account. Se accedi con Telegram, Telegram ci trasmette il tuo nome, l’identificativo dell’account, il nome utente e la foto del profilo. Di questi dati conserviamo solo il nome e l’identificativo dell’account. Se scrivi all’assistenza, conserviamo il messaggio, il tuo indirizzo email e le immagini allegate." },
-      { "title": "Perché", "text": "Per creare le registrazioni che chiedi e mostrartele. Non vendiamo dati, non mostriamo pubblicità basata su di essi e non addestriamo modelli sulla tua voce." },
-      { "title": "La voce come dato biometrico", "text": "In alcuni Paesi un campione di voce è considerato un dato biometrico. Lo trattiamo solo con il tuo consenso, che dai quando aggiungi una voce, e solo per la sintesi. Puoi revocare il consenso eliminando la voce." },
-      { "title": "Servizi partner", "text": "Se lo consenti con l’apposita casella, il campione di voce e il testo vengono inviati a un servizio vocale di terzi, che crea la registrazione più in fretta. Senza questo permesso non vengono inviati, e la registrazione viene creata su server che controlliamo, alcuni dei quali possono essere a noleggio. I pagamenti sono gestiti da un fornitore di servizi di pagamento, e noi non vediamo i numeri delle carte." },
-      { "title": "Per quanto tempo si conservano i dati", "text": "I dati di un account restano finché non li elimini. Una voce salvata senza accedere viene eliminata dopo 30 giorni." },
-      { "title": "Statistiche", "text": "Contiamo visite e utilizzo degli strumenti autonomamente, senza contatori di terze parti. Per questo usiamo un identificatore casuale nel tuo browser, l’indirizzo della pagina, il nome del sito da cui sei arrivato, il tuo indirizzo IP e il tuo paese. Quando accedi, queste statistiche sono collegate al tuo account e al tuo indirizzo email. Dove la legge lo richiede, contiamo solo dopo il tuo consenso. Puoi modificare la scelta in “Impostazioni cookie” in fondo alla pagina." },
-      { "title": "Cookie", "text": "Un cookie mantiene l’accesso, e senza di esso il sito non funziona. Non ci sono cookie pubblicitari." },
-      { "title": "I tuoi diritti", "text": "Puoi ascoltare e scaricare i tuoi dati, eliminare qualsiasi voce o registrazione ed eliminare l’intero account nelle impostazioni dell’account. I file vengono eliminati subito." }
-    ]
+  "legal": {
+    "updated": "Ultimo aggiornamento: {date}"
   },
   "terms": {
     "metaTitle": "Condizioni d’uso",
-    "metaDescription": "Regole del servizio di clonazione della voce: quale voce si può clonare, che cosa è vietato, diritti sulle registrazioni, token e rimborsi.",
+    "metaDescription": "Regole del servizio di clonazione vocale: diritti sulla voce, avviso sull’IA, pagamenti, blocco, responsabilità e controversie.",
     "title": "Condizioni d’uso",
     "sections": [
-      { "title": "Chi può usare il servizio", "text": "Gli adulti dai 18 anni in su. Usando il servizio accetti queste condizioni." },
-      { "title": "Quale voce si può clonare", "text": "La tua, o quella di una persona che ha dato un permesso chiaro. Sei responsabile di avere questo permesso e devi poterlo dimostrare." },
-      { "title": "Che cosa è vietato", "text": "Ingannare le persone o spacciarsi per qualcun altro, frodi, molestie, dichiarazioni false a nome di persone reali, aggirare l’identificazione vocale e tutto ciò che la legge vieta. Eliminiamo queste registrazioni, chiudiamo gli account e rispondiamo alle richieste legittime delle autorità." },
-      { "title": "Diritti sulle registrazioni", "text": "Le registrazioni ti appartengono nella misura consentita dalla legge, e puoi usarle a fini commerciali. Sei responsabile del testo e di informare gli ascoltatori che la voce è sintetica dove è richiesto." },
-      { "title": "Token e pagamento", "text": "I token si spendono per i caratteri del tuo testo. Se una registrazione non riesce, vengono restituiti automaticamente. I pacchetti non usati possono essere rimborsati entro 14 giorni dall’acquisto. L’abbonamento si rinnova automaticamente finché non lo disdici. I suoi token non usati non passano al mese successivo." },
-      { "title": "Qualità", "text": "La sintesi e la traduzione sono automatiche e possono contenere errori. Controlla le registrazioni prima di pubblicarle. Il servizio è fornito così com’è, senza garanzia di funzionamento ininterrotto." },
-      { "title": "Modifiche", "text": "Possiamo modificare queste condizioni e pubblicheremo la nuova versione in questa pagina." }
+      {
+        "title": "Il contratto",
+        "text": "Queste condizioni sono un contratto tra te e {seller}, {address} («noi»), gestore di questo sito e dell’estensione per browser AI Voice Cloning. Usando il servizio, aggiungendo una voce o pagando, accetti queste condizioni insieme alla politica di uso accettabile, alla politica di rimborso e all’informativa sulla privacy. Se non sei d’accordo, non usare il servizio."
+      },
+      {
+        "title": "Chi può usare il servizio",
+        "text": "I maggiorenni dai 18 anni in su, legalmente capaci di concludere un contratto."
+      },
+      {
+        "title": "I tuoi diritti su una voce",
+        "text": "Puoi clonare solo la tua voce o quella di una persona che ti ha dato un permesso esplicito. Ogni volta che aggiungi una voce, garantisci di avere questo permesso e il diritto di usare la registrazione stessa. Conserva la prova del permesso e mostracela se te la chiediamo. Se la persona ritira il permesso, elimina la voce."
+      },
+      {
+        "title": "Uso accettabile",
+        "text": "La politica di uso accettabile fa parte di queste condizioni. Tra l’altro vieta di clonare celebrità, politici o chiunque altro senza il suo consenso, di ingannare le persone e di aggirare i controlli vocali e i filtri."
+      },
+      {
+        "title": "Dichiara che la voce è dell’IA",
+        "text": "Le registrazioni sono create da un’intelligenza artificiale. Se pubblichi o invii una registrazione che potrebbe essere scambiata per il parlato di una persona reale, devi indicare chiaramente che è stata generata dall’IA, come richiedono l’articolo 50 del regolamento UE sull’IA (AI Act) e leggi simili. Se una registrazione contiene una filigrana, credenziali di contenuto C2PA o un altro segno di origine IA, non devi rimuoverlo, nasconderlo o danneggiarlo."
+      },
+      {
+        "title": "Diritti sulle registrazioni",
+        "text": "Le registrazioni appartengono a te nella misura consentita dalla legge e puoi usarle a fini commerciali. Sei responsabile del testo, della voce e del modo in cui usi il risultato."
+      },
+      {
+        "title": "Token e pagamento",
+        "text": "I token si spendono per i caratteri del tuo testo. Se una registrazione non riesce, vengono restituiti automaticamente. L’abbonamento si rinnova automaticamente finché non lo disdici, e i suoi token non usati non passano al mese successivo. La politica di rimborso spiega quando il denaro può essere restituito."
+      },
+      {
+        "title": "Blocco senza rimborso",
+        "text": "Se abbiamo fondati motivi per ritenere che tu abbia violato queste condizioni o la politica di uso accettabile, o se la legge lo richiede, possiamo subito e senza preavviso bloccare il tuo account ed eliminare voci e registrazioni. In tal caso i token non usati e il resto del periodo pagato non vengono rimborsati, salvo diversa norma imperativa. Se pensi che sia un errore, scrivi a {supportEmail} e riesamineremo la decisione."
+      },
+      {
+        "title": "Risarcimento",
+        "text": "Se qualcuno avanza pretese contro di noi per i tuoi campioni vocali, testi o registrazioni, o perché hai violato queste condizioni, ci risarcirai le perdite, comprese le spese legali ragionevoli. I consumatori rispondono solo della propria colpa e solo nella misura consentita dalla legge del loro paese."
+      },
+      {
+        "title": "Qualità",
+        "text": "La sintesi e la traduzione sono automatiche e possono contenere errori. Controlla le registrazioni prima di pubblicarle. Il servizio è fornito così com’è, senza garanzia di funzionamento ininterrotto o di una particolare somiglianza con la voce originale."
+      },
+      {
+        "title": "Limiti della nostra responsabilità",
+        "text": "Nella misura consentita dalla legge, non rispondiamo di danni indiretti, mancato guadagno o perdita di dati, né di come tu o altri usate le registrazioni. La nostra responsabilità complessiva è limitata a quanto ci hai pagato nei 12 mesi precedenti l’evento. Nulla in queste condizioni limita la responsabilità per dolo, colpa grave, morte o lesioni, né i diritti dei consumatori che non possono essere limitati per contratto."
+      },
+      {
+        "title": "Legge applicabile e controversie",
+        "text": "A queste condizioni si applica la seguente legge: {law}. I consumatori conservano inoltre la tutela delle norme imperative del paese in cui vivono e possono rivolgersi ai tribunali locali. Scrivici prima: la maggior parte delle questioni si risolve senza una controversia."
+      },
+      {
+        "title": "Modifiche e lingue",
+        "text": "Possiamo modificare queste condizioni e pubblicheremo la nuova versione con la sua data in questa pagina. Ai pagamenti già effettuati si applica la versione in vigore al momento del pagamento. Le condizioni sono tradotte per comodità. Se una traduzione differisce dalla versione inglese, vale quella inglese, salvo diversa disposizione della legge del tuo paese."
+      },
+      {
+        "title": "Contatti",
+        "text": "Domande sul servizio: {supportEmail}. Segnalazioni di abusi e richieste di rimuovere una voce: {abuseEmail}."
+      }
+    ]
+  },
+  "acceptableUse": {
+    "metaTitle": "Politica di uso accettabile",
+    "metaDescription": "Quali voci non si possono clonare, per cosa non si possono usare le registrazioni e come segnalare un abuso o chiedere una rimozione.",
+    "title": "Politica di uso accettabile",
+    "sections": [
+      {
+        "title": "Prima di tutto il consenso",
+        "text": "Clona solo la tua voce o quella di una persona che ha acconsentito esplicitamente e sa per cosa verrà usata. Una registrazione trovata su internet, un discorso pubblico, l’amicizia o la parentela non sono un consenso."
+      },
+      {
+        "title": "Voci da non clonare senza consenso",
+        "text": "Vale per tutti e in particolare per:",
+        "items": [
+          "celebrità, attori, cantanti, blogger e altri personaggi pubblici",
+          "politici, candidati e funzionari",
+          "privati, compresi parenti, colleghi e persone defunte",
+          "bambini e ragazzi, le cui voci non si possono clonare in nessun caso"
+        ]
+      },
+      {
+        "title": "Per cosa non si possono usare le registrazioni",
+        "text": "È vietato usare il servizio per:",
+        "items": [
+          "frodi, estorsioni, telefonate false e richieste di denaro",
+          "spacciarsi per un’altra persona o fare dichiarazioni a suo nome",
+          "disinformazione politica e interferenza nelle elezioni",
+          "contenuti sessuali, molestie, minacce e istigazione all’odio",
+          "superare il riconoscimento vocale di banche e altri servizi",
+          "qualsiasi altra cosa che violi la legge o i diritti altrui"
+        ]
+      },
+      {
+        "title": "Aggirare le protezioni",
+        "text": "Non devi ingannare o aggirare un controllo vocale (Voice Captcha), i filtri dei contenuti, i limiti o i blocchi, ad esempio riproducendo la voce di altri o una voce sintetica, modificando file o aprendo nuovi account. Vale per ogni misura di protezione che usiamo ora o introdurremo in seguito."
+      },
+      {
+        "title": "Dichiarazione dell’origine IA",
+        "text": "Avvisa chi ascolta che la voce è sintetica ovunque possa crederla vera. Lo richiedono l’articolo 50 del regolamento UE sull’IA (AI Act) e le leggi di altri paesi. Non rimuovere né danneggiare filigrane, credenziali di contenuto C2PA o altri segni di origine IA."
+      },
+      {
+        "title": "Cosa succede dopo una violazione",
+        "text": "Possiamo eliminare la voce e le registrazioni, bloccare subito l’account senza rimborsare quanto vi resta, conservare le prove e trasmetterle alle autorità quando la legge lo richiede o lo consente."
+      },
+      {
+        "title": "Segnalare un abuso o chiedere una rimozione",
+        "text": "Se la tua voce è stata clonata senza il tuo consenso o una registrazione viola queste regole, scrivi a {abuseEmail}. Non serve un account. Dicci di chi è la voce, dove hai trovato la registrazione e come contattarti. Possiamo bloccare una voce mentre esaminiamo la segnalazione."
+      }
     ]
   },
   "refund": {
     "metaTitle": "Politica di rimborso",
-    "metaDescription": "Quando puoi riavere i tuoi soldi, come disdire un abbonamento e come chiedere un rimborso.",
+    "metaDescription": "Quando si restituisce il denaro per token e abbonamenti, quando no, e come funziona il diritto di recesso nell’UE e nel Regno Unito.",
     "title": "Politica di rimborso",
     "sections": [
-      { "title": "Quando rimborsiamo", "text": "Entro 14 giorni dal pagamento, se i suoi token non sono stati usati. Vale per gli abbonamenti e per i pacchetti una tantum. I diritti previsti dalla legge restano validi." },
-      { "title": "Se una registrazione non riesce", "text": "I suoi token tornano automaticamente sul tuo account, non serve scriverci." },
-      { "title": "Come disdire un abbonamento", "text": "Scegli «Gestisci abbonamento» nel menu dell’account, poi «Disdici abbonamento». Non ci saranno altri addebiti e l’abbonamento resta valido fino alla fine del periodo pagato." },
-      { "title": "Come chiedere un rimborso", "text": "Scrivi all’assistenza dal tuo account indicando la data del pagamento e l’email usata. Dopo il rimborso i token di quel pagamento vengono tolti e l’abbonamento rimborsato termina." }
+      {
+        "title": "Quando rimborsiamo",
+        "text": "Entro 14 giorni dal pagamento, se nessuno dei suoi token è stato usato. Vale per gli abbonamenti e per i pacchetti una tantum."
+      },
+      {
+        "title": "I token spesi non vengono rimborsati",
+        "text": "Ogni generazione consuma tempo di calcolo a pagamento su processori grafici, che non si può recuperare. Perciò token, caratteri e minuti spesi non vengono rimborsati, anche se elimini la registrazione o non la usi."
+      },
+      {
+        "title": "Diritto di recesso nell’UE e nel Regno Unito",
+        "text": "I consumatori nell’Unione europea, nello Spazio economico europeo e nel Regno Unito hanno di norma 14 giorni per recedere senza motivazione da un contratto concluso online. Prima di pagare spunti una casella: ci chiedi di fornire subito il contenuto digitale e riconosci di perdere il diritto di recesso non appena inizia il suo utilizzo, cioè quando avvii la prima generazione con i token acquistati. Fino ad allora puoi recedere e riavere tutto il tuo denaro."
+      },
+      {
+        "title": "Abbonamenti",
+        "text": "Puoi disdire un abbonamento in qualsiasi momento: scegli «Gestisci abbonamento» nel menu dell’account, poi «Disdici abbonamento». Non ci saranno altri addebiti e l’abbonamento funziona fino alla fine del periodo pagato. Il pagamento di un periodo appena iniziato viene restituito entro 14 giorni se nessuno dei suoi token è stato usato. Se ne sono stati usati, il resto del periodo non viene rimborsato. I token non usati non passano al mese successivo e non si convertono in denaro."
+      },
+      {
+        "title": "Cosa non dà diritto a un rimborso",
+        "text": "Il risultato dipende dal campione che fornisci. Rumore del microfono, eco, una cattiva registrazione, una somiglianza, un’intonazione o un accento che non ti piacciono, o un cambio di programma dopo l’uso dei token non sono motivi di rimborso. Prima di pagare puoi provare il servizio con i token gratuiti."
+      },
+      {
+        "title": "Se il servizio non funziona",
+        "text": "Se una registrazione non viene creata per un nostro guasto, i suoi token tornano automaticamente sul tuo account. Se una registrazione finita è danneggiata per colpa nostra, scrivici e restituiremo i suoi token. Compensiamo i guasti con token, non con denaro, salvo che la legge ti dia diritto a di più."
+      },
+      {
+        "title": "Account bloccati",
+        "text": "Se un account viene bloccato per violazione delle condizioni o della politica di uso accettabile, quanto vi resta non viene rimborsato, salvo diversa norma imperativa."
+      },
+      {
+        "title": "Come chiedere un rimborso",
+        "text": "Scrivi all’assistenza dal tuo account o a {supportEmail} indicando la data del pagamento e l’email usata. Dopo il rimborso i token di quel pagamento vengono tolti e l’abbonamento rimborsato termina."
+      },
+      {
+        "title": "Pagamenti contestati",
+        "text": "Scrivici prima di contestare un pagamento presso la tua banca: di solito è più rapido. Se viene aperta una contestazione, forniamo alla banca i dati dell’ordine, l’ora del tuo consenso e il registro d’uso dei token, e possiamo sospendere l’account finché non viene risolta."
+      },
+      {
+        "title": "I tuoi diritti di legge",
+        "text": "Questa politica non limita i diritti che la legge riconosce ai consumatori, compresi quelli previsti quando un servizio digitale non funziona come concordato."
+      }
+    ]
+  },
+  "privacy": {
+    "metaTitle": "Informativa sulla privacy",
+    "metaDescription": "Quali dati conserva il servizio, come tratta la voce come dato biometrico, per quanto tempo li conserva e come eliminarli.",
+    "title": "Informativa sulla privacy",
+    "sections": [
+      {
+        "title": "Chi è responsabile dei dati",
+        "text": "{seller}, {address}. Per domande sui tuoi dati scrivi a {supportEmail}."
+      },
+      {
+        "title": "Che cosa conserviamo",
+        "text": "I campioni vocali e i loro nomi, i testi che inserisci, le registrazioni finite, il saldo e gli acquisti di token, e l’ora e il contenuto dei tuoi consensi. Se accedi con Google, riceviamo anche il tuo nome, l’indirizzo email e l’identificativo dell’account. Se accedi con Telegram, questo ci invia il tuo nome, l’identificativo dell’account, il nome utente e la foto del profilo. Di questi conserviamo solo il nome e l’identificativo dell’account. Se scrivi all’assistenza, conserviamo il messaggio, l’indirizzo email e le immagini allegate. Se ci dici perché hai rimosso l’estensione, conserviamo la risposta e la sua lingua senza collegarle a te."
+      },
+      {
+        "title": "Perché e su quale base giuridica",
+        "text": "Per creare le registrazioni che chiedi, gestire l’account e accettare i pagamenti: è necessario per eseguire il contratto. Per trattare una voce e, dove la legge lo richiede, contare le visite: solo con il tuo consenso. Per proteggere il servizio e le altre persone da frodi e abusi: è un nostro legittimo interesse. Per conservare i documenti dei pagamenti: lo impone la legge. Non vendiamo dati e non mostriamo pubblicità basata su di essi."
+      },
+      {
+        "title": "La voce come dato biometrico",
+        "text": "Un campione vocale e il profilo vocale digitale (embedding) calcolato da esso possono essere dati biometrici ai sensi del GDPR e delle leggi di stati USA come Illinois, Texas e Washington. Li trattiamo solo con un consenso esplicito, che dai con la casella prima di aggiungere una voce. Se è la voce di un’altra persona, confermi che questa ha acconsentito. Puoi revocare il consenso in qualsiasi momento eliminando la voce. Non vendiamo, non affittiamo e non commerciamo dati biometrici."
+      },
+      {
+        "title": "Per cosa si usa una voce",
+        "text": "Campioni ed embedding servono solo a creare il tuo profilo vocale, a realizzare le tue registrazioni e a prevenire frodi e abusi. Non li usiamo per addestrare modelli condivisi e non lo faremo senza un tuo consenso separato. Se richiedi l’addestramento della tua voce, viene addestrato solo il tuo modello personale."
+      },
+      {
+        "title": "Chi riceve i dati",
+        "text": "Se lo permetti separatamente, il campione vocale e il testo vengono inviati a un servizio vocale esterno. Senza questo permesso le registrazioni vengono create su server che controlliamo, alcuni dei quali possono essere noleggiati. Dei pagamenti si occupa un fornitore di servizi di pagamento e noi non vediamo i numeri delle carte. Aziende che trattano dati per nostro conto: {subprocessors}. Se i dati lasciano lo Spazio economico europeo o il Regno Unito, applichiamo le garanzie richieste dalla legge, come le clausole contrattuali tipo."
+      },
+      {
+        "title": "Per quanto tempo conserviamo i dati",
+        "text": "I dati di un account restano finché non li elimini. Una voce salvata senza accesso viene eliminata dopo 30 giorni. I registri tecnici si conservano fino a {logDays} giorni. Se ti chiediamo un controllo vocale (Voice Captcha), la sua registrazione serve solo a quel controllo e viene eliminata entro {voiceCheckDays} giorni. I documenti dei pagamenti si conservano per il tempo richiesto dalla legge fiscale."
+      },
+      {
+        "title": "Eliminazione immediata di una voce",
+        "text": "Il pulsante di eliminazione cancella subito la voce insieme al campione, all’embedding e al modello personale. Le registrazioni già fatte restano finché non elimini quelle o l’account. Le copie di backup possono contenere dati eliminati finché non vengono sostituite da copie più recenti."
+      },
+      {
+        "title": "Segni di origine IA",
+        "text": "Se una registrazione contiene una filigrana o credenziali di contenuto C2PA, queste indicano solo che è stata creata da un’intelligenza artificiale. Non contengono nome, email o campione vocale."
+      },
+      {
+        "title": "Statistiche",
+        "text": "Contiamo visite e utilizzo degli strumenti autonomamente, senza contatori di terze parti. Per questo usiamo un identificatore casuale nel tuo browser, l’indirizzo della pagina, il nome del sito da cui sei arrivato, il tuo indirizzo IP e il tuo paese. Quando accedi, queste statistiche sono collegate al tuo account e al tuo indirizzo email. Dove la legge lo richiede, contiamo solo dopo il tuo consenso. Puoi modificare la scelta in “Impostazioni cookie” in fondo alla pagina."
+      },
+      {
+        "title": "Cookie",
+        "text": "Un cookie mantiene l’accesso, e senza di esso il sito non funziona. Non ci sono cookie pubblicitari."
+      },
+      {
+        "title": "I tuoi diritti",
+        "text": "Puoi ascoltare e scaricare i tuoi dati, eliminare qualsiasi voce o registrazione ed eliminare l’intero account nelle sue impostazioni. Puoi anche chiederci una copia dei tuoi dati, la loro correzione o la limitazione del trattamento, opporti al trattamento o revocare il consenso. Per questo non riceverai un trattamento peggiore. Se la nostra risposta non ti soddisfa, puoi presentare reclamo all’autorità per la protezione dei dati del tuo paese."
+      },
+      {
+        "title": "Età",
+        "text": "Il servizio è per adulti. Non trattiamo consapevolmente voci o dati di persone sotto i 18 anni e li eliminiamo appena ne veniamo a conoscenza."
+      }
     ]
   }
 }

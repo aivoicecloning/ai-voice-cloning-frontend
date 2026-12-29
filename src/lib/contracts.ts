@@ -22,6 +22,7 @@ import type {
   AnalyticsUsersFilter,
   AnalyticsUsersSummary,
   SupportMessage,
+  UninstallFeedback,
   IssuedKey,
   SupportRequest,
 } from "./models";
@@ -110,6 +111,14 @@ export interface SupportReader {
   supportImageUrl: (id: string, index: number) => string;
 }
 
+export interface UninstallFeedbackSender {
+  sendUninstallFeedback: (text: string, locale: string) => Promise<null>;
+}
+
+export interface UninstallFeedbackReader {
+  getUninstallFeedback: (signal?: AbortSignal) => Promise<UninstallFeedback[]>;
+}
+
 export interface RegionApi {
   getRegion: (signal?: AbortSignal) => Promise<{ country: string | null; }>;
 }
@@ -128,4 +137,5 @@ export type ReadApi = LanguagesApi & Pick<VoicesApi, "getVoices"> & Pick<Trainin
   Pick<BillingApi, "getPackages">;
 
 export type ClientApi = SessionApi & ReadApi & LibraryApi & KeysApi & Samples & AudioUrls &
-  BillingApi & SupportSender & SupportReader & RegionApi & AnalyticsReader;
+  BillingApi & SupportSender & SupportReader &
+  UninstallFeedbackSender & UninstallFeedbackReader & RegionApi & AnalyticsReader;

@@ -17,7 +17,9 @@
     "theme": "Przełącz jasny i ciemny motyw",
     "refund": "Zwroty",
     "cookies": "Ustawienia cookie",
-    "optOut": "Nie sprzedawaj ani nie udostępniaj moich danych osobowych"
+    "optOut": "Nie sprzedawaj ani nie udostępniaj moich danych osobowych",
+    "acceptableUse": "Dopuszczalne użytkowanie",
+    "reportAbuse": "Zgłoś nadużycie / usunięcie"
   },
   "dialog": {
     "close": "Zamknij",
@@ -128,7 +130,7 @@
     "language": "Język próbki",
     "transcript": "Co jest powiedziane w nagraniu",
     "transcriptHint": "Opcjonalnie. Dokładne słowa sprawiają, że kopia jest bliższa oryginałowi.",
-    "consent": "To mój własny głos albo mam zgodę tej osoby na jego sklonowanie",
+    "consent": "To mój własny głos albo mam wyraźną zgodę tej osoby na jego sklonowanie. Akceptuję <terms>regulamin</terms> i <use>zasady dopuszczalnego użytkowania</use> oraz zgadzam się na przetwarzanie głosu jako danych biometrycznych zgodnie z <privacy>polityką prywatności</privacy>.",
     "save": "Zapisz głos",
     "saving": "Zapisywanie…"
   },
@@ -176,7 +178,8 @@
       "activeJobs": "Nagrania jednocześnie: {count, number}",
       "severalTexts": "Odczytywanie kilku tekstów naraz",
       "trainings": "Treningi głosu na 30 dni: {count, number}"
-    }
+    },
+    "agreement": "Proszę o natychmiastowe rozpoczęcie usługi. Rozumiem, że tracę prawo odstąpienia od umowy w ciągu 14 dni, gdy tylko uruchomię pierwsze generowanie za kupione tokeny, oraz akceptuję <terms>regulamin</terms> i <refund>zasady zwrotów</refund>."
   },
   "admin": {
     "title": "Statystyki serwisu",
@@ -206,7 +209,8 @@
     "lastSeen": "Ostatnia aktywność",
     "limited": "Wyświetlono {shown} z {total}",
     "userFilter": "E-mail lub ID użytkownika",
-    "ipFilter": "Adres IP"
+    "ipFilter": "Adres IP",
+    "uninstalls": "Dlaczego usuwają rozszerzenie"
   },
   "errors": {
     "unknown": "Coś poszło nie tak. Spróbuj ponownie.",
@@ -253,7 +257,8 @@
     "training_in_progress": "Ten głos jest już trenowany.",
     "training_unavailable": "Trening głosu jest chwilowo niedostępny.",
     "training_failed": "Nie udało się wytrenować głosu. Spróbuj ponownie później.",
-    "not_enough_speech": "W nagraniu jest za mało wyraźnej mowy: potrzeba co najmniej 5 minut."
+    "not_enough_speech": "W nagraniu jest za mało wyraźnej mowy: potrzeba co najmniej 5 minut.",
+    "terms_required": "Przed zapłatą potwierdź swoją zgodę."
   },
   "consent": {
     "title": "Pliki cookie",

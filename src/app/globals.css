@@ -1,6 +1,8 @@
 @import "tailwindcss";
 
-:root {
+/* A part of a page can have its own theme, see .picture. */
+:root,
+[data-theme="light"] {
   color-scheme: light;
   --bg: #f2f4f0;
   --surface: #ffffff;
@@ -16,7 +18,7 @@
   --on-danger: #ffffff;
 }
 
-:root[data-theme="dark"] {
+[data-theme="dark"] {
   color-scheme: dark;
   --bg: #0f1512;
   --surface: #18201c;
@@ -44,6 +46,9 @@
   --color-on-record: var(--on-record);
   --color-danger: var(--danger);
   --color-on-danger: var(--on-danger);
+  /* Arrows and numbers in the pictures of the welcome page, the same in both themes. */
+  --color-marker: #ffd22e;
+  --color-on-marker: #14201b;
   --font-sans: var(--font-onest), system-ui, sans-serif;
   --animate-progress: progress 1.8s linear infinite;
 
@@ -98,6 +103,24 @@
   :focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 2px;
+  }
+
+  /* A picture made of elements: 992 px wide inside, on a narrow screen it shrinks as a whole, like an image. */
+  .picture {
+    container-type: inline-size;
+  }
+  .picture > * {
+    --spacing: calc(100cqw / 248);
+    --text-xs: calc(100cqw / 82);
+    --text-sm: calc(100cqw / 70);
+    --text-base: calc(100cqw / 60);
+    --text-lg: calc(100cqw / 52);
+    --text-xl: calc(100cqw / 46);
+    --text-3xl: calc(100cqw / 31);
+    --radius-md: calc(100cqw / 160);
+    --radius-lg: calc(100cqw / 120);
+    --radius-xl: calc(100cqw / 80);
+    --radius-2xl: calc(100cqw / 60);
   }
 
   dialog::backdrop {

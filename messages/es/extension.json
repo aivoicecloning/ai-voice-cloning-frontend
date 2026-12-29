@@ -1,0 +1,35 @@
+{
+  "welcome": {
+    "metaTitle": "Te damos la bienvenida",
+    "metaDescription": "Fija {name} en Chrome, elige una voz, escribe tu texto y genera el audio.",
+    "title": "¡{name} se ha instalado!",
+    "pin": "Fija {name} en Chrome",
+    "pinAlt": "Paso 1: abre el menú Extensiones de Chrome. Paso 2: fija {name}.",
+    "ready": "¿Quieres convertir tu texto en voz?",
+    "open": "Abrir {name}",
+    "generate": "Haz clic en el icono, elige una voz, escribe tu texto y genera el audio",
+    "generateAlt": "Paso 4: haz clic en el icono de {name}, elige una voz, escribe tu texto y pulsa «Generar audio».",
+    "others": "Otras extensiones",
+    "othersLead": "Otros productos de nuestro equipo: herramientas gratuitas e independientes que no forman parte de {name}",
+    "chrome": {
+      "search": "Busca en Google o escribe una URL",
+      "extensions": "Extensiones",
+      "access": "No se necesita acceso",
+      "accessText": "Estas extensiones no necesitan ver ni cambiar información en este sitio",
+      "manage": "Gestionar extensiones"
+    }
+  },
+  "uninstall": {
+    "metaTitle": "Opinión tras la desinstalación",
+    "metaDescription": "Cuéntanos por qué has quitado {name}. Tu opinión nos ayuda a mejorar la extensión.",
+    "title": "Sentimos que te vayas.",
+    "lead": "Tu opinión nos ayuda a mejorar {name}. ¡Muchas gracias por tu tiempo!",
+    "question": "¿Por qué has quitado {name}?",
+    "placeholder": "Tu respuesta",
+    "send": "Enviar",
+    "clear": "Borrar",
+    "thanks": "Gracias por probarnos.",
+    "thanksText": "Tu opinión nos ayuda a entender qué debe funcionar mejor. Nos encantará verte de nuevo cuando quieras.",
+    "store": "Ver {name} en Chrome Web Store"
+  }
+}

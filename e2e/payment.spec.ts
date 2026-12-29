@@ -1,5 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 
+import { LEGAL_VERSION } from "../src/lib/legal";
 import type { TokenPackage } from "../src/lib/models";
 
 const person = { isGuest: false, email: "maria@example.com", displayName: "Maria", balance: 10, maxCharacters: 5000, isAdmin: false, subscription: null };
@@ -82,6 +83,12 @@ const plans = (page: Page) => page.getByRole("listitem").filter({ has: page.loca
 const choose = (page: Page, name: string) => plans(page).filter({ hasText: name }).click();
 /** A subscription and a single purchase have different words on the button. */
 const buy = (page: Page) => page.getByRole("button", { name: /^(Subscribe|Buy|Оформить подписку|Купить)$/ });
+const agreement = (page: Page) => page.getByRole("checkbox", { name: /14/ });
+/** Nothing is sold without the agreement to the terms. */
+async function agreeAndBuy(page: Page) {
+  await agreement(page).check();
+  await buy(page).click();
+}
 const notice = (page: Page) => page.getByRole("status").filter({ has: page.getByRole("button", { name: "Close" }) });
 
 /** Pays on the replaced page of the card, which only leads back. */
@@ -104,7 +111,7 @@ test("whoever runs out of tokens pays and continues with the same text, voice an
   await expect(plans(page).filter({ hasText: "Best value" })).toContainText("Studio");
   await choose(page, "Pay as You Go");
   await expect(paywall(page)).toContainText("Tokens do not expire");
-  await buy(page).click();
+  await agreeAndBuy(page);
   await comeBack(page);
 
   await expect(notice(page)).toContainText("Checking the payment");
@@ -116,7 +123,7 @@ test("whoever runs out of tokens pays and continues with the same text, voice an
   await expect.poll(nameOfChosen).toBe(voiceName);
   await expect(page.getByLabel("Speak in")).toHaveValue("de");
   await expect(page.getByRole("button", { name: "Generate speech" })).toBeEnabled();
-  expect(orders).toEqual([{ packageId: "payg", returnPath: "/app?project=book", locale: "en" }]);
+  expect(orders).toEqual([{ packageId: "payg", returnPath: "/app?project=book", locale: "en", termsVersion: LEGAL_VERSION }]);
 });
 
 test("a package chosen before the scripts have loaded is not forgotten", async ({ page }) => {
@@ -129,18 +136,18 @@ test("a package chosen before the scripts have loaded is not forgotten", async (
   });
   await page.goto("/pricing", { waitUntil: "commit" });
   await choose(page, "Pay as You Go");
-  await buy(page).click();
+  await agreeAndBuy(page);
   release();
   await page.getByRole("dialog", { name: "Sign in to buy tokens" }).getByRole("button", { name: "Google" }).click();
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
-  expect(orders).toEqual([{ packageId: "payg", returnPath: "/app", locale: "en" }]);
+  expect(orders).toEqual([{ packageId: "payg", returnPath: "/app", locale: "en", termsVersion: LEGAL_VERSION }]);
 });
 
 test("a visitor signs in inside the window and gets to the card without choosing again", async ({ page }) => {
   const orders = await replacePayments(page);
   await page.goto("/ru/pricing");
   await choose(page, "Старт");
-  await buy(page).click();
+  await agreeAndBuy(page);
   const signIn = page.getByRole("dialog", { name: "Войдите, чтобы купить токены" });
   await expect(signIn).toBeVisible();
   expect(orders).toEqual([]);
@@ -151,7 +158,7 @@ test("a visitor signs in inside the window and gets to the card without choosing
   await expect(notice(page).or(page.getByText("Готово, токены на вашем счёте."))).toBeVisible();
   await expect(page.getByText("Готово, токены на вашем счёте.")).toBeVisible();
   await expect(page).toHaveURL(/\/ru\/app$/);
-  expect(orders).toEqual([{ packageId: "start-year", currency: "RUB", returnPath: "/ru/app", locale: "ru" }]);
+  expect(orders).toEqual([{ packageId: "start-year", currency: "RUB", returnPath: "/ru/app", locale: "ru", termsVersion: LEGAL_VERSION }]);
 });
 
 test("the home page gives the text back", async ({ page }) => {
@@ -159,7 +166,7 @@ test("the home page gives the text back", async ({ page }) => {
   await page.goto("/");
   await type(page);
   await page.getByRole("button", { name: "10 left" }).click();
-  await buy(page).click();
+  await agreeAndBuy(page);
   await comeBack(page);
   await expect(notice(page)).toContainText("700,000 tokens");
   await expect(page).toHaveURL(/\/$/);
@@ -174,7 +181,7 @@ test("the home page gives the text back", async ({ page }) => {
 test("an account without an email address is asked for one", async ({ page }) => {
   const orders = await replacePayments(page, { account: { isGuest: false, email: null, displayName: "Maria", balance: 10 } });
   await page.goto("/pricing");
-  await buy(page).click();
+  await agreeAndBuy(page);
   const email = paywall(page).getByLabel("Email for the receipt");
   await email.fill("maria@example");
   await paywall(page).getByRole("button", { name: "Subscribe" }).click();
@@ -192,7 +199,7 @@ test("an account without an email address is asked for one", async ({ page }) =>
   answer();
   await paywall(page).getByRole("button", { name: "Subscribe" }).click();
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
-  expect(orders.at(-1)).toEqual({ packageId: "studio-year", returnPath: "/app", locale: "en", email: "maria@example.com" });
+  expect(orders.at(-1)).toEqual({ packageId: "studio-year", returnPath: "/app", locale: "en", termsVersion: LEGAL_VERSION, email: "maria@example.com" });
 });
 
 const currencies = (page: Page) => page.locator("summary").filter({ hasText: /^(USD|EUR|RUB)$/ });
@@ -217,9 +224,9 @@ test("prices are shown and paid in the chosen currency", async ({ page }) => {
   await expect(currencies(page)).toBeFocused();
   expect(orders).toEqual([]);
 
-  await buy(page).click();
+  await agreeAndBuy(page);
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
-  expect(orders).toEqual([{ packageId: "studio-year", currency: "EUR", returnPath: "/app", locale: "en" }]);
+  expect(orders).toEqual([{ packageId: "studio-year", currency: "EUR", returnPath: "/app", locale: "en", termsVersion: LEGAL_VERSION }]);
 });
 
 for (const [path, country, prices] of [
@@ -284,13 +291,13 @@ test("the window suggests a currency and keeps another one that was chosen", asy
   await expect(currencies(page)).toHaveText("EUR");
   await currencies(page).click();
   await page.locator("[data-closes]").filter({ hasText: "USD" }).click();
-  await buy(page).click();
+  await agreeAndBuy(page);
   await cancel(page);
   await expect(currencies(page)).toHaveText("USD");
   await currencies(page).click();
   await page.locator("[data-closes]").filter({ hasText: "EUR" }).click();
   answer();
-  await buy(page).click();
+  await agreeAndBuy(page);
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
   expect(orders.at(-1)).toMatchObject({ packageId: "studio-year", currency: "EUR" });
 });
@@ -321,11 +328,11 @@ test("the window keeps the currency after cancelling, and Escape closes only the
   await expect(paywall(page)).toBeVisible();
   await currencies(page).click();
   await page.locator("[data-closes]").filter({ hasText: "RUB" }).click();
-  await buy(page).click();
+  await agreeAndBuy(page);
   await cancel(page);
   await expect(currencies(page)).toHaveText("RUB");
   answer();
-  await buy(page).click();
+  await agreeAndBuy(page);
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
   expect(orders.at(-1)).toMatchObject({ packageId: "studio-year", currency: "RUB" });
 });
@@ -354,11 +361,28 @@ test("the account menu opens the prices and orders nothing", async ({ page }) =>
   expect(orders).toEqual([]);
 });
 
+test("nothing is ordered without the agreement to the terms", async ({ page }) => {
+  const orders = await replacePayments(page, { account: person });
+  for (const path of ["/pricing", "/ru/pricing"]) {
+    await page.goto(path);
+    await expect(agreement(page)).not.toBeChecked();
+    await buy(page).click();
+    await expect(agreement(page)).toBeFocused();
+    await expect(preparing(page)).toHaveCount(0);
+    // The browser says it in the language of the page, not in its own.
+    const message = await agreement(page).evaluate((box: HTMLInputElement) => box.validationMessage);
+    expect(/[а-я]/i.test(message)).toBe(path.startsWith("/ru"));
+  }
+  expect(orders).toHaveLength(0);
+  await agreeAndBuy(page);
+  await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
+});
+
 test("the pricing page leads to the card without showing the prices again", async ({ page }) => {
   await replacePayments(page, { account: person });
   const answer = await holdAnswer(page, "**/api/billing/orders");
   await page.goto("/pricing");
-  await buy(page).click();
+  await agreeAndBuy(page);
   await expect(preparing(page)).toBeVisible();
   await expect(paywall(page)).toHaveCount(0);
 
@@ -366,7 +390,7 @@ test("the pricing page leads to the card without showing the prices again", asyn
   await expect(page.getByRole("dialog")).toHaveCount(0);
   await expect(buy(page)).toBeFocused();
   answer();
-  await buy(page).click();
+  await agreeAndBuy(page);
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
 });
 
@@ -379,7 +403,7 @@ test("a click on Buy opens a window at once, and cancelling leads back to the pr
   await choose(page, "Start");
   await paywall(page).getByLabel("Promo code").fill("MINUS20");
   const place = await paywall(page).boundingBox();
-  await buy(page).click();
+  await agreeAndBuy(page);
   await expect(preparing(page)).not.toContainText("$");
   await expect(preparing(page)).toContainText("This usually takes a few seconds.");
   await expect(preparing(page)).toBeInViewport({ ratio: 1 });
@@ -389,6 +413,7 @@ test("a click on Buy opens a window at once, and cancelling leads back to the pr
   await expect(preparing(page)).toHaveCount(0);
   await expect(buy(page)).toBeFocused();
   await expect(buy(page)).toHaveText("Subscribe");
+  await expect(agreement(page)).toBeChecked();
   await expect(paywall(page).getByLabel("Promo code")).toHaveValue("MINUS20");
   expect(await paywall(page).boundingBox()).toEqual(place);
 
@@ -401,7 +426,7 @@ test("a click on Buy opens a window at once, and cancelling leads back to the pr
   await expect(page).toHaveURL(/\/$/);
 
   await choose(page, "Studio");
-  await buy(page).click();
+  await agreeAndBuy(page);
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
   expect(orders.map(({ packageId }) => packageId)).toEqual(["start-year", "studio-year"]);
 });
@@ -413,7 +438,7 @@ test("the payment page does not open any more when the person cancels at the las
   await type(page);
   await page.getByRole("button", { name: "10 left" }).click();
   const isLeaving = page.waitForRequest("https://pay.test/card");
-  await buy(page).click();
+  await agreeAndBuy(page);
   await isLeaving;
   // Playwright looks at the page only after the next one has opened, but keys work.
   await page.keyboard.press("Escape");
@@ -433,7 +458,7 @@ test("a double click on Buy does not cancel the payment", async ({ page }) => {
   const answer = await holdAnswer(page, "**/api/billing/orders");
   await page.goto("/");
   await page.getByRole("button", { name: "10 left" }).click();
-  await buy(page).click();
+  await agreeAndBuy(page);
   const button = (await preparing(page).getByRole("button", { name: "Cancel" }).boundingBox())!;
   await cancel(page);
   // Now the button to buy is where the button to cancel is going to appear.
@@ -456,6 +481,7 @@ test("holding Enter orders once and does not cancel the payment", async ({ page 
   });
   await page.goto("/");
   await page.getByRole("button", { name: "10 left" }).click();
+  await agreement(page).check();
   for (const start of [buy(page), paywall(page).getByLabel("Promo code")]) {
     sent = 0;
     await start.focus();
@@ -469,22 +495,22 @@ test("holding Enter orders once and does not cancel the payment", async ({ page 
     // Not only closed, but gone: the next press must not come before the page knows about it.
     await expect(page.locator("dialog")).toHaveCount(1);
   }
-  await buy(page).click();
+  await agreeAndBuy(page);
   answer();
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
-  expect(orders.at(-1)).toEqual({ packageId: "studio-year", returnPath: "/", locale: "en" });
+  expect(orders.at(-1)).toEqual({ packageId: "studio-year", returnPath: "/", locale: "en", termsVersion: LEGAL_VERSION });
 });
 
 test("an order that has failed can be repeated without choosing again", async ({ page }) => {
   const orders = await replacePayments(page, { account: person });
   await page.route("**/api/billing/orders", (route) => route.fulfill({ status: 503, json: { code: "service_unavailable" } }), { times: 1 });
   await page.goto("/pricing");
-  await buy(page).click();
+  await agreeAndBuy(page);
   await expect(paywall(page).getByRole("alert")).toBeVisible();
   await expect(paywall(page)).not.toContainText("$");
   await paywall(page).getByRole("button", { name: "Subscribe" }).click();
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
-  expect(orders).toEqual([{ packageId: "studio-year", returnPath: "/app", locale: "en" }]);
+  expect(orders).toEqual([{ packageId: "studio-year", returnPath: "/app", locale: "en", termsVersion: LEGAL_VERSION }]);
 });
 
 test("an email address the payment system refuses can be replaced", async ({ page }) => {
@@ -493,21 +519,21 @@ test("an email address the payment system refuses can be replaced", async ({ pag
     route.request().postDataJSON().email ? route.fallback() : route.fulfill({ status: 400, json: { code: "email_refused" } }),
   );
   await page.goto("/pricing");
-  await buy(page).click();
+  await agreeAndBuy(page);
   await expect(paywall(page).getByRole("alert")).toHaveText("This email address cannot be used for the payment. Enter another one.");
   const email = paywall(page).getByLabel("Email for the receipt");
   await expect(email).toHaveValue("maria@example.com");
   await email.fill("other@example.com");
   await paywall(page).getByRole("button", { name: "Subscribe" }).click();
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
-  expect(orders).toEqual([{ packageId: "studio-year", returnPath: "/app", locale: "en", email: "other@example.com" }]);
+  expect(orders).toEqual([{ packageId: "studio-year", returnPath: "/app", locale: "en", termsVersion: LEGAL_VERSION, email: "other@example.com" }]);
 });
 
 for (const outcome of ["refused", "canceled"] as const) {
   test(`a ${outcome} payment is reported and can be repeated`, async ({ page }) => {
     await replacePayments(page, { account: person, outcome });
     await page.goto("/pricing");
-    await buy(page).click();
+    await agreeAndBuy(page);
     await comeBack(page);
     await expect(notice(page)).toContainText("The payment was not completed.");
     await expect(page).toHaveURL(/\/app$/);
@@ -551,9 +577,9 @@ test("a year is cheaper, and the button says only what it does", async ({ page }
   await expect(buy(page)).toHaveText("Buy");
   await choose(page, "Start");
   await expect(buy(page)).toHaveText("Subscribe");
-  await buy(page).click();
+  await agreeAndBuy(page);
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
-  expect(orders).toEqual([{ packageId: "start-month", returnPath: "/app", locale: "en" }]);
+  expect(orders).toEqual([{ packageId: "start-month", returnPath: "/app", locale: "en", termsVersion: LEGAL_VERSION }]);
 });
 
 test("a promo code is sent with the order and can be corrected", async ({ page }) => {
@@ -572,13 +598,13 @@ test("a promo code is sent with the order and can be corrected", async ({ page }
   await expect(buy(page)).toBeDisabled();
 
   await choose(page, "Studio");
-  await buy(page).click();
+  await agreeAndBuy(page);
   await expect(paywall(page).getByRole("alert")).toContainText("This promo code does not exist");
   await expect(promo).toHaveValue("OLD");
   await promo.fill("MINUS20");
-  await buy(page).click();
+  await agreeAndBuy(page);
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
-  expect(orders).toEqual([{ packageId: "studio-year", promoCode: "MINUS20", returnPath: "/", locale: "en" }]);
+  expect(orders).toEqual([{ packageId: "studio-year", promoCode: "MINUS20", returnPath: "/", locale: "en", termsVersion: LEGAL_VERSION }]);
 });
 
 test("a subscription is shown in the account and can be canceled", async ({ page }) => {

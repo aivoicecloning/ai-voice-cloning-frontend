@@ -1,42 +1,223 @@
 {
-  "privacy": {
-    "metaTitle": "Patakaran sa privacy",
-    "metaDescription": "Anong data ang itinatago ng serbisyo ng voice cloning, sino ang nagpoproseso nito, gaano ito katagal itinatago, at paano ito burahin.",
-    "title": "Patakaran sa privacy",
-    "sections": [
-      { "title": "Ano ang itinatago namin", "text": "Mga sample ng boses at pangalan ng mga ito, mga tekstong inilagay mo, mga natapos na recording, balanse, at mga pagbili ng token. Kung mag-sign in ka gamit ang Google, natatanggap din namin ang pangalan, email address, at identifier ng account mo. Kung mag-sign in ka gamit ang Telegram, ipinapadala sa amin ng Telegram ang pangalan, identifier ng account, username, at larawan sa profile mo. Sa mga datos na ito, pangalan at identifier ng account lamang ang itinatago namin. Kung susulat ka sa support, itinatabi namin ang mensahe, email address mo at mga naka-attach na larawan." },
-      { "title": "Para saan", "text": "Para gawin ang mga recording na hinihiling mo at ipakita sa iyo ang mga ito. Hindi kami nagbebenta ng data, hindi nagpapakita ng patalastas batay dito, at hindi nagsasanay ng mga model sa boses mo." },
-      { "title": "Ang boses bilang biometric data", "text": "Sa ilang bansa, itinuturing na biometric data ang sample ng boses. Pinoproseso lang namin ito nang may pahintulot mo, na ibinibigay kapag nagdaragdag ng boses, at para lang gumawa ng pagsasalita. Puwede mong bawiin ang pahintulot sa pamamagitan ng pagbura ng boses." },
-      { "title": "Mga partner na serbisyo", "text": "Kung papayagan mo ito sa hiwalay na checkbox, ipinapadala ang sample ng boses at ang teksto sa serbisyo ng pagsasalita ng third party na mas mabilis gumawa ng recording. Kung wala ang pahintulot na ito, hindi ipinapadala ang mga ito, at ginagawa ang mga recording sa mga server na kontrolado namin, na maaaring inuupahan ang ilan. Payment provider ang nag-aasikaso ng mga bayad, at hindi namin nakikita ang numero ng card." },
-      { "title": "Gaano katagal itinatago ang data", "text": "Itinatago ang data ng account hanggang burahin mo ito. Binubura pagkatapos ng 30 araw ang mga boses na na-save nang hindi naka-sign in." },
-      { "title": "Estadistika", "text": "Kami mismo ang bumibilang ng mga pagbisita at paggamit ng mga tool, nang walang third-party counter. Para dito ginagamit ang random identifier sa iyong browser, address ng page, pangalan ng site na pinanggalingan mo, IP address mo, at bansa mo. Kapag naka-sign in ka, ikinaugnay ang statistics na ito sa account at email address mo. Kung hinihingi ng batas, bibilangin lamang namin pagkatapos mong sumang-ayon. Maaari mong baguhin ang iyong pinili sa “Mga setting ng cookie” sa ibaba ng page." },
-      { "title": "Cookies", "text": "Isang cookie ang nagpapanatiling naka-sign in ka, at hindi gagana ang site kung wala ito. Walang cookies para sa patalastas." },
-      { "title": "Mga karapatan mo", "text": "Puwede mong pakinggan at i-download ang data mo, burahin ang anumang boses o recording, at burahin ang buong account sa mga setting ng account. Agad na binubura ang mga file." }
-    ]
+  "legal": {
+    "updated": "Huling na-update: {date}"
   },
   "terms": {
     "metaTitle": "Mga tuntunin ng paggamit",
-    "metaDescription": "Mga patakaran ng serbisyo ng voice cloning: kaninong boses ang puwedeng i-clone, ano ang bawal, mga karapatan sa recording, token, at refund.",
+    "metaDescription": "Mga patakaran ng serbisyo sa pag-clone ng boses: karapatan sa boses, pagsasabing AI ito, bayad, pag-block, pananagutan, at alitan.",
     "title": "Mga tuntunin ng paggamit",
     "sections": [
-      { "title": "Sino ang puwedeng gumamit ng serbisyo", "text": "Mga nasa hustong gulang na 18 taon pataas. Sa paggamit ng serbisyo, tinatanggap mo ang mga tuntuning ito." },
-      { "title": "Kaninong boses ang puwedeng i-clone", "text": "Ang sarili mong boses, o boses ng taong nagbigay ng malinaw na pahintulot. Pananagutan mong magkaroon ng pahintulot na iyon at dapat mo itong mapatunayan." },
-      { "title": "Ano ang bawal", "text": "Panlilinlang ng mga tao o pagpapanggap na ibang tao, panloloko, panliligalig, pekeng pahayag sa ngalan ng mga totoong tao, paglusot sa pagkilala ng boses, at anumang ipinagbabawal ng batas. Binubura namin ang ganoong mga recording, isinasara ang mga account, at sinasagot ang mga legal na kahilingan ng awtoridad." },
-      { "title": "Mga karapatan sa mga recording", "text": "Sa iyo ang mga recording hanggang sa pinapayagan ng batas, at puwede mong gamitin sa komersiyo. Pananagutan mo ang teksto at ang pagsasabi sa mga nakikinig na sintetiko ang boses kung saan ito hinihingi." },
-      { "title": "Mga token at bayad", "text": "Ginagamit ang mga token sa mga character ng teksto mo. Kung mabigo ang recording, kusang ibinabalik ang mga ito. Puwedeng i-refund ang hindi nagamit na package sa loob ng 14 na araw pagkabili. Kusang nagre-renew ang subscription hanggang kanselahin mo ito. Hindi naililipat sa susunod na buwan ang mga hindi nagamit na token nito." },
-      { "title": "Kalidad", "text": "Awtomatiko ang paggawa ng pagsasalita at pagsasalin at maaaring may mga mali. Suriin ang recording bago ito ilabas. Ibinibigay ang serbisyo sa kasalukuyan nitong anyo, nang walang garantiya ng tuloy-tuloy na paggana." },
-      { "title": "Mga pagbabago", "text": "Maaari naming baguhin ang mga tuntuning ito at ilalathala namin ang bagong bersiyon sa page na ito." }
+      {
+        "title": "Ang kasunduan",
+        "text": "Ang mga tuntuning ito ay kasunduan sa pagitan mo at ng {seller}, {address} (“kami”), na nagpapatakbo ng site na ito at ng browser extension na AI Voice Cloning. Sa paggamit ng serbisyo, pagdagdag ng boses, o pagbabayad, tinatanggap mo ang mga tuntuning ito kasama ang patakaran sa katanggap-tanggap na paggamit, patakaran sa refund, at patakaran sa privacy. Kung hindi ka sumasang-ayon, huwag gamitin ang serbisyo."
+      },
+      {
+        "title": "Sino ang puwedeng gumamit ng serbisyo",
+        "text": "Mga nasa hustong gulang na 18 taon pataas na may legal na kakayahang pumasok sa kasunduan."
+      },
+      {
+        "title": "Karapatan mo sa isang boses",
+        "text": "Ang puwede mo lang i-clone ay ang sarili mong boses o ang boses ng taong nagbigay sa iyo ng tahasang pahintulot. Tuwing magdaragdag ka ng boses, ginagarantiya mong nasa iyo ang pahintulot na ito at ang karapatang gamitin ang mismong recording. Itago ang patunay ng pahintulot at ipakita sa amin kung hihilingin namin. Kung bawiin ng tao ang pahintulot, burahin ang boses."
+      },
+      {
+        "title": "Katanggap-tanggap na paggamit",
+        "text": "Bahagi ng mga tuntuning ito ang patakaran sa katanggap-tanggap na paggamit. Kasama sa mga ipinagbabawal nito ang pag-clone ng mga sikat na tao, politiko, o sinuman nang walang pahintulot nila, panlilinlang ng mga tao, at pag-iwas sa mga pagsusuri ng boses at filter."
+      },
+      {
+        "title": "Pagsasabing AI ang boses",
+        "text": "Artificial intelligence ang gumagawa ng mga recording. Kung maglalathala o magpapadala ka ng recording na puwedeng mapagkamalang salita ng totoong tao, dapat mong linawin na gawa ito ng AI, gaya ng hinihingi ng Artikulo 50 ng AI Act ng EU at ng mga katulad na batas. Kung may watermark, C2PA content credentials, o iba pang tanda na galing sa AI ang recording, hindi mo ito puwedeng alisin, itago, o sirain."
+      },
+      {
+        "title": "Mga karapatan sa mga recording",
+        "text": "Sa iyo ang mga recording hangga’t pinahihintulutan ng batas, at puwede mong gamitin ang mga ito sa komersyo. Ikaw ang responsable sa teksto, sa boses, at sa kung paano mo ginagamit ang resulta."
+      },
+      {
+        "title": "Mga token at bayad",
+        "text": "Nagagamit ang mga token sa mga karakter ng teksto mo. Kung pumalya ang recording, kusang bumabalik ang mga ito. Kusang nare-renew ang subscription hanggang kanselahin mo, at hindi naililipat sa susunod na buwan ang mga hindi nagamit na token nito. Nasa patakaran sa refund kung kailan puwedeng ibalik ang pera."
+      },
+      {
+        "title": "Pag-block nang walang refund",
+        "text": "Kung may makatwirang dahilan kaming maniwala na nilabag mo ang mga tuntuning ito o ang patakaran sa katanggap-tanggap na paggamit, o kung hinihingi ng batas, puwede naming agad at walang babalang i-block ang account mo at burahin ang mga boses at recording. Sa ganitong kaso, walang refund para sa mga hindi nagamit na token at sa natitirang panahong nabayaran, maliban kung iba ang itinatakda ng batas na hindi maaaring isantabi. Kung sa tingin mo ay mali ito, sumulat sa {supportEmail} at susuriin naming muli ang desisyon."
+      },
+      {
+        "title": "Pagbabayad-danyos sa mga paghahabol",
+        "text": "Kung may maghabol sa amin dahil sa mga sample ng boses, teksto, o recording mo, o dahil nilabag mo ang mga tuntuning ito, babayaran mo ang pagkalugi namin, kasama ang makatwirang gastos sa abogado. Ang mga consumer ay may pananagutan lang sa sarili nilang pagkakamali at hanggang sa pinahihintulutan lang ng batas ng bansa nila."
+      },
+      {
+        "title": "Kalidad",
+        "text": "Awtomatiko ang paggawa ng pagsasalita at pagsasalin at puwedeng magkamali. Suriin ang mga recording bago ilathala. Ibinibigay ang serbisyo ayon sa kasalukuyang kalagayan nito, nang walang garantiyang hindi ito maaantala o magkakaroon ng partikular na pagkakahawig sa orihinal na boses."
+      },
+      {
+        "title": "Hangganan ng pananagutan namin",
+        "text": "Hangga’t pinahihintulutan ng batas, wala kaming pananagutan sa hindi direktang pinsala, nawalang kita, o nawalang data, o sa kung paano mo o ng iba ginagamit ang mga recording. Ang kabuuang pananagutan namin ay hanggang sa halagang ibinayad mo sa amin sa 12 buwan bago ang pangyayari. Walang anuman sa mga tuntuning ito ang naglilimita sa pananagutan para sa sinadyang gawa, matinding kapabayaan, pagkamatay, o pinsala sa katawan, o sa mga karapatan ng consumer na hindi puwedeng limitahan ng kasunduan."
+      },
+      {
+        "title": "Batas at mga alitan",
+        "text": "Saklaw ang mga tuntuning ito ng sumusunod na batas: {law}. Pinoprotektahan din ang mga consumer ng mga sapilitang patakaran ng bansang tinitirhan nila, at puwede silang dumulog sa mga hukuman doon. Sumulat muna sa amin: karamihan ng mga usapin ay naaayos nang walang alitan."
+      },
+      {
+        "title": "Mga pagbabago at wika",
+        "text": "Puwede naming baguhin ang mga tuntuning ito, at ilalathala namin ang bagong bersyon at ang petsa nito sa pahinang ito. Sa mga bayad na nagawa na, ang nalalapat ay ang bersyong may bisa noong nagbayad ka. Isinalin ang mga tuntunin para sa kaginhawahan. Kung naiiba ang salin sa bersyong Ingles, ang bersyong Ingles ang masusunod, maliban kung iba ang itinatakda ng batas ng bansa mo."
+      },
+      {
+        "title": "Pakikipag-ugnayan",
+        "text": "Mga tanong tungkol sa serbisyo: {supportEmail}. Mga ulat ng pang-aabuso at hiling na alisin ang boses: {abuseEmail}."
+      }
+    ]
+  },
+  "acceptableUse": {
+    "metaTitle": "Patakaran sa katanggap-tanggap na paggamit",
+    "metaDescription": "Kaninong boses ang hindi puwedeng i-clone, saan hindi puwedeng gamitin ang mga recording, at paano mag-ulat ng pang-aabuso.",
+    "title": "Patakaran sa katanggap-tanggap na paggamit",
+    "sections": [
+      {
+        "title": "Pahintulot muna",
+        "text": "I-clone lang ang sarili mong boses o ang boses ng taong tahasang pumayag at nakakaalam kung saan ito gagamitin. Hindi pahintulot ang recording na nakita sa internet, talumpati sa publiko, pagkakaibigan, o pagiging magkamag-anak."
+      },
+      {
+        "title": "Mga boses na hindi puwedeng i-clone nang walang pahintulot",
+        "text": "Para ito sa lahat, lalo na sa:",
+        "items": [
+          "mga sikat na tao, artista, mang-aawit, blogger, at iba pang kilalang personalidad",
+          "mga politiko, kandidato, at opisyal ng gobyerno",
+          "mga pribadong tao, kasama ang mga kamag-anak, katrabaho, at yumao na",
+          "mga bata, na hindi kailanman puwedeng i-clone ang boses"
+        ]
+      },
+      {
+        "title": "Saan hindi puwedeng gamitin ang mga recording",
+        "text": "Ipinagbabawal gamitin ang serbisyo para sa:",
+        "items": [
+          "panloloko, pangingikil, pekeng tawag, at paghingi ng pera",
+          "pagpapanggap na ibang tao o pagbibigay ng pahayag sa ngalan niya",
+          "maling impormasyong pampolitika at pakikialam sa halalan",
+          "sekswal na nilalaman, panliligalig, pananakot, at pag-uudyok ng poot",
+          "paglusot sa pagkilala ng boses sa mga bangko at ibang serbisyo",
+          "anumang iba pang labag sa batas o sa karapatan ng iba"
+        ]
+      },
+      {
+        "title": "Pag-iwas sa mga proteksiyon",
+        "text": "Hindi mo puwedeng linlangin o iwasan ang pagsusuri ng boses (Voice Captcha), mga filter ng nilalaman, limitasyon, o pag-block, halimbawa sa pagpapatugtog ng boses ng iba o sintetikong boses, pagbabago ng mga file, o pagbubukas ng mga bagong account. Saklaw nito ang bawat proteksiyong ginagamit namin ngayon o ipapatupad sa hinaharap."
+      },
+      {
+        "title": "Pagsasabing galing sa AI",
+        "text": "Sabihin sa mga nakikinig na sintetiko ang boses saanman nila ito puwedeng mapagkamalang totoo. Hinihingi ito ng Artikulo 50 ng AI Act ng EU at ng mga batas ng ibang bansa. Huwag alisin o sirain ang mga watermark, C2PA content credentials, o iba pang tanda na galing sa AI ang recording."
+      },
+      {
+        "title": "Ang mangyayari kapag may paglabag",
+        "text": "Puwede naming burahin ang boses at mga recording, i-block agad ang account nang hindi ibinabalik ang balanse nito, itago ang ebidensiya, at ibigay ito sa mga awtoridad kapag hinihingi o pinahihintulutan ng batas."
+      },
+      {
+        "title": "Mag-ulat ng pang-aabuso o humiling ng pag-alis",
+        "text": "Kung na-clone ang boses mo nang wala kang pahintulot o may recording na lumalabag sa mga patakarang ito, sumulat sa {abuseEmail}. Hindi kailangan ng account. Sabihin sa amin kung kaninong boses ito, saan mo nakita ang recording, at paano ka makokontak. Puwede naming i-block ang boses habang sinusuri ang ulat."
+      }
     ]
   },
   "refund": {
     "metaTitle": "Patakaran sa refund",
-    "metaDescription": "Kailan mo mababawi ang pera mo, paano kanselahin ang subscription at paano humingi ng refund.",
+    "metaDescription": "Kailan ibinabalik ang pera para sa mga token at subscription, kailan hindi, at paano gumagana ang karapatang umatras sa EU at UK.",
     "title": "Patakaran sa refund",
     "sections": [
-      { "title": "Kailan kami nagbabalik ng pera", "text": "Sa loob ng 14 na araw pagkabayad, kung hindi pa nagamit ang mga token nito. Para ito sa mga subscription at isang beses na package. Nananatili ang mga karapatang ibinibigay sa iyo ng batas." },
-      { "title": "Kung mabigo ang recording", "text": "Kusang bumabalik sa account mo ang mga token nito, hindi mo kailangang sumulat sa amin." },
-      { "title": "Paano kanselahin ang subscription", "text": "Piliin ang “Pamahalaan ang subscription” sa menu ng account, tapos “Kanselahin ang subscription”. Wala nang sisingilin, at gagana ang subscription hanggang matapos ang bayad na panahon." },
-      { "title": "Paano humingi ng refund", "text": "Sumulat sa support mula sa account mo at ibigay ang petsa ng bayad at ang email na ginamit dito. Pagka-refund, inaalis ang mga token ng bayad na iyon at nagtatapos ang na-refund na subscription." }
+      {
+        "title": "Kailan kami nagbabalik ng pera",
+        "text": "Sa loob ng 14 na araw pagkabayad, kung wala pang nagamit ni isa sa mga token nito. Para ito sa mga subscription at isang beses na package."
+      },
+      {
+        "title": "Walang refund para sa mga nagamit na token",
+        "text": "Bawat paggawa ng recording ay gumagamit ng bayad na oras ng GPU na hindi na mababawi. Kaya walang refund para sa mga nagamit na token, karakter, at minuto, kahit binura mo ang recording o hindi mo ito ginamit."
+      },
+      {
+        "title": "Karapatang umatras sa EU at UK",
+        "text": "Karaniwang may 14 na araw ang mga consumer sa European Union, European Economic Area, at United Kingdom para umatras sa kasunduang ginawa online nang walang ibinibigay na dahilan. Bago magbayad, may lalagyan ka ng tsek na checkbox: hinihiling mong ibigay namin agad ang digital na nilalaman, at kinikilala mong mawawala ang karapatang umatras sa sandaling magsimula ang paggamit nito, ibig sabihin, kapag sinimulan mo ang unang paggawa gamit ang mga biniling token. Hanggang sa sandaling iyon, puwede kang umatras at mabawi ang buong ibinayad mo."
+      },
+      {
+        "title": "Mga subscription",
+        "text": "Puwede mong kanselahin ang subscription kahit kailan: piliin ang “Pamahalaan ang subscription” sa menu ng account, tapos “Kanselahin ang subscription”. Wala nang sisingilin, at gagana ang subscription hanggang matapos ang bayad na panahon. Ibinabalik ang bayad sa panahong kasisimula pa lang sa loob ng 14 na araw kung wala pang nagamit ni isa sa mga token nito. Kung may nagamit na, walang refund para sa natitirang panahon. Hindi naililipat sa susunod na buwan ang mga hindi nagamit na token at hindi napapalitan ng pera."
+      },
+      {
+        "title": "Mga hindi dahilan para sa refund",
+        "text": "Nakadepende ang resulta sa sample na ibibigay mo. Hindi dahilan para sa refund ang ingay ng mikropono, alingawngaw, mahinang recording, pagkakahawig, intonasyon, o puntong hindi mo nagustuhan, o pagbabago ng plano pagkatapos magamit ang mga token. Puwede mong subukan ang serbisyo gamit ang mga libreng token bago magbayad."
+      },
+      {
+        "title": "Kung pumalya ang serbisyo",
+        "text": "Kung hindi nagawa ang recording dahil sa aberya sa panig namin, kusang bumabalik sa account mo ang mga token nito. Kung sira ang natapos na recording dahil sa pagkakamali namin, sumulat sa amin at ibabalik namin ang mga token nito. Token ang ibinabayad namin sa mga aberya, hindi pera, maliban kung binibigyan ka ng batas ng karapatan sa higit pa."
+      },
+      {
+        "title": "Mga na-block na account",
+        "text": "Kung na-block ang account dahil sa paglabag sa mga tuntunin o sa patakaran sa katanggap-tanggap na paggamit, hindi ibinabalik ang balanse nito, maliban kung iba ang itinatakda ng batas na hindi maaaring isantabi."
+      },
+      {
+        "title": "Paano humiling ng refund",
+        "text": "Sumulat sa support mula sa account mo o sa {supportEmail}, at ilagay ang petsa ng bayad at ang email address na ginamit dito. Pagkatapos ng refund, inaalis ang mga token ng bayad na iyon at natatapos ang subscription na na-refund."
+      },
+      {
+        "title": "Mga pinagtatalunang bayad",
+        "text": "Sumulat sa amin bago mo kuwestiyunin ang bayad sa bangko mo: mas mabilis ito kadalasan. Kung may mabuksang dispute, ibinibigay namin sa bangko ang detalye ng order, ang oras ng pagsang-ayon mo, at ang talaan ng paggamit ng mga token, at puwede naming suspendihin ang account hanggang maayos ito."
+      },
+      {
+        "title": "Mga karapatan mo ayon sa batas",
+        "text": "Hindi nililimitahan ng patakarang ito ang mga karapatang ibinibigay ng batas sa mga consumer, kasama ang mga nalalapat kapag hindi gumagana ang digital na serbisyo ayon sa napagkasunduan."
+      }
+    ]
+  },
+  "privacy": {
+    "metaTitle": "Patakaran sa privacy",
+    "metaDescription": "Anong data ang iniimbak ng serbisyo, paano nito tinatrato ang boses bilang biometric data, gaano ito katagal itinatago, at paano ito burahin.",
+    "title": "Patakaran sa privacy",
+    "sections": [
+      {
+        "title": "Sino ang responsable sa data",
+        "text": "{seller}, {address}. Para sa mga tanong tungkol sa data mo, sumulat sa {supportEmail}."
+      },
+      {
+        "title": "Ano ang itinatago namin",
+        "text": "Mga sample ng boses at pangalan ng mga ito, mga tekstong inilagay mo, mga natapos na recording, balanse at mga pagbili ng token, at ang oras at nilalaman ng mga pahintulot mo. Kung mag-sign in ka gamit ang Google, natatanggap din namin ang pangalan, email address, at identifier ng account mo. Kung mag-sign in ka gamit ang Telegram, ipinapadala nito sa amin ang pangalan, identifier ng account, username, at larawan sa profile mo. Sa mga ito, pangalan at identifier ng account lang ang iniimbak namin. Kung susulat ka sa support, iniimbak namin ang mensahe, email address, at mga nakalakip na larawan. Kung sasabihin mo kung bakit mo inalis ang browser extension, iniimbak namin ang sagot at ang wika nito nang hindi iniuugnay sa iyo."
+      },
+      {
+        "title": "Para saan at ano ang legal na batayan",
+        "text": "Para gawin ang mga recording na hinihiling mo, patakbuhin ang account mo, at tumanggap ng bayad: kailangan ito para matupad ang kasunduan. Para iproseso ang boses at, kung saan hinihingi ng batas, bilangin ang mga pagbisita: sa pahintulot mo lang. Para protektahan ang serbisyo at ang ibang tao laban sa panloloko at pang-aabuso: ito ang lehitimong interes namin. Para magtago ng mga talaan ng bayad: hinihingi ito ng batas. Hindi kami nagbebenta ng data at hindi nagpapakita ng advertising na batay rito."
+      },
+      {
+        "title": "Ang boses bilang biometric data",
+        "text": "Ang sample ng boses at ang digital na profile ng boses (embedding) na kinuwenta mula rito ay puwedeng ituring na biometric data ayon sa GDPR at sa mga batas ng mga estado ng US gaya ng Illinois, Texas, at Washington. Pinoproseso lang namin ang mga ito nang may tahasang pahintulot, na ibinibigay mo sa checkbox bago magdagdag ng boses. Kung boses ito ng ibang tao, pinatutunayan mong pumayag siya. Puwede mong bawiin ang pahintulot kahit kailan sa pamamagitan ng pagbura sa boses. Hindi namin ibinebenta, pinauupahan, o ikinakalakal ang biometric data."
+      },
+      {
+        "title": "Saan ginagamit ang boses",
+        "text": "Ginagamit lang ang mga sample at embedding para gumawa ng profile ng boses mo, gumawa ng mga recording mo, at pigilan ang panloloko at pang-aabuso. Hindi namin sinasanay ang mga pinagsasaluhang model gamit ang mga ito, at hindi namin ito gagawin nang wala kang hiwalay na pahintulot. Kung mag-order ka ng pagsasanay ng sarili mong boses, ang personal mong model lang ang sinasanay."
+      },
+      {
+        "title": "Sino ang tumatanggap ng data",
+        "text": "Kung hiwalay mo itong papayagan, ipinapadala ang sample ng boses at ang teksto sa serbisyo ng pagsasalita ng third party. Kung wala ang pahintulot na ito, ginagawa ang mga recording sa mga server na kontrolado namin, na maaaring inuupahan ang ilan. Payment provider ang nag-aasikaso ng mga bayad, at hindi namin nakikita ang numero ng card. Mga kompanyang nagpoproseso ng data para sa amin: {subprocessors}. Kung lumabas ang data sa European Economic Area o United Kingdom, inilalapat namin ang mga proteksiyong hinihingi ng batas, gaya ng mga standard contractual clause."
+      },
+      {
+        "title": "Gaano katagal itinatago ang data",
+        "text": "Itinatago ang data ng account hanggang burahin mo ito. Binubura pagkatapos ng 30 araw ang boses na na-save nang hindi naka-sign in. Itinatago ang mga teknikal na log nang hanggang {logDays} araw. Kung hihilingin naming dumaan ka sa pagsusuri ng boses (Voice Captcha), ginagamit lang ang recording nito para sa pagsusuring iyon at binubura sa loob ng {voiceCheckDays} araw. Itinatago ang mga talaan ng bayad hangga’t hinihingi ng batas sa buwis."
+      },
+      {
+        "title": "Agarang pagbura ng boses",
+        "text": "Agad na binubura ng button sa pagbura ang boses kasama ang sample, embedding, at personal na model nito. Mananatili ang mga recording na nagawa na hanggang burahin mo ang mga ito o ang account. Puwedeng may laman pang binurang data ang mga backup hanggang mapalitan ng mas bago."
+      },
+      {
+        "title": "Mga tanda na galing sa AI",
+        "text": "Kung may watermark o C2PA content credentials ang recording, ipinapakita lang ng mga ito na AI ang gumawa nito. Wala itong laman na pangalan, email address, o sample ng boses."
+      },
+      {
+        "title": "Estadistika",
+        "text": "Kami mismo ang bumibilang ng mga pagbisita at paggamit ng mga tool, nang walang third-party counter. Para dito ginagamit ang random identifier sa iyong browser, address ng page, pangalan ng site na pinanggalingan mo, IP address mo, at bansa mo. Kapag naka-sign in ka, ikinaugnay ang statistics na ito sa account at email address mo. Kung hinihingi ng batas, bibilangin lamang namin pagkatapos mong sumang-ayon. Maaari mong baguhin ang iyong pinili sa “Mga setting ng cookie” sa ibaba ng page."
+      },
+      {
+        "title": "Cookies",
+        "text": "Isang cookie ang nagpapanatiling naka-sign in ka, at hindi gagana ang site kung wala ito. Walang cookies para sa patalastas."
+      },
+      {
+        "title": "Mga karapatan mo",
+        "text": "Puwede mong pakinggan at i-download ang data mo, burahin ang anumang boses o recording, at burahin ang buong account sa mga setting nito. Puwede ka ring humiling sa amin ng kopya ng data mo, ng pagtatama nito, o ng paglimita sa pagproseso, tumutol sa pagproseso, o bawiin ang pahintulot mo. Hindi ka tatratuhin nang mas masama dahil dito. Kung hindi ka kuntento sa sagot namin, puwede kang magreklamo sa awtoridad sa proteksiyon ng data sa bansa mo."
+      },
+      {
+        "title": "Edad",
+        "text": "Para sa mga nasa hustong gulang ang serbisyo. Hindi namin sadyang pinoproseso ang boses o data ng mga wala pang 18 taong gulang, at binubura namin ito kapag nalaman namin."
+      }
     ]
   }
 }

@@ -1,0 +1,35 @@
+{
+  "welcome": {
+    "metaTitle": "Selamat datang",
+    "metaDescription": "Sematkan {name} pada Chrome, pilih suara, tulis teks anda dan jana pertuturan.",
+    "title": "{name} telah dipasang!",
+    "pin": "Sematkan {name} pada Chrome",
+    "pinAlt": "Langkah 1: buka menu Sambungan dalam Chrome. Langkah 2: sematkan {name}.",
+    "ready": "Sedia untuk menukar teks anda kepada pertuturan?",
+    "open": "Buka {name}",
+    "generate": "Klik ikonnya, pilih suara, tulis teks anda dan jana pertuturan",
+    "generateAlt": "Langkah 4: klik ikon {name}, pilih suara, tulis teks anda dan tekan “Jana pertuturan”.",
+    "others": "Sambungan lain",
+    "othersLead": "Produk lain daripada pasukan kami: alat percuma yang berasingan dan bukan sebahagian daripada {name}",
+    "chrome": {
+      "search": "Cari di Google atau taip URL",
+      "extensions": "Sambungan",
+      "access": "Tiada akses diperlukan",
+      "accessText": "Sambungan ini tidak perlu melihat dan mengubah maklumat di laman ini",
+      "manage": "Urus sambungan"
+    }
+  },
+  "uninstall": {
+    "metaTitle": "Maklum balas selepas pembuangan",
+    "metaDescription": "Beritahu kami sebab anda membuang {name}. Maklum balas anda membantu kami menambah baik sambungan ini.",
+    "title": "Sayang sekali anda pergi.",
+    "lead": "Maklum balas anda membantu kami menambah baik {name}. Terima kasih banyak atas masa anda!",
+    "question": "Mengapakah anda membuang {name}?",
+    "placeholder": "Jawapan anda",
+    "send": "Hantar",
+    "clear": "Kosongkan",
+    "thanks": "Terima kasih kerana mencuba.",
+    "thanksText": "Maklum balas anda membantu kami memahami perkara yang perlu berfungsi dengan lebih baik. Kami gembira jika anda kembali pada bila-bila masa.",
+    "store": "Lihat {name} di Chrome Web Store"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "welcome": {
+    "metaTitle": "Witamy",
+    "metaDescription": "Przypnij {name} w Chrome, wybierz głos, wpisz tekst i wygeneruj mowę.",
+    "title": "{name} jest już zainstalowane!",
+    "pin": "Przypnij {name} w Chrome",
+    "pinAlt": "Krok 1: otwórz w Chrome menu Rozszerzenia. Krok 2: przypnij {name}.",
+    "ready": "Chcesz zamienić swój tekst na mowę?",
+    "open": "Otwórz {name}",
+    "generate": "Kliknij ikonę, wybierz głos, wpisz tekst i wygeneruj mowę",
+    "generateAlt": "Krok 4: kliknij ikonę {name}, wybierz głos, wpisz tekst i kliknij „Generuj mowę”.",
+    "others": "Inne rozszerzenia",
+    "othersLead": "Inne produkty naszego zespołu: darmowe, osobne narzędzia, które nie są częścią {name}",
+    "chrome": {
+      "search": "Wyszukaj w Google lub wpisz adres URL",
+      "extensions": "Rozszerzenia",
+      "access": "Dostęp nie jest potrzebny",
+      "accessText": "Te rozszerzenia nie muszą wyświetlać ani zmieniać informacji w tej witrynie",
+      "manage": "Zarządzaj rozszerzeniami"
+    }
+  },
+  "uninstall": {
+    "metaTitle": "Opinia po odinstalowaniu",
+    "metaDescription": "Powiedz nam, dlaczego usunięto {name}. Twoja opinia pomaga nam ulepszać rozszerzenie.",
+    "title": "Szkoda, że odchodzisz.",
+    "lead": "Twoja opinia pomaga nam ulepszać {name}. Bardzo dziękujemy za poświęcony czas!",
+    "question": "Dlaczego usunięto {name}?",
+    "placeholder": "Twoja odpowiedź",
+    "send": "Wyślij",
+    "clear": "Wyczyść",
+    "thanks": "Dziękujemy za wypróbowanie.",
+    "thanksText": "Twoja opinia pomaga nam zrozumieć, co powinno działać lepiej. Z radością powitamy Cię ponownie, gdy zechcesz wrócić.",
+    "store": "Zobacz {name} w Chrome Web Store"
+  }
+}

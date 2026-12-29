@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { useState } from "react";
 import { field, primaryButton } from "@/components/styles";
+import { ConsentCheckbox, documentLinks } from "@/features/consent/consent-checkbox";
 import type { TokenPackage } from "@/lib/models";
 import { planNameOf } from "@/lib/plan-name";
 import { CurrencySwitch } from "./currency-switch";
@@ -61,8 +62,9 @@ export function PlanPicker({ packages, suggestedCurrency, initial, hasFeatures, 
   }
 
   return (
-    // React remembers a form sent before the scripts have loaded and handles it as soon as it can.
-    <form action={submit}>
+    // React remembers a form sent before the scripts have loaded and handles it as soon as it can. Afterwards it empties the
+    // form, and whoever cancels the payment would have to agree again.
+    <form action={submit} onReset={(event) => event.preventDefault()}>
       <div className="flex flex-wrap items-center justify-center gap-3">
         {hasPeriods && (
           <div role="radiogroup" className="flex w-fit max-w-full rounded-full border border-line p-1">
@@ -146,6 +148,11 @@ export function PlanPicker({ packages, suggestedCurrency, initial, hasFeatures, 
             {tErrors("promo_not_allowed")}
           </p>
         )}
+      </div>
+      <div className="mt-5">
+        <ConsentCheckbox name="agreed" error={tErrors("terms_required")}>
+          {t.rich("agreement", documentLinks)}
+        </ConsentCheckbox>
       </div>
       <div className="mt-5 grid items-end gap-3 sm:grid-cols-[14rem_1fr]">
         <label className="grid gap-1.5 text-[15px]">

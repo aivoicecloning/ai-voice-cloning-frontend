@@ -1,0 +1,223 @@
+{
+  "legal": {
+    "updated": "Viimati uuendatud: {date}"
+  },
+  "terms": {
+    "metaTitle": "Kasutustingimused",
+    "metaDescription": "Hääle kloonimise teenuse reeglid: õigused häälele, tehisintellektist teavitamine, maksmine, blokeerimine, vastutus ja vaidlused.",
+    "title": "Kasutustingimused",
+    "sections": [
+      {
+        "title": "Leping",
+        "text": "Need tingimused on leping sinu ja selle veebisaidi ning brauserilaienduse AI Voice Cloning haldaja vahel: {seller}, {address} („meie“). Teenust kasutades, häält lisades või makstes nõustud nende tingimuste, lubatud kasutuse reeglite, tagasimaksepoliitika ja privaatsuspoliitikaga. Kui sa ei nõustu, ära teenust kasuta."
+      },
+      {
+        "title": "Kes võib teenust kasutada",
+        "text": "Vähemalt 18-aastased täiskasvanud, kes võivad seaduse järgi lepingu sõlmida."
+      },
+      {
+        "title": "Sinu õigused häälele",
+        "text": "Kloonida võid ainult enda häält või selle inimese häält, kes on andnud sulle selleks selgesõnalise loa. Iga kord, kui lisad hääle, kinnitad, et sul on see luba ja õigus kasutada ka salvestist ennast. Hoia loa tõend alles ja näita seda meile, kui me seda palume. Kui inimene võtab loa tagasi, kustuta hääl."
+      },
+      {
+        "title": "Lubatud kasutus",
+        "text": "Lubatud kasutuse reeglid on nende tingimuste osa. Muu hulgas keelavad need kloonida kuulsusi, poliitikuid või kedagi teist ilma nõusolekuta, petta inimesi ning hoida kõrvale häälekontrollidest ja filtritest."
+      },
+      {
+        "title": "Teavitamine, et hääle on loonud tehisintellekt",
+        "text": "Salvestised loob tehisintellekt. Kui avaldad või saadad salvestise, mida võib pidada päris inimese kõneks, pead selgelt ütlema, et selle on loonud tehisintellekt, nagu nõuavad ELi tehisintellekti määruse (AI Act) artikkel 50 ja sarnased seadused. Kui salvestisel on vesimärk, sisu päritolu andmed C2PA või muu tehisintellekti päritolu märge, ei tohi sa seda eemaldada, peita ega rikkuda."
+      },
+      {
+        "title": "Õigused salvestistele",
+        "text": "Salvestised kuuluvad sulle seadusega lubatud ulatuses ja võid neid kasutada ka ärilistel eesmärkidel. Vastutad teksti, hääle ja selle eest, kuidas tulemust kasutad."
+      },
+      {
+        "title": "Tokenid ja maksmine",
+        "text": "Tokeneid kulub sinu teksti tähemärkidele. Kui salvestis ebaõnnestub, tulevad need automaatselt tagasi. Tellimus pikeneb automaatselt, kuni sa selle tühistad, ja selle kasutamata tokenid ei kandu järgmisse kuusse. Millal saab raha tagasi, on kirjas tagasimaksepoliitikas."
+      },
+      {
+        "title": "Blokeerimine ilma tagasimakseta",
+        "text": "Kui meil on põhjendatud alus arvata, et oled rikkunud neid tingimusi või lubatud kasutuse reegleid, või kui seadus seda nõuab, võime sinu konto kohe ja hoiatamata blokeerida ning kustutada hääled ja salvestised. Kasutamata tokeneid ja makstud perioodi ülejäänud osa siis ei hüvitata, välja arvatud juhul, kui kohustuslikud õigusnormid näevad ette teisiti. Kui arvad, et tegu on eksitusega, kirjuta aadressil {supportEmail} ja me vaatame otsuse uuesti läbi."
+      },
+      {
+        "title": "Nõuete hüvitamine",
+        "text": "Kui keegi esitab meile nõude sinu häälenäidiste, tekstide või salvestiste tõttu või seetõttu, et oled neid tingimusi rikkunud, hüvitad meie kahju, sealhulgas mõistlikud õigusabikulud. Tarbijad vastutavad ainult enda süü eest ja ainult nii palju, kui nende riigi õigus lubab."
+      },
+      {
+        "title": "Kvaliteet",
+        "text": "Kõne loomine ja tõlkimine on automaatsed ning võivad sisaldada vigu. Kontrolli salvestised enne avaldamist üle. Teenust pakutakse sellisena, nagu see on, ilma garantiita, et see töötab katkestusteta või saavutab kindla sarnasuse algse häälega."
+      },
+      {
+        "title": "Meie vastutuse piirid",
+        "text": "Seadusega lubatud ulatuses ei vastuta me kaudse kahju, saamata jäänud tulu ega kaotatud andmete eest ega selle eest, kuidas sina või teised salvestisi kasutavad. Meie koguvastutus piirdub summaga, mille oled meile maksnud sündmusele eelnenud 12 kuu jooksul. Miski nendes tingimustes ei piira vastutust tahtluse, raske hooletuse, surma või kehavigastuse eest ega tarbija õigusi, mida lepinguga piirata ei saa."
+      },
+      {
+        "title": "Õigus ja vaidlused",
+        "text": "Nendele tingimustele kohaldatakse järgmist õigust: {law}. Tarbijaid kaitsevad lisaks nende elukohariigi kohustuslikud normid ja nad võivad pöörduda sealsesse kohtusse. Palun kirjuta kõigepealt meile: enamik küsimusi laheneb vaidluseta."
+      },
+      {
+        "title": "Muudatused ja keeled",
+        "text": "Võime neid tingimusi muuta ja avaldame uue versiooni koos kuupäevaga sellel lehel. Juba tehtud maksetele kehtib versioon, mis kehtis maksmise hetkel. Tingimused on tõlgitud mugavuse huvides. Kui tõlge erineb ingliskeelsest versioonist, kehtib ingliskeelne, välja arvatud juhul, kui sinu riigi õigus näeb ette teisiti."
+      },
+      {
+        "title": "Kontakt",
+        "text": "Küsimused teenuse kohta: {supportEmail}. Väärkasutusest teatamine ja hääle eemaldamise taotlused: {abuseEmail}."
+      }
+    ]
+  },
+  "acceptableUse": {
+    "metaTitle": "Lubatud kasutuse reeglid",
+    "metaDescription": "Kelle häält ei tohi kloonida, milleks ei tohi salvestisi kasutada ja kuidas teatada väärkasutusest või taotleda eemaldamist.",
+    "title": "Lubatud kasutuse reeglid",
+    "sections": [
+      {
+        "title": "Kõigepealt nõusolek",
+        "text": "Klooni ainult enda häält või selle inimese häält, kes on selleks selgesõnaliselt nõusoleku andnud ja teab, milleks seda kasutatakse. Internetist leitud salvestis, avalik kõne, sõprus ega sugulus ei ole nõusolek."
+      },
+      {
+        "title": "Hääled, mida ei tohi nõusolekuta kloonida",
+        "text": "See kehtib kõigi kohta ja eriti järgmiste kohta:",
+        "items": [
+          "kuulsused, näitlejad, lauljad, blogijad ja teised tuntud inimesed",
+          "poliitikud, kandidaadid ja ametiisikud",
+          "eraisikud, sealhulgas sugulased, kolleegid ja lahkunud",
+          "lapsed, kelle häält ei tohi üldse kloonida"
+        ]
+      },
+      {
+        "title": "Milleks ei tohi salvestisi kasutada",
+        "text": "Teenust on keelatud kasutada järgmiseks:",
+        "items": [
+          "pettus, väljapressimine, võltskõned ja raha küsimine",
+          "teise inimesena esinemine või avaldused tema nimel",
+          "poliitiline desinformatsioon ja valimistesse sekkumine",
+          "seksuaalne sisu, ahistamine, ähvardused ja vihale õhutamine",
+          "häältuvastusest möödahiilimine pankades ja muudes teenustes",
+          "kõik muu, mis rikub seadust või teiste õigusi"
+        ]
+      },
+      {
+        "title": "Kaitsest möödahiilimine",
+        "text": "Häälekontrolli (Voice Captcha), sisufiltreid, piiranguid ega blokeeringuid ei tohi petta ega vältida, näiteks mängides ette võõrast või sünteetilist häält, muutes faile või avades uusi kontosid. See kehtib iga kaitsemeetme kohta, mida kasutame praegu või võtame kasutusele hiljem."
+      },
+      {
+        "title": "Tehisintellekti päritolust teavitamine",
+        "text": "Ütle kuulajatele, et hääl on sünteetiline, kõikjal, kus nad võiksid seda ehtsaks pidada. Seda nõuavad ELi tehisintellekti määruse (AI Act) artikkel 50 ja teiste riikide seadused. Ära eemalda ega riku vesimärke, sisu päritolu andmeid C2PA ega muid tehisintellekti päritolu märkeid."
+      },
+      {
+        "title": "Mis järgneb rikkumisele",
+        "text": "Võime hääle ja salvestised kustutada, konto kohe blokeerida ilma selle jääki tagasi maksmata, säilitada tõendid ja anda need ametiasutustele, kui seadus seda nõuab või lubab."
+      },
+      {
+        "title": "Teata väärkasutusest või taotle eemaldamist",
+        "text": "Kui sinu häält on kloonitud ilma sinu nõusolekuta või salvestis rikub neid reegleid, kirjuta aadressil {abuseEmail}. Kontot pole vaja. Ütle meile, kelle hääl see on, kus sa salvestisega kokku puutusid ja kuidas sinuga ühendust saada. Teate läbivaatamise ajal võime hääle blokeerida."
+      }
+    ]
+  },
+  "refund": {
+    "metaTitle": "Tagasimaksepoliitika",
+    "metaDescription": "Millal makstakse tokenite ja tellimuste raha tagasi, millal mitte ning kuidas toimib taganemisõigus ELis ja Ühendkuningriigis.",
+    "title": "Tagasimaksepoliitika",
+    "sections": [
+      {
+        "title": "Millal me raha tagastame",
+        "text": "14 päeva jooksul pärast maksmist, kui ühtegi selle tokenit pole kasutatud. See kehtib tellimuste ja ühekordsete pakettide kohta."
+      },
+      {
+        "title": "Kulutatud tokeneid ei hüvitata",
+        "text": "Iga salvestise loomine kulutab graafikaprotsessorite tasulist arvutusaega, mida ei saa tagasi. Seetõttu ei hüvitata kulutatud tokeneid, tähemärke ega minuteid ka siis, kui kustutad salvestise või ei kasuta seda."
+      },
+      {
+        "title": "Taganemisõigus ELis ja Ühendkuningriigis",
+        "text": "Euroopa Liidu, Euroopa Majanduspiirkonna ja Ühendkuningriigi tarbijatel on tavaliselt 14 päeva, et veebis sõlmitud lepingust põhjust esitamata taganeda. Enne maksmist märgid ruudu: palud meil digitaalse sisu kohe kättesaadavaks teha ja kinnitad, et kaotad taganemisõiguse, kui selle kasutamine algab, see tähendab, kui käivitad ostetud tokenitega esimese loomise. Kuni selle hetkeni võid taganeda ja saada kogu raha tagasi."
+      },
+      {
+        "title": "Tellimused",
+        "text": "Tellimuse võid tühistada igal ajal: vali konto menüüst „Manage subscription“ ja seejärel „Cancel subscription“. Rohkem makseid ei võeta ja tellimus töötab makstud perioodi lõpuni. Äsja alanud perioodi makse tagastame 14 päeva jooksul, kui ühtegi selle tokenit pole kasutatud. Kui osa on kasutatud, perioodi ülejäänud osa ei hüvitata. Kasutamata tokenid ei kandu järgmisse kuusse ja neid ei vahetata raha vastu."
+      },
+      {
+        "title": "Mis ei ole tagasimakse põhjus",
+        "text": "Tulemus sõltub näidisest, mille annad. Mikrofoni müra, kaja, halb salvestis, sarnasus, intonatsioon või aktsent, mis sulle ei meeldi, ega plaanide muutumine pärast tokenite kulutamist ei ole tagasimakse põhjus. Enne maksmist saad teenust tasuta tokenitega proovida."
+      },
+      {
+        "title": "Kui teenus tõrgub",
+        "text": "Kui salvestis jääb loomata meie tõrke tõttu, tulevad selle tokenid automaatselt sinu kontole tagasi. Kui valmis salvestis on meie süül rikutud, kirjuta meile ja me tagastame selle tokenid. Tõrked hüvitame tokenite, mitte rahaga, välja arvatud juhul, kui seadus annab sulle õiguse enamale."
+      },
+      {
+        "title": "Blokeeritud kontod",
+        "text": "Kui konto blokeeritakse tingimuste või lubatud kasutuse reeglite rikkumise tõttu, selle jääki ei hüvitata, välja arvatud juhul, kui kohustuslikud õigusnormid näevad ette teisiti."
+      },
+      {
+        "title": "Kuidas tagasimakset taotleda",
+        "text": "Kirjuta kasutajatoele oma kontolt või aadressil {supportEmail} ning märgi makse kuupäev ja maksmisel kasutatud e-posti aadress. Pärast tagasimakset võetakse selle makse tokenid maha ja tagastatud tellimus lõpeb."
+      },
+      {
+        "title": "Vaidlustatud maksed",
+        "text": "Kirjuta meile, enne kui vaidlustad makse pangas: tavaliselt on see kiirem. Kui vaidlus avatakse, anname pangale tellimuse andmed, sinu nõusoleku aja ja tokenite kasutamise andmed ning võime konto kuni lahenduseni peatada."
+      },
+      {
+        "title": "Sinu seaduslikud õigused",
+        "text": "See poliitika ei piira õigusi, mille seadus tarbijatele annab, sealhulgas neid, mis kehtivad siis, kui digiteenus ei tööta kokkulepitud viisil."
+      }
+    ]
+  },
+  "privacy": {
+    "metaTitle": "Privaatsuspoliitika",
+    "metaDescription": "Milliseid andmeid teenus hoiab, kuidas käsitleb häält biomeetriliste andmetena, kui kaua neid säilitab ja kuidas neid kustutada.",
+    "title": "Privaatsuspoliitika",
+    "sections": [
+      {
+        "title": "Kes vastutab andmete eest",
+        "text": "{seller}, {address}. Küsimustega oma andmete kohta kirjuta aadressil {supportEmail}."
+      },
+      {
+        "title": "Mida me hoiame",
+        "text": "Häälenäidiseid ja nende nimesid, sisestatud tekste, valmis salvestisi, tokenite jääki ja oste ning sinu nõusolekute aega ja sisu. Kui logid sisse Google’iga, saame ka sinu nime, e-posti aadressi ja konto tunnuse. Kui logid sisse Telegramiga, saadab see meile sinu nime, konto tunnuse, kasutajanime ja profiilipildi. Nendest hoiame ainult nime ja konto tunnust. Kui kirjutad kasutajatoele, hoiame sinu sõnumit, e-posti aadressi ja lisatud pilte. Kui ütled meile, miks sa brauserilaienduse eemaldasid, hoiame vastust ja selle keelt, sidumata neid sinuga."
+      },
+      {
+        "title": "Miks ja millisel õiguslikul alusel",
+        "text": "Et luua sinu soovitud salvestisi, hallata kontot ja võtta vastu makseid: see on vajalik lepingu täitmiseks. Et töödelda häält ja, kus seadus seda nõuab, loendada külastusi: ainult sinu nõusolekul. Et kaitsta teenust ja teisi inimesi pettuse ja väärkasutuse eest: see on meie õigustatud huvi. Et säilitada makseandmeid: seda nõuab seadus. Me ei müü andmeid ega näita nende põhjal reklaami."
+      },
+      {
+        "title": "Hääl kui biomeetrilised andmed",
+        "text": "Häälenäidis ja sellest arvutatud digitaalne hääleprofiil (embedding) võivad olla biomeetrilised andmed isikuandmete kaitse üldmääruse (GDPR) ja USA osariikide, sealhulgas Illinoisi, Texase ja Washingtoni seaduste järgi. Töötleme neid ainult selgesõnalisel nõusolekul, mille annad märkeruuduga enne hääle lisamist. Kui see on teise inimese hääl, kinnitad, et ta on nõus. Nõusoleku võid igal ajal tagasi võtta, kustutades hääle. Me ei müü, ei rendi välja ega kauple biomeetriliste andmetega."
+      },
+      {
+        "title": "Milleks häält kasutatakse",
+        "text": "Näidiseid ja embedding’e kasutatakse ainult sinu hääleprofiili loomiseks, sinu salvestiste tegemiseks ning pettuse ja väärkasutuse ennetamiseks. Me ei treeni nendega ühiseid mudeleid ega tee seda ka edaspidi ilma sinu eraldi nõusolekuta. Kui tellid enda hääle treenimise, treenitakse ainult sinu isiklikku mudelit."
+      },
+      {
+        "title": "Kes andmeid saab",
+        "text": "Kui sa seda eraldi lubad, saadetakse häälenäidis ja tekst välisele kõneteenusele. Ilma selle loata tehakse salvestised serverites, mida haldame meie ja millest osa võib olla renditud. Maksed töötleb makseteenuse pakkuja ja me ei näe kaardinumbreid. Ettevõtted, kes töötlevad andmeid meie nimel: {subprocessors}. Kui andmed liiguvad väljapoole Euroopa Majanduspiirkonda või Ühendkuningriiki, rakendame seadusega nõutud kaitsemeetmeid, näiteks lepingu tüüptingimusi."
+      },
+      {
+        "title": "Kui kaua andmeid säilitatakse",
+        "text": "Konto andmeid säilitatakse, kuni sa need kustutad. Sisse logimata salvestatud hääl kustutatakse 30 päeva pärast. Tehnilisi logisid säilitatakse kuni {logDays} päeva. Kui palume sul läbida häälekontrolli (Voice Captcha), kasutatakse selle salvestist ainult kontrolliks ja see kustutatakse {voiceCheckDays} päeva jooksul. Makseandmeid säilitatakse nii kaua, kui maksuseadus nõuab."
+      },
+      {
+        "title": "Hääle kohene kustutamine",
+        "text": "Kustutusnupp eemaldab hääle kohe koos selle näidise, embedding’u ja isikliku mudeliga. Juba tehtud salvestised jäävad alles, kuni kustutad need või konto. Varukoopiad võivad sisaldada kustutatud andmeid, kuni uuemad koopiad need asendavad."
+      },
+      {
+        "title": "Tehisintellekti päritolu märked",
+        "text": "Kui salvestisel on vesimärk või sisu päritolu andmed C2PA, näitavad need ainult seda, et selle on loonud tehisintellekt. Need ei sisalda nime, e-posti aadressi ega häälenäidist."
+      },
+      {
+        "title": "Statistika",
+        "text": "Loendame külastusi ja tööriistade kasutust ise, ilma kolmandate osapoolte loenduriteta. Selleks kasutame juhuslikku tunnust sinu brauseris, lehe aadressi, selle saidi nime, kust sa tulid, sinu IP-aadressi ja riiki. Kui oled sisse logitud, on see statistika seotud sinu konto ja e-posti aadressiga. Kus seadus seda nõuab, loendame alles pärast sinu nõusolekut. Valikut saad muuta lehe allosas jaotises „Cookie settings“."
+      },
+      {
+        "title": "Küpsised",
+        "text": "Üks küpsis hoiab sind sisse logituna ja ilma selleta sait ei tööta. Reklaamiküpsiseid ei ole."
+      },
+      {
+        "title": "Sinu õigused",
+        "text": "Saad oma andmeid kuulata ja alla laadida, kustutada mis tahes hääle või salvestise ning kustutada konto seadetes kogu konto. Samuti võid paluda meilt oma andmete koopiat, nende parandamist või töötlemise piiramist, esitada töötlemisele vastuväite või võtta nõusoleku tagasi. Sinusse ei suhtuta seetõttu halvemini. Kui meie vastus sind ei rahulda, võid esitada kaebuse oma riigi andmekaitseasutusele."
+      },
+      {
+        "title": "Vanus",
+        "text": "Teenus on mõeldud täiskasvanutele. Me ei töötle teadlikult alla 18-aastaste hääli ega andmeid ja kustutame need, kui neist teada saame."
+      }
+    ]
+  }
+}

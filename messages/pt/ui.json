@@ -17,7 +17,9 @@
     "theme": "Alternar entre claro e escuro",
     "refund": "Reembolsos",
     "cookies": "Configurações de cookies",
-    "optOut": "Não vender nem compartilhar minhas informações pessoais"
+    "optOut": "Não vender nem compartilhar minhas informações pessoais",
+    "acceptableUse": "Uso aceitável",
+    "reportAbuse": "Denunciar abuso / remoção"
   },
   "dialog": {
     "close": "Fechar",
@@ -128,7 +130,7 @@
     "language": "Idioma da gravação",
     "transcript": "O que é dito na gravação",
     "transcriptHint": "Opcional. Com as palavras exatas, a cópia fica mais próxima do original.",
-    "consent": "Esta é a minha própria voz ou tenho permissão da pessoa para cloná-la",
+    "consent": "Esta é a minha própria voz ou tenho permissão expressa da pessoa para cloná-la. Aceito os <terms>termos de uso</terms> e a <use>política de uso aceitável</use> e concordo com o tratamento da voz como dado biométrico conforme a <privacy>política de privacidade</privacy>.",
     "save": "Salvar a voz",
     "saving": "Salvando…"
   },
@@ -176,7 +178,8 @@
       "activeJobs": "Gravações ao mesmo tempo: {count, number}",
       "severalTexts": "Transformar vários textos de uma vez",
       "trainings": "Treinamentos de voz por 30 dias: {count, number}"
-    }
+    },
+    "agreement": "Peço que o serviço comece imediatamente. Entendo que perco o direito de arrependimento de 14 dias assim que iniciar a primeira geração com os tokens comprados e aceito os <terms>termos de uso</terms> e a <refund>política de reembolso</refund>."
   },
   "admin": {
     "title": "Estatísticas do site",
@@ -206,7 +209,8 @@
     "lastSeen": "Última atividade",
     "limited": "Mostrando {shown} de {total}",
     "userFilter": "E-mail ou ID do usuário",
-    "ipFilter": "Endereço IP"
+    "ipFilter": "Endereço IP",
+    "uninstalls": "Por que removem a extensão"
   },
   "errors": {
     "unknown": "Algo deu errado. Tente novamente.",
@@ -253,7 +257,8 @@
     "training_in_progress": "Esta voz já está sendo treinada.",
     "training_unavailable": "O treinamento de voz está temporariamente indisponível.",
     "training_failed": "Não foi possível treinar a voz. Tente novamente mais tarde.",
-    "not_enough_speech": "Há pouca fala clara na gravação: são necessários pelo menos 5 minutos."
+    "not_enough_speech": "Há pouca fala clara na gravação: são necessários pelo menos 5 minutos.",
+    "terms_required": "Confirme que você concorda antes de pagar."
   },
   "consent": {
     "title": "Cookies",

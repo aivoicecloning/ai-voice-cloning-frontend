@@ -17,7 +17,9 @@
     "theme": "Vaihda vaalean ja tumman välillä",
     "refund": "Palautukset",
     "cookies": "Evästeasetukset",
-    "optOut": "Älä myy tai jaa henkilötietojani"
+    "optOut": "Älä myy tai jaa henkilötietojani",
+    "acceptableUse": "Hyväksyttävä käyttö",
+    "reportAbuse": "Ilmoita väärinkäytöstä / poistosta"
   },
   "dialog": {
     "close": "Sulje",
@@ -128,7 +130,7 @@
     "language": "Äänityksen kieli",
     "transcript": "Mitä äänityksessä sanotaan",
     "transcriptHint": "Valinnainen. Tarkat sanat tekevät kopiosta lähemmän alkuperäistä.",
-    "consent": "Tämä on oma ääneni, tai minulla on puhujan lupa kloonata se",
+    "consent": "Tämä on oma ääneni, tai minulla on puhujan nimenomainen lupa kloonata se. Hyväksyn <terms>käyttöehdot</terms> ja <use>hyväksyttävän käytön säännöt</use> ja suostun äänen käsittelyyn biometrisenä tietona <privacy>tietosuojakäytännön</privacy> mukaisesti.",
     "save": "Tallenna ääni",
     "saving": "Tallennetaan…"
   },
@@ -176,7 +178,8 @@
       "activeJobs": "Tallenteita samaan aikaan: {count, number}",
       "severalTexts": "Useiden tekstien lukeminen kerralla",
       "trainings": "Äänien koulutukset 30 päivässä: {count, number}"
-    }
+    },
+    "agreement": "Pyydän aloittamaan palvelun heti. Ymmärrän, että menetän 14 päivän peruuttamisoikeuden, kun käynnistän ensimmäisen luonnin ostetuilla tokeneilla, ja hyväksyn <terms>käyttöehdot</terms> ja <refund>palautuskäytännön</refund>."
   },
   "admin": {
     "title": "Sivuston tilastot",
@@ -206,7 +209,8 @@
     "lastSeen": "Viimeksi aktiivinen",
     "limited": "Näytetään {shown}/{total}",
     "userFilter": "Sähköposti tai käyttäjätunnus",
-    "ipFilter": "IP-osoite"
+    "ipFilter": "IP-osoite",
+    "uninstalls": "Miksi laajennus poistetaan"
   },
   "errors": {
     "unknown": "Jokin meni vikaan. Yritä uudelleen.",
@@ -253,7 +257,8 @@
     "training_in_progress": "Tätä ääntä koulutetaan jo.",
     "training_unavailable": "Äänen koulutus ei ole väliaikaisesti käytettävissä.",
     "training_failed": "Ääntä ei voitu kouluttaa. Yritä myöhemmin uudelleen.",
-    "not_enough_speech": "Äänitteessä on liian vähän selkeää puhetta: sitä tarvitaan vähintään 5 minuuttia."
+    "not_enough_speech": "Äänitteessä on liian vähän selkeää puhetta: sitä tarvitaan vähintään 5 minuuttia.",
+    "terms_required": "Vahvista hyväksyntäsi ennen maksamista."
   },
   "consent": {
     "title": "Evästeet",

@@ -160,6 +160,8 @@ export type NewOrder = {
   /** Only when the account has no email address or has one that is refused. */
   email?: string;
   locale: string;
+  /** The date of the terms the buyer has agreed to. */
+  termsVersion: string;
 };
 
 /** Whether it is paid is decided by the backend. "refused" means that the last attempt has failed. */
@@ -221,6 +223,9 @@ export type SupportMessage = {
   images: number;
   createdAt: string;
 };
+
+/** Why the extension was removed. */
+export type UninstallFeedback = { id: string; text: string; locale: string | null; createdAt: string };
 
 export type IssuedKey = { key: ApiKey; secret: string; webhookSecret?: string | null };
 export type SupportRequest = { subject: string; message: string; email?: string; images: readonly File[] };

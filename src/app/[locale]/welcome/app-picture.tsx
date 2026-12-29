@@ -1,0 +1,90 @@
+import { useTranslations } from "next-intl";
+import { Icon } from "@/components/icons";
+import { Voiceprint } from "@/components/voiceprint";
+import { extension } from "@/lib/site";
+import { Arrow, BrowserWindow, ExtensionIcon, ExtensionTab, Target } from "./browser-window";
+
+const VOICES = ["James", "Emma", "Oliver"];
+const CHOSEN = "James";
+
+/** What opens after a click on the icon: the voices, the text and the finished recording. */
+export function AppPicture() {
+  const t = useTranslations("welcome");
+  const tStudio = useTranslations("studio");
+  const tProjects = useTranslations("projects");
+  const tVoice = useTranslations("newVoice");
+  const panel = "rounded-xl border border-line bg-surface p-4";
+  const button = "flex items-center justify-center rounded-lg bg-accent px-4 text-center font-medium text-on-accent";
+  const play = "flex shrink-0 items-center justify-center rounded-full";
+
+  return (
+    <BrowserWindow
+      label={t("generateAlt", { name: extension.name })}
+      tab={<ExtensionTab />}
+      address={<ExtensionTab />}
+      tools={
+        <>
+          <Target arrow={<Arrow className="end-[100%] top-[25%] w-46 rtl:-scale-x-100" />}>
+            <ExtensionIcon className="size-8" />
+          </Target>
+          <Icon name="puzzle" className="size-6" />
+          <span className="h-7 w-px bg-line" />
+        </>
+      }
+    >
+      <div data-theme="light" className="grid min-h-0 flex-1 grid-cols-[1.05fr_2fr_1.7fr] grid-rows-[1fr_auto_auto] gap-3 rounded-b-xl bg-bg p-4 text-sm text-ink">
+        <div className="row-span-3 flex min-w-0 flex-col gap-2">
+          <p className="text-base font-semibold">{tProjects("title")}</p>
+          <p className="rounded-lg bg-accent-soft px-3 py-2.5 font-medium">{tProjects("project")} 1</p>
+          <p className="flex items-center gap-2 px-3 py-1.5 text-accent">
+            <Icon name="plus" className="size-4" />
+            <span className="truncate">{tProjects("newText")}</span>
+          </p>
+          <p className="px-3 py-1.5">{tProjects("project")} 2</p>
+          <p className={`${button} mt-1 min-h-10 py-1.5`}>{tProjects("create")}</p>
+        </div>
+
+        <div className={`${panel} min-w-0 overflow-hidden`}>
+          <p className="text-base font-semibold">{tStudio("voices")}</p>
+          <div className="mt-3 grid grid-cols-2 gap-2.5">
+            <div className="flex h-26 flex-col justify-between rounded-lg bg-accent p-3 text-on-accent">
+              <Icon name="microphone" className="size-5" />
+              <span className="leading-tight font-medium">{tStudio("recordOwn")}</span>
+            </div>
+            {VOICES.map((name) => (
+              <div
+                key={name}
+                className={`flex h-26 min-w-0 flex-col justify-between rounded-lg border p-3 ${name === CHOSEN ? "border-accent bg-accent-soft" : "border-line"}`}
+              >
+                <span className="flex items-center gap-2.5 text-accent">
+                  <span className={`${play} size-8 bg-accent-soft`}>
+                    <Icon name="play" className="size-4" />
+                  </span>
+                  <Voiceprint seed={name} className="h-6 min-w-0 flex-1" />
+                </span>
+                <bdi className="font-medium">{name}</bdi>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div className={`${panel} flex min-w-0 flex-col`}>
+          <p className="text-base font-semibold">{tStudio("text")}</p>
+          <p className="mt-3 min-h-0 flex-1 overflow-hidden rounded-lg border border-line p-3">
+            <span className="line-clamp-6">{tVoice("script")}</span>
+          </p>
+        </div>
+
+        <p className={`${button} col-span-2 min-h-12 text-base`}>{tStudio("generate")}</p>
+        <div className="col-span-2 flex items-center gap-4 rounded-xl bg-accent-soft px-4 py-3 text-accent">
+          <span className={`${play} size-11 bg-accent text-on-accent`}>
+            <Icon name="play" className="size-5" />
+          </span>
+          <span className="font-medium">{tStudio("progress.completed")}</span>
+          <Voiceprint seed={CHOSEN} className="h-8 min-w-0 flex-1" />
+          <Icon name="download" className="size-6" />
+        </div>
+      </div>
+    </BrowserWindow>
+  );
+}

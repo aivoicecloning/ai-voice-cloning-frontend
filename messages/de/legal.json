@@ -1,42 +1,223 @@
 {
-  "privacy": {
-    "metaTitle": "Datenschutzerklärung",
-    "metaDescription": "Welche Daten der Dienst zum Stimmenklonen speichert, wer sie verarbeitet, wie lange sie bleiben und wie man sie löscht.",
-    "title": "Datenschutzerklärung",
-    "sections": [
-      { "title": "Was wir speichern", "text": "Stimmproben und ihre Namen, die eingegebenen Texte, fertige Aufnahmen sowie Guthaben und Käufe von Token. Wenn Sie sich mit Google anmelden, erhalten wir auch Ihren Namen, Ihre E-Mail-Adresse und die Kennung Ihres Kontos. Wenn Sie sich mit Telegram anmelden, übermittelt Telegram Ihren Namen, Ihre Kontokennung, Ihren Benutzernamen und Ihr Profilfoto. Von diesen Daten speichern wir nur den Namen und die Kontokennung. Wenn Sie dem Support schreiben, speichern wir Ihre Nachricht, Ihre E-Mail-Adresse und die angehängten Bilder." },
-      { "title": "Wozu", "text": "Um die gewünschten Aufnahmen zu erstellen und Ihnen zu zeigen. Wir verkaufen keine Daten, zeigen keine darauf beruhende Werbung und trainieren keine Modelle mit Ihrer Stimme." },
-      { "title": "Stimme als biometrisches Merkmal", "text": "In manchen Ländern gilt eine Stimmprobe als biometrisches Datum. Wir verarbeiten sie nur mit Ihrer Einwilligung, die Sie beim Hinzufügen einer Stimme geben, und nur für die Synthese. Sie können die Einwilligung widerrufen, indem Sie die Stimme löschen." },
-      { "title": "Partnerdienste", "text": "Wenn Sie es mit dem gesonderten Kontrollkästchen erlauben, werden Stimmprobe und Text an einen externen Sprachdienst gesendet, der die Aufnahme schneller erstellt. Ohne diese Erlaubnis werden sie nicht gesendet, und die Aufnahme entsteht auf Servern, die wir kontrollieren und von denen einige gemietet sein können. Zahlungen wickelt ein Zahlungsanbieter ab, Kartennummern sehen wir nicht." },
-      { "title": "Wie lange Daten gespeichert werden", "text": "Daten eines Kontos bleiben gespeichert, bis Sie sie löschen. Eine ohne Anmeldung gespeicherte Stimme wird nach 30 Tagen gelöscht." },
-      { "title": "Statistik", "text": "Wir zählen Besuche und die Nutzung der Werkzeuge selbst, ohne externe Zähler. Dazu verwenden wir eine zufällige Kennung in Ihrem Browser, die Adresse der Seite, den Namen der Website, von der Sie kamen, Ihre IP-Adresse und Ihr Land. Wenn Sie angemeldet sind, werden diese Statistiken mit Ihrem Konto und Ihrer E-Mail-Adresse verknüpft. Wo das Gesetz es verlangt, zählen wir erst nach Ihrer Zustimmung. Sie können Ihre Auswahl unten auf der Seite unter „Cookie-Einstellungen“ ändern." },
-      { "title": "Cookies", "text": "Ein Cookie hält Sie angemeldet, ohne ihn funktioniert die Website nicht. Werbe-Cookies gibt es nicht." },
-      { "title": "Ihre Rechte", "text": "Sie können Ihre Daten anhören und herunterladen, jede Stimme oder Aufnahme löschen und das ganze Konto in den Kontoeinstellungen löschen. Die Dateien werden sofort gelöscht." }
-    ]
+  "legal": {
+    "updated": "Zuletzt aktualisiert: {date}"
   },
   "terms": {
     "metaTitle": "Nutzungsbedingungen",
-    "metaDescription": "Regeln des Dienstes zum Stimmenklonen: wessen Stimme geklont werden darf, was verboten ist, Rechte an Aufnahmen, Token und Erstattungen.",
+    "metaDescription": "Regeln des Dienstes zum Klonen von Stimmen: Rechte an der Stimme, KI-Kennzeichnung, Zahlung, Sperrung, Haftung und Streitfälle.",
     "title": "Nutzungsbedingungen",
     "sections": [
-      { "title": "Wer den Dienst nutzen darf", "text": "Erwachsene ab 18 Jahren. Mit der Nutzung des Dienstes akzeptieren Sie diese Bedingungen." },
-      { "title": "Wessen Stimme geklont werden darf", "text": "Ihre eigene oder die einer Person, die eine klare Erlaubnis gegeben hat. Sie sind für diese Erlaubnis verantwortlich und sollten sie nachweisen können." },
-      { "title": "Was verboten ist", "text": "Menschen zu täuschen oder sich als andere Person auszugeben, Betrug, Belästigung, falsche Aussagen im Namen echter Menschen, das Umgehen der Stimmerkennung und alles, was das Gesetz verbietet. Wir löschen solche Aufnahmen, schließen die Konten und beantworten rechtmäßige Anfragen der Behörden." },
-      { "title": "Rechte an Aufnahmen", "text": "Aufnahmen gehören Ihnen, soweit das Gesetz es zulässt, und Sie dürfen sie kommerziell nutzen. Sie sind für den Text verantwortlich und dafür, Hörer auf die synthetische Stimme hinzuweisen, wo dies vorgeschrieben ist." },
-      { "title": "Token und Zahlung", "text": "Token werden für die Zeichen Ihres Textes verbraucht. Schlägt eine Aufnahme fehl, werden sie automatisch erstattet. Nicht genutzte Pakete können innerhalb von 14 Tagen nach dem Kauf erstattet werden. Ein Abo verlängert sich automatisch, bis Sie es kündigen. Nicht genutzte Token des Abos werden nicht in den nächsten Monat übernommen." },
-      { "title": "Qualität", "text": "Synthese und Übersetzung erfolgen automatisch und können Fehler enthalten. Prüfen Sie Aufnahmen vor der Veröffentlichung. Der Dienst wird ohne Mängelgewähr und ohne Garantie für einen unterbrechungsfreien Betrieb angeboten." },
-      { "title": "Änderungen", "text": "Wir können diese Bedingungen ändern und veröffentlichen die neue Fassung auf dieser Seite." }
+      {
+        "title": "Der Vertrag",
+        "text": "Diese Bedingungen sind ein Vertrag zwischen Ihnen und {seller}, {address} („wir“), dem Betreiber dieser Website und der Browser-Erweiterung AI Voice Cloning. Wenn Sie den Dienst nutzen, eine Stimme hinzufügen oder bezahlen, akzeptieren Sie diese Bedingungen zusammen mit der Richtlinie zur zulässigen Nutzung, der Rückerstattungsrichtlinie und der Datenschutzerklärung. Wenn Sie nicht einverstanden sind, nutzen Sie den Dienst nicht."
+      },
+      {
+        "title": "Wer den Dienst nutzen darf",
+        "text": "Volljährige ab 18 Jahren, die rechtlich Verträge schließen können."
+      },
+      {
+        "title": "Ihre Rechte an einer Stimme",
+        "text": "Sie dürfen nur Ihre eigene Stimme klonen oder die einer Person, die Ihnen das ausdrücklich erlaubt hat. Jedes Mal, wenn Sie eine Stimme hinzufügen, sichern Sie zu, dass Sie diese Erlaubnis und das Recht an der Aufnahme selbst haben. Bewahren Sie einen Nachweis der Erlaubnis auf und legen Sie ihn uns auf Anfrage vor. Zieht die Person die Erlaubnis zurück, löschen Sie die Stimme."
+      },
+      {
+        "title": "Zulässige Nutzung",
+        "text": "Die Richtlinie zur zulässigen Nutzung ist Teil dieser Bedingungen. Sie verbietet unter anderem, Prominente, Politiker oder andere Menschen ohne deren Einwilligung zu klonen, Menschen zu täuschen sowie Stimmprüfungen und Filter zu umgehen."
+      },
+      {
+        "title": "Kennzeichnen Sie KI-Stimmen",
+        "text": "Die Aufnahmen werden von künstlicher Intelligenz erzeugt. Wenn Sie eine Aufnahme veröffentlichen oder verschicken, die man für die Rede eines echten Menschen halten könnte, müssen Sie deutlich angeben, dass sie mit KI erzeugt wurde. Das verlangen Artikel 50 der KI-Verordnung der EU (AI Act) und ähnliche Gesetze. Enthält eine Aufnahme ein Wasserzeichen, C2PA-Herkunftsnachweise oder eine andere KI-Kennzeichnung, dürfen Sie diese nicht entfernen, verbergen oder beschädigen."
+      },
+      {
+        "title": "Rechte an Aufnahmen",
+        "text": "Die Aufnahmen gehören Ihnen, soweit das Gesetz es zulässt, und Sie dürfen sie kommerziell nutzen. Für den Text, für die Stimme und für die Art, wie Sie das Ergebnis verwenden, sind Sie verantwortlich."
+      },
+      {
+        "title": "Token und Zahlung",
+        "text": "Token werden für die Zeichen Ihres Textes verbraucht. Schlägt eine Aufnahme fehl, werden sie automatisch erstattet. Ein Abo verlängert sich automatisch, bis Sie es kündigen, und seine nicht genutzten Token werden nicht in den nächsten Monat übernommen. Wann Geld zurückgezahlt wird, steht in der Rückerstattungsrichtlinie."
+      },
+      {
+        "title": "Sperrung ohne Rückerstattung",
+        "text": "Haben wir triftige Gründe anzunehmen, dass Sie gegen diese Bedingungen oder die Richtlinie zur zulässigen Nutzung verstoßen haben, oder verlangt es das Gesetz, dürfen wir Ihr Konto sofort und ohne Vorwarnung sperren und Stimmen und Aufnahmen löschen. Nicht genutzte Token und der Rest eines bezahlten Zeitraums werden dann nicht erstattet, sofern zwingendes Recht nichts anderes vorsieht. Halten Sie das für einen Irrtum, schreiben Sie an {supportEmail}, und wir prüfen die Entscheidung erneut."
+      },
+      {
+        "title": "Freistellung von Ansprüchen",
+        "text": "Macht jemand wegen Ihrer Stimmproben, Texte oder Aufnahmen oder wegen Ihres Verstoßes gegen diese Bedingungen Ansprüche gegen uns geltend, ersetzen Sie uns den Schaden einschließlich angemessener Rechtskosten. Verbraucher haften nur für eigenes Verschulden und nur, soweit es das Recht ihres Landes zulässt."
+      },
+      {
+        "title": "Qualität",
+        "text": "Sprachausgabe und Übersetzung laufen automatisch und können Fehler enthalten. Prüfen Sie Aufnahmen, bevor Sie sie veröffentlichen. Der Dienst wird so bereitgestellt, wie er ist, ohne Garantie für einen unterbrechungsfreien Betrieb oder eine bestimmte Ähnlichkeit mit der Originalstimme."
+      },
+      {
+        "title": "Grenzen unserer Haftung",
+        "text": "Soweit das Gesetz es zulässt, haften wir nicht für mittelbare Schäden, entgangenen Gewinn oder verlorene Daten und nicht dafür, wie Sie oder andere die Aufnahmen verwenden. Unsere Haftung ist insgesamt auf den Betrag begrenzt, den Sie uns in den 12 Monaten vor dem Ereignis gezahlt haben. Nichts in diesen Bedingungen beschränkt die Haftung für Vorsatz, grobe Fahrlässigkeit, Tod oder Körperverletzung oder Verbraucherrechte, die sich vertraglich nicht einschränken lassen."
+      },
+      {
+        "title": "Recht und Streitfälle",
+        "text": "Für diese Bedingungen gilt folgendes Recht: {law}. Verbraucher behalten außerdem den Schutz der zwingenden Vorschriften des Landes, in dem sie leben, und können dort vor Gericht gehen. Schreiben Sie uns bitte zuerst: Die meisten Fragen lassen sich ohne Streit klären."
+      },
+      {
+        "title": "Änderungen und Sprachen",
+        "text": "Wir können diese Bedingungen ändern und veröffentlichen die neue Fassung mit Datum auf dieser Seite. Für bereits geleistete Zahlungen gilt die Fassung, die zum Zeitpunkt der Zahlung in Kraft war. Die Bedingungen sind zur besseren Verständlichkeit übersetzt. Weicht eine Übersetzung von der englischen Fassung ab, gilt die englische, sofern das Recht Ihres Landes nichts anderes bestimmt."
+      },
+      {
+        "title": "Kontakt",
+        "text": "Fragen zum Dienst: {supportEmail}. Missbrauchsmeldungen und Bitten um Entfernung einer Stimme: {abuseEmail}."
+      }
+    ]
+  },
+  "acceptableUse": {
+    "metaTitle": "Richtlinie zur zulässigen Nutzung",
+    "metaDescription": "Wessen Stimme nicht geklont werden darf, wofür Aufnahmen tabu sind und wie Sie Missbrauch melden oder eine Löschung verlangen.",
+    "title": "Richtlinie zur zulässigen Nutzung",
+    "sections": [
+      {
+        "title": "Zuerst die Einwilligung",
+        "text": "Klonen Sie nur Ihre eigene Stimme oder die einer Person, die dem ausdrücklich zugestimmt hat und weiß, wofür sie verwendet wird. Eine Aufnahme aus dem Internet, eine öffentliche Rede, Freundschaft oder Verwandtschaft sind keine Einwilligung."
+      },
+      {
+        "title": "Stimmen, die ohne Einwilligung nicht geklont werden dürfen",
+        "text": "Das gilt für alle Menschen, insbesondere für:",
+        "items": [
+          "Prominente, Schauspieler, Sänger, Blogger und andere Personen des öffentlichen Lebens",
+          "Politiker, Kandidaten und Amtsträger",
+          "Privatpersonen, auch Verwandte, Kollegen und Verstorbene",
+          "Kinder: Ihre Stimmen dürfen überhaupt nicht geklont werden"
+        ]
+      },
+      {
+        "title": "Wofür Aufnahmen nicht verwendet werden dürfen",
+        "text": "Verboten ist die Nutzung des Dienstes für:",
+        "items": [
+          "Betrug, Erpressung, falsche Anrufe und Geldforderungen",
+          "das Auftreten als eine andere Person oder Aussagen in deren Namen",
+          "politische Desinformation und Einmischung in Wahlen",
+          "sexuelle Inhalte, Belästigung, Drohungen und Aufstachelung zum Hass",
+          "das Überwinden der Stimmerkennung bei Banken und anderen Diensten",
+          "alles andere, was gegen das Gesetz oder die Rechte anderer verstößt"
+        ]
+      },
+      {
+        "title": "Umgehen von Schutzmaßnahmen",
+        "text": "Sie dürfen eine Stimmprüfung (Voice Captcha), Inhaltsfilter, Limits oder Sperren weder täuschen noch umgehen, etwa indem Sie eine fremde oder synthetische Stimme abspielen, Dateien verändern oder neue Konten anlegen. Das gilt für jede Schutzmaßnahme, die wir jetzt einsetzen oder später einführen."
+      },
+      {
+        "title": "KI-Kennzeichnung",
+        "text": "Sagen Sie Ihren Zuhörern überall dort, wo sie die Stimme für echt halten könnten, dass sie synthetisch ist. Das verlangen Artikel 50 der KI-Verordnung der EU (AI Act) und die Gesetze anderer Länder. Entfernen oder beschädigen Sie keine Wasserzeichen, C2PA-Herkunftsnachweise oder anderen KI-Kennzeichnungen."
+      },
+      {
+        "title": "Was nach einem Verstoß passiert",
+        "text": "Wir dürfen die Stimme und die Aufnahmen löschen, das Konto sofort sperren, ohne das Restguthaben zu erstatten, Beweise sichern und sie an Behörden weitergeben, wenn das Gesetz es verlangt oder erlaubt."
+      },
+      {
+        "title": "Missbrauch melden oder Löschung verlangen",
+        "text": "Wurde Ihre Stimme ohne Ihre Einwilligung geklont oder verstößt eine Aufnahme gegen diese Regeln, schreiben Sie an {abuseEmail}. Ein Konto brauchen Sie dafür nicht. Teilen Sie uns mit, wessen Stimme es ist, wo Sie auf die Aufnahme gestoßen sind und wie wir Sie erreichen. Während wir die Meldung prüfen, können wir die Stimme sperren."
+      }
     ]
   },
   "refund": {
     "metaTitle": "Rückerstattungsrichtlinie",
-    "metaDescription": "Wann Sie Ihr Geld zurückbekommen, wie Sie ein Abo kündigen und wie Sie eine Rückerstattung beantragen.",
+    "metaDescription": "Wann Geld für Token und Abos zurückgezahlt wird, wann nicht und wie das Widerrufsrecht in der EU und im Vereinigten Königreich gilt.",
     "title": "Rückerstattungsrichtlinie",
     "sections": [
-      { "title": "Wann wir Geld erstatten", "text": "Innerhalb von 14 Tagen nach der Zahlung, wenn die Token daraus nicht genutzt wurden. Das gilt für Abos und einmalige Pakete. Ihre gesetzlichen Rechte bleiben bestehen." },
-      { "title": "Wenn eine Aufnahme fehlschlägt", "text": "Die Token dafür kommen automatisch auf Ihr Konto zurück, Sie müssen uns nicht schreiben." },
-      { "title": "So kündigen Sie ein Abo", "text": "Wählen Sie im Kontomenü „Abo verwalten“ und dann „Abo kündigen“. Es wird nichts mehr abgebucht, und das Abo läuft bis zum Ende des bezahlten Zeitraums." },
-      { "title": "So beantragen Sie eine Rückerstattung", "text": "Schreiben Sie dem Support aus Ihrem Konto und nennen Sie das Datum der Zahlung und die dabei verwendete E-Mail-Adresse. Nach der Erstattung werden die Token dieser Zahlung entfernt, ein erstattetes Abo endet." }
+      {
+        "title": "Wann wir Geld erstatten",
+        "text": "Innerhalb von 14 Tagen nach der Zahlung, wenn keiner ihrer Token verbraucht wurde. Das gilt für Abos und für einmalige Pakete."
+      },
+      {
+        "title": "Verbrauchte Token werden nicht erstattet",
+        "text": "Jede Erzeugung beansprucht bezahlte Rechenzeit auf Grafikprozessoren, die sich nicht zurückholen lässt. Verbrauchte Token, Zeichen und Minuten werden deshalb nicht erstattet, auch wenn Sie die Aufnahme löschen oder nicht verwenden."
+      },
+      {
+        "title": "Widerrufsrecht in der EU und im Vereinigten Königreich",
+        "text": "Verbraucher in der Europäischen Union, im Europäischen Wirtschaftsraum und im Vereinigten Königreich können einen online geschlossenen Vertrag normalerweise 14 Tage lang ohne Angabe von Gründen widerrufen. Vor der Zahlung setzen Sie ein Häkchen: Sie verlangen, dass wir die digitalen Inhalte sofort bereitstellen, und bestätigen, dass Ihr Widerrufsrecht erlischt, sobald deren Nutzung beginnt, also wenn Sie die erste Aufnahme mit den gekauften Token starten. Bis dahin können Sie widerrufen und erhalten Ihr gesamtes Geld zurück."
+      },
+      {
+        "title": "Abos",
+        "text": "Sie können ein Abo jederzeit kündigen: Wählen Sie im Kontomenü „Abo verwalten“ und dann „Abo kündigen“. Es wird nichts mehr abgebucht, und das Abo läuft bis zum Ende des bezahlten Zeitraums. Die Zahlung für einen gerade begonnenen Zeitraum wird innerhalb von 14 Tagen erstattet, wenn keiner seiner Token verbraucht wurde. Wurden welche verbraucht, wird der Rest des Zeitraums nicht erstattet. Nicht genutzte Token werden nicht in den nächsten Monat übernommen und nicht in Geld umgetauscht."
+      },
+      {
+        "title": "Was kein Grund für eine Rückerstattung ist",
+        "text": "Das Ergebnis hängt von der Stimmprobe ab, die Sie bereitstellen. Mikrofonrauschen, Hall, eine schlechte Aufnahme, eine Ähnlichkeit, Betonung oder ein Akzent, die Ihnen nicht gefallen, oder geänderte Pläne nach dem Verbrauch von Token sind kein Grund für eine Rückerstattung. Vor der Zahlung können Sie den Dienst mit den kostenlosen Token ausprobieren."
+      },
+      {
+        "title": "Wenn der Dienst versagt",
+        "text": "Kommt eine Aufnahme wegen einer Störung bei uns nicht zustande, kehren ihre Token automatisch auf Ihr Konto zurück. Ist eine fertige Aufnahme durch unser Verschulden beschädigt, schreiben Sie uns, und wir erstatten ihre Token. Störungen gleichen wir mit Token aus, nicht mit Geld, sofern das Gesetz Ihnen nicht mehr zuspricht."
+      },
+      {
+        "title": "Gesperrte Konten",
+        "text": "Wird ein Konto wegen eines Verstoßes gegen die Nutzungsbedingungen oder die Richtlinie zur zulässigen Nutzung gesperrt, wird das Restguthaben nicht erstattet, sofern zwingendes Recht nichts anderes vorsieht."
+      },
+      {
+        "title": "So beantragen Sie eine Rückerstattung",
+        "text": "Schreiben Sie dem Support aus Ihrem Konto oder an {supportEmail} und nennen Sie das Datum der Zahlung und die dabei verwendete E-Mail-Adresse. Nach der Erstattung werden die Token dieser Zahlung entfernt, ein erstattetes Abo endet."
+      },
+      {
+        "title": "Angefochtene Zahlungen",
+        "text": "Schreiben Sie uns bitte, bevor Sie eine Zahlung bei Ihrer Bank anfechten: Das geht meist schneller. Wird ein Verfahren eröffnet, übermitteln wir der Bank die Bestelldaten, den Zeitpunkt Ihrer Zustimmung und den Nachweis über die Nutzung der Token und können das Konto bis zur Klärung aussetzen."
+      },
+      {
+        "title": "Ihre gesetzlichen Rechte",
+        "text": "Diese Richtlinie schränkt die gesetzlichen Rechte von Verbrauchern nicht ein, auch nicht die Rechte für den Fall, dass ein digitaler Dienst nicht wie vereinbart funktioniert."
+      }
+    ]
+  },
+  "privacy": {
+    "metaTitle": "Datenschutzerklärung",
+    "metaDescription": "Welche Daten der Dienst speichert, wie er Stimmen als biometrische Daten behandelt, wie lange er Daten aufbewahrt und wie Sie sie löschen.",
+    "title": "Datenschutzerklärung",
+    "sections": [
+      {
+        "title": "Wer für die Daten verantwortlich ist",
+        "text": "{seller}, {address}. Bei Fragen zu Ihren Daten schreiben Sie an {supportEmail}."
+      },
+      {
+        "title": "Was wir speichern",
+        "text": "Stimmproben und ihre Namen, die von Ihnen eingegebenen Texte, fertige Aufnahmen, das Guthaben und die Käufe von Token sowie Zeitpunkt und Inhalt Ihrer Einwilligungen. Wenn Sie sich mit Google anmelden, erhalten wir auch Ihren Namen, Ihre E-Mail-Adresse und die Kontokennung. Wenn Sie sich mit Telegram anmelden, übermittelt uns Telegram Ihren Namen, die Kontokennung, den Benutzernamen und das Profilfoto. Davon speichern wir nur Ihren Namen und die Kontokennung. Wenn Sie dem Support schreiben, speichern wir Ihre Nachricht, Ihre E-Mail-Adresse und die angehängten Bilder. Wenn Sie uns sagen, warum Sie die Browser-Erweiterung entfernt haben, speichern wir die Antwort und ihre Sprache ohne Bezug zu Ihrer Person."
+      },
+      {
+        "title": "Wozu und auf welcher Rechtsgrundlage",
+        "text": "Um die gewünschten Aufnahmen zu erstellen, Ihr Konto zu führen und Zahlungen anzunehmen: Das ist zur Erfüllung des Vertrags nötig. Um eine Stimme zu verarbeiten und, wo das Gesetz es verlangt, Besuche zu zählen: nur mit Ihrer Einwilligung. Um den Dienst und andere Menschen vor Betrug und Missbrauch zu schützen: Das ist unser berechtigtes Interesse. Um Zahlungsbelege aufzubewahren: Das schreibt das Gesetz vor. Wir verkaufen keine Daten und zeigen keine darauf beruhende Werbung."
+      },
+      {
+        "title": "Stimme als biometrisches Merkmal",
+        "text": "Eine Stimmprobe und das daraus berechnete digitale Stimmprofil (Embedding) können biometrische Daten im Sinne der DSGVO und der Gesetze von US-Bundesstaaten wie Illinois, Texas und Washington sein. Wir verarbeiten sie nur mit ausdrücklicher Einwilligung, die Sie mit dem Häkchen vor dem Hinzufügen einer Stimme erteilen. Ist es die Stimme einer anderen Person, bestätigen Sie, dass diese eingewilligt hat. Sie können die Einwilligung jederzeit widerrufen, indem Sie die Stimme löschen. Wir verkaufen, vermieten und handeln nicht mit biometrischen Daten."
+      },
+      {
+        "title": "Wofür eine Stimme verwendet wird",
+        "text": "Stimmproben und Embeddings dienen nur dazu, Ihr Stimmprofil anzulegen, Ihre Aufnahmen zu erstellen und Betrug und Missbrauch zu verhindern. Wir trainieren damit keine allgemeinen Modelle und werden das ohne Ihre gesonderte Einwilligung auch nicht tun. Wenn Sie das Training Ihrer eigenen Stimme bestellen, wird nur Ihr persönliches Modell trainiert."
+      },
+      {
+        "title": "Wer die Daten erhält",
+        "text": "Wenn Sie es gesondert erlauben, werden Stimmprobe und Text an einen externen Sprachdienst gesendet. Ohne diese Erlaubnis entstehen die Aufnahmen auf Servern, die wir kontrollieren und von denen einige gemietet sein können. Zahlungen wickelt ein Zahlungsdienst ab, Kartennummern sehen wir nicht. Unternehmen, die Daten in unserem Auftrag verarbeiten: {subprocessors}. Verlassen Daten den Europäischen Wirtschaftsraum oder das Vereinigte Königreich, nutzen wir die gesetzlich vorgeschriebenen Garantien, etwa Standardvertragsklauseln."
+      },
+      {
+        "title": "Wie lange Daten gespeichert werden",
+        "text": "Daten eines Kontos bleiben gespeichert, bis Sie sie löschen. Eine ohne Anmeldung gespeicherte Stimme wird nach 30 Tagen gelöscht. Technische Protokolle werden bis zu {logDays} Tage aufbewahrt. Bitten wir Sie um eine Stimmprüfung (Voice Captcha), wird deren Aufnahme nur für diese Prüfung verwendet und innerhalb von {voiceCheckDays} Tagen gelöscht. Zahlungsbelege bewahren wir so lange auf, wie es das Steuerrecht verlangt."
+      },
+      {
+        "title": "Sofortige Löschung einer Stimme",
+        "text": "Die Löschtaste entfernt die Stimme sofort, zusammen mit Stimmprobe, Embedding und persönlichem Modell. Bereits erstellte Aufnahmen bleiben, bis Sie sie oder das Konto löschen. Sicherungskopien können gelöschte Einträge enthalten, bis sie durch neuere ersetzt werden."
+      },
+      {
+        "title": "KI-Kennzeichnungen",
+        "text": "Enthält eine Aufnahme ein Wasserzeichen oder C2PA-Herkunftsnachweise, zeigen diese nur, dass sie von künstlicher Intelligenz erzeugt wurde. Sie enthalten weder Namen noch E-Mail-Adresse oder Stimmprobe."
+      },
+      {
+        "title": "Statistik",
+        "text": "Wir zählen Besuche und die Nutzung der Werkzeuge selbst, ohne externe Zähler. Dazu verwenden wir eine zufällige Kennung in Ihrem Browser, die Adresse der Seite, den Namen der Website, von der Sie kamen, Ihre IP-Adresse und Ihr Land. Wenn Sie angemeldet sind, werden diese Statistiken mit Ihrem Konto und Ihrer E-Mail-Adresse verknüpft. Wo das Gesetz es verlangt, zählen wir erst nach Ihrer Zustimmung. Sie können Ihre Auswahl unten auf der Seite unter „Cookie-Einstellungen“ ändern."
+      },
+      {
+        "title": "Cookies",
+        "text": "Ein Cookie hält Sie angemeldet, ohne ihn funktioniert die Website nicht. Werbe-Cookies gibt es nicht."
+      },
+      {
+        "title": "Ihre Rechte",
+        "text": "Sie können Ihre Daten anhören und herunterladen, jede Stimme und jede Aufnahme löschen und in den Kontoeinstellungen das ganze Konto löschen. Sie können uns außerdem um eine Kopie Ihrer Daten, um Berichtigung oder Einschränkung der Verarbeitung bitten, der Verarbeitung widersprechen oder Ihre Einwilligung widerrufen. Nachteile entstehen Ihnen dadurch nicht. Sind Sie mit unserer Antwort nicht zufrieden, können Sie sich bei der Datenschutzbehörde Ihres Landes beschweren."
+      },
+      {
+        "title": "Alter",
+        "text": "Der Dienst ist für Erwachsene. Wir verarbeiten wissentlich keine Stimmen oder Daten von Personen unter 18 Jahren und löschen sie, sobald wir davon erfahren."
+      }
     ]
   }
 }

@@ -4,7 +4,7 @@ import { createContext, use, useMemo, useState, type ReactNode } from "react";
 import { createApi } from "./api";
 import type {
   AnalyticsReader, AudioUrls, BillingApi, ClientApi, KeysApi, LibraryApi, Samples,
-  SessionApi, SupportReader, SupportSender,
+  SessionApi, SupportReader, SupportSender, UninstallFeedbackReader, UninstallFeedbackSender,
 } from "./contracts";
 import { createQueries } from "./queries";
 
@@ -28,6 +28,8 @@ export const useAnalyticsReader = (): AnalyticsReader => useClient();
 export const useKeysApi = (): KeysApi => useClient();
 export const useSupportSender = (): SupportSender => useClient();
 export const useSupportReader = (): SupportReader => useClient();
+export const useUninstallFeedbackSender = (): UninstallFeedbackSender => useClient();
+export const useUninstallFeedbackReader = (): UninstallFeedbackReader => useClient();
 export const useAudioUrls = (): AudioUrls => useClient();
 export const useSamples = (): Samples => useClient();
 export const useLibraryApi = (): LibraryApi => useClient();

@@ -17,7 +17,9 @@
     "theme": "ライトとダークを切り替え",
     "refund": "返金",
     "cookies": "Cookie の設定",
-    "optOut": "個人情報を販売・共有しない"
+    "optOut": "個人情報を販売・共有しない",
+    "acceptableUse": "利用ポリシー",
+    "reportAbuse": "不正利用の報告・削除依頼"
   },
   "dialog": {
     "close": "閉じる",
@@ -128,7 +130,7 @@
     "language": "録音の言語",
     "transcript": "録音で話している内容",
     "transcriptHint": "任意です。正確な言葉があると、より元の声に近づきます。",
-    "consent": "これは自分の声です。または、本人からクローンの許可を得ています",
+    "consent": "これは自分の声です。または、話者本人からクローンの明確な許可を得ています。<terms>利用規約</terms>と<use>利用ポリシー</use>に同意し、<privacy>プライバシーポリシー</privacy>に従って声が生体データとして処理されることに同意します。",
     "save": "声を保存",
     "saving": "保存中…"
   },
@@ -176,7 +178,8 @@
       "activeJobs": "同時に作成できる音声: {count, number}",
       "severalTexts": "複数のテキストをまとめて音声化",
       "trainings": "30日ごとの音声トレーニング: {count, number}"
-    }
+    },
+    "agreement": "サービスを直ちに開始するよう依頼します。購入したトークンで最初の音声の作成を始めた時点で、14 日間の撤回権を失うことを理解し、<terms>利用規約</terms>と<refund>返金ポリシー</refund>に同意します。"
   },
   "admin": {
     "title": "サイトの統計",
@@ -206,7 +209,8 @@
     "lastSeen": "最終アクティブ",
     "limited": "{total} 件中 {shown} 件を表示",
     "userFilter": "メールまたはユーザー ID",
-    "ipFilter": "IP アドレス"
+    "ipFilter": "IP アドレス",
+    "uninstalls": "拡張機能を削除した理由"
   },
   "errors": {
     "unknown": "問題が発生しました。もう一度お試しください。",
@@ -253,7 +257,8 @@
     "training_in_progress": "この音声はすでにトレーニング中です。",
     "training_unavailable": "音声トレーニングは一時的に利用できません。",
     "training_failed": "声をトレーニングできませんでした。しばらくしてからもう一度お試しください。",
-    "not_enough_speech": "はっきり聞き取れる話し声が足りません。5 分以上必要です。"
+    "not_enough_speech": "はっきり聞き取れる話し声が足りません。5 分以上必要です。",
+    "terms_required": "お支払いの前に、同意の確認をお願いします。"
   },
   "consent": {
     "title": "Cookie",

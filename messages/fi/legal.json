@@ -1,42 +1,223 @@
 {
-  "privacy": {
-    "metaTitle": "Tietosuojakäytäntö",
-    "metaDescription": "Mitä tietoja äänenkloonauspalvelu tallentaa, kuka niitä käsittelee, kuinka kauan niitä säilytetään ja miten ne poistetaan.",
-    "title": "Tietosuojakäytäntö",
-    "sections": [
-      { "title": "Mitä tallennamme", "text": "Ääninäytteet ja niiden nimet, kirjoittamasi tekstit, valmiit tallenteet sekä tokenien saldon ja ostot. Jos kirjaudut Googlella, saamme myös nimesi, sähköpostiosoitteesi ja tilisi tunnisteen. Jos kirjaudut Telegramilla, Telegram välittää meille nimesi, tilisi tunnisteen, käyttäjänimesi ja profiilikuvasi. Näistä tiedoista tallennamme vain nimesi ja tilisi tunnisteen. Jos kirjoitat tukeen, tallennamme viestisi, sähköpostiosoitteesi ja liitetyt kuvat." },
-      { "title": "Miksi", "text": "Tehdäksemme pyytämäsi tallenteet ja näyttääksemme ne sinulle. Emme myy tietoja, emme näytä niihin perustuvaa mainontaa emmekä kouluta malleja äänelläsi." },
-      { "title": "Ääni biometrisenä tietona", "text": "Joissakin maissa ääninäyte katsotaan biometriseksi tiedoksi. Käsittelemme sitä vain suostumuksellasi, jonka annat ääntä lisätessäsi, ja vain puheen luomiseen. Voit perua suostumuksen poistamalla äänen." },
-      { "title": "Kumppanipalvelut", "text": "Jos sallit sen erillisellä valintaruudulla, ääninäyte ja teksti lähetetään ulkopuoliseen puhepalveluun, joka tekee tallenteen nopeammin. Ilman lupaa niitä ei lähetetä, ja tallenne tehdään hallitsemillamme palvelimilla, joista osa voi olla vuokrattuja. Maksut hoitaa maksupalvelu, emmekä näe korttinumeroita." },
-      { "title": "Kuinka kauan tietoja säilytetään", "text": "Tilin tietoja säilytetään, kunnes poistat ne. Ilman kirjautumista tallennettu ääni poistetaan 30 päivän kuluttua." },
-      { "title": "Tilastot", "text": "Laskemme käynnit ja työkalujen käytön itse ilman ulkopuolisia laskureita. Siihen käytämme selaimessasi olevaa satunnaista tunnistetta, sivun osoitetta, sen sivuston nimeä, jolta tulit, IP-osoitettasi ja maatasi. Kun olet kirjautuneena, tilastot yhdistetään tiliisi ja sähköpostiosoitteeseesi. Missä laki sitä vaatii, laskemme vasta suostumuksesi jälkeen. Voit muuttaa valintaasi sivun alareunan “Evästeasetukset”-kohdassa." },
-      { "title": "Evästeet", "text": "Yksi eväste pitää sinut kirjautuneena, eikä sivusto toimi ilman sitä. Mainosevästeitä ei ole." },
-      { "title": "Oikeutesi", "text": "Voit kuunnella ja ladata tietosi, poistaa minkä tahansa äänen tai tallenteen ja poistaa koko tilin tilin asetuksista. Tiedostot poistetaan heti." }
-    ]
+  "legal": {
+    "updated": "Päivitetty viimeksi: {date}"
   },
   "terms": {
     "metaTitle": "Käyttöehdot",
-    "metaDescription": "Äänenkloonauspalvelun säännöt: kenen äänen saa kloonata, mikä on kiellettyä, oikeudet tallenteisiin, tokenit ja palautukset.",
+    "metaDescription": "Äänen kloonauspalvelun säännöt: oikeudet ääneen, tekoälystä kertominen, maksut, estäminen, vastuu ja riidat.",
     "title": "Käyttöehdot",
     "sections": [
-      { "title": "Kuka palvelua voi käyttää", "text": "18 vuotta täyttäneet aikuiset. Käyttämällä palvelua hyväksyt nämä ehdot." },
-      { "title": "Kenen äänen saa kloonata", "text": "Oman äänesi tai sellaisen henkilön, joka on antanut selvän luvan. Vastaat siitä, että lupa on olemassa, ja sinun pitää pystyä osoittamaan se." },
-      { "title": "Mikä on kiellettyä", "text": "Ihmisten huijaaminen tai toisena henkilönä esiintyminen, petokset, häirintä, väärät lausunnot todellisten ihmisten nimissä, äänitunnistuksen kiertäminen ja kaikki lain kieltämä. Poistamme tällaiset tallenteet, suljemme tilit ja vastaamme viranomaisten laillisiin pyyntöihin." },
-      { "title": "Oikeudet tallenteisiin", "text": "Tallenteet kuuluvat sinulle lain sallimassa laajuudessa, ja voit käyttää niitä kaupallisesti. Vastaat tekstistä ja siitä, että kuulijoille kerrotaan äänen olevan synteettinen, kun sitä vaaditaan." },
-      { "title": "Tokenit ja maksaminen", "text": "Tokeneita kuluu tekstisi merkkeihin. Jos tallennus epäonnistuu, ne palautetaan automaattisesti. Käyttämättömät paketit voi palauttaa 14 päivän kuluessa ostosta. Tilaus uusiutuu automaattisesti, kunnes perut sen. Tilauksen käyttämättömät tokenit eivät siirry seuraavalle kuukaudelle." },
-      { "title": "Laatu", "text": "Puhesynteesi ja käännös ovat automaattisia ja voivat sisältää virheitä. Tarkista tallenteet ennen julkaisua. Palvelu tarjotaan sellaisenaan ilman takuuta keskeytyksettömästä toiminnasta." },
-      { "title": "Muutokset", "text": "Voimme muuttaa näitä ehtoja ja julkaisemme uuden version tällä sivulla." }
+      {
+        "title": "Sopimus",
+        "text": "Nämä ehdot ovat sopimus sinun ja tämän sivuston sekä AI Voice Cloning -selainlaajennuksen ylläpitäjän välillä: {seller}, {address} (”me”). Kun käytät palvelua, lisäät äänen tai maksat, hyväksyt nämä ehdot sekä hyväksyttävän käytön säännöt, palautuskäytännön ja tietosuojakäytännön. Jos et hyväksy niitä, älä käytä palvelua."
+      },
+      {
+        "title": "Kuka voi käyttää palvelua",
+        "text": "Vähintään 18-vuotiaat, jotka voivat lain mukaan tehdä sopimuksen."
+      },
+      {
+        "title": "Oikeutesi ääneen",
+        "text": "Voit kloonata vain oman äänesi tai sellaisen henkilön äänen, joka on antanut sinulle siihen nimenomaisen luvan. Aina kun lisäät äänen, vakuutat, että sinulla on tämä lupa ja oikeus käyttää itse tallennetta. Säilytä todiste luvasta ja näytä se meille pyydettäessä. Jos henkilö peruu luvan, poista ääni."
+      },
+      {
+        "title": "Hyväksyttävä käyttö",
+        "text": "Hyväksyttävän käytön säännöt ovat osa näitä ehtoja. Ne kieltävät muun muassa julkkisten, poliitikkojen tai kenenkään muun kloonaamisen ilman suostumusta, ihmisten harhauttamisen sekä äänitarkistusten ja suodattimien kiertämisen."
+      },
+      {
+        "title": "Kerro, että ääni on tekoälyn tekemä",
+        "text": "Tallenteet tekee tekoäly. Jos julkaiset tai lähetät tallenteen, jota voisi luulla oikean ihmisen puheeksi, sinun on kerrottava selvästi, että se on tekoälyn tuottama. Tätä vaativat EU:n tekoälyasetuksen (AI Act) 50 artikla ja vastaavat lait. Jos tallenteessa on vesileima, C2PA-sisältötiedot tai muu merkintä tekoälyalkuperästä, sitä ei saa poistaa, piilottaa eikä vahingoittaa."
+      },
+      {
+        "title": "Oikeudet tallenteisiin",
+        "text": "Tallenteet kuuluvat sinulle lain sallimissa rajoissa, ja voit käyttää niitä kaupallisesti. Vastaat tekstistä, äänestä ja siitä, miten käytät tulosta."
+      },
+      {
+        "title": "Tokenit ja maksaminen",
+        "text": "Tokeneita kuluu tekstisi merkkeihin. Jos tallennus epäonnistuu, ne palautetaan automaattisesti. Tilaus uusiutuu automaattisesti, kunnes perut sen, eivätkä sen käyttämättömät tokenit siirry seuraavalle kuukaudelle. Palautuskäytäntö kertoo, milloin rahat voi saada takaisin."
+      },
+      {
+        "title": "Estäminen ilman hyvitystä",
+        "text": "Jos meillä on perusteltu syy uskoa, että olet rikkonut näitä ehtoja tai hyväksyttävän käytön sääntöjä, tai jos laki sitä vaatii, voimme heti ja varoittamatta estää tilisi sekä poistaa ääniä ja tallenteita. Käyttämättömiä tokeneita ja maksetun kauden loppuosaa ei silloin hyvitetä, ellei pakottava laki toisin määrää. Jos pidät tätä virheenä, kirjoita osoitteeseen {supportEmail}, niin arvioimme päätöksen uudelleen."
+      },
+      {
+        "title": "Vaatimusten korvaaminen",
+        "text": "Jos joku esittää meille vaatimuksen ääninäytteidesi, tekstiesi tai tallenteidesi vuoksi tai siksi, että olet rikkonut näitä ehtoja, korvaat tappiomme, mukaan lukien kohtuulliset oikeudenkäyntikulut. Kuluttajat vastaavat vain omasta tuottamuksestaan ja vain sen verran kuin heidän maansa laki sallii."
+      },
+      {
+        "title": "Laatu",
+        "text": "Puheen tuottaminen ja kääntäminen tapahtuvat automaattisesti, ja niissä voi olla virheitä. Tarkista tallenteet ennen julkaisemista. Palvelu tarjotaan sellaisena kuin se on, ilman takuuta keskeytyksettömästä toiminnasta tai tietynlaisesta samankaltaisuudesta alkuperäiseen ääneen."
+      },
+      {
+        "title": "Vastuumme rajat",
+        "text": "Lain sallimissa rajoissa emme vastaa välillisistä vahingoista, saamatta jääneestä voitosta tai kadonneista tiedoista emmekä siitä, miten sinä tai muut käytätte tallenteita. Kokonaisvastuumme rajoittuu summaan, jonka olet maksanut meille tapahtumaa edeltäneiden 12 kuukauden aikana. Mikään näissä ehdoissa ei rajoita vastuuta tahallisuudesta, törkeästä tuottamuksesta, kuolemasta tai henkilövahingosta eikä kuluttajan oikeuksia, joita ei voi sopimuksella rajoittaa."
+      },
+      {
+        "title": "Laki ja riidat",
+        "text": "Näihin ehtoihin sovelletaan seuraavaa lakia: {law}. Kuluttajia suojaavat lisäksi heidän asuinmaansa pakottavat säännökset, ja he voivat viedä asian sikäläiseen tuomioistuimeen. Kirjoita ensin meille: useimmat asiat ratkeavat ilman riitaa."
+      },
+      {
+        "title": "Muutokset ja kielet",
+        "text": "Voimme muuttaa näitä ehtoja ja julkaisemme uuden version päiväyksineen tällä sivulla. Jo tehtyihin maksuihin sovelletaan maksuhetkellä voimassa ollutta versiota. Ehdot on käännetty käytön helpottamiseksi. Jos käännös poikkeaa englanninkielisestä versiosta, sovelletaan englanninkielistä, ellei maasi laki toisin määrää."
+      },
+      {
+        "title": "Yhteystiedot",
+        "text": "Kysymykset palvelusta: {supportEmail}. Väärinkäyttöilmoitukset ja pyynnöt äänen poistamiseksi: {abuseEmail}."
+      }
+    ]
+  },
+  "acceptableUse": {
+    "metaTitle": "Hyväksyttävän käytön säännöt",
+    "metaDescription": "Kenen ääntä ei saa kloonata, mihin tallenteita ei saa käyttää ja miten ilmoitat väärinkäytöstä tai pyydät poistoa.",
+    "title": "Hyväksyttävän käytön säännöt",
+    "sections": [
+      {
+        "title": "Ensin suostumus",
+        "text": "Kloonaa vain oma äänesi tai sellaisen henkilön ääni, joka on nimenomaisesti suostunut siihen ja tietää, mihin sitä käytetään. Internetistä löytynyt tallenne, julkinen puhe, ystävyys tai sukulaisuus ei ole suostumus."
+      },
+      {
+        "title": "Äänet, joita ei saa kloonata ilman suostumusta",
+        "text": "Tämä koskee kaikkia ja erityisesti:",
+        "items": [
+          "julkkiksia, näyttelijöitä, laulajia, bloggaajia ja muita julkisuuden henkilöitä",
+          "poliitikkoja, ehdokkaita ja viranhaltijoita",
+          "yksityishenkilöitä, myös sukulaisia, työtovereita ja kuolleita",
+          "lapsia, joiden ääntä ei saa kloonata lainkaan"
+        ]
+      },
+      {
+        "title": "Mihin tallenteita ei saa käyttää",
+        "text": "Palvelua on kiellettyä käyttää:",
+        "items": [
+          "petoksiin, kiristykseen, huijauspuheluihin ja rahapyyntöihin",
+          "toisena henkilönä esiintymiseen tai lausuntoihin hänen nimissään",
+          "poliittiseen disinformaatioon ja vaaleihin puuttumiseen",
+          "seksuaaliseen sisältöön, häirintään, uhkailuun ja vihaan yllyttämiseen",
+          "pankkien ja muiden palvelujen äänitunnistuksen ohittamiseen",
+          "mihinkään muuhun, mikä rikkoo lakia tai muiden oikeuksia"
+        ]
+      },
+      {
+        "title": "Suojausten kiertäminen",
+        "text": "Äänitarkistusta (Voice Captcha), sisältösuodattimia, rajoja tai estoja ei saa huijata eikä kiertää esimerkiksi toistamalla toisen henkilön ääntä tai synteettistä ääntä, muuttamalla tiedostoja tai avaamalla uusia tilejä. Tämä koskee kaikkia suojauksia, joita käytämme nyt tai otamme myöhemmin käyttöön."
+      },
+      {
+        "title": "Tekoälyalkuperästä kertominen",
+        "text": "Kerro kuulijoille, että ääni on synteettinen, aina kun he voisivat luulla sitä aidoksi. Tätä vaativat EU:n tekoälyasetuksen (AI Act) 50 artikla ja muiden maiden lait. Älä poista tai vahingoita vesileimoja, C2PA-sisältötietoja tai muita merkintöjä tekoälyalkuperästä."
+      },
+      {
+        "title": "Mitä rikkomuksesta seuraa",
+        "text": "Voimme poistaa äänen ja tallenteet, estää tilin heti hyvittämättä sille jäänyttä saldoa, säilyttää todisteet ja luovuttaa ne viranomaisille, kun laki sitä vaatii tai sen sallii."
+      },
+      {
+        "title": "Ilmoita väärinkäytöstä tai pyydä poistoa",
+        "text": "Jos äänesi on kloonattu ilman suostumustasi tai tallenne rikkoo näitä sääntöjä, kirjoita osoitteeseen {abuseEmail}. Et tarvitse tiliä. Kerro, kenen ääni on kyseessä, missä törmäsit tallenteeseen ja miten sinut tavoittaa. Voimme estää äänen siksi aikaa, kun tutkimme ilmoitusta."
+      }
     ]
   },
   "refund": {
     "metaTitle": "Palautuskäytäntö",
-    "metaDescription": "Milloin saat rahasi takaisin, miten perut tilauksen ja miten pyydät palautusta.",
+    "metaDescription": "Milloin tokeneista ja tilauksista saa rahat takaisin, milloin ei ja miten peruuttamisoikeus toimii EU:ssa ja Britanniassa.",
     "title": "Palautuskäytäntö",
     "sections": [
-      { "title": "Milloin palautamme rahat", "text": "14 päivän kuluessa maksusta, jos sen tokeneita ei ole käytetty. Tämä koskee tilauksia ja kertapaketteja. Lain antamat oikeutesi pysyvät voimassa." },
-      { "title": "Jos tallennus epäonnistuu", "text": "Sen tokenit palaavat tilillesi automaattisesti, sinun ei tarvitse kirjoittaa meille." },
-      { "title": "Miten perut tilauksen", "text": "Valitse tilivalikosta ”Hallitse tilausta” ja sitten ”Peru tilaus”. Maksuja ei enää veloiteta, ja tilaus toimii maksetun kauden loppuun." },
-      { "title": "Miten pyydät palautusta", "text": "Kirjoita tukeen tililtäsi ja kerro maksupäivä ja maksussa käytetty sähköpostiosoite. Palautuksen jälkeen maksun tokenit poistetaan ja palautettu tilaus päättyy." }
+      {
+        "title": "Milloin palautamme rahat",
+        "text": "14 päivän kuluessa maksusta, jos yhtään sen tokenia ei ole käytetty. Tämä koskee sekä tilauksia että kertapaketteja."
+      },
+      {
+        "title": "Käytettyjä tokeneita ei hyvitetä",
+        "text": "Jokainen luonti vie maksullista laskenta-aikaa näytönohjaimilla, eikä sitä voi saada takaisin. Siksi käytettyjä tokeneita, merkkejä ja minuutteja ei hyvitetä, vaikka poistaisit tallenteen tai jättäisit sen käyttämättä."
+      },
+      {
+        "title": "Peruuttamisoikeus EU:ssa ja Britanniassa",
+        "text": "Euroopan unionin, Euroopan talousalueen ja Yhdistyneen kuningaskunnan kuluttajilla on yleensä 14 päivää aikaa peruuttaa verkossa tehty sopimus syytä ilmoittamatta. Ennen maksamista rastitat ruudun: pyydät meitä toimittamaan digitaalisen sisällön heti ja vahvistat, että menetät peruuttamisoikeuden, kun sen käyttö alkaa eli kun käynnistät ensimmäisen luonnin ostetuilla tokeneilla. Siihen asti voit peruuttaa ja saada kaikki rahasi takaisin."
+      },
+      {
+        "title": "Tilaukset",
+        "text": "Voit perua tilauksen milloin tahansa: valitse tilivalikosta ”Hallitse tilausta” ja sitten ”Peru tilaus”. Uusia maksuja ei veloiteta, ja tilaus toimii maksetun kauden loppuun. Juuri alkaneen kauden maksu palautetaan 14 päivän kuluessa, jos yhtään sen tokenia ei ole käytetty. Jos niitä on käytetty, kauden loppuosaa ei hyvitetä. Käyttämättömät tokenit eivät siirry seuraavalle kuukaudelle, eikä niitä vaihdeta rahaksi."
+      },
+      {
+        "title": "Mikä ei oikeuta palautukseen",
+        "text": "Tulos riippuu antamastasi näytteestä. Mikrofonin kohina, kaiku, huono tallenne, samankaltaisuus, intonaatio tai korostus, josta et pidä, tai suunnitelmien muuttuminen tokenien käytön jälkeen eivät oikeuta palautukseen. Voit kokeilla palvelua ilmaisilla tokeneilla ennen maksamista."
+      },
+      {
+        "title": "Jos palvelu pettää",
+        "text": "Jos tallenne jää syntymättä meidän vikamme vuoksi, sen tokenit palaavat automaattisesti tilillesi. Jos valmis tallenne on vioittunut meidän syystämme, kirjoita meille, niin palautamme sen tokenit. Hyvitämme viat tokeneina, emme rahana, ellei laki anna sinulle oikeutta enempään."
+      },
+      {
+        "title": "Estetyt tilit",
+        "text": "Jos tili estetään ehtojen tai hyväksyttävän käytön sääntöjen rikkomisen vuoksi, sille jäänyttä saldoa ei hyvitetä, ellei pakottava laki toisin määrää."
+      },
+      {
+        "title": "Näin pyydät palautusta",
+        "text": "Kirjoita tukeen tililtäsi tai osoitteeseen {supportEmail} ja kerro maksupäivä ja maksussa käytetty sähköpostiosoite. Palautuksen jälkeen maksun tokenit poistetaan ja palautettu tilaus päättyy."
+      },
+      {
+        "title": "Riitautetut maksut",
+        "text": "Kirjoita meille, ennen kuin riitautat maksun pankissasi: se on yleensä nopeampaa. Jos riita avataan, annamme pankille tilauksen tiedot, suostumuksesi ajankohdan ja tiedot tokenien käytöstä, ja voimme jäädyttää tilin, kunnes asia ratkeaa."
+      },
+      {
+        "title": "Lakisääteiset oikeutesi",
+        "text": "Tämä käytäntö ei rajoita lain kuluttajille antamia oikeuksia, ei myöskään niitä, joita sovelletaan, kun digitaalinen palvelu ei toimi sovitulla tavalla."
+      }
+    ]
+  },
+  "privacy": {
+    "metaTitle": "Tietosuojakäytäntö",
+    "metaDescription": "Mitä tietoja palvelu tallentaa, miten se käsittelee ääntä biometrisenä tietona, kauanko tiedot säilyvät ja miten ne poistetaan.",
+    "title": "Tietosuojakäytäntö",
+    "sections": [
+      {
+        "title": "Kuka vastaa tiedoista",
+        "text": "{seller}, {address}. Tietojasi koskevissa kysymyksissä kirjoita osoitteeseen {supportEmail}."
+      },
+      {
+        "title": "Mitä tallennamme",
+        "text": "Ääninäytteet ja niiden nimet, syöttämäsi tekstit, valmiit tallenteet, tokenien saldo ja ostot sekä suostumustesi aika ja sisältö. Jos kirjaudut Googlella, saamme myös nimesi, sähköpostiosoitteesi ja tilin tunnisteen. Jos kirjaudut Telegramilla, se lähettää meille nimesi, tilin tunnisteen, käyttäjänimen ja profiilikuvan. Näistä tallennamme vain nimen ja tilin tunnisteen. Jos kirjoitat tukeen, tallennamme viestisi, sähköpostiosoitteesi ja liitetyt kuvat. Jos kerrot, miksi poistit selainlaajennuksen, tallennamme vastauksen ja sen kielen yhdistämättä niitä sinuun."
+      },
+      {
+        "title": "Miksi ja millä perusteella",
+        "text": "Jotta voimme tehdä pyytämäsi tallenteet, ylläpitää tiliäsi ja ottaa vastaan maksuja: tämä on tarpeen sopimuksen täyttämiseksi. Jotta voimme käsitellä ääntä ja, missä laki sitä vaatii, laskea käyntejä: vain suostumuksellasi. Jotta voimme suojata palvelua ja muita ihmisiä petoksilta ja väärinkäytöltä: tämä on oikeutettu etumme. Jotta voimme säilyttää maksutiedot: laki vaatii sitä. Emme myy tietoja emmekä näytä niihin perustuvaa mainontaa."
+      },
+      {
+        "title": "Ääni biometrisenä tietona",
+        "text": "Ääninäyte ja siitä laskettu digitaalinen ääniprofiili (embedding) voivat olla biometrisiä tietoja GDPR:n ja Yhdysvaltain osavaltioiden, kuten Illinoisin, Teksasin ja Washingtonin, lakien mukaan. Käsittelemme niitä vain nimenomaisella suostumuksella, jonka annat valintaruudulla ennen äänen lisäämistä. Jos kyseessä on toisen henkilön ääni, vahvistat, että hän on antanut suostumuksensa. Voit perua suostumuksen milloin tahansa poistamalla äänen. Emme myy, vuokraa emmekä vaihda biometrisiä tietoja."
+      },
+      {
+        "title": "Mihin ääntä käytetään",
+        "text": "Näytteitä ja embeddingejä käytetään vain ääniprofiilisi luomiseen, tallenteidesi tekemiseen sekä petosten ja väärinkäytön estämiseen. Emme kouluta niillä yhteisiä malleja emmekä tee niin ilman erillistä suostumustasi. Jos tilaat oman äänesi koulutuksen, vain henkilökohtainen mallisi koulutetaan."
+      },
+      {
+        "title": "Kuka saa tiedot",
+        "text": "Jos annat siihen erillisen luvan, ääninäyte ja teksti lähetetään ulkopuoliselle puhepalvelulle. Ilman tätä lupaa tallenteet tehdään hallitsemillamme palvelimilla, joista osa voi olla vuokrattuja. Maksut hoitaa maksupalvelu, emmekä näe korttien numeroita. Yritykset, jotka käsittelevät tietoja puolestamme: {subprocessors}. Jos tiedot siirtyvät Euroopan talousalueen tai Yhdistyneen kuningaskunnan ulkopuolelle, käytämme lain vaatimia suojatoimia, kuten vakiosopimuslausekkeita."
+      },
+      {
+        "title": "Kauanko tietoja säilytetään",
+        "text": "Tilin tiedot säilyvät, kunnes poistat ne. Ilman kirjautumista tallennettu ääni poistetaan 30 päivän kuluttua. Teknisiä lokeja säilytetään enintään {logDays} päivää. Jos pyydämme sinulta äänitarkistusta (Voice Captcha), sen tallennetta käytetään vain tarkistukseen ja se poistetaan {voiceCheckDays} päivän kuluessa. Maksutietoja säilytetään niin kauan kuin verolaki vaatii."
+      },
+      {
+        "title": "Äänen välitön poistaminen",
+        "text": "Poistopainike poistaa heti äänen, sen näytteen, embeddingin ja henkilökohtaisen mallin. Jo tehdyt tallenteet säilyvät, kunnes poistat ne tai tilin. Varmuuskopioissa voi olla poistettuja tietoja, kunnes uudemmat kopiot korvaavat ne."
+      },
+      {
+        "title": "Merkinnät tekoälyalkuperästä",
+        "text": "Jos tallenteessa on vesileima tai C2PA-sisältötiedot, ne kertovat vain, että sen on tehnyt tekoäly. Niissä ei ole nimeä, sähköpostiosoitetta eikä ääninäytettä."
+      },
+      {
+        "title": "Tilastot",
+        "text": "Laskemme käynnit ja työkalujen käytön itse ilman ulkopuolisia laskureita. Siihen käytämme selaimessasi olevaa satunnaista tunnistetta, sivun osoitetta, sen sivuston nimeä, jolta tulit, IP-osoitettasi ja maatasi. Kun olet kirjautuneena, tilastot yhdistetään tiliisi ja sähköpostiosoitteeseesi. Missä laki sitä vaatii, laskemme vasta suostumuksesi jälkeen. Voit muuttaa valintaasi sivun alareunan “Evästeasetukset”-kohdassa."
+      },
+      {
+        "title": "Evästeet",
+        "text": "Yksi eväste pitää sinut kirjautuneena, eikä sivusto toimi ilman sitä. Mainosevästeitä ei ole."
+      },
+      {
+        "title": "Oikeutesi",
+        "text": "Voit kuunnella ja ladata tietosi, poistaa minkä tahansa äänen tai tallenteen ja poistaa koko tilin tilin asetuksissa. Voit myös pyytää meiltä kopion tiedoistasi, niiden oikaisua tai käsittelyn rajoittamista, vastustaa käsittelyä tai perua suostumuksesi. Sinua ei kohdella tämän vuoksi huonommin. Jos vastauksemme ei tyydytä sinua, voit valittaa maasi tietosuojaviranomaiselle."
+      },
+      {
+        "title": "Ikä",
+        "text": "Palvelu on tarkoitettu aikuisille. Emme tietoisesti käsittele alle 18-vuotiaiden ääniä tai tietoja ja poistamme ne, kun saamme niistä tiedon."
+      }
     ]
   }
 }

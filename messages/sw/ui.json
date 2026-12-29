@@ -17,7 +17,9 @@
     "theme": "Badilisha mwanga au giza",
     "refund": "Kurudishiwa pesa",
     "cookies": "Mipangilio ya vidakuzi",
-    "optOut": "Usiuze wala kushiriki taarifa zangu binafsi"
+    "optOut": "Usiuze wala kushiriki taarifa zangu binafsi",
+    "acceptableUse": "Matumizi yanayokubalika",
+    "reportAbuse": "Ripoti matumizi mabaya / omba kuondolewa"
   },
   "dialog": {
     "close": "Funga",
@@ -128,7 +130,7 @@
     "language": "Lugha ya rekodi",
     "transcript": "Kinachosemwa kwenye rekodi",
     "transcriptHint": "Si lazima. Maneno kamili hufanya nakala ifanane zaidi na sauti halisi.",
-    "consent": "Hii ni sauti yangu mwenyewe, au nina ruhusa ya msemaji kuinakili",
+    "consent": "Hii ni sauti yangu mwenyewe, au nina ruhusa ya wazi ya msemaji kuinakili. Ninakubali <terms>masharti ya matumizi</terms> na <use>sera ya matumizi yanayokubalika</use>, na ninaridhia sauti ishughulikiwe kama data ya kibayometriki kulingana na <privacy>sera ya faragha</privacy>.",
     "save": "Hifadhi sauti",
     "saving": "Inahifadhi…"
   },
@@ -176,7 +178,8 @@
       "activeJobs": "Rekodi kwa wakati mmoja: {count, number}",
       "severalTexts": "Kutamka maandishi kadhaa kwa pamoja",
       "trainings": "Mafunzo ya sauti kwa siku 30: {count, number}"
-    }
+    },
+    "agreement": "Ninaomba huduma ianze mara moja. Ninaelewa kwamba nitapoteza haki ya kujitoa ya siku 14 pindi nitakapoanzisha utengenezaji wa kwanza kwa tokeni nilizonunua, na ninakubali <terms>masharti ya matumizi</terms> na <refund>sera ya kurudisha pesa</refund>."
   },
   "admin": {
     "title": "Takwimu za tovuti",
@@ -206,7 +209,8 @@
     "lastSeen": "Shughuli ya mwisho",
     "limited": "Inaonyesha {shown} kati ya {total}",
     "userFilter": "Barua pepe au kitambulisho cha mtumiaji",
-    "ipFilter": "Anwani ya IP"
+    "ipFilter": "Anwani ya IP",
+    "uninstalls": "Kwa nini kiendelezi huondolewa"
   },
   "errors": {
     "unknown": "Hitilafu imetokea. Tafadhali jaribu tena.",
@@ -253,7 +257,8 @@
     "training_in_progress": "Sauti hii tayari iko kwenye mafunzo.",
     "training_unavailable": "Mafunzo ya sauti hayapatikani kwa muda.",
     "training_failed": "Sauti haikuweza kufunzwa. Tafadhali jaribu tena baadaye.",
-    "not_enough_speech": "Usemi ulio wazi kwenye rekodi ni mchache mno: zinahitajika angalau dakika 5."
+    "not_enough_speech": "Usemi ulio wazi kwenye rekodi ni mchache mno: zinahitajika angalau dakika 5.",
+    "terms_required": "Tafadhali thibitisha kwamba unakubali kabla ya kulipa."
   },
   "consent": {
     "title": "Vidakuzi",
