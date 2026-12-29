@@ -319,6 +319,7 @@
     "issuing": "Oppretter…"
   },
   "training": {
+    "action": "Tren",
     "open": "Tren stemmen {name}",
     "title": "Stemmetrening",
     "experimental": "Eksperimentelt",

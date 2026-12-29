@@ -319,6 +319,7 @@
     "issuing": "Membuat…"
   },
   "training": {
+    "action": "Latih",
     "open": "Latih suara {name}",
     "title": "Latihan suara",
     "experimental": "Percubaan",

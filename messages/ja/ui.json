@@ -319,6 +319,7 @@
     "issuing": "作成中…"
   },
   "training": {
+    "action": "トレーニング",
     "open": "声「{name}」をトレーニング",
     "title": "声のトレーニング",
     "experimental": "試験運用中",

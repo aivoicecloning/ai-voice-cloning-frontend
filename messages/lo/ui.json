@@ -319,6 +319,7 @@
     "issuing": "ກຳລັງສ້າງ…"
   },
   "training": {
+    "action": "ຝຶກ",
     "open": "ຝຶກສຽງ {name}",
     "title": "ການຝຶກສຽງ",
     "experimental": "ທົດລອງ",

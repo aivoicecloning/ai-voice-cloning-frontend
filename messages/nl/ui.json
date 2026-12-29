@@ -319,6 +319,7 @@
     "issuing": "Aanmaken…"
   },
   "training": {
+    "action": "Trainen",
     "open": "Stem {name} trainen",
     "title": "Stemtraining",
     "experimental": "Experimenteel",

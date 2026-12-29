@@ -319,6 +319,7 @@
     "issuing": "만드는 중…"
   },
   "training": {
+    "action": "학습",
     "open": "{name} 목소리 학습",
     "title": "목소리 학습",
     "experimental": "실험 기능",

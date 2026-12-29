@@ -319,6 +319,7 @@
     "issuing": "Creazione…"
   },
   "training": {
+    "action": "Addestra",
     "open": "Addestra la voce {name}",
     "title": "Addestramento della voce",
     "experimental": "Sperimentale",

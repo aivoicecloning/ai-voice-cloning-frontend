@@ -319,6 +319,7 @@
     "issuing": "Luodaan…"
   },
   "training": {
+    "action": "Kouluta",
     "open": "Kouluta ääni {name}",
     "title": "Äänen koulutus",
     "experimental": "Kokeellinen",

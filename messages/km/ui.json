@@ -319,6 +319,7 @@
     "issuing": "កំពុងបង្កើត…"
   },
   "training": {
+    "action": "បង្វឹក",
     "open": "បង្វឹកសំឡេង {name}",
     "title": "ការបង្វឹកសំឡេង",
     "experimental": "សាកល្បង",

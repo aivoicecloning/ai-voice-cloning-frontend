@@ -319,6 +319,7 @@
     "issuing": "Wird erstellt…"
   },
   "training": {
+    "action": "Trainieren",
     "open": "Stimme {name} trainieren",
     "title": "Stimmtraining",
     "experimental": "Experimentell",

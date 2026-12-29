@@ -319,6 +319,7 @@
     "issuing": "กำลังสร้าง…"
   },
   "training": {
+    "action": "ฝึก",
     "open": "ฝึกเสียง {name}",
     "title": "การฝึกเสียง",
     "experimental": "ทดลองใช้",

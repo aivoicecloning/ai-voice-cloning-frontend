@@ -319,6 +319,7 @@
     "issuing": "Ginagawa…"
   },
   "training": {
+    "action": "Sanayin",
     "open": "Sanayin ang boses na {name}",
     "title": "Pagsasanay ng boses",
     "experimental": "Eksperimental",

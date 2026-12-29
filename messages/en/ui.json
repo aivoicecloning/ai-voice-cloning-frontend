@@ -319,6 +319,7 @@
     "issuing": "Creating…"
   },
   "training": {
+    "action": "Train",
     "open": "Train the voice {name}",
     "title": "Voice training",
     "experimental": "Experimental",

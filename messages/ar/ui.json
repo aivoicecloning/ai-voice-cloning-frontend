@@ -319,6 +319,7 @@
     "issuing": "جارٍ الإنشاء…"
   },
   "training": {
+    "action": "تدريب",
     "open": "تدريب الصوت {name}",
     "title": "تدريب الصوت",
     "experimental": "تجريبي",

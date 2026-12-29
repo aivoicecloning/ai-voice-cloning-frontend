@@ -319,6 +319,7 @@
     "issuing": "Opretter…"
   },
   "training": {
+    "action": "Træn",
     "open": "Træn stemmen {name}",
     "title": "Stemmetræning",
     "experimental": "Eksperimentel",

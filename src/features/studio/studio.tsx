@@ -271,8 +271,7 @@ export function Studio({ children, text, onTextChange, isTextWide = false, proje
             onSelect={chooseVoice}
             onAdd={(sample) => setNewVoice({ sample })}
             onDelete={deleteVoice}
-            canTrain={(voice) => canOpenTraining(session, voice)}
-            onTrain={setVoiceToTrain}
+            onTrain={(voice) => (canOpenTraining(session, voice) ? setVoiceToTrain(voice) : openPaywall())}
             onRetry={() => void retryVoices()}
           />
           <TextPanel

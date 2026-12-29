@@ -319,6 +319,7 @@
     "issuing": "Tworzenie…"
   },
   "training": {
+    "action": "Wytrenuj",
     "open": "Wytrenuj głos {name}",
     "title": "Trening głosu",
     "experimental": "Eksperymentalne",

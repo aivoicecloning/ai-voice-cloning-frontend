@@ -688,3 +688,12 @@ test("the pricing page says what comes with every plan", async ({ page }) => {
   await expect(featuresOf("studio")).toHaveText(paid(20, 100, 3, 3));
   await expect(featuresOf("payg")).toHaveText(paid(20, 100, 3, 3));
 });
+
+test("the window with the plans says how many voices can be trained", async ({ page }) => {
+  await replacePayments(page, { account: person });
+  await page.goto("/about");
+  await page.getByLabel("Account", { exact: true }).click();
+  await page.getByRole("button", { name: "Buy tokens" }).click();
+  await expect(paywall(page).getByText("Voice trainings per 30 days: 1")).toHaveCount(1);
+  await expect(paywall(page).getByText("Voice trainings per 30 days: 3")).toHaveCount(2);
+});

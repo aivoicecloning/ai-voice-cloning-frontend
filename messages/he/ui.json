@@ -319,6 +319,7 @@
     "issuing": "יוצר…"
   },
   "training": {
+    "action": "אימון",
     "open": "אימון הקול {name}",
     "title": "אימון קול",
     "experimental": "ניסיוני",

@@ -319,6 +319,7 @@
     "issuing": "创建中…"
   },
   "training": {
+    "action": "训练",
     "open": "训练声音 {name}",
     "title": "声音训练",
     "experimental": "实验功能",

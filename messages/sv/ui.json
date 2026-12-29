@@ -319,6 +319,7 @@
     "issuing": "Skapar…"
   },
   "training": {
+    "action": "Träna",
     "open": "Träna rösten {name}",
     "title": "Röstträning",
     "experimental": "Experimentell",

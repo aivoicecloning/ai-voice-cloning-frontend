@@ -88,11 +88,12 @@ test("a failed training says why", async ({ page }) => {
   await expect(training.getByRole("alert")).toContainText("at least 5 minutes");
 });
 
-test("a free account cannot start training", async ({ page }) => {
+test("a free account is offered a plan instead of training", async ({ page }) => {
   await replaceBackend(page, { isAdmin: false });
   await page.goto("/");
-  await expect(page.getByRole("button", { name: "Delete the voice Grandmother" })).toBeVisible();
-  await expect(page.getByRole("button", { name: /Train the voice/ })).toHaveCount(0);
+  await page.getByRole("button", { name: "Train the voice Grandmother" }).click();
+  await expect(page.getByRole("dialog", { name: "Buy tokens" })).toBeVisible();
+  await expect(page.getByRole("dialog", { name: "Voice training" })).toHaveCount(0);
 });
 
 test("a paid owner without a subscription has training in the app, only for their own voice", async ({ page }) => {

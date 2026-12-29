@@ -319,6 +319,7 @@
     "issuing": "Oluşturuluyor…"
   },
   "training": {
+    "action": "Eğit",
     "open": "{name} sesini eğit",
     "title": "Ses eğitimi",
     "experimental": "Deneysel",

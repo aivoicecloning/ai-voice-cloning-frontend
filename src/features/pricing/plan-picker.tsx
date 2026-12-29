@@ -128,6 +128,9 @@ export function PlanPicker({ packages, suggestedCurrency, initial, hasFeatures, 
                   )}
                 </span>
                 <span className="max-sm:col-span-full max-sm:text-sm sm:mt-3">{describeTokens(offered)}</span>
+                {!hasFeatures && !!offered.limits?.trainings && (
+                  <span className="mt-1 text-sm text-muted max-sm:col-span-full">{t("features.trainings", { count: offered.limits.trainings })}</span>
+                )}
                 {/* Prices loaded just before an update of the server do not have it. */}
                 {hasFeatures && offered.limits && (
                   <span className="mt-4 max-sm:col-span-full">
