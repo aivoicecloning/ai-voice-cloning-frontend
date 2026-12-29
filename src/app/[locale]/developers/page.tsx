@@ -23,10 +23,16 @@ function Example({ children }: { children: string }) {
 
 export default function DevelopersPage() {
   const t = useTranslations("portal");
+  const errors = useTranslations("errors");
+  const nav = useTranslations("nav");
   return (
     <article className={`${container} max-w-4xl py-14`}>
       <h1 className="text-4xl font-semibold sm:text-5xl">REST API · MCP</h1>
       <p className="mt-5 max-w-2xl text-lg leading-relaxed">{t("developers")}</p>
+      <p className="mt-3 max-w-2xl text-lg leading-relaxed">
+        {errors("api_plan_required")}{" "}
+        <Link href="/pricing" className="text-accent underline underline-offset-4">{nav("pricing")}</Link>
+      </p>
       <Link href="/account/keys" className={`${primaryButton} mt-6`}>{t("keys")}</Link>
       <section className={`${card} mt-10 p-5 sm:p-7`}>
         <h2 className="text-2xl font-semibold">MCP · Streamable HTTP</h2>

@@ -227,6 +227,7 @@
     "text_too_long": "Tekst przekracza Twój limit.",
     "too_many_active_jobs": "Nagranie jest już w toku. Poczekaj, aż się skończy.",
     "paid_plan_required": "Odczytywanie kilku tekstów naraz jest dostępne w płatnych planach.",
+    "api_plan_required": "REST API i MCP są dostępne w płatnych planach.",
     "insufficient_tokens": "Za mało tokenów na ten tekst.",
     "job_in_progress": "Nagranie jest jeszcze w przygotowaniu.",
     "not_found": "Nie znaleziono. Być może zostało usunięte.",

@@ -227,6 +227,7 @@
     "text_too_long": "Văn bản vượt quá giới hạn của bạn.",
     "too_many_active_jobs": "Đang xử lý một bản ghi. Hãy chờ hoàn thành.",
     "paid_plan_required": "Đọc nhiều văn bản cùng lúc có trong các gói trả phí.",
+    "api_plan_required": "REST API và MCP có trong các gói trả phí.",
     "insufficient_tokens": "Không đủ token cho văn bản này.",
     "job_in_progress": "Bản ghi vẫn đang được tạo.",
     "not_found": "Không tìm thấy. Có thể đã bị xóa.",

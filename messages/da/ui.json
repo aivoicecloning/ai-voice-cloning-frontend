@@ -227,6 +227,7 @@
     "text_too_long": "Teksten er længere end din grænse.",
     "too_many_active_jobs": "En optagelse er allerede i gang. Vent, til den er færdig.",
     "paid_plan_required": "Indtaling af flere tekster på én gang kræver en betalt plan.",
+    "api_plan_required": "REST API og MCP kræver en betalt plan.",
     "insufficient_tokens": "Der er ikke nok tokens til denne tekst.",
     "job_in_progress": "Optagelsen er stadig i gang.",
     "not_found": "Ikke fundet. Den kan være slettet.",

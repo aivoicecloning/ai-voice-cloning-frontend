@@ -31,5 +31,6 @@ export const FREE_LIMITS = {
   projects: 3,
   activeJobs: 1,
   severalTexts: false,
+  api: false,
   trainings: 0,
 };

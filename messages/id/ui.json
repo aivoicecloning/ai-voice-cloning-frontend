@@ -227,6 +227,7 @@
     "text_too_long": "Teks melebihi batas Anda.",
     "too_many_active_jobs": "Sebuah rekaman sedang diproses. Tunggu sampai selesai.",
     "paid_plan_required": "Menyuarakan beberapa teks sekaligus tersedia di paket berbayar.",
+    "api_plan_required": "REST API dan MCP tersedia di paket berbayar.",
     "insufficient_tokens": "Token tidak cukup untuk teks ini.",
     "job_in_progress": "Rekaman masih dibuat.",
     "not_found": "Tidak ditemukan. Mungkin sudah dihapus.",

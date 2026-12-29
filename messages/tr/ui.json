@@ -227,6 +227,7 @@
     "text_too_long": "Metin sınırınızı aşıyor.",
     "too_many_active_jobs": "Bir kayıt zaten hazırlanıyor. Bitmesini bekleyin.",
     "paid_plan_required": "Birden fazla metni tek seferde seslendirme ücretli planlarda sunulur.",
+    "api_plan_required": "REST API ve MCP ücretli planlarda sunulur.",
     "insufficient_tokens": "Bu metin için yeterli token yok.",
     "job_in_progress": "Kayıt hâlâ hazırlanıyor.",
     "not_found": "Bulunamadı. Silinmiş olabilir.",

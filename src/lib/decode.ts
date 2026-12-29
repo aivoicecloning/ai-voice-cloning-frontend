@@ -14,6 +14,7 @@ export function sessionData(raw: unknown): Session {
     (raw.accountId === undefined || typeof raw.accountId === "string") &&
     (raw.trainingIncluded === undefined || typeof raw.trainingIncluded === "boolean") &&
     (raw.allowExternal === undefined || typeof raw.allowExternal === "boolean") &&
+    (raw.apiIncluded === undefined || typeof raw.apiIncluded === "boolean") &&
     (raw.activeTrainingVoiceIds === undefined || (Array.isArray(raw.activeTrainingVoiceIds) &&
       raw.activeTrainingVoiceIds.every(id => typeof id === "string"))));
   return raw as Session;

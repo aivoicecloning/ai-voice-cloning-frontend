@@ -240,6 +240,21 @@ test("a key without the creation scope spends nothing and needs no webhook", asy
   await expect(webhook).toBeDisabled();
 });
 
+test("without a paid plan there is an offer instead of new keys, and old keys can be revoked", async ({ page }) => {
+  await signIn(page, { ...person, apiIncluded: false });
+  await page.route("**/api/keys", (route) => route.fulfill({ json: [{
+    id: "1", name: "Old script", prefix: "avc_12345678", createdAt: "2026-12-01T10:00:00Z", canCreate: true, canReadLibrary: false,
+    canManage: false, tokenLimit: null, tokensSpent: 0, tokensRefunded: 0, orders: 0, lastUsedAt: null, webhookUrl: null,
+  }] }));
+  await page.goto("/account/keys");
+  const main = page.getByRole("main");
+  await expect(main.getByText("The REST API and MCP are available on paid plans.")).toBeVisible();
+  await expect(main.getByLabel("Key name")).toHaveCount(0);
+  await expect(main.getByRole("button", { name: "Revoke" })).toBeVisible();
+  await main.getByRole("button", { name: "Buy tokens" }).click();
+  await expect(page.getByRole("dialog")).toBeVisible();
+});
+
 test("guests cannot manage API keys", async ({ page }) => {
   await signIn(page, null);
   await page.goto("/account/keys");

@@ -227,6 +227,7 @@
     "text_too_long": "Teksti ylittää rajasi.",
     "too_many_active_jobs": "Tallenne on jo työn alla. Odota, että se valmistuu.",
     "paid_plan_required": "Useiden tekstien lukeminen kerralla kuuluu maksullisiin tilauksiin.",
+    "api_plan_required": "REST API ja MCP kuuluvat maksullisiin tilauksiin.",
     "insufficient_tokens": "Tokenit eivät riitä tähän tekstiin.",
     "job_in_progress": "Tallennetta tehdään vielä.",
     "not_found": "Ei löytynyt. Se on ehkä poistettu.",

@@ -227,6 +227,7 @@
     "text_too_long": "Der Text ist länger als Ihr Limit.",
     "too_many_active_jobs": "Es läuft bereits eine Aufnahme. Warten Sie, bis sie fertig ist.",
     "paid_plan_required": "Mehrere Texte auf einmal vertonen Sie mit einem bezahlten Tarif.",
+    "api_plan_required": "REST API und MCP sind in den bezahlten Tarifen enthalten.",
     "insufficient_tokens": "Nicht genug Token für diesen Text.",
     "job_in_progress": "Die Aufnahme wird noch erstellt.",
     "not_found": "Nicht gefunden. Möglicherweise wurde es gelöscht.",

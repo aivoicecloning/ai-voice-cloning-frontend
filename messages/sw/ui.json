@@ -227,6 +227,7 @@
     "text_too_long": "Maandishi yanazidi kikomo chako.",
     "too_many_active_jobs": "Rekodi moja inashughulikiwa. Subiri ikamilike.",
     "paid_plan_required": "Kutamka maandishi kadhaa kwa pamoja kunapatikana katika mipango ya kulipia.",
+    "api_plan_required": "REST API na MCP zinapatikana katika mipango ya kulipia.",
     "insufficient_tokens": "Tokeni hazitoshi kwa maandishi haya.",
     "job_in_progress": "Rekodi bado inatengenezwa.",
     "not_found": "Haikupatikana. Huenda imefutwa.",

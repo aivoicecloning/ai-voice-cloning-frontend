@@ -4,6 +4,8 @@ export type Session = {
   activeTrainingVoiceIds?: string[];
   /** Samples and texts may go to a partner service when our own servers fail. */
   allowExternal?: boolean;
+  /** The REST API and MCP come with paid plans. */
+  apiIncluded?: boolean;
   isGuest: boolean;
   email: string | null;
   displayName: string | null;
@@ -134,7 +136,7 @@ export type NewRecording = {
 };
 
 /** What a person may do besides spending tokens. */
-export type PlanLimits = { voices: number; projects: number; activeJobs: number; severalTexts: boolean; trainings: number };
+export type PlanLimits = { voices: number; projects: number; activeJobs: number; severalTexts: boolean; api?: boolean; trainings: number };
 
 export type TokenPackage = {
   id: string;

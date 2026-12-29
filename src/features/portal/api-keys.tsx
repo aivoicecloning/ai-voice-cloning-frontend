@@ -5,6 +5,9 @@ import { useFormatter, useTranslations } from "next-intl";
 import { useState, type FormEvent } from "react";
 import { Dialog } from "@/components/dialog";
 import { field, primaryButton, secondaryButton } from "@/components/styles";
+import { usePaywall } from "@/features/pricing/paywall-provider";
+import { useSession } from "@/features/session/session";
+import { StudioError } from "@/features/studio/studio-error";
 import { useKeysApi } from "@/lib/client-services";
 import type { ApiKey, IssuedKey } from "@/lib/models";
 import { OWN } from "@/lib/queries";
@@ -60,11 +63,26 @@ function CopyButton({
   );
 }
 
+function PlanNeeded() {
+  const t = useTranslations("account");
+  const errors = useTranslations("errors");
+  const openPaywall = usePaywall();
+  return (
+    <div className="grid max-w-3xl justify-items-start gap-4 rounded-2xl border border-line bg-surface p-5">
+      <p>{errors("api_plan_required")}</p>
+      <button type="button" onClick={() => openPaywall()} className={primaryButton}>
+        {t("buy")}
+      </button>
+    </div>
+  );
+}
+
 /** Keys for scripts and MCP clients. They are never a second way into the browser account itself. */
 export function ApiKeys() {
   const api = useKeysApi();
   const t = useTranslations("portal");
   const format = useFormatter();
+  const { session } = useSession();
   const errorText = useErrorText();
   const keys = useQuery({ queryKey: [...OWN, "api-keys"], queryFn: ({ signal }) => api.listKeys(signal), staleTime: 0, refetchOnWindowFocus: true });
   const [draft, setDraft] = useState(EMPTY_DRAFT);
@@ -115,101 +133,101 @@ export function ApiKeys() {
         <p className="mt-2 max-w-2xl text-muted">{t("developers")}</p>
       </div>
 
-      <form onSubmit={(event) => void issue(event)} className="grid max-w-3xl gap-5 rounded-2xl border border-line bg-surface p-5">
-        <label className="grid gap-2">
-          <span className="font-medium">{t("keyName")}</span>
-          <input
-            value={draft.name}
-            onChange={(event) => setDraft({ ...draft, name: event.target.value })}
-            required
-            maxLength={60}
-            className={field}
-          />
-        </label>
-
-        <fieldset className="grid gap-3">
-          <legend className="font-medium">{t("permissions")}</legend>
-          <label className="flex items-start gap-3 text-sm">
-            <input type="checkbox" checked disabled readOnly className={checkbox} />
-            <span>{t("readonly")}</span>
-          </label>
-          <label className="flex items-start gap-3 text-sm">
-            <input
-              type="checkbox"
-              checked={draft.canCreate}
-              onChange={(event) => setDraft({ ...draft, canCreate: event.target.checked })}
-              className={checkbox}
-            />
-            <span>{t("createScope")}</span>
-          </label>
-          <label className="flex items-start gap-3 text-sm">
-            <input
-              type="checkbox"
-              checked={draft.canReadLibrary || draft.canManage}
-              disabled={draft.canManage}
-              onChange={(event) => setDraft({ ...draft, canReadLibrary: event.target.checked })}
-              className={checkbox}
-            />
-            <span>{t("libraryScope")}</span>
-          </label>
-          <label className="flex items-start gap-3 text-sm">
-            <input
-              type="checkbox"
-              checked={draft.canManage}
-              onChange={(event) =>
-                setDraft({
-                  ...draft,
-                  canManage: event.target.checked,
-                  canReadLibrary: event.target.checked ? true : draft.canReadLibrary,
-                })
-              }
-              className={checkbox}
-            />
-            <span>{t("manageScope")}</span>
-          </label>
-        </fieldset>
-
-        <div className="grid gap-4 sm:grid-cols-2">
+      {session?.apiIncluded === false ? (
+        <PlanNeeded />
+      ) : (
+        <form onSubmit={(event) => void issue(event)} className="grid max-w-3xl gap-5 rounded-2xl border border-line bg-surface p-5">
           <label className="grid gap-2">
-            <span className="font-medium">{t("tokenLimit")}</span>
+            <span className="font-medium">{t("keyName")}</span>
             <input
-              type="number"
-              min={1}
-              step={1}
-              inputMode="numeric"
-              value={draft.tokenLimit}
-              disabled={!draft.canCreate}
-              onChange={(event) => setDraft({ ...draft, tokenLimit: event.target.value })}
-              placeholder={t("unlimited")}
+              value={draft.name}
+              onChange={(event) => setDraft({ ...draft, name: event.target.value })}
+              required
+              maxLength={60}
               className={field}
             />
           </label>
-          <label className="grid gap-2">
-            <span className="font-medium">{t("webhookUrl")}</span>
-            <input
-              type="url"
-              value={draft.webhookUrl}
-              disabled={!draft.canCreate}
-              onChange={(event) => setDraft({ ...draft, webhookUrl: event.target.value })}
-              placeholder="https://example.com/hooks/voice"
-              dir="ltr"
-              className={field}
-            />
-          </label>
-        </div>
-        <p className="-mt-3 text-sm text-muted">{t("webhookHelp")}</p>
 
-        {error !== undefined && (
-          <p role="alert" className="text-sm text-record">
-            {errorText(error)}
-          </p>
-        )}
-        <div>
-          <button type="submit" disabled={isIssuing} className={primaryButton}>
-            {isIssuing ? t("issuing") : t("issue")}
-          </button>
-        </div>
-      </form>
+          <fieldset className="grid gap-3">
+            <legend className="font-medium">{t("permissions")}</legend>
+            <label className="flex items-start gap-3 text-sm">
+              <input type="checkbox" checked disabled readOnly className={checkbox} />
+              <span>{t("readonly")}</span>
+            </label>
+            <label className="flex items-start gap-3 text-sm">
+              <input
+                type="checkbox"
+                checked={draft.canCreate}
+                onChange={(event) => setDraft({ ...draft, canCreate: event.target.checked })}
+                className={checkbox}
+              />
+              <span>{t("createScope")}</span>
+            </label>
+            <label className="flex items-start gap-3 text-sm">
+              <input
+                type="checkbox"
+                checked={draft.canReadLibrary || draft.canManage}
+                disabled={draft.canManage}
+                onChange={(event) => setDraft({ ...draft, canReadLibrary: event.target.checked })}
+                className={checkbox}
+              />
+              <span>{t("libraryScope")}</span>
+            </label>
+            <label className="flex items-start gap-3 text-sm">
+              <input
+                type="checkbox"
+                checked={draft.canManage}
+                onChange={(event) =>
+                  setDraft({
+                    ...draft,
+                    canManage: event.target.checked,
+                    canReadLibrary: event.target.checked ? true : draft.canReadLibrary,
+                  })
+                }
+                className={checkbox}
+              />
+              <span>{t("manageScope")}</span>
+            </label>
+          </fieldset>
+
+          <div className="grid gap-4 sm:grid-cols-2">
+            <label className="grid gap-2">
+              <span className="font-medium">{t("tokenLimit")}</span>
+              <input
+                type="number"
+                min={1}
+                step={1}
+                inputMode="numeric"
+                value={draft.tokenLimit}
+                disabled={!draft.canCreate}
+                onChange={(event) => setDraft({ ...draft, tokenLimit: event.target.value })}
+                placeholder={t("unlimited")}
+                className={field}
+              />
+            </label>
+            <label className="grid gap-2">
+              <span className="font-medium">{t("webhookUrl")}</span>
+              <input
+                type="url"
+                value={draft.webhookUrl}
+                disabled={!draft.canCreate}
+                onChange={(event) => setDraft({ ...draft, webhookUrl: event.target.value })}
+                placeholder="https://example.com/hooks/voice"
+                dir="ltr"
+                className={field}
+              />
+            </label>
+          </div>
+          <p className="-mt-3 text-sm text-muted">{t("webhookHelp")}</p>
+
+          {error !== undefined && <StudioError error={error} className="text-sm" />}
+          <div>
+            <button type="submit" disabled={isIssuing} className={primaryButton}>
+              {isIssuing ? t("issuing") : t("issue")}
+            </button>
+          </div>
+        </form>
+      )}
 
       <ul className="grid max-w-4xl gap-3">
         {keys.data?.map((key) => {

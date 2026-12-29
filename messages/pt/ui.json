@@ -227,6 +227,7 @@
     "text_too_long": "O texto passa do seu limite.",
     "too_many_active_jobs": "Já há uma gravação em andamento. Espere ela terminar.",
     "paid_plan_required": "Transformar vários textos de uma vez está disponível nos planos pagos.",
+    "api_plan_required": "A API REST e o MCP estão disponíveis nos planos pagos.",
     "insufficient_tokens": "Não há tokens suficientes para este texto.",
     "job_in_progress": "A gravação ainda está sendo feita.",
     "not_found": "Não encontrado. Pode ter sido excluído.",

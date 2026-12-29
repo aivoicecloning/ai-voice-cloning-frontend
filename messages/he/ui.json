@@ -227,6 +227,7 @@
     "text_too_long": "הטקסט ארוך מהמגבלה שלכם.",
     "too_many_active_jobs": "הקלטה כבר בעבודה. המתינו עד שתסתיים.",
     "paid_plan_required": "הקראת כמה טקסטים בבת אחת זמינה בתוכניות בתשלום.",
+    "api_plan_required": "REST API ו-MCP זמינים בתוכניות בתשלום.",
     "insufficient_tokens": "אין מספיק אסימונים לטקסט הזה.",
     "job_in_progress": "ההקלטה עדיין בהכנה.",
     "not_found": "לא נמצא. ייתכן שנמחק.",
