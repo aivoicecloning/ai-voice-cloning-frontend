@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "Zmluva",
-        "text": "Tieto podmienky sú zmluvou medzi vami a {seller}, {address} („my“), prevádzkovateľom tohto webu a rozšírenia prehliadača AI Voice Cloning. Používaním služby, pridaním hlasu alebo zaplatením prijímate tieto podmienky spolu so zásadami prijateľného používania, zásadami vrátenia peňazí a zásadami ochrany osobných údajov. Ak nesúhlasíte, službu nepoužívajte."
+        "text": "Tieto podmienky sú zmluvou medzi vami a {seller} („my“), prevádzkovateľom tohto webu a rozšírenia prehliadača AI Voice Cloning. Používaním služby, pridaním hlasu alebo zaplatením prijímate tieto podmienky spolu so zásadami prijateľného používania, zásadami vrátenia peňazí a zásadami ochrany osobných údajov. Ak nesúhlasíte, službu nepoužívajte."
       },
       {
         "title": "Kto môže službu používať",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Právo a spory",
-        "text": "Tieto podmienky sa riadia týmto právom: {law}. Spotrebitelia majú navyše ochranu kogentných predpisov krajiny, v ktorej žijú, a môžu sa obrátiť na tamojšie súdy. Napíšte, prosím, najprv nám: väčšina záležitostí sa vyrieši bez sporu."
+        "text": "Tieto podmienky sa riadia právom krajiny, v ktorej sme registrovaní. Spotrebitelia majú navyše ochranu kogentných predpisov krajiny, v ktorej žijú, a môžu sa obrátiť na tamojšie súdy. Napíšte, prosím, najprv nám: väčšina záležitostí sa vyrieši bez sporu."
       },
       {
         "title": "Zmeny a jazyky",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Kto za údaje zodpovedá",
-        "text": "{seller}, {address}. S otázkami k svojim údajom píšte na {supportEmail}."
+        "text": "{seller}. S otázkami k svojim údajom píšte na {supportEmail}."
       },
       {
         "title": "Čo ukladáme",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Kto údaje dostáva",
-        "text": "Ak to osobitne povolíte, hlasová vzorka a text sa odošlú externej hlasovej službe. Bez tohto povolenia sa nahrávky vytvárajú na serveroch, ktoré ovládame a z ktorých niektoré môžu byť prenajaté. Platby zabezpečuje poskytovateľ platieb a čísla kariet nevidíme. Firmy, ktoré spracúvajú údaje v našom mene: {subprocessors}. Ak údaje opustia Európsky hospodársky priestor alebo Spojené kráľovstvo, použijeme záruky, ktoré vyžaduje zákon, napríklad štandardné zmluvné doložky."
+        "text": "Ak to osobitne povolíte, hlasová vzorka a text sa odošlú externej hlasovej službe. Bez tohto povolenia sa nahrávky vytvárajú na serveroch, ktoré ovládame a z ktorých niektoré môžu byť prenajaté. Platby zabezpečuje poskytovateľ platieb a čísla kariet nevidíme. Firmy, ktoré spracúvajú údaje v našom mene: hosting, ochrana a doručovanie webu, prenájom výpočtového výkonu, syntéza reči, platby, prihlasovanie. Ak údaje opustia Európsky hospodársky priestor alebo Spojené kráľovstvo, použijeme záruky, ktoré vyžaduje zákon, napríklad štandardné zmluvné doložky."
       },
       {
         "title": "Ako dlho údaje uchovávame",
-        "text": "Údaje účtu uchovávame, kým ich nevymažete. Hlas uložený bez prihlásenia sa vymaže po 30 dňoch. Technické protokoly uchovávame najviac {logDays} dní. Ak vás požiadame o hlasovú kontrolu (Voice Captcha), jej nahrávka slúži len na túto kontrolu a vymaže sa do {voiceCheckDays} dní. Záznamy o platbách uchovávame tak dlho, ako to vyžadujú daňové predpisy."
+        "text": "Údaje účtu uchovávame, kým ich nevymažete. Technické protokoly a zálohy uchovávame najviac {logDays} dní. Ak vás požiadame o hlasovú kontrolu (Voice Captcha), jej nahrávka slúži len na túto kontrolu a vymaže sa do {voiceCheckDays} dní. Záznamy o platbách uchovávame tak dlho, ako to vyžadujú daňové predpisy."
       },
       {
         "title": "Okamžité vymazanie hlasu",

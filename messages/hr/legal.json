@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "Ugovor",
-        "text": "Ovi uvjeti ugovor su između vas i subjekta {seller}, {address} („mi”), koji vodi ovu stranicu i proširenje za preglednik AI Voice Cloning. Korištenjem usluge, dodavanjem glasa ili plaćanjem prihvaćate ove uvjete zajedno s pravilima prihvatljivog korištenja, pravilima povrata novca i pravilima privatnosti. Ako se ne slažete, nemojte koristiti uslugu."
+        "text": "Ovi uvjeti ugovor su između vas i subjekta {seller} („mi”), koji vodi ovu stranicu i proširenje za preglednik AI Voice Cloning. Korištenjem usluge, dodavanjem glasa ili plaćanjem prihvaćate ove uvjete zajedno s pravilima prihvatljivog korištenja, pravilima povrata novca i pravilima privatnosti. Ako se ne slažete, nemojte koristiti uslugu."
       },
       {
         "title": "Tko može koristiti uslugu",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Pravo i sporovi",
-        "text": "Na ove uvjete primjenjuje se sljedeće pravo: {law}. Potrošači uz to zadržavaju zaštitu prisilnih propisa zemlje u kojoj žive i mogu se obratiti njezinim sudovima. Najprije pišite nama: većina se pitanja riješi bez spora."
+        "text": "Na ove uvjete primjenjuje se pravo države u kojoj smo registrirani. Potrošači uz to zadržavaju zaštitu prisilnih propisa zemlje u kojoj žive i mogu se obratiti njezinim sudovima. Najprije pišite nama: većina se pitanja riješi bez spora."
       },
       {
         "title": "Izmjene i jezici",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Tko je odgovoran za podatke",
-        "text": "{seller}, {address}. Za pitanja o svojim podacima pišite na {supportEmail}."
+        "text": "{seller}. Za pitanja o svojim podacima pišite na {supportEmail}."
       },
       {
         "title": "Što pohranjujemo",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Tko prima podatke",
-        "text": "Ako to zasebno dopustite, uzorak glasa i tekst šalju se vanjskoj govornoj usluzi. Bez tog dopuštenja snimke se stvaraju na poslužiteljima kojima mi upravljamo, a neki od njih mogu biti unajmljeni. Plaćanja obrađuje pružatelj platnih usluga i ne vidimo brojeve kartica. Tvrtke koje obrađuju podatke u naše ime: {subprocessors}. Ako podaci napuste Europski gospodarski prostor ili Ujedinjenu Kraljevinu, primjenjujemo zaštitne mjere koje zahtijeva zakon, primjerice standardne ugovorne klauzule."
+        "text": "Ako to zasebno dopustite, uzorak glasa i tekst šalju se vanjskoj govornoj usluzi. Bez tog dopuštenja snimke se stvaraju na poslužiteljima kojima mi upravljamo, a neki od njih mogu biti unajmljeni. Plaćanja obrađuje pružatelj platnih usluga i ne vidimo brojeve kartica. Tvrtke koje obrađuju podatke u naše ime: hosting, zaštita i isporuka stranice, najam računalne snage, sinteza govora, plaćanja, prijava. Ako podaci napuste Europski gospodarski prostor ili Ujedinjenu Kraljevinu, primjenjujemo zaštitne mjere koje zahtijeva zakon, primjerice standardne ugovorne klauzule."
       },
       {
         "title": "Koliko se dugo podaci čuvaju",
-        "text": "Podaci računa čuvaju se dok ih ne izbrišete. Glas spremljen bez prijave briše se nakon 30 dana. Tehnički zapisi čuvaju se do {logDays} dana. Ako vas zamolimo da prođete provjeru glasa (Voice Captcha), njezina se snimka koristi samo za tu provjeru i briše u roku od {voiceCheckDays} dana. Podaci o plaćanjima čuvaju se koliko zahtijevaju porezni propisi."
+        "text": "Podaci računa čuvaju se dok ih ne izbrišete. Tehnički zapisi i sigurnosne kopije čuvaju se do {logDays} dana. Ako vas zamolimo da prođete provjeru glasa (Voice Captcha), njezina se snimka koristi samo za tu provjeru i briše u roku od {voiceCheckDays} dana. Podaci o plaćanjima čuvaju se koliko zahtijevaju porezni propisi."
       },
       {
         "title": "Trenutačno brisanje glasa",

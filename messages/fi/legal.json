@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "Sopimus",
-        "text": "Nämä ehdot ovat sopimus sinun ja tämän sivuston sekä AI Voice Cloning -selainlaajennuksen ylläpitäjän välillä: {seller}, {address} (”me”). Kun käytät palvelua, lisäät äänen tai maksat, hyväksyt nämä ehdot sekä hyväksyttävän käytön säännöt, palautuskäytännön ja tietosuojakäytännön. Jos et hyväksy niitä, älä käytä palvelua."
+        "text": "Nämä ehdot ovat sopimus sinun ja tämän sivuston sekä AI Voice Cloning -selainlaajennuksen ylläpitäjän välillä: {seller} (”me”). Kun käytät palvelua, lisäät äänen tai maksat, hyväksyt nämä ehdot sekä hyväksyttävän käytön säännöt, palautuskäytännön ja tietosuojakäytännön. Jos et hyväksy niitä, älä käytä palvelua."
       },
       {
         "title": "Kuka voi käyttää palvelua",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Laki ja riidat",
-        "text": "Näihin ehtoihin sovelletaan seuraavaa lakia: {law}. Kuluttajia suojaavat lisäksi heidän asuinmaansa pakottavat säännökset, ja he voivat viedä asian sikäläiseen tuomioistuimeen. Kirjoita ensin meille: useimmat asiat ratkeavat ilman riitaa."
+        "text": "Näihin ehtoihin sovelletaan sen maan lakia, johon meidät on rekisteröity. Kuluttajia suojaavat lisäksi heidän asuinmaansa pakottavat säännökset, ja he voivat viedä asian sikäläiseen tuomioistuimeen. Kirjoita ensin meille: useimmat asiat ratkeavat ilman riitaa."
       },
       {
         "title": "Muutokset ja kielet",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Kuka vastaa tiedoista",
-        "text": "{seller}, {address}. Tietojasi koskevissa kysymyksissä kirjoita osoitteeseen {supportEmail}."
+        "text": "{seller}. Tietojasi koskevissa kysymyksissä kirjoita osoitteeseen {supportEmail}."
       },
       {
         "title": "Mitä tallennamme",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Kuka saa tiedot",
-        "text": "Jos annat siihen erillisen luvan, ääninäyte ja teksti lähetetään ulkopuoliselle puhepalvelulle. Ilman tätä lupaa tallenteet tehdään hallitsemillamme palvelimilla, joista osa voi olla vuokrattuja. Maksut hoitaa maksupalvelu, emmekä näe korttien numeroita. Yritykset, jotka käsittelevät tietoja puolestamme: {subprocessors}. Jos tiedot siirtyvät Euroopan talousalueen tai Yhdistyneen kuningaskunnan ulkopuolelle, käytämme lain vaatimia suojatoimia, kuten vakiosopimuslausekkeita."
+        "text": "Jos annat siihen erillisen luvan, ääninäyte ja teksti lähetetään ulkopuoliselle puhepalvelulle. Ilman tätä lupaa tallenteet tehdään hallitsemillamme palvelimilla, joista osa voi olla vuokrattuja. Maksut hoitaa maksupalvelu, emmekä näe korttien numeroita. Yritykset, jotka käsittelevät tietoja puolestamme: palvelintila, sivuston suojaus ja jakelu, vuokrattu laskentateho, puhesynteesi, maksut, kirjautuminen. Jos tiedot siirtyvät Euroopan talousalueen tai Yhdistyneen kuningaskunnan ulkopuolelle, käytämme lain vaatimia suojatoimia, kuten vakiosopimuslausekkeita."
       },
       {
         "title": "Kauanko tietoja säilytetään",
-        "text": "Tilin tiedot säilyvät, kunnes poistat ne. Ilman kirjautumista tallennettu ääni poistetaan 30 päivän kuluttua. Teknisiä lokeja säilytetään enintään {logDays} päivää. Jos pyydämme sinulta äänitarkistusta (Voice Captcha), sen tallennetta käytetään vain tarkistukseen ja se poistetaan {voiceCheckDays} päivän kuluessa. Maksutietoja säilytetään niin kauan kuin verolaki vaatii."
+        "text": "Tilin tiedot säilyvät, kunnes poistat ne. Teknisiä lokeja ja varmuuskopioita säilytetään enintään {logDays} päivää. Jos pyydämme sinulta äänitarkistusta (Voice Captcha), sen tallennetta käytetään vain tarkistukseen ja se poistetaan {voiceCheckDays} päivän kuluessa. Maksutietoja säilytetään niin kauan kuin verolaki vaatii."
       },
       {
         "title": "Äänen välitön poistaminen",

@@ -34,7 +34,6 @@
     "title": "Tili",
     "notSignedIn": "Et ole kirjautunut sisään",
     "guest": "Kirjaudu sisään luodaksesi puhetta. Uusi tili saa {tokens, number} ilmaista tokenia.",
-    "retention": "Ilman kirjautumista tallennetut äänet poistetaan 30 päivän kuluttua.",
     "google": "Kirjaudu Googlella",
     "telegram": "Kirjaudu Telegramilla",
     "signInUnavailable": "Kirjautumista ei ole vielä otettu käyttöön tällä sivustolla.",

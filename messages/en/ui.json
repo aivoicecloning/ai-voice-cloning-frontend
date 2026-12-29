@@ -34,7 +34,6 @@
     "title": "Account",
     "notSignedIn": "You are not signed in",
     "guest": "Sign in to generate speech. A new account gets {tokens, number} free tokens.",
-    "retention": "Voices saved without signing in are deleted after 30 days.",
     "google": "Sign in with Google",
     "telegram": "Sign in with Telegram",
     "signInUnavailable": "Signing in is not set up on this site yet.",

@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "Mkataba",
-        "text": "Masharti haya ni mkataba kati yako na {seller}, {address} (“sisi”), wanaoendesha tovuti hii na kiendelezi cha kivinjari AI Voice Cloning. Kwa kutumia huduma, kuongeza sauti au kulipa, unakubali masharti haya pamoja na sera ya matumizi yanayokubalika, sera ya kurudisha pesa na sera ya faragha. Usipokubali, usitumie huduma."
+        "text": "Masharti haya ni mkataba kati yako na {seller} (“sisi”), wanaoendesha tovuti hii na kiendelezi cha kivinjari AI Voice Cloning. Kwa kutumia huduma, kuongeza sauti au kulipa, unakubali masharti haya pamoja na sera ya matumizi yanayokubalika, sera ya kurudisha pesa na sera ya faragha. Usipokubali, usitumie huduma."
       },
       {
         "title": "Nani anaweza kutumia huduma",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Sheria na migogoro",
-        "text": "Masharti haya yanaongozwa na sheria ifuatayo: {law}. Watumiaji pia hulindwa na kanuni za lazima za nchi wanayoishi na wanaweza kwenda kwenye mahakama za huko. Tafadhali tuandikie kwanza: masuala mengi hutatuliwa bila mgogoro."
+        "text": "Masharti haya yanaongozwa na sheria ya nchi ambamo tumesajiliwa. Watumiaji pia hulindwa na kanuni za lazima za nchi wanayoishi na wanaweza kwenda kwenye mahakama za huko. Tafadhali tuandikie kwanza: masuala mengi hutatuliwa bila mgogoro."
       },
       {
         "title": "Mabadiliko na lugha",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Nani anawajibika kwa data",
-        "text": "{seller}, {address}. Kwa maswali kuhusu data yako, andika kwa {supportEmail}."
+        "text": "{seller}. Kwa maswali kuhusu data yako, andika kwa {supportEmail}."
       },
       {
         "title": "Tunachohifadhi",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Nani hupokea data",
-        "text": "Ukiruhusu kwa njia ya pekee, sampuli ya sauti na maandishi hutumwa kwa huduma ya usemi ya mtu wa tatu. Bila ruhusa hii, rekodi hutengenezwa kwenye seva tunazozidhibiti, ambazo baadhi zinaweza kuwa za kukodi. Malipo hushughulikiwa na mtoa huduma wa malipo, na hatuoni namba za kadi. Kampuni zinazoshughulikia data kwa niaba yetu: {subprocessors}. Data ikitoka nje ya Eneo la Kiuchumi la Ulaya au Uingereza, tunatumia ulinzi unaotakiwa na sheria, kama vile vifungu vya kawaida vya mkataba."
+        "text": "Ukiruhusu kwa njia ya pekee, sampuli ya sauti na maandishi hutumwa kwa huduma ya usemi ya mtu wa tatu. Bila ruhusa hii, rekodi hutengenezwa kwenye seva tunazozidhibiti, ambazo baadhi zinaweza kuwa za kukodi. Malipo hushughulikiwa na mtoa huduma wa malipo, na hatuoni namba za kadi. Kampuni zinazoshughulikia data kwa niaba yetu: upangishaji wa seva, ulinzi na usambazaji wa tovuti, ukodishaji wa nguvu za kompyuta, uundaji wa sauti ya usemi, malipo, kuingia. Data ikitoka nje ya Eneo la Kiuchumi la Ulaya au Uingereza, tunatumia ulinzi unaotakiwa na sheria, kama vile vifungu vya kawaida vya mkataba."
       },
       {
         "title": "Data huhifadhiwa kwa muda gani",
-        "text": "Data ya akaunti huhifadhiwa hadi utakapoifuta. Sauti iliyohifadhiwa bila kuingia hufutwa baada ya siku 30. Kumbukumbu za kiufundi huhifadhiwa hadi siku {logDays}. Tukikuomba upitie ukaguzi wa sauti (Voice Captcha), rekodi yake hutumika kwa ukaguzi huo tu na hufutwa ndani ya siku {voiceCheckDays}. Kumbukumbu za malipo huhifadhiwa kwa muda unaotakiwa na sheria ya kodi."
+        "text": "Data ya akaunti huhifadhiwa hadi utakapoifuta. Kumbukumbu za kiufundi na nakala rudufu huhifadhiwa hadi siku {logDays}. Tukikuomba upitie ukaguzi wa sauti (Voice Captcha), rekodi yake hutumika kwa ukaguzi huo tu na hufutwa ndani ya siku {voiceCheckDays}. Kumbukumbu za malipo huhifadhiwa kwa muda unaotakiwa na sheria ya kodi."
       },
       {
         "title": "Kufuta sauti papo hapo",

@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "The agreement",
-        "text": "These terms are a contract between you and {seller}, {address} (“we”), the operator of this website and of the AI Voice Cloning browser extension. By using the service, adding a voice or paying, you accept these terms together with the Acceptable Use Policy, the Refund Policy and the Privacy Policy. If you do not agree, do not use the service."
+        "text": "These terms are a contract between you and {seller} (“we”), the operator of this website and of the AI Voice Cloning browser extension. By using the service, adding a voice or paying, you accept these terms together with the Acceptable Use Policy, the Refund Policy and the Privacy Policy. If you do not agree, do not use the service."
       },
       {
         "title": "Who can use the service",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Law and disputes",
-        "text": "The law of {law} applies to these terms. Consumers also keep the protection of the mandatory rules of the country they live in and may go to court there. Please write to us first: most questions can be settled without a dispute."
+        "text": "The law of the country where we are registered applies to these terms. Consumers also keep the protection of the mandatory rules of the country they live in and may go to court there. Please write to us first: most questions can be settled without a dispute."
       },
       {
         "title": "Changes and languages",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Who is responsible for the data",
-        "text": "{seller}, {address}. For questions about your data write to {supportEmail}."
+        "text": "{seller}. For questions about your data write to {supportEmail}."
       },
       {
         "title": "What we store",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Who receives the data",
-        "text": "If you allow it with a separate permission, the voice sample and the text are sent to a third-party speech service. Without this permission recordings are made on servers that we control, some of which may be rented. Payments are handled by a payment provider, and we do not see card numbers. Companies that process data on our behalf: {subprocessors}. If data leaves the European Economic Area or the United Kingdom, we use the safeguards that the law requires, such as standard contractual clauses."
+        "text": "If you allow it with a separate permission, the voice sample and the text are sent to a third-party speech service. Without this permission recordings are made on servers that we control, some of which may be rented. Payments are handled by a payment provider, and we do not see card numbers. Companies that process data on our behalf: hosting, protection and delivery of the website, rented computing power, speech synthesis, payments, sign-in. If data leaves the European Economic Area or the United Kingdom, we use the safeguards that the law requires, such as standard contractual clauses."
       },
       {
         "title": "How long data is kept",
-        "text": "Data of an account is kept until you delete it. A voice saved without signing in is deleted after 30 days. Technical logs are kept for up to {logDays} days. If we ask you to pass a voice check (Voice Captcha), its recording is used only for that check and is deleted within {voiceCheckDays} days. Payment records are kept for as long as tax law requires."
+        "text": "Data of an account is kept until you delete it. Technical logs and backups are kept for up to {logDays} days. If we ask you to pass a voice check (Voice Captcha), its recording is used only for that check and is deleted within {voiceCheckDays} days. Payment records are kept for as long as tax law requires."
       },
       {
         "title": "Immediate deletion of a voice",

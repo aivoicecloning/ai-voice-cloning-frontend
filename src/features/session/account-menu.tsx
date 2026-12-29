@@ -38,7 +38,6 @@ export function AccountMenu({ onBuy }: { onBuy: () => void }) {
             <p className="font-medium">{t("notSignedIn")}</p>
             <p className="text-[15px]">{t("guest", { tokens: FREE_LIMITS.signUpTokens })}</p>
             <SignInButtons />
-            <p className="text-sm text-muted">{t("retention")}</p>
           </>
         ) : null}
         {session?.subscription && (

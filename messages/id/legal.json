@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "Perjanjian",
-        "text": "Ketentuan ini adalah perjanjian antara Anda dan {seller}, {address} (“kami”), pengelola situs ini dan ekstensi browser AI Voice Cloning. Dengan memakai layanan, menambah suara, atau membayar, Anda menerima ketentuan ini beserta kebijakan penggunaan yang diizinkan, kebijakan pengembalian dana, dan kebijakan privasi. Jika Anda tidak setuju, jangan gunakan layanan ini."
+        "text": "Ketentuan ini adalah perjanjian antara Anda dan {seller} (“kami”), pengelola situs ini dan ekstensi browser AI Voice Cloning. Dengan memakai layanan, menambah suara, atau membayar, Anda menerima ketentuan ini beserta kebijakan penggunaan yang diizinkan, kebijakan pengembalian dana, dan kebijakan privasi. Jika Anda tidak setuju, jangan gunakan layanan ini."
       },
       {
         "title": "Siapa yang boleh memakai layanan",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Hukum dan sengketa",
-        "text": "Ketentuan ini tunduk pada hukum berikut: {law}. Konsumen juga tetap dilindungi aturan yang bersifat memaksa di negara tempat tinggalnya dan dapat mengajukan perkara ke pengadilan di sana. Tulislah kepada kami lebih dulu: sebagian besar masalah selesai tanpa sengketa."
+        "text": "Ketentuan ini tunduk pada hukum negara tempat kami terdaftar. Konsumen juga tetap dilindungi aturan yang bersifat memaksa di negara tempat tinggalnya dan dapat mengajukan perkara ke pengadilan di sana. Tulislah kepada kami lebih dulu: sebagian besar masalah selesai tanpa sengketa."
       },
       {
         "title": "Perubahan dan bahasa",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Siapa yang bertanggung jawab atas data",
-        "text": "{seller}, {address}. Untuk pertanyaan tentang data Anda, tulis ke {supportEmail}."
+        "text": "{seller}. Untuk pertanyaan tentang data Anda, tulis ke {supportEmail}."
       },
       {
         "title": "Yang kami simpan",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Siapa yang menerima data",
-        "text": "Jika Anda mengizinkannya secara terpisah, sampel suara dan teks dikirim ke layanan ucapan pihak ketiga. Tanpa izin ini, rekaman dibuat di server yang kami kendalikan, sebagian mungkin disewa. Pembayaran ditangani penyedia pembayaran, dan kami tidak melihat nomor kartu. Perusahaan yang memproses data atas nama kami: {subprocessors}. Jika data keluar dari Wilayah Ekonomi Eropa atau Britania Raya, kami menerapkan perlindungan yang diwajibkan hukum, misalnya klausul kontrak standar."
+        "text": "Jika Anda mengizinkannya secara terpisah, sampel suara dan teks dikirim ke layanan ucapan pihak ketiga. Tanpa izin ini, rekaman dibuat di server yang kami kendalikan, sebagian mungkin disewa. Pembayaran ditangani penyedia pembayaran, dan kami tidak melihat nomor kartu. Perusahaan yang memproses data atas nama kami: hosting, perlindungan dan pengiriman situs, sewa daya komputasi, sintesis suara, pembayaran, proses masuk. Jika data keluar dari Wilayah Ekonomi Eropa atau Britania Raya, kami menerapkan perlindungan yang diwajibkan hukum, misalnya klausul kontrak standar."
       },
       {
         "title": "Berapa lama data disimpan",
-        "text": "Data akun disimpan sampai Anda menghapusnya. Suara yang disimpan tanpa masuk dihapus setelah 30 hari. Log teknis disimpan paling lama {logDays} hari. Jika kami meminta Anda menjalani pemeriksaan suara (Voice Captcha), rekamannya hanya dipakai untuk pemeriksaan itu dan dihapus dalam {voiceCheckDays} hari. Catatan pembayaran disimpan selama diwajibkan hukum pajak."
+        "text": "Data akun disimpan sampai Anda menghapusnya. Log teknis dan cadangan disimpan paling lama {logDays} hari. Jika kami meminta Anda menjalani pemeriksaan suara (Voice Captcha), rekamannya hanya dipakai untuk pemeriksaan itu dan dihapus dalam {voiceCheckDays} hari. Catatan pembayaran disimpan selama diwajibkan hukum pajak."
       },
       {
         "title": "Penghapusan suara seketika",

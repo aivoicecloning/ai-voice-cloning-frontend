@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "Thỏa thuận",
-        "text": "Các điều khoản này là thỏa thuận giữa bạn và {seller}, {address} (“chúng tôi”), đơn vị vận hành trang web này và tiện ích trình duyệt AI Voice Cloning. Khi dùng dịch vụ, thêm giọng hoặc thanh toán, bạn chấp nhận các điều khoản này cùng với chính sách sử dụng được chấp nhận, chính sách hoàn tiền và chính sách quyền riêng tư. Nếu không đồng ý, vui lòng không dùng dịch vụ."
+        "text": "Các điều khoản này là thỏa thuận giữa bạn và {seller} (“chúng tôi”), đơn vị vận hành trang web này và tiện ích trình duyệt AI Voice Cloning. Khi dùng dịch vụ, thêm giọng hoặc thanh toán, bạn chấp nhận các điều khoản này cùng với chính sách sử dụng được chấp nhận, chính sách hoàn tiền và chính sách quyền riêng tư. Nếu không đồng ý, vui lòng không dùng dịch vụ."
       },
       {
         "title": "Ai có thể dùng dịch vụ",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Luật áp dụng và tranh chấp",
-        "text": "Các điều khoản này áp dụng luật sau: {law}. Người tiêu dùng vẫn được các quy định bắt buộc của nước nơi họ sinh sống bảo vệ và có thể khởi kiện tại tòa án ở đó. Hãy viết cho chúng tôi trước: phần lớn vấn đề được giải quyết mà không cần tranh chấp."
+        "text": "Các điều khoản này áp dụng luật của quốc gia nơi chúng tôi đăng ký. Người tiêu dùng vẫn được các quy định bắt buộc của nước nơi họ sinh sống bảo vệ và có thể khởi kiện tại tòa án ở đó. Hãy viết cho chúng tôi trước: phần lớn vấn đề được giải quyết mà không cần tranh chấp."
       },
       {
         "title": "Thay đổi và ngôn ngữ",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Ai chịu trách nhiệm về dữ liệu",
-        "text": "{seller}, {address}. Nếu có câu hỏi về dữ liệu của bạn, hãy viết tới {supportEmail}."
+        "text": "{seller}. Nếu có câu hỏi về dữ liệu của bạn, hãy viết tới {supportEmail}."
       },
       {
         "title": "Chúng tôi lưu gì",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Ai nhận dữ liệu",
-        "text": "Nếu bạn cho phép riêng, mẫu giọng và văn bản được gửi đến dịch vụ giọng nói của bên thứ ba. Không có sự cho phép này, bản ghi được tạo trên các máy chủ do chúng tôi kiểm soát, một phần có thể là máy thuê. Thanh toán do nhà cung cấp thanh toán xử lý, và chúng tôi không thấy số thẻ. Các công ty xử lý dữ liệu thay mặt chúng tôi: {subprocessors}. Nếu dữ liệu rời khỏi Khu vực Kinh tế châu Âu hoặc Vương quốc Anh, chúng tôi áp dụng các biện pháp bảo vệ theo yêu cầu của pháp luật, chẳng hạn các điều khoản hợp đồng tiêu chuẩn."
+        "text": "Nếu bạn cho phép riêng, mẫu giọng và văn bản được gửi đến dịch vụ giọng nói của bên thứ ba. Không có sự cho phép này, bản ghi được tạo trên các máy chủ do chúng tôi kiểm soát, một phần có thể là máy thuê. Thanh toán do nhà cung cấp thanh toán xử lý, và chúng tôi không thấy số thẻ. Các công ty xử lý dữ liệu thay mặt chúng tôi: lưu trữ máy chủ, bảo vệ và phân phối trang web, thuê năng lực tính toán, tổng hợp giọng nói, thanh toán, đăng nhập. Nếu dữ liệu rời khỏi Khu vực Kinh tế châu Âu hoặc Vương quốc Anh, chúng tôi áp dụng các biện pháp bảo vệ theo yêu cầu của pháp luật, chẳng hạn các điều khoản hợp đồng tiêu chuẩn."
       },
       {
         "title": "Dữ liệu được lưu trong bao lâu",
-        "text": "Dữ liệu tài khoản được lưu đến khi bạn xóa. Giọng nói lưu khi chưa đăng nhập bị xóa sau 30 ngày. Nhật ký kỹ thuật được lưu tối đa {logDays} ngày. Nếu chúng tôi yêu cầu bạn kiểm tra giọng nói (Voice Captcha), bản ghi âm đó chỉ được dùng cho lần kiểm tra và bị xóa trong vòng {voiceCheckDays} ngày. Hồ sơ thanh toán được lưu trong thời gian luật thuế yêu cầu."
+        "text": "Dữ liệu tài khoản được lưu đến khi bạn xóa. Nhật ký kỹ thuật và bản sao lưu được lưu tối đa {logDays} ngày. Nếu chúng tôi yêu cầu bạn kiểm tra giọng nói (Voice Captcha), bản ghi âm đó chỉ được dùng cho lần kiểm tra và bị xóa trong vòng {voiceCheckDays} ngày. Hồ sơ thanh toán được lưu trong thời gian luật thuế yêu cầu."
       },
       {
         "title": "Xóa giọng nói ngay lập tức",

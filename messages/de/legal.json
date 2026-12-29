@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "Der Vertrag",
-        "text": "Diese Bedingungen sind ein Vertrag zwischen Ihnen und {seller}, {address} („wir“), dem Betreiber dieser Website und der Browser-Erweiterung AI Voice Cloning. Wenn Sie den Dienst nutzen, eine Stimme hinzufügen oder bezahlen, akzeptieren Sie diese Bedingungen zusammen mit der Richtlinie zur zulässigen Nutzung, der Rückerstattungsrichtlinie und der Datenschutzerklärung. Wenn Sie nicht einverstanden sind, nutzen Sie den Dienst nicht."
+        "text": "Diese Bedingungen sind ein Vertrag zwischen Ihnen und {seller} („wir“), dem Betreiber dieser Website und der Browser-Erweiterung AI Voice Cloning. Wenn Sie den Dienst nutzen, eine Stimme hinzufügen oder bezahlen, akzeptieren Sie diese Bedingungen zusammen mit der Richtlinie zur zulässigen Nutzung, der Rückerstattungsrichtlinie und der Datenschutzerklärung. Wenn Sie nicht einverstanden sind, nutzen Sie den Dienst nicht."
       },
       {
         "title": "Wer den Dienst nutzen darf",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Recht und Streitfälle",
-        "text": "Für diese Bedingungen gilt folgendes Recht: {law}. Verbraucher behalten außerdem den Schutz der zwingenden Vorschriften des Landes, in dem sie leben, und können dort vor Gericht gehen. Schreiben Sie uns bitte zuerst: Die meisten Fragen lassen sich ohne Streit klären."
+        "text": "Für diese Bedingungen gilt das Recht des Landes, in dem wir registriert sind. Verbraucher behalten außerdem den Schutz der zwingenden Vorschriften des Landes, in dem sie leben, und können dort vor Gericht gehen. Schreiben Sie uns bitte zuerst: Die meisten Fragen lassen sich ohne Streit klären."
       },
       {
         "title": "Änderungen und Sprachen",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Wer für die Daten verantwortlich ist",
-        "text": "{seller}, {address}. Bei Fragen zu Ihren Daten schreiben Sie an {supportEmail}."
+        "text": "{seller}. Bei Fragen zu Ihren Daten schreiben Sie an {supportEmail}."
       },
       {
         "title": "Was wir speichern",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Wer die Daten erhält",
-        "text": "Wenn Sie es gesondert erlauben, werden Stimmprobe und Text an einen externen Sprachdienst gesendet. Ohne diese Erlaubnis entstehen die Aufnahmen auf Servern, die wir kontrollieren und von denen einige gemietet sein können. Zahlungen wickelt ein Zahlungsdienst ab, Kartennummern sehen wir nicht. Unternehmen, die Daten in unserem Auftrag verarbeiten: {subprocessors}. Verlassen Daten den Europäischen Wirtschaftsraum oder das Vereinigte Königreich, nutzen wir die gesetzlich vorgeschriebenen Garantien, etwa Standardvertragsklauseln."
+        "text": "Wenn Sie es gesondert erlauben, werden Stimmprobe und Text an einen externen Sprachdienst gesendet. Ohne diese Erlaubnis entstehen die Aufnahmen auf Servern, die wir kontrollieren und von denen einige gemietet sein können. Zahlungen wickelt ein Zahlungsdienst ab, Kartennummern sehen wir nicht. Unternehmen, die Daten in unserem Auftrag verarbeiten: Hosting, Schutz und Auslieferung der Website, gemietete Rechenleistung, Sprachsynthese, Zahlungen, Anmeldung. Verlassen Daten den Europäischen Wirtschaftsraum oder das Vereinigte Königreich, nutzen wir die gesetzlich vorgeschriebenen Garantien, etwa Standardvertragsklauseln."
       },
       {
         "title": "Wie lange Daten gespeichert werden",
-        "text": "Daten eines Kontos bleiben gespeichert, bis Sie sie löschen. Eine ohne Anmeldung gespeicherte Stimme wird nach 30 Tagen gelöscht. Technische Protokolle werden bis zu {logDays} Tage aufbewahrt. Bitten wir Sie um eine Stimmprüfung (Voice Captcha), wird deren Aufnahme nur für diese Prüfung verwendet und innerhalb von {voiceCheckDays} Tagen gelöscht. Zahlungsbelege bewahren wir so lange auf, wie es das Steuerrecht verlangt."
+        "text": "Daten eines Kontos bleiben gespeichert, bis Sie sie löschen. Technische Protokolle und Sicherungskopien werden bis zu {logDays} Tage aufbewahrt. Bitten wir Sie um eine Stimmprüfung (Voice Captcha), wird deren Aufnahme nur für diese Prüfung verwendet und innerhalb von {voiceCheckDays} Tagen gelöscht. Zahlungsbelege bewahren wir so lange auf, wie es das Steuerrecht verlangt."
       },
       {
         "title": "Sofortige Löschung einer Stimme",

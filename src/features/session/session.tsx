@@ -1,7 +1,7 @@
 "use client";
 
 import { useQuery, useQueryClient } from "@tanstack/react-query";
-import { createContext, use, useEffect, useCallback, useMemo, useRef, useState, type ReactNode } from "react";
+import { createContext, use, useEffect, useCallback, useMemo, useState, type ReactNode } from "react";
 import { announceChange } from "@/lib/announce-change";
 import { useSessionApi } from "@/lib/client-services";
 import type { Session, SignInMethod, SignInToken } from "@/lib/models";
@@ -22,8 +22,6 @@ type SessionContextValue = {
   signInError: unknown;
   setSignInError: (reason: unknown) => void;
   refresh: () => Promise<void>;
-  /** Creates a guest account if there is no account, so that visitors can save a voice before signing in. */
-  ensure: () => Promise<void>;
   signIn: (method: SignInMethod, token: SignInToken) => Promise<void>;
   signOut: () => Promise<void>;
   deleteAccount: () => Promise<void>;
@@ -41,7 +39,6 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   const api = useSessionApi();
   const client = useQueryClient();
   const scope = useAccountScope();
-  const pending = useRef<Promise<void> | undefined>(undefined);
   const [signInError, setSignInError] = useState<unknown>();
 
   // Revoke outstanding commands before publishing the next identity, even on a focus refetch.
@@ -49,7 +46,6 @@ export function SessionProvider({ children }: { children: ReactNode }) {
     const previous = client.getQueryData<Session | null>(SESSION);
     if (previous && (accountOf(previous) !== accountOf(next) || previous.accountId !== next?.accountId)) {
       scope.rotate();
-      pending.current = undefined;
       if (!previous.isGuest || !next || next.isGuest) {
         forgetUnfinished();
         void client.resetQueries({ queryKey: OWN });
@@ -85,17 +81,6 @@ export function SessionProvider({ children }: { children: ReactNode }) {
     }
     return {
       refresh: () => client.refetchQueries({ queryKey: SESSION }, { throwOnError: true }),
-      ensure: async () => {
-        if (client.getQueryData<Session | null>(SESSION)) return;
-        const ticket = scope.current();
-        pending.current ??= api.startSession().then(async started => {
-          if (!client.getQueryData<Session | null>(SESSION)) await changeSession(started, ticket);
-        }).finally(() => {
-          if (!ticket.aborted) pending.current = undefined;
-        });
-        await pending.current;
-        ticket.throwIfAborted();
-      },
       signIn: async (method: SignInMethod, token: SignInToken) => {
         setSignInError(undefined);
         const ticket = scope.current();

@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "O contrato",
-        "text": "Estes termos são um contrato entre você e {seller}, {address} (“nós”), responsável por este site e pela extensão de navegador AI Voice Cloning. Ao usar o serviço, adicionar uma voz ou pagar, você aceita estes termos junto com a política de uso aceitável, a política de reembolso e a política de privacidade. Se não concordar, não use o serviço."
+        "text": "Estes termos são um contrato entre você e {seller} (“nós”), responsável por este site e pela extensão de navegador AI Voice Cloning. Ao usar o serviço, adicionar uma voz ou pagar, você aceita estes termos junto com a política de uso aceitável, a política de reembolso e a política de privacidade. Se não concordar, não use o serviço."
       },
       {
         "title": "Quem pode usar o serviço",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Lei aplicável e disputas",
-        "text": "A estes termos se aplica a seguinte lei: {law}. Os consumidores mantêm ainda a proteção das normas obrigatórias do país onde vivem e podem recorrer à Justiça de lá. Escreva para nós primeiro: a maioria das questões se resolve sem disputa."
+        "text": "A estes termos se aplica a lei do país em que estamos registrados. Os consumidores mantêm ainda a proteção das normas obrigatórias do país onde vivem e podem recorrer à Justiça de lá. Escreva para nós primeiro: a maioria das questões se resolve sem disputa."
       },
       {
         "title": "Alterações e idiomas",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Quem é responsável pelos dados",
-        "text": "{seller}, {address}. Para perguntas sobre seus dados, escreva para {supportEmail}."
+        "text": "{seller}. Para perguntas sobre seus dados, escreva para {supportEmail}."
       },
       {
         "title": "O que guardamos",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Quem recebe os dados",
-        "text": "Se você permitir separadamente, a amostra de voz e o texto são enviados a um serviço de voz externo. Sem essa permissão, as gravações são feitas em servidores que controlamos, alguns dos quais podem ser alugados. Os pagamentos são processados por um provedor de pagamentos, e não vemos os números dos cartões. Empresas que tratam dados em nosso nome: {subprocessors}. Se os dados saírem do Espaço Econômico Europeu ou do Reino Unido, usamos as garantias que a lei exige, como cláusulas contratuais padrão."
+        "text": "Se você permitir separadamente, a amostra de voz e o texto são enviados a um serviço de voz externo. Sem essa permissão, as gravações são feitas em servidores que controlamos, alguns dos quais podem ser alugados. Os pagamentos são processados por um provedor de pagamentos, e não vemos os números dos cartões. Empresas que tratam dados em nosso nome: hospedagem, proteção e entrega do site, aluguel de capacidade de computação, síntese de fala, pagamentos, login. Se os dados saírem do Espaço Econômico Europeu ou do Reino Unido, usamos as garantias que a lei exige, como cláusulas contratuais padrão."
       },
       {
         "title": "Por quanto tempo os dados são mantidos",
-        "text": "Os dados de uma conta são mantidos até você excluí-los. Uma voz salva sem login é excluída após 30 dias. Os registros técnicos são mantidos por até {logDays} dias. Se pedirmos uma verificação de voz (Voice Captcha), a gravação dela é usada só para essa verificação e excluída em até {voiceCheckDays} dias. Os registros de pagamento são mantidos pelo tempo que a lei tributária exigir."
+        "text": "Os dados de uma conta são mantidos até você excluí-los. Os registros técnicos e as cópias de segurança são mantidos por até {logDays} dias. Se pedirmos uma verificação de voz (Voice Captcha), a gravação dela é usada só para essa verificação e excluída em até {voiceCheckDays} dias. Os registros de pagamento são mantidos pelo tempo que a lei tributária exigir."
       },
       {
         "title": "Exclusão imediata de uma voz",

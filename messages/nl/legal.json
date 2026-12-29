@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "De overeenkomst",
-        "text": "Deze voorwaarden zijn een overeenkomst tussen jou en {seller}, {address} (‘wij’), de beheerder van deze website en van de browserextensie AI Voice Cloning. Door de dienst te gebruiken, een stem toe te voegen of te betalen, accepteer je deze voorwaarden samen met het beleid voor aanvaardbaar gebruik, het terugbetalingsbeleid en het privacybeleid. Ga je niet akkoord, gebruik de dienst dan niet."
+        "text": "Deze voorwaarden zijn een overeenkomst tussen jou en {seller} (‘wij’), de beheerder van deze website en van de browserextensie AI Voice Cloning. Door de dienst te gebruiken, een stem toe te voegen of te betalen, accepteer je deze voorwaarden samen met het beleid voor aanvaardbaar gebruik, het terugbetalingsbeleid en het privacybeleid. Ga je niet akkoord, gebruik de dienst dan niet."
       },
       {
         "title": "Wie de dienst mag gebruiken",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Recht en geschillen",
-        "text": "Op deze voorwaarden is het volgende recht van toepassing: {law}. Consumenten houden daarnaast de bescherming van de dwingende regels van het land waar ze wonen en kunnen daar naar de rechter. Schrijf ons eerst: de meeste vragen zijn zonder geschil op te lossen."
+        "text": "Op deze voorwaarden is het recht van toepassing van het land waar we geregistreerd zijn. Consumenten houden daarnaast de bescherming van de dwingende regels van het land waar ze wonen en kunnen daar naar de rechter. Schrijf ons eerst: de meeste vragen zijn zonder geschil op te lossen."
       },
       {
         "title": "Wijzigingen en talen",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Wie verantwoordelijk is voor de gegevens",
-        "text": "{seller}, {address}. Heb je vragen over je gegevens, schrijf dan naar {supportEmail}."
+        "text": "{seller}. Heb je vragen over je gegevens, schrijf dan naar {supportEmail}."
       },
       {
         "title": "Wat we bewaren",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Wie de gegevens ontvangt",
-        "text": "Als je dat apart toestaat, worden de stemopname en de tekst naar een externe spraakdienst gestuurd. Zonder die toestemming worden opnamen gemaakt op servers die wij beheren, waarvan sommige gehuurd kunnen zijn. Betalingen lopen via een betaaldienst en wij zien geen kaartnummers. Bedrijven die in onze opdracht gegevens verwerken: {subprocessors}. Verlaten gegevens de Europese Economische Ruimte of het Verenigd Koninkrijk, dan gebruiken we de waarborgen die de wet eist, zoals standaardcontractbepalingen."
+        "text": "Als je dat apart toestaat, worden de stemopname en de tekst naar een externe spraakdienst gestuurd. Zonder die toestemming worden opnamen gemaakt op servers die wij beheren, waarvan sommige gehuurd kunnen zijn. Betalingen lopen via een betaaldienst en wij zien geen kaartnummers. Bedrijven die in onze opdracht gegevens verwerken: hosting, bescherming en levering van de website, gehuurde rekenkracht, spraaksynthese, betalingen, inloggen. Verlaten gegevens de Europese Economische Ruimte of het Verenigd Koninkrijk, dan gebruiken we de waarborgen die de wet eist, zoals standaardcontractbepalingen."
       },
       {
         "title": "Hoe lang gegevens worden bewaard",
-        "text": "Gegevens van een account worden bewaard tot je ze verwijdert. Een stem die zonder inloggen is opgeslagen, wordt na 30 dagen verwijderd. Technische logboeken worden maximaal {logDays} dagen bewaard. Vragen we je om een stemcontrole (Voice Captcha), dan wordt die opname alleen daarvoor gebruikt en binnen {voiceCheckDays} dagen verwijderd. Betaalgegevens worden bewaard zolang de belastingwet dat eist."
+        "text": "Gegevens van een account worden bewaard tot je ze verwijdert. Technische logboeken en back-ups worden maximaal {logDays} dagen bewaard. Vragen we je om een stemcontrole (Voice Captcha), dan wordt die opname alleen daarvoor gebruikt en binnen {voiceCheckDays} dagen verwijderd. Betaalgegevens worden bewaard zolang de belastingwet dat eist."
       },
       {
         "title": "Directe verwijdering van een stem",

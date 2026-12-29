@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "Avtalet",
-        "text": "Dessa villkor är ett avtal mellan dig och {seller}, {address} (”vi”), som driver webbplatsen och webbläsartillägget AI Voice Cloning. Genom att använda tjänsten, lägga till en röst eller betala godkänner du villkoren tillsammans med policyn för godtagbar användning, återbetalningspolicyn och integritetspolicyn. Använd inte tjänsten om du inte samtycker."
+        "text": "Dessa villkor är ett avtal mellan dig och {seller} (”vi”), som driver webbplatsen och webbläsartillägget AI Voice Cloning. Genom att använda tjänsten, lägga till en röst eller betala godkänner du villkoren tillsammans med policyn för godtagbar användning, återbetalningspolicyn och integritetspolicyn. Använd inte tjänsten om du inte samtycker."
       },
       {
         "title": "Vem som får använda tjänsten",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Lag och tvister",
-        "text": "Följande lag gäller för villkoren: {law}. Konsumenter behåller dessutom skyddet enligt tvingande regler i det land där de bor och kan vända sig till domstol där. Skriv gärna till oss först: de flesta frågor går att lösa utan tvist."
+        "text": "Lagen i det land där vi är registrerade gäller för villkoren. Konsumenter behåller dessutom skyddet enligt tvingande regler i det land där de bor och kan vända sig till domstol där. Skriv gärna till oss först: de flesta frågor går att lösa utan tvist."
       },
       {
         "title": "Ändringar och språk",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Vem som ansvarar för uppgifterna",
-        "text": "{seller}, {address}. Frågor om dina uppgifter skickar du till {supportEmail}."
+        "text": "{seller}. Frågor om dina uppgifter skickar du till {supportEmail}."
       },
       {
         "title": "Vad vi lagrar",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Vem som får uppgifterna",
-        "text": "Om du ger särskild tillåtelse skickas röstprovet och texten till en extern taltjänst. Utan den tillåtelsen görs inspelningarna på servrar som vi kontrollerar, varav några kan vara hyrda. Betalningar hanteras av en betaltjänst, och vi ser inga kortnummer. Företag som behandlar uppgifter för vår räkning: {subprocessors}. Om uppgifter lämnar Europeiska ekonomiska samarbetsområdet eller Storbritannien använder vi de skyddsåtgärder som lagen kräver, till exempel standardavtalsklausuler."
+        "text": "Om du ger särskild tillåtelse skickas röstprovet och texten till en extern taltjänst. Utan den tillåtelsen görs inspelningarna på servrar som vi kontrollerar, varav några kan vara hyrda. Betalningar hanteras av en betaltjänst, och vi ser inga kortnummer. Företag som behandlar uppgifter för vår räkning: webbhotell, skydd och leverans av webbplatsen, hyrd datorkraft, talsyntes, betalningar, inloggning. Om uppgifter lämnar Europeiska ekonomiska samarbetsområdet eller Storbritannien använder vi de skyddsåtgärder som lagen kräver, till exempel standardavtalsklausuler."
       },
       {
         "title": "Hur länge uppgifter sparas",
-        "text": "Ett kontos uppgifter sparas tills du tar bort dem. En röst som sparats utan inloggning tas bort efter 30 dagar. Tekniska loggar sparas i högst {logDays} dagar. Om vi ber dig genomgå en röstkontroll (Voice Captcha) används dess inspelning bara för kontrollen och tas bort inom {voiceCheckDays} dagar. Betalningsunderlag sparas så länge skattelagen kräver."
+        "text": "Ett kontos uppgifter sparas tills du tar bort dem. Tekniska loggar och säkerhetskopior sparas i högst {logDays} dagar. Om vi ber dig genomgå en röstkontroll (Voice Captcha) används dess inspelning bara för kontrollen och tas bort inom {voiceCheckDays} dagar. Betalningsunderlag sparas så länge skattelagen kräver."
       },
       {
         "title": "Omedelbar borttagning av en röst",

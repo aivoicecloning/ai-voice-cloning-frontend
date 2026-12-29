@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "Ang kasunduan",
-        "text": "Ang mga tuntuning ito ay kasunduan sa pagitan mo at ng {seller}, {address} (“kami”), na nagpapatakbo ng site na ito at ng browser extension na AI Voice Cloning. Sa paggamit ng serbisyo, pagdagdag ng boses, o pagbabayad, tinatanggap mo ang mga tuntuning ito kasama ang patakaran sa katanggap-tanggap na paggamit, patakaran sa refund, at patakaran sa privacy. Kung hindi ka sumasang-ayon, huwag gamitin ang serbisyo."
+        "text": "Ang mga tuntuning ito ay kasunduan sa pagitan mo at ng {seller} (“kami”), na nagpapatakbo ng site na ito at ng browser extension na AI Voice Cloning. Sa paggamit ng serbisyo, pagdagdag ng boses, o pagbabayad, tinatanggap mo ang mga tuntuning ito kasama ang patakaran sa katanggap-tanggap na paggamit, patakaran sa refund, at patakaran sa privacy. Kung hindi ka sumasang-ayon, huwag gamitin ang serbisyo."
       },
       {
         "title": "Sino ang puwedeng gumamit ng serbisyo",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Batas at mga alitan",
-        "text": "Saklaw ang mga tuntuning ito ng sumusunod na batas: {law}. Pinoprotektahan din ang mga consumer ng mga sapilitang patakaran ng bansang tinitirhan nila, at puwede silang dumulog sa mga hukuman doon. Sumulat muna sa amin: karamihan ng mga usapin ay naaayos nang walang alitan."
+        "text": "Saklaw ang mga tuntuning ito ng batas ng bansa kung saan kami nakarehistro. Pinoprotektahan din ang mga consumer ng mga sapilitang patakaran ng bansang tinitirhan nila, at puwede silang dumulog sa mga hukuman doon. Sumulat muna sa amin: karamihan ng mga usapin ay naaayos nang walang alitan."
       },
       {
         "title": "Mga pagbabago at wika",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Sino ang responsable sa data",
-        "text": "{seller}, {address}. Para sa mga tanong tungkol sa data mo, sumulat sa {supportEmail}."
+        "text": "{seller}. Para sa mga tanong tungkol sa data mo, sumulat sa {supportEmail}."
       },
       {
         "title": "Ano ang itinatago namin",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Sino ang tumatanggap ng data",
-        "text": "Kung hiwalay mo itong papayagan, ipinapadala ang sample ng boses at ang teksto sa serbisyo ng pagsasalita ng third party. Kung wala ang pahintulot na ito, ginagawa ang mga recording sa mga server na kontrolado namin, na maaaring inuupahan ang ilan. Payment provider ang nag-aasikaso ng mga bayad, at hindi namin nakikita ang numero ng card. Mga kompanyang nagpoproseso ng data para sa amin: {subprocessors}. Kung lumabas ang data sa European Economic Area o United Kingdom, inilalapat namin ang mga proteksiyong hinihingi ng batas, gaya ng mga standard contractual clause."
+        "text": "Kung hiwalay mo itong papayagan, ipinapadala ang sample ng boses at ang teksto sa serbisyo ng pagsasalita ng third party. Kung wala ang pahintulot na ito, ginagawa ang mga recording sa mga server na kontrolado namin, na maaaring inuupahan ang ilan. Payment provider ang nag-aasikaso ng mga bayad, at hindi namin nakikita ang numero ng card. Mga kompanyang nagpoproseso ng data para sa amin: hosting, proteksyon at paghahatid ng site, inuupahang computing power, speech synthesis, pagbabayad, pag-sign in. Kung lumabas ang data sa European Economic Area o United Kingdom, inilalapat namin ang mga proteksiyong hinihingi ng batas, gaya ng mga standard contractual clause."
       },
       {
         "title": "Gaano katagal itinatago ang data",
-        "text": "Itinatago ang data ng account hanggang burahin mo ito. Binubura pagkatapos ng 30 araw ang boses na na-save nang hindi naka-sign in. Itinatago ang mga teknikal na log nang hanggang {logDays} araw. Kung hihilingin naming dumaan ka sa pagsusuri ng boses (Voice Captcha), ginagamit lang ang recording nito para sa pagsusuring iyon at binubura sa loob ng {voiceCheckDays} araw. Itinatago ang mga talaan ng bayad hangga’t hinihingi ng batas sa buwis."
+        "text": "Itinatago ang data ng account hanggang burahin mo ito. Itinatago ang mga teknikal na log at backup nang hanggang {logDays} araw. Kung hihilingin naming dumaan ka sa pagsusuri ng boses (Voice Captcha), ginagamit lang ang recording nito para sa pagsusuring iyon at binubura sa loob ng {voiceCheckDays} araw. Itinatago ang mga talaan ng bayad hangga’t hinihingi ng batas sa buwis."
       },
       {
         "title": "Agarang pagbura ng boses",

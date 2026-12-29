@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "A szerződés",
-        "text": "Ezek a feltételek szerződést jelentenek Ön és a következő üzemeltető között: {seller}, {address} („mi”), aki ezt a webhelyet és az AI Voice Cloning böngészőbővítményt működteti. A szolgáltatás használatával, hang hozzáadásával vagy fizetéssel Ön elfogadja ezeket a feltételeket az elfogadható használat szabályaival, a visszatérítési szabályzattal és az adatvédelmi szabályzattal együtt. Ha nem ért egyet, ne használja a szolgáltatást."
+        "text": "Ezek a feltételek szerződést jelentenek Ön és a következő üzemeltető között: {seller} („mi”), aki ezt a webhelyet és az AI Voice Cloning böngészőbővítményt működteti. A szolgáltatás használatával, hang hozzáadásával vagy fizetéssel Ön elfogadja ezeket a feltételeket az elfogadható használat szabályaival, a visszatérítési szabályzattal és az adatvédelmi szabályzattal együtt. Ha nem ért egyet, ne használja a szolgáltatást."
       },
       {
         "title": "Ki használhatja a szolgáltatást",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Jog és jogviták",
-        "text": "E feltételekre a következő jog vonatkozik: {law}. A fogyasztókat emellett védik a lakóhelyük szerinti ország kötelező szabályai, és az ottani bírósághoz is fordulhatnak. Kérjük, először nekünk írjon: a legtöbb ügy jogvita nélkül megoldódik."
+        "text": "E feltételekre annak az országnak a joga vonatkozik, ahol bejegyeztek minket. A fogyasztókat emellett védik a lakóhelyük szerinti ország kötelező szabályai, és az ottani bírósághoz is fordulhatnak. Kérjük, először nekünk írjon: a legtöbb ügy jogvita nélkül megoldódik."
       },
       {
         "title": "Változások és nyelvek",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Ki felel az adatokért",
-        "text": "{seller}, {address}. Az adataival kapcsolatos kérdésekkel írjon a {supportEmail} címre."
+        "text": "{seller}. Az adataival kapcsolatos kérdésekkel írjon a {supportEmail} címre."
       },
       {
         "title": "Mit tárolunk",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Ki kapja meg az adatokat",
-        "text": "Ha ezt külön engedélyezi, a hangmintát és a szöveget egy külső beszédszolgáltatásnak küldjük el. Ezen engedély nélkül a felvételek az általunk felügyelt kiszolgálókon készülnek, amelyek egy része bérelt lehet. A fizetéseket fizetési szolgáltató kezeli, a kártyaszámokat nem látjuk. A nevünkben adatokat kezelő cégek: {subprocessors}. Ha az adatok elhagyják az Európai Gazdasági Térséget vagy az Egyesült Királyságot, a törvény által előírt garanciákat alkalmazzuk, például általános szerződési feltételeket."
+        "text": "Ha ezt külön engedélyezi, a hangmintát és a szöveget egy külső beszédszolgáltatásnak küldjük el. Ezen engedély nélkül a felvételek az általunk felügyelt kiszolgálókon készülnek, amelyek egy része bérelt lehet. A fizetéseket fizetési szolgáltató kezeli, a kártyaszámokat nem látjuk. A nevünkben adatokat kezelő cégek: tárhely, a webhely védelme és kiszolgálása, bérelt számítási kapacitás, beszédszintézis, fizetés, bejelentkezés. Ha az adatok elhagyják az Európai Gazdasági Térséget vagy az Egyesült Királyságot, a törvény által előírt garanciákat alkalmazzuk, például általános szerződési feltételeket."
       },
       {
         "title": "Meddig őrizzük meg az adatokat",
-        "text": "A fiók adatait addig őrizzük, amíg Ön nem törli őket. A bejelentkezés nélkül mentett hangot 30 nap után töröljük. A technikai naplókat legfeljebb {logDays} napig őrizzük. Ha hangellenőrzést (Voice Captcha) kérünk, a felvételét csak ehhez az ellenőrzéshez használjuk, és {voiceCheckDays} napon belül töröljük. A fizetési adatokat addig őrizzük, ameddig az adójogszabályok előírják."
+        "text": "A fiók adatait addig őrizzük, amíg Ön nem törli őket. A technikai naplókat és a biztonsági mentéseket legfeljebb {logDays} napig őrizzük. Ha hangellenőrzést (Voice Captcha) kérünk, a felvételét csak ehhez az ellenőrzéshez használjuk, és {voiceCheckDays} napon belül töröljük. A fizetési adatokat addig őrizzük, ameddig az adójogszabályok előírják."
       },
       {
         "title": "Hang azonnali törlése",

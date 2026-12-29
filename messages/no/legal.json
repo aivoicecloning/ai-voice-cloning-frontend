@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "Avtalen",
-        "text": "Disse vilkårene er en avtale mellom deg og {seller}, {address} («vi»), som driver dette nettstedet og nettleserutvidelsen AI Voice Cloning. Når du bruker tjenesten, legger til en stemme eller betaler, godtar du vilkårene sammen med retningslinjene for akseptabel bruk, refusjonsreglene og personvernerklæringen. Hvis du ikke er enig, må du ikke bruke tjenesten."
+        "text": "Disse vilkårene er en avtale mellom deg og {seller} («vi»), som driver dette nettstedet og nettleserutvidelsen AI Voice Cloning. Når du bruker tjenesten, legger til en stemme eller betaler, godtar du vilkårene sammen med retningslinjene for akseptabel bruk, refusjonsreglene og personvernerklæringen. Hvis du ikke er enig, må du ikke bruke tjenesten."
       },
       {
         "title": "Hvem kan bruke tjenesten",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Lov og tvister",
-        "text": "Følgende rett gjelder for vilkårene: {law}. Forbrukere beholder i tillegg vernet etter de ufravikelige reglene i landet der de bor, og kan gå til domstolene der. Skriv gjerne til oss først: de fleste spørsmål kan løses uten tvist."
+        "text": "Loven i landet der vi er registrert, gjelder for vilkårene. Forbrukere beholder i tillegg vernet etter de ufravikelige reglene i landet der de bor, og kan gå til domstolene der. Skriv gjerne til oss først: de fleste spørsmål kan løses uten tvist."
       },
       {
         "title": "Endringer og språk",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Hvem som er ansvarlig for dataene",
-        "text": "{seller}, {address}. Har du spørsmål om dataene dine, kan du skrive til {supportEmail}."
+        "text": "{seller}. Har du spørsmål om dataene dine, kan du skrive til {supportEmail}."
       },
       {
         "title": "Hva vi lagrer",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Hvem som mottar dataene",
-        "text": "Hvis du gir særskilt tillatelse, sendes stemmeprøven og teksten til en ekstern taletjeneste. Uten denne tillatelsen lages opptakene på servere vi kontrollerer, og noen av dem kan være leid. Betalinger håndteres av en betalingstjeneste, og vi ser ikke kortnumre. Selskaper som behandler data på våre vegne: {subprocessors}. Hvis data forlater Det europeiske økonomiske samarbeidsområdet eller Storbritannia, bruker vi garantiene loven krever, for eksempel standard personvernbestemmelser."
+        "text": "Hvis du gir særskilt tillatelse, sendes stemmeprøven og teksten til en ekstern taletjeneste. Uten denne tillatelsen lages opptakene på servere vi kontrollerer, og noen av dem kan være leid. Betalinger håndteres av en betalingstjeneste, og vi ser ikke kortnumre. Selskaper som behandler data på våre vegne: drift av servere, beskyttelse og levering av nettstedet, leie av regnekraft, talesyntese, betalinger, innlogging. Hvis data forlater Det europeiske økonomiske samarbeidsområdet eller Storbritannia, bruker vi garantiene loven krever, for eksempel standard personvernbestemmelser."
       },
       {
         "title": "Hvor lenge data lagres",
-        "text": "Kontoens data lagres til du sletter dem. En stemme som er lagret uten innlogging, slettes etter 30 dager. Tekniske logger lagres i opptil {logDays} dager. Hvis vi ber deg gjennomføre en stemmekontroll (Voice Captcha), brukes opptaket bare til kontrollen og slettes innen {voiceCheckDays} dager. Betalingsbilag oppbevares så lenge skatteloven krever."
+        "text": "Kontoens data lagres til du sletter dem. Tekniske logger og sikkerhetskopier lagres i opptil {logDays} dager. Hvis vi ber deg gjennomføre en stemmekontroll (Voice Captcha), brukes opptaket bare til kontrollen og slettes innen {voiceCheckDays} dager. Betalingsbilag oppbevares så lenge skatteloven krever."
       },
       {
         "title": "Umiddelbar sletting av en stemme",

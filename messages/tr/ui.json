@@ -34,7 +34,6 @@
     "title": "Hesap",
     "notSignedIn": "Giriş yapmadınız",
     "guest": "Ses oluşturmak için giriş yapın. Yeni hesap {tokens, number} ücretsiz token alır.",
-    "retention": "Giriş yapmadan kaydedilen sesler 30 gün sonra silinir.",
     "google": "Google ile giriş yap",
     "telegram": "Telegram ile giriş yap",
     "signInUnavailable": "Bu sitede giriş henüz ayarlanmadı.",

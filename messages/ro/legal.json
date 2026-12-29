@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "Contractul",
-        "text": "Acești termeni reprezintă un contract între dvs. și {seller}, {address} („noi”), care administrează acest site și extensia de browser AI Voice Cloning. Prin folosirea serviciului, adăugarea unei voci sau efectuarea unei plăți acceptați acești termeni împreună cu politica de utilizare acceptabilă, politica de rambursare și politica de confidențialitate. Dacă nu sunteți de acord, nu folosiți serviciul."
+        "text": "Acești termeni reprezintă un contract între dvs. și {seller} („noi”), care administrează acest site și extensia de browser AI Voice Cloning. Prin folosirea serviciului, adăugarea unei voci sau efectuarea unei plăți acceptați acești termeni împreună cu politica de utilizare acceptabilă, politica de rambursare și politica de confidențialitate. Dacă nu sunteți de acord, nu folosiți serviciul."
       },
       {
         "title": "Cine poate folosi serviciul",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Legea aplicabilă și litigiile",
-        "text": "Acestor termeni li se aplică următoarea lege: {law}. Consumatorii păstrează și protecția normelor imperative ale țării în care locuiesc și se pot adresa instanțelor de acolo. Vă rugăm să ne scrieți mai întâi nouă: majoritatea problemelor se rezolvă fără litigiu."
+        "text": "Acestor termeni li se aplică legea țării în care suntem înregistrați. Consumatorii păstrează și protecția normelor imperative ale țării în care locuiesc și se pot adresa instanțelor de acolo. Vă rugăm să ne scrieți mai întâi nouă: majoritatea problemelor se rezolvă fără litigiu."
       },
       {
         "title": "Modificări și limbi",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Cine răspunde de date",
-        "text": "{seller}, {address}. Pentru întrebări despre datele dvs. scrieți la {supportEmail}."
+        "text": "{seller}. Pentru întrebări despre datele dvs. scrieți la {supportEmail}."
       },
       {
         "title": "Ce stocăm",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Cine primește datele",
-        "text": "Dacă permiteți acest lucru separat, mostra de voce și textul sunt trimise unui serviciu de vorbire extern. Fără această permisiune, înregistrările se fac pe servere controlate de noi, dintre care unele pot fi închiriate. Plățile sunt procesate de un furnizor de plăți, iar noi nu vedem numerele cardurilor. Companii care prelucrează date în numele nostru: {subprocessors}. Dacă datele părăsesc Spațiul Economic European sau Regatul Unit, aplicăm garanțiile cerute de lege, de exemplu clauze contractuale standard."
+        "text": "Dacă permiteți acest lucru separat, mostra de voce și textul sunt trimise unui serviciu de vorbire extern. Fără această permisiune, înregistrările se fac pe servere controlate de noi, dintre care unele pot fi închiriate. Plățile sunt procesate de un furnizor de plăți, iar noi nu vedem numerele cardurilor. Companii care prelucrează date în numele nostru: găzduire, protecția și livrarea site-ului, închirierea puterii de calcul, sinteză vocală, plăți, autentificare. Dacă datele părăsesc Spațiul Economic European sau Regatul Unit, aplicăm garanțiile cerute de lege, de exemplu clauze contractuale standard."
       },
       {
         "title": "Cât timp se păstrează datele",
-        "text": "Datele unui cont se păstrează până când le ștergeți. O voce salvată fără autentificare se șterge după 30 de zile. Jurnalele tehnice se păstrează cel mult {logDays} zile. Dacă vă cerem să treceți o verificare vocală (Voice Captcha), înregistrarea ei se folosește numai pentru acea verificare și se șterge în {voiceCheckDays} zile. Evidența plăților se păstrează atât timp cât cere legislația fiscală."
+        "text": "Datele unui cont se păstrează până când le ștergeți. Jurnalele tehnice și copiile de rezervă se păstrează cel mult {logDays} zile. Dacă vă cerem să treceți o verificare vocală (Voice Captcha), înregistrarea ei se folosește numai pentru acea verificare și se șterge în {voiceCheckDays} zile. Evidența plăților se păstrează atât timp cât cere legislația fiscală."
       },
       {
         "title": "Ștergerea imediată a unei voci",

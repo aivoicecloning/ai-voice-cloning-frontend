@@ -1,7 +1,9 @@
 import { expect, test, type Page } from "@playwright/test";
 import { routing } from "../src/i18n/routing";
 
-/** Google and the paid part of the backend are replaced, everything before signing in is real. */
+const OWN_VOICE = "11111111-1111-1111-1111-111111111111";
+
+/** Google, own voices and the paid part of the backend are replaced, everything else before signing in is real. */
 async function replaceGoogle(page: Page) {
   const account = { isGuest: false, email: "maria@example.com", displayName: "Maria", maxCharacters: 5000, isAdmin: false };
   const recordings: object[] = [];
@@ -15,7 +17,11 @@ async function replaceGoogle(page: Page) {
       body: `
         window.google = { accounts: {
           id: { initialize: () => {}, prompt: () => {}, cancel: () => {} },
-          oauth2: { initTokenClient: ({ callback }) => ({ requestAccessToken: () => callback({ access_token: "test" }) }) },
+          oauth2: { initTokenClient: (options) => ({ requestAccessToken: () => {
+            window.asked = [...(window.asked ?? []), options.prompt];
+            if (window.isGoogleClosed) options.error_callback({ type: "popup_closed" });
+            else options.callback({ access_token: "test" });
+          } }) },
         } };`,
     }),
   );
@@ -24,6 +30,22 @@ async function replaceGoogle(page: Page) {
     return route.fulfill({ json: session() });
   });
   await page.route("**/api/session", (route) => (isSignedIn ? route.fulfill({ json: session() }) : route.fallback()));
+  const voices: object[] = [];
+  await page.route("**/api/voices", async (route) => {
+    if (route.request().method() === "GET") return route.fulfill({ json: [...voices, ...(await (await route.fetch()).json())] });
+    if (!isSignedIn) return route.fallback();
+    const form = route.request().postDataBuffer()!;
+    // Less than five seconds of the test tone.
+    if (form.length < 40_000) return route.fulfill({ status: 400, json: { code: "sample_too_short" } });
+    const name = /name="name"\r\n\r\n(.*)\r\n/.exec(form.toString("latin1"))![1];
+    const voice = { id: OWN_VOICE, name, language: "en", isPreset: false, isTrained: false };
+    voices.unshift(voice);
+    return route.fulfill({ json: voice });
+  });
+  await page.route(`**/api/voices/${OWN_VOICE}`, (route) => {
+    voices.length = 0;
+    return route.fulfill({ status: 204 });
+  });
   await page.route("**/api/projects", (route) =>
     route.fulfill({ json: isSignedIn ? [{ id: "default", name: "Default", isDefault: true }] : [] }),
   );
@@ -50,8 +72,14 @@ async function replaceGoogle(page: Page) {
   return orders;
 }
 
-test("a visitor records a voice, signs in, the recording starts by itself and the web app opens", async ({ page }) => {
+const asked = (page: Page) => page.evaluate(() => (window as unknown as { asked?: string[] }).asked ?? []);
+
+test("a visitor records a voice, Google opens at once, and the voice saves itself", async ({ page }) => {
   const orders = await replaceGoogle(page);
+  const saves: string[] = [];
+  page.on("request", (request) => {
+    if (request.url().endsWith("/api/voices") && request.method() === "POST") saves.push(request.url());
+  });
   await page.goto("/");
   await page.getByRole("button", { name: "Your voice" }).click();
 
@@ -61,22 +89,68 @@ test("a visitor records a voice, signs in, the recording starts by itself and th
   await newVoice.getByRole("button", { name: "Stop" }).click();
   await newVoice.getByLabel("Voice name").fill("Test voice");
   await newVoice.getByLabel(/my own voice/).check();
-  const saved = page.waitForResponse((response) => response.url().endsWith("/api/voices") && response.request().method() === "POST");
-  await newVoice.getByRole("button", { name: "Save the voice" }).click();
-  const { id: voiceId } = await (await saved).json();
+
+  // Closing the window of Google saves nothing and keeps the recording.
+  const save = newVoice.getByRole("button", { name: "Save the voice" });
+  await page.evaluate(() => Object.assign(window, { isGoogleClosed: true }));
+  await save.click();
+  expect(await asked(page)).toEqual([""]);
+  await expect(save).toBeEnabled();
+  await expect(newVoice.locator("audio")).toBeVisible();
+  await expect(newVoice.getByRole("alert")).toBeHidden();
+  expect(saves).toHaveLength(0);
+
+  // Without the choice of an account and without a window of ours.
+  await page.evaluate(() => Object.assign(window, { isGoogleClosed: false }));
+  await save.click();
   await expect(newVoice).toBeHidden();
+  expect(await asked(page)).toEqual(["", ""]);
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+  expect(saves).toHaveLength(1);
   const voice = page.getByRole("radio", { name: /Test voice/ });
   await expect(voice).toBeChecked();
 
-  await page.getByRole("textbox", { name: "Text" }).fill("Hello from the test");
+  // Nobody asks to sign in again.
+  await textOf(page).fill("Hello from the test");
   await expect(page.getByRole("banner").getByText("Costs 19 tokens")).toBeVisible();
+  await page.getByRole("button", { name: "Generate speech" }).click();
+  await expect(page.getByRole("status").filter({ hasText: "Ready to play" })).toBeVisible();
+  expect(orders).toMatchObject([{ voiceId: OWN_VOICE, text: "Hello from the test" }]);
+
+  page.on("dialog", (confirmation) => confirmation.accept());
+  await page.getByRole("button", { name: "Delete the voice Test voice" }).click();
+  await expect(voice).toBeHidden();
+});
+
+test("a voice is not saved when Google refuses", async ({ page }) => {
+  await replaceGoogle(page);
+  await page.route("**/api/session/google", (route) => route.fulfill({ status: 401, json: { code: "google_token_invalid" } }));
+  await page.goto("/");
+  await page.getByRole("button", { name: "Your voice" }).click();
+  const newVoice = page.getByRole("dialog", { name: "Add a voice" });
+  await newVoice.getByRole("button", { name: "Upload a file" }).click();
+  await newVoice.locator('input[type="file"]').setInputFiles({ name: "Aunt.wav", mimeType: "audio/wav", buffer: tone(6) });
+  await newVoice.getByLabel(/my own voice/).check();
+  await newVoice.getByRole("button", { name: "Save the voice" }).click();
+  await expect(newVoice.getByRole("alert")).toHaveText("Google sign-in failed. Please try again.");
+  await expect(newVoice.getByRole("button", { name: "Save the voice" })).toBeEnabled();
+});
+
+test("a visitor signs in to hear the text, the recording starts by itself and the web app opens", async ({ page }) => {
+  const orders = await replaceGoogle(page);
+  await page.goto("/");
+  const voice = page.getByRole("region", { name: "Voice", exact: true }).getByRole("radio").first();
+  // The circle itself is hidden, people press its card.
+  await voice.check({ force: true });
+  const name = await voice.evaluate((input) => input.nextElementSibling!.textContent!);
+  await textOf(page).fill("Hello from the test");
 
   // Closing the window orders nothing and keeps the text.
   const signIn = page.getByRole("dialog", { name: "Almost ready" });
   await page.getByRole("button", { name: "Generate speech" }).click();
   await signIn.getByRole("button", { name: "Close" }).click();
   await expect(signIn).toBeHidden();
-  await expect(page.getByRole("textbox", { name: "Text" })).toHaveValue("Hello from the test");
+  await expect(textOf(page)).toHaveValue("Hello from the test");
   expect(orders).toHaveLength(0);
 
   await page.getByRole("button", { name: "Generate speech" }).click();
@@ -88,17 +162,12 @@ test("a visitor records a voice, signs in, the recording starts by itself and th
   await expect(signIn).toBeHidden();
   // The home page stays in the document, but hidden.
   await expect(page.getByRole("status").filter({ hasText: "Ready to play" })).toBeVisible();
-  await expect(page.getByRole("textbox", { name: "Text" })).toHaveValue("Hello from the test");
+  await expect(textOf(page)).toHaveValue("Hello from the test");
   await expect(page.getByRole("button", { name: "Hello from the test", exact: true })).toHaveAttribute("aria-current", "true");
   await expect(page.getByText("281 left").filter({ visible: true })).toBeVisible();
-  await expect(voice).toBeChecked();
+  await expect(page.getByRole("radio", { name: new RegExp(`^${name}`) })).toBeChecked();
   expect(orders).toHaveLength(1);
-  expect(orders[0]).toMatchObject({ voiceId, text: "Hello from the test" });
-
-  // The voice is real, so it is removed.
-  page.on("dialog", (confirmation) => confirmation.accept());
-  await page.getByRole("button", { name: "Delete the voice Test voice" }).click();
-  await expect(voice).toBeHidden();
+  expect(orders[0]).toMatchObject({ text: "Hello from the test" });
 });
 
 test("a quiet microphone is recorded louder, and the browser remembers how much", async ({ page }) => {
@@ -169,6 +238,7 @@ function tone(seconds: number) {
 }
 
 test("noise reduction is optional, reversible and uploads only the selected sample", async ({ page }) => {
+  await replaceGoogle(page);
   const uploads: string[][] = [];
   await page.exposeFunction("inspectFiles", (names: string[]) => uploads.push(names));
   await page.addInitScript(() => {
@@ -253,6 +323,7 @@ test("failed noise reduction leaves the original available", async ({ page }) =>
 });
 
 test("a visitor makes a voice from a file", async ({ page }) => {
+  await replaceGoogle(page);
   await page.goto("/");
   const voices = page.getByRole("region", { name: "Voice", exact: true });
   await voices.locator("summary").click();
@@ -282,7 +353,6 @@ test("a visitor makes a voice from a file", async ({ page }) => {
   const voice = voices.getByRole("radio", { name: /Grandmother/ });
   await expect(voice).toBeChecked();
 
-  // The voice is real, so it is removed.
   page.on("dialog", (confirmation) => confirmation.accept());
   await voices.getByRole("button", { name: "Delete the voice Grandmother" }).click();
   await expect(voice).toBeHidden();

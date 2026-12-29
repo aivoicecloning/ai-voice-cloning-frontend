@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "Līgums",
-        "text": "Šie noteikumi ir līgums starp jums un {seller}, {address} (“mēs”), kas uztur šo vietni un pārlūka paplašinājumu AI Voice Cloning. Lietojot pakalpojumu, pievienojot balsi vai maksājot, jūs piekrītat šiem noteikumiem kopā ar pieļaujamās lietošanas noteikumiem, naudas atmaksas politiku un privātuma politiku. Ja nepiekrītat, nelietojiet pakalpojumu."
+        "text": "Šie noteikumi ir līgums starp jums un {seller} (“mēs”), kas uztur šo vietni un pārlūka paplašinājumu AI Voice Cloning. Lietojot pakalpojumu, pievienojot balsi vai maksājot, jūs piekrītat šiem noteikumiem kopā ar pieļaujamās lietošanas noteikumiem, naudas atmaksas politiku un privātuma politiku. Ja nepiekrītat, nelietojiet pakalpojumu."
       },
       {
         "title": "Kas drīkst lietot pakalpojumu",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Tiesības un strīdi",
-        "text": "Šiem noteikumiem piemēro šādas tiesības: {law}. Patērētājus papildus aizsargā viņu dzīvesvietas valsts obligātās normas, un viņi var vērsties tās tiesās. Lūdzu, vispirms rakstiet mums: lielākā daļa jautājumu atrisinās bez strīda."
+        "text": "Šiem noteikumiem piemēro tās valsts tiesības, kurā esam reģistrēti. Patērētājus papildus aizsargā viņu dzīvesvietas valsts obligātās normas, un viņi var vērsties tās tiesās. Lūdzu, vispirms rakstiet mums: lielākā daļa jautājumu atrisinās bez strīda."
       },
       {
         "title": "Izmaiņas un valodas",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Kas atbild par datiem",
-        "text": "{seller}, {address}. Ar jautājumiem par saviem datiem rakstiet uz {supportEmail}."
+        "text": "{seller}. Ar jautājumiem par saviem datiem rakstiet uz {supportEmail}."
       },
       {
         "title": "Ko mēs glabājam",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Kas saņem datus",
-        "text": "Ja to atsevišķi atļaujat, balss paraugs un teksts tiek nosūtīts ārējam runas pakalpojumam. Bez šīs atļaujas ieraksti tiek veidoti serveros, kurus pārvaldām mēs un no kuriem daži var būt nomāti. Maksājumus apstrādā maksājumu pakalpojumu sniedzējs, un karšu numurus mēs neredzam. Uzņēmumi, kas apstrādā datus mūsu vārdā: {subprocessors}. Ja dati atstāj Eiropas Ekonomikas zonu vai Apvienoto Karalisti, izmantojam likumā prasītās garantijas, piemēram, līguma standartklauzulas."
+        "text": "Ja to atsevišķi atļaujat, balss paraugs un teksts tiek nosūtīts ārējam runas pakalpojumam. Bez šīs atļaujas ieraksti tiek veidoti serveros, kurus pārvaldām mēs un no kuriem daži var būt nomāti. Maksājumus apstrādā maksājumu pakalpojumu sniedzējs, un karšu numurus mēs neredzam. Uzņēmumi, kas apstrādā datus mūsu vārdā: mitināšana, vietnes aizsardzība un piegāde, skaitļošanas jaudas noma, runas sintēze, maksājumi, pierakstīšanās. Ja dati atstāj Eiropas Ekonomikas zonu vai Apvienoto Karalisti, izmantojam likumā prasītās garantijas, piemēram, līguma standartklauzulas."
       },
       {
         "title": "Cik ilgi dati tiek glabāti",
-        "text": "Konta dati tiek glabāti, līdz jūs tos dzēšat. Balss, kas saglabāta bez pierakstīšanās, tiek dzēsta pēc 30 dienām. Tehniskie žurnāli tiek glabāti ne ilgāk kā {logDays} dienas. Ja lūdzam jums iziet balss pārbaudi (Voice Captcha), tās ieraksts tiek izmantots tikai šai pārbaudei un dzēsts {voiceCheckDays} dienu laikā. Maksājumu dati tiek glabāti tik ilgi, cik prasa nodokļu likumi."
+        "text": "Konta dati tiek glabāti, līdz jūs tos dzēšat. Tehniskie žurnāli un rezerves kopijas tiek glabātas ne ilgāk kā {logDays} dienas. Ja lūdzam jums iziet balss pārbaudi (Voice Captcha), tās ieraksts tiek izmantots tikai šai pārbaudei un dzēsts {voiceCheckDays} dienu laikā. Maksājumu dati tiek glabāti tik ilgi, cik prasa nodokļu likumi."
       },
       {
         "title": "Tūlītēja balss dzēšana",

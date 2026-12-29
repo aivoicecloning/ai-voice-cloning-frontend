@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "Leping",
-        "text": "Need tingimused on leping sinu ja selle veebisaidi ning brauserilaienduse AI Voice Cloning haldaja vahel: {seller}, {address} („meie“). Teenust kasutades, häält lisades või makstes nõustud nende tingimuste, lubatud kasutuse reeglite, tagasimaksepoliitika ja privaatsuspoliitikaga. Kui sa ei nõustu, ära teenust kasuta."
+        "text": "Need tingimused on leping sinu ja selle veebisaidi ning brauserilaienduse AI Voice Cloning haldaja vahel: {seller} („meie“). Teenust kasutades, häält lisades või makstes nõustud nende tingimuste, lubatud kasutuse reeglite, tagasimaksepoliitika ja privaatsuspoliitikaga. Kui sa ei nõustu, ära teenust kasuta."
       },
       {
         "title": "Kes võib teenust kasutada",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Õigus ja vaidlused",
-        "text": "Nendele tingimustele kohaldatakse järgmist õigust: {law}. Tarbijaid kaitsevad lisaks nende elukohariigi kohustuslikud normid ja nad võivad pöörduda sealsesse kohtusse. Palun kirjuta kõigepealt meile: enamik küsimusi laheneb vaidluseta."
+        "text": "Nendele tingimustele kohaldatakse selle riigi õigust, kus me oleme registreeritud. Tarbijaid kaitsevad lisaks nende elukohariigi kohustuslikud normid ja nad võivad pöörduda sealsesse kohtusse. Palun kirjuta kõigepealt meile: enamik küsimusi laheneb vaidluseta."
       },
       {
         "title": "Muudatused ja keeled",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Kes vastutab andmete eest",
-        "text": "{seller}, {address}. Küsimustega oma andmete kohta kirjuta aadressil {supportEmail}."
+        "text": "{seller}. Küsimustega oma andmete kohta kirjuta aadressil {supportEmail}."
       },
       {
         "title": "Mida me hoiame",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Kes andmeid saab",
-        "text": "Kui sa seda eraldi lubad, saadetakse häälenäidis ja tekst välisele kõneteenusele. Ilma selle loata tehakse salvestised serverites, mida haldame meie ja millest osa võib olla renditud. Maksed töötleb makseteenuse pakkuja ja me ei näe kaardinumbreid. Ettevõtted, kes töötlevad andmeid meie nimel: {subprocessors}. Kui andmed liiguvad väljapoole Euroopa Majanduspiirkonda või Ühendkuningriiki, rakendame seadusega nõutud kaitsemeetmeid, näiteks lepingu tüüptingimusi."
+        "text": "Kui sa seda eraldi lubad, saadetakse häälenäidis ja tekst välisele kõneteenusele. Ilma selle loata tehakse salvestised serverites, mida haldame meie ja millest osa võib olla renditud. Maksed töötleb makseteenuse pakkuja ja me ei näe kaardinumbreid. Ettevõtted, kes töötlevad andmeid meie nimel: majutus, veebisaidi kaitse ja edastamine, arvutusvõimsuse rent, kõnesüntees, maksed, sisselogimine. Kui andmed liiguvad väljapoole Euroopa Majanduspiirkonda või Ühendkuningriiki, rakendame seadusega nõutud kaitsemeetmeid, näiteks lepingu tüüptingimusi."
       },
       {
         "title": "Kui kaua andmeid säilitatakse",
-        "text": "Konto andmeid säilitatakse, kuni sa need kustutad. Sisse logimata salvestatud hääl kustutatakse 30 päeva pärast. Tehnilisi logisid säilitatakse kuni {logDays} päeva. Kui palume sul läbida häälekontrolli (Voice Captcha), kasutatakse selle salvestist ainult kontrolliks ja see kustutatakse {voiceCheckDays} päeva jooksul. Makseandmeid säilitatakse nii kaua, kui maksuseadus nõuab."
+        "text": "Konto andmeid säilitatakse, kuni sa need kustutad. Tehnilisi logisid ja varukoopiaid säilitatakse kuni {logDays} päeva. Kui palume sul läbida häälekontrolli (Voice Captcha), kasutatakse selle salvestist ainult kontrolliks ja see kustutatakse {voiceCheckDays} päeva jooksul. Makseandmeid säilitatakse nii kaua, kui maksuseadus nõuab."
       },
       {
         "title": "Hääle kohene kustutamine",

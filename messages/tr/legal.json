@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "Sözleşme",
-        "text": "Bu koşullar, siz ile bu sitenin ve AI Voice Cloning tarayıcı uzantısının işletmecisi {seller}, {address} (“biz”) arasında bir sözleşmedir. Hizmeti kullanarak, bir ses ekleyerek veya ödeme yaparak bu koşulları kabul edilebilir kullanım politikası, iade politikası ve gizlilik politikasıyla birlikte kabul etmiş olursunuz. Kabul etmiyorsanız hizmeti kullanmayın."
+        "text": "Bu koşullar, siz ile bu sitenin ve AI Voice Cloning tarayıcı uzantısının işletmecisi {seller} (“biz”) arasında bir sözleşmedir. Hizmeti kullanarak, bir ses ekleyerek veya ödeme yaparak bu koşulları kabul edilebilir kullanım politikası, iade politikası ve gizlilik politikasıyla birlikte kabul etmiş olursunuz. Kabul etmiyorsanız hizmeti kullanmayın."
       },
       {
         "title": "Hizmeti kimler kullanabilir",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Hukuk ve uyuşmazlıklar",
-        "text": "Bu koşullara şu hukuk uygulanır: {law}. Tüketiciler ayrıca yaşadıkları ülkenin emredici kurallarının korumasından yararlanır ve oradaki mahkemelere başvurabilir. Lütfen önce bize yazın: soruların çoğu uyuşmazlığa gerek kalmadan çözülür."
+        "text": "Bu koşullara kayıtlı olduğumuz ülkenin hukuku uygulanır. Tüketiciler ayrıca yaşadıkları ülkenin emredici kurallarının korumasından yararlanır ve oradaki mahkemelere başvurabilir. Lütfen önce bize yazın: soruların çoğu uyuşmazlığa gerek kalmadan çözülür."
       },
       {
         "title": "Değişiklikler ve diller",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Verilerden kim sorumlu",
-        "text": "{seller}, {address}. Verilerinizle ilgili sorular için {supportEmail} adresine yazın."
+        "text": "{seller}. Verilerinizle ilgili sorular için {supportEmail} adresine yazın."
       },
       {
         "title": "Neleri saklıyoruz",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Verileri kim alır",
-        "text": "Ayrıca izin verirseniz ses örneği ve metin üçüncü taraf bir konuşma hizmetine gönderilir. Bu izin olmadan kayıtlar, bazıları kiralık olabilecek, bizim denetimimizdeki sunucularda yapılır. Ödemeleri bir ödeme sağlayıcısı yürütür ve kart numaralarını görmeyiz. Verileri bizim adımıza işleyen şirketler: {subprocessors}. Veriler Avrupa Ekonomik Alanı’nın veya Birleşik Krallık’ın dışına çıkarsa, standart sözleşme maddeleri gibi yasanın gerektirdiği güvenceleri kullanırız."
+        "text": "Ayrıca izin verirseniz ses örneği ve metin üçüncü taraf bir konuşma hizmetine gönderilir. Bu izin olmadan kayıtlar, bazıları kiralık olabilecek, bizim denetimimizdeki sunucularda yapılır. Ödemeleri bir ödeme sağlayıcısı yürütür ve kart numaralarını görmeyiz. Verileri bizim adımıza işleyen şirketler: barındırma, sitenin korunması ve sunulması, kiralık işlem gücü, konuşma sentezi, ödemeler, giriş. Veriler Avrupa Ekonomik Alanı’nın veya Birleşik Krallık’ın dışına çıkarsa, standart sözleşme maddeleri gibi yasanın gerektirdiği güvenceleri kullanırız."
       },
       {
         "title": "Veriler ne kadar saklanır",
-        "text": "Bir hesabın verileri siz silene kadar saklanır. Giriş yapmadan kaydedilen ses 30 gün sonra silinir. Teknik günlükler en fazla {logDays} gün saklanır. Sizden ses doğrulaması (Voice Captcha) istersek kaydı yalnızca bu doğrulama için kullanılır ve {voiceCheckDays} gün içinde silinir. Ödeme kayıtları vergi yasasının gerektirdiği sürece saklanır."
+        "text": "Bir hesabın verileri siz silene kadar saklanır. Teknik günlükler ve yedekler en fazla {logDays} gün saklanır. Sizden ses doğrulaması (Voice Captcha) istersek kaydı yalnızca bu doğrulama için kullanılır ve {voiceCheckDays} gün içinde silinir. Ödeme kayıtları vergi yasasının gerektirdiği sürece saklanır."
       },
       {
         "title": "Bir sesin anında silinmesi",

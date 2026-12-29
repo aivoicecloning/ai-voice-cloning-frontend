@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "Sutartis",
-        "text": "Šios sąlygos yra sutartis tarp jūsų ir {seller}, {address} („mes“), valdančio šią svetainę ir naršyklės plėtinį AI Voice Cloning. Naudodamiesi paslauga, pridėdami balsą arba mokėdami, sutinkate su šiomis sąlygomis, taip pat su leistino naudojimo taisyklėmis, pinigų grąžinimo politika ir privatumo politika. Jei nesutinkate, paslauga nesinaudokite."
+        "text": "Šios sąlygos yra sutartis tarp jūsų ir {seller} („mes“), valdančio šią svetainę ir naršyklės plėtinį AI Voice Cloning. Naudodamiesi paslauga, pridėdami balsą arba mokėdami, sutinkate su šiomis sąlygomis, taip pat su leistino naudojimo taisyklėmis, pinigų grąžinimo politika ir privatumo politika. Jei nesutinkate, paslauga nesinaudokite."
       },
       {
         "title": "Kas gali naudotis paslauga",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Teisė ir ginčai",
-        "text": "Šioms sąlygoms taikoma ši teisė: {law}. Vartotojus papildomai saugo šalies, kurioje jie gyvena, imperatyvios normos, ir jie gali kreiptis į tos šalies teismus. Pirmiausia parašykite mums: dauguma klausimų išsprendžiami be ginčo."
+        "text": "Šioms sąlygoms taikoma šalies, kurioje esame registruoti, teisė. Vartotojus papildomai saugo šalies, kurioje jie gyvena, imperatyvios normos, ir jie gali kreiptis į tos šalies teismus. Pirmiausia parašykite mums: dauguma klausimų išsprendžiami be ginčo."
       },
       {
         "title": "Pakeitimai ir kalbos",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Kas atsako už duomenis",
-        "text": "{seller}, {address}. Klausimus apie savo duomenis siųskite {supportEmail}."
+        "text": "{seller}. Klausimus apie savo duomenis siųskite {supportEmail}."
       },
       {
         "title": "Ką saugome",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Kas gauna duomenis",
-        "text": "Jei tai atskirai leidžiate, balso pavyzdys ir tekstas siunčiami išorinei kalbos paslaugai. Be šio leidimo įrašai kuriami serveriuose, kuriuos valdome mes, o dalis jų gali būti nuomojami. Mokėjimus tvarko mokėjimo paslaugų teikėjas, kortelių numerių nematome. Įmonės, kurios tvarko duomenis mūsų vardu: {subprocessors}. Jei duomenys palieka Europos ekonominę erdvę ar Jungtinę Karalystę, taikome įstatymo reikalaujamas apsaugos priemones, pavyzdžiui, standartines sutarčių sąlygas."
+        "text": "Jei tai atskirai leidžiate, balso pavyzdys ir tekstas siunčiami išorinei kalbos paslaugai. Be šio leidimo įrašai kuriami serveriuose, kuriuos valdome mes, o dalis jų gali būti nuomojami. Mokėjimus tvarko mokėjimo paslaugų teikėjas, kortelių numerių nematome. Įmonės, kurios tvarko duomenis mūsų vardu: priegloba, svetainės apsauga ir pateikimas, skaičiavimo pajėgumų nuoma, kalbos sintezė, mokėjimai, prisijungimas. Jei duomenys palieka Europos ekonominę erdvę ar Jungtinę Karalystę, taikome įstatymo reikalaujamas apsaugos priemones, pavyzdžiui, standartines sutarčių sąlygas."
       },
       {
         "title": "Kiek laiko saugomi duomenys",
-        "text": "Paskyros duomenys saugomi, kol juos ištrinate. Neprisijungus išsaugotas balsas ištrinamas po 30 dienų. Techniniai žurnalai saugomi ne ilgiau kaip {logDays} d. Jei paprašysime atlikti balso patikrą (Voice Captcha), jos įrašas naudojamas tik šiai patikrai ir ištrinamas per {voiceCheckDays} d. Mokėjimų duomenys saugomi tiek, kiek reikalauja mokesčių teisės aktai."
+        "text": "Paskyros duomenys saugomi, kol juos ištrinate. Techniniai žurnalai ir atsarginės kopijos saugomi ne ilgiau kaip {logDays} d. Jei paprašysime atlikti balso patikrą (Voice Captcha), jos įrašas naudojamas tik šiai patikrai ir ištrinamas per {voiceCheckDays} d. Mokėjimų duomenys saugomi tiek, kiek reikalauja mokesčių teisės aktai."
       },
       {
         "title": "Balso ištrynimas iš karto",

@@ -64,7 +64,6 @@ export function createApi(fetcher: Fetch): ClientApi {
     request<null>(method, path, body, undefined, undefined, () => null);
   return {
     getSession: (signal) => request<Session | null>("GET", "session", undefined, signal, sessionData, () => null),
-    startSession: () => request<Session>("POST", "session", undefined, undefined, sessionData),
     signIn: (method: SignInMethod, token: SignInToken) => request<Session>("POST", `session/${method}`, token, undefined, sessionData),
     signOut: () => empty("DELETE", "session"),
     deleteAccount: () => empty("DELETE", "session/account"),

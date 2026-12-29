@@ -34,7 +34,6 @@
     "title": "Konto",
     "notSignedIn": "Du er ikke logget ind",
     "guest": "Log ind for at lave tale. En ny konto får {tokens, number} gratis tokens.",
-    "retention": "Stemmer, der er gemt uden login, slettes efter 30 dage.",
     "google": "Log ind med Google",
     "telegram": "Log ind med Telegram",
     "signInUnavailable": "Login er endnu ikke sat op på dette websted.",

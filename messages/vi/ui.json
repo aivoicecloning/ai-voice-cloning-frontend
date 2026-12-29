@@ -34,7 +34,6 @@
     "title": "Tài khoản",
     "notSignedIn": "Bạn chưa đăng nhập",
     "guest": "Đăng nhập để tạo giọng đọc. Tài khoản mới nhận {tokens, number} token miễn phí.",
-    "retention": "Giọng nói lưu khi chưa đăng nhập sẽ bị xóa sau 30 ngày.",
     "google": "Đăng nhập bằng Google",
     "telegram": "Đăng nhập bằng Telegram",
     "signInUnavailable": "Trang này chưa thiết lập đăng nhập.",

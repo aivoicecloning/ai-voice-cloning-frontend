@@ -8,13 +8,17 @@ import { Icon } from "@/components/icons";
 import { field, primaryButton, secondaryButton } from "@/components/styles";
 import { useTrack } from "@/features/analytics/track";
 import { PersonalDataCheckbox } from "@/features/consent/personal-data";
+import { GOOGLE_SCRIPT } from "@/features/session/google";
+import { continueWithGoogle } from "@/features/session/login-adapters";
 import { useSession } from "@/features/session/session";
 import type { Voice } from "@/lib/models";
 import { formatTime, SAMPLE_TYPES } from "@/lib/audio";
+import { site } from "@/lib/site";
 import { useLibrary } from "@/lib/use-library";
 import { useDataQueries } from "@/lib/client-services";
 import { useErrorText } from "@/lib/use-error-text";
 import { useLanguageNames } from "@/lib/use-language-names";
+import { useScript } from "@/lib/use-script";
 import { browserCapture, MAX_SECONDS } from "./capture";
 import { useDenoise } from "./use-denoise";
 import { MAX_GAIN, useMicrophoneGain } from "./use-microphone-gain";
@@ -42,7 +46,12 @@ export function NewVoiceDialog({ sample, onCreated, onClose }: Props) {
   const locale = useLocale();
   const errorText = useErrorText();
   const track = useTrack();
-  const { ensure } = useSession();
+  const { isLoaded, isSignedIn, signIn } = useSession();
+  // The browser lets the window of Google open only right after a click, so its script has to be here before.
+  const isGoogleLoading = useScript(isLoaded && !isSignedIn ? GOOGLE_SCRIPT : undefined) === undefined && !isSignedIn;
+  const [isSigningIn, setIsSigningIn] = useState(false);
+  const form = useRef<HTMLFormElement>(null);
+  const isWaitingToSave = useRef(false);
   const { nameOf, sort } = useLanguageNames();
   const { data: languages = [] } = useQuery(languagesQuery);
   const [source, setSource] = useState<(typeof SOURCES)[number]>(sample ? "upload" : "record");
@@ -87,14 +96,44 @@ export function NewVoiceDialog({ sample, onCreated, onClose }: Props) {
     setError("");
   }
 
+  /** A voice belongs to an account. What has been recorded stays in the window and is saved after signing in. */
+  function signInFirst() {
+    isWaitingToSave.current = true;
+    setError("");
+    const fail = (reason: unknown) => {
+      isWaitingToSave.current = false;
+      setError(errorText(reason));
+    };
+    try {
+      continueWithGoogle(site.googleClientId, locale, (token) => {
+        setIsSigningIn(true);
+        void signIn("google", token)
+          .then(() => track("signed_in"), fail)
+          .finally(() => setIsSigningIn(false));
+      }, fail);
+    } catch {
+      // The script has not loaded, or a privacy extension has replaced it with an empty one.
+      fail("google_token_invalid");
+    }
+  }
+
+  useEffect(() => {
+    if (!isSignedIn || !isWaitingToSave.current) return;
+    isWaitingToSave.current = false;
+    form.current?.requestSubmit();
+  }, [isSignedIn]);
+
   async function save(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (!noise.selected || isTooLarge || isSaving) return;
+    if (!isSignedIn) {
+      signInFirst();
+      return;
+    }
     const form = new FormData(event.currentTarget);
     setIsSaving(true);
     setError("");
     try {
-      await ensure();
       const voice = await library.createVoice({
         name,
         language: String(form.get("language")),
@@ -112,7 +151,7 @@ export function NewVoiceDialog({ sample, onCreated, onClose }: Props) {
 
   return (
     <Dialog title={t("title")} onClose={onClose} className="w-[min(36rem,calc(100vw-2rem))]">
-      <form onSubmit={save} className="mt-5 grid grid-cols-[minmax(0,1fr)] gap-5">
+      <form ref={form} onSubmit={save} className="mt-5 grid grid-cols-[minmax(0,1fr)] gap-5">
         <div className="grid grid-cols-2 gap-1 rounded-xl bg-bg p-1">
           {SOURCES.map((value) => (
             <button
@@ -251,8 +290,8 @@ export function NewVoiceDialog({ sample, onCreated, onClose }: Props) {
           {recorder.status === "denied" ? t("microphoneDenied") : isTooLarge ? t("fileTooLarge") : error}
         </p>
 
-        <button type="submit" disabled={!noise.selected || isTooLarge || isSaving} className={primaryButton}>
-          {isSaving ? t("saving") : t("save")}
+        <button type="submit" disabled={!noise.selected || isTooLarge || isGoogleLoading || isSigningIn || isSaving} className={primaryButton}>
+          {isSigningIn || isSaving ? t("saving") : t("save")}
         </button>
       </form>
     </Dialog>

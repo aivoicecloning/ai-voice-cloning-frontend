@@ -29,7 +29,6 @@ import type {
 
 export interface SessionApi {
   getSession: (signal?: AbortSignal) => Promise<Session | null>;
-  startSession: () => Promise<Session>;
   signIn: (method: SignInMethod, token: SignInToken) => Promise<Session>;
   signOut: () => Promise<null>;
   deleteAccount: () => Promise<null>;

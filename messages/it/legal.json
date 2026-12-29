@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "Il contratto",
-        "text": "Queste condizioni sono un contratto tra te e {seller}, {address} («noi»), gestore di questo sito e dell’estensione per browser AI Voice Cloning. Usando il servizio, aggiungendo una voce o pagando, accetti queste condizioni insieme alla politica di uso accettabile, alla politica di rimborso e all’informativa sulla privacy. Se non sei d’accordo, non usare il servizio."
+        "text": "Queste condizioni sono un contratto tra te e {seller} («noi»), gestore di questo sito e dell’estensione per browser AI Voice Cloning. Usando il servizio, aggiungendo una voce o pagando, accetti queste condizioni insieme alla politica di uso accettabile, alla politica di rimborso e all’informativa sulla privacy. Se non sei d’accordo, non usare il servizio."
       },
       {
         "title": "Chi può usare il servizio",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Legge applicabile e controversie",
-        "text": "A queste condizioni si applica la seguente legge: {law}. I consumatori conservano inoltre la tutela delle norme imperative del paese in cui vivono e possono rivolgersi ai tribunali locali. Scrivici prima: la maggior parte delle questioni si risolve senza una controversia."
+        "text": "A queste condizioni si applica la legge del paese in cui siamo registrati. I consumatori conservano inoltre la tutela delle norme imperative del paese in cui vivono e possono rivolgersi ai tribunali locali. Scrivici prima: la maggior parte delle questioni si risolve senza una controversia."
       },
       {
         "title": "Modifiche e lingue",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Chi è responsabile dei dati",
-        "text": "{seller}, {address}. Per domande sui tuoi dati scrivi a {supportEmail}."
+        "text": "{seller}. Per domande sui tuoi dati scrivi a {supportEmail}."
       },
       {
         "title": "Che cosa conserviamo",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Chi riceve i dati",
-        "text": "Se lo permetti separatamente, il campione vocale e il testo vengono inviati a un servizio vocale esterno. Senza questo permesso le registrazioni vengono create su server che controlliamo, alcuni dei quali possono essere noleggiati. Dei pagamenti si occupa un fornitore di servizi di pagamento e noi non vediamo i numeri delle carte. Aziende che trattano dati per nostro conto: {subprocessors}. Se i dati lasciano lo Spazio economico europeo o il Regno Unito, applichiamo le garanzie richieste dalla legge, come le clausole contrattuali tipo."
+        "text": "Se lo permetti separatamente, il campione vocale e il testo vengono inviati a un servizio vocale esterno. Senza questo permesso le registrazioni vengono create su server che controlliamo, alcuni dei quali possono essere noleggiati. Dei pagamenti si occupa un fornitore di servizi di pagamento e noi non vediamo i numeri delle carte. Aziende che trattano dati per nostro conto: hosting, protezione e distribuzione del sito, noleggio di potenza di calcolo, sintesi vocale, pagamenti, accesso. Se i dati lasciano lo Spazio economico europeo o il Regno Unito, applichiamo le garanzie richieste dalla legge, come le clausole contrattuali tipo."
       },
       {
         "title": "Per quanto tempo conserviamo i dati",
-        "text": "I dati di un account restano finché non li elimini. Una voce salvata senza accesso viene eliminata dopo 30 giorni. I registri tecnici si conservano fino a {logDays} giorni. Se ti chiediamo un controllo vocale (Voice Captcha), la sua registrazione serve solo a quel controllo e viene eliminata entro {voiceCheckDays} giorni. I documenti dei pagamenti si conservano per il tempo richiesto dalla legge fiscale."
+        "text": "I dati di un account restano finché non li elimini. I registri tecnici e le copie di backup si conservano fino a {logDays} giorni. Se ti chiediamo un controllo vocale (Voice Captcha), la sua registrazione serve solo a quel controllo e viene eliminata entro {voiceCheckDays} giorni. I documenti dei pagamenti si conservano per il tempo richiesto dalla legge fiscale."
       },
       {
         "title": "Eliminazione immediata di una voce",

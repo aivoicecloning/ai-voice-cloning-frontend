@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "Pogodba",
-        "text": "Ti pogoji so pogodba med vami in ponudnikom {seller}, {address} (»mi«), ki upravlja to spletno mesto in razširitev za brskalnik AI Voice Cloning. Z uporabo storitve, dodajanjem glasu ali plačilom sprejmete te pogoje skupaj s pravili sprejemljive uporabe, pravili o vračilu denarja in pravilnikom o zasebnosti. Če se ne strinjate, storitve ne uporabljajte."
+        "text": "Ti pogoji so pogodba med vami in ponudnikom {seller} (»mi«), ki upravlja to spletno mesto in razširitev za brskalnik AI Voice Cloning. Z uporabo storitve, dodajanjem glasu ali plačilom sprejmete te pogoje skupaj s pravili sprejemljive uporabe, pravili o vračilu denarja in pravilnikom o zasebnosti. Če se ne strinjate, storitve ne uporabljajte."
       },
       {
         "title": "Kdo lahko uporablja storitev",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Pravo in spori",
-        "text": "Za te pogoje velja naslednje pravo: {law}. Potrošniki poleg tega ohranijo varstvo prisilnih predpisov države, v kateri živijo, in se lahko obrnejo na tamkajšnja sodišča. Najprej pišite nam: večina zadev se reši brez spora."
+        "text": "Za te pogoje velja pravo države, v kateri smo registrirani. Potrošniki poleg tega ohranijo varstvo prisilnih predpisov države, v kateri živijo, in se lahko obrnejo na tamkajšnja sodišča. Najprej pišite nam: večina zadev se reši brez spora."
       },
       {
         "title": "Spremembe in jeziki",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Kdo je odgovoren za podatke",
-        "text": "{seller}, {address}. Z vprašanji o svojih podatkih pišite na {supportEmail}."
+        "text": "{seller}. Z vprašanji o svojih podatkih pišite na {supportEmail}."
       },
       {
         "title": "Kaj hranimo",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Kdo prejme podatke",
-        "text": "Če to ločeno dovolite, se vzorec glasu in besedilo pošljeta zunanji govorni storitvi. Brez tega dovoljenja posnetki nastajajo na strežnikih, ki jih upravljamo mi, nekateri od njih pa so lahko najeti. Plačila obdeluje ponudnik plačilnih storitev in številk kartic ne vidimo. Podjetja, ki obdelujejo podatke v našem imenu: {subprocessors}. Če podatki zapustijo Evropski gospodarski prostor ali Združeno kraljestvo, uporabimo zaščitne ukrepe, ki jih zahteva zakon, na primer standardna pogodbena določila."
+        "text": "Če to ločeno dovolite, se vzorec glasu in besedilo pošljeta zunanji govorni storitvi. Brez tega dovoljenja posnetki nastajajo na strežnikih, ki jih upravljamo mi, nekateri od njih pa so lahko najeti. Plačila obdeluje ponudnik plačilnih storitev in številk kartic ne vidimo. Podjetja, ki obdelujejo podatke v našem imenu: gostovanje, zaščita in dostava spletnega mesta, najem računske moči, sinteza govora, plačila, prijava. Če podatki zapustijo Evropski gospodarski prostor ali Združeno kraljestvo, uporabimo zaščitne ukrepe, ki jih zahteva zakon, na primer standardna pogodbena določila."
       },
       {
         "title": "Kako dolgo hranimo podatke",
-        "text": "Podatke računa hranimo, dokler jih ne izbrišete. Glas, shranjen brez prijave, se izbriše po 30 dneh. Tehnične dnevnike hranimo največ {logDays} dni. Če vas prosimo za preverjanje glasu (Voice Captcha), se njegov posnetek uporabi le za to preverjanje in izbriše v {voiceCheckDays} dneh. Podatke o plačilih hranimo tako dolgo, kot zahtevajo davčni predpisi."
+        "text": "Podatke računa hranimo, dokler jih ne izbrišete. Tehnične dnevnike in varnostne kopije hranimo največ {logDays} dni. Če vas prosimo za preverjanje glasu (Voice Captcha), se njegov posnetek uporabi le za to preverjanje in izbriše v {voiceCheckDays} dneh. Podatke o plačilih hranimo tako dolgo, kot zahtevajo davčni predpisi."
       },
       {
         "title": "Takojšen izbris glasu",

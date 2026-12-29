@@ -41,7 +41,6 @@ export function AccountSettings() {
           <p className="text-lg font-medium">{t("notSignedIn")}</p>
           <p>{t("guest", { tokens: FREE_LIMITS.signUpTokens })}</p>
           <SignInButtons />
-          <p className="text-sm text-muted">{t("retention")}</p>
         </>
       )}
       {/* Visitors who have not signed in may have saved voices too, so they can delete their data as well. */}

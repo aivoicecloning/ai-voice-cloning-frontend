@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "Aftalen",
-        "text": "Disse vilkår er en aftale mellem dig og {seller}, {address} (“vi”), som driver dette websted og browserudvidelsen AI Voice Cloning. Når du bruger tjenesten, tilføjer en stemme eller betaler, accepterer du vilkårene sammen med politikken for acceptabel brug, refusionspolitikken og privatlivspolitikken. Hvis du ikke er enig, må du ikke bruge tjenesten."
+        "text": "Disse vilkår er en aftale mellem dig og {seller} (“vi”), som driver dette websted og browserudvidelsen AI Voice Cloning. Når du bruger tjenesten, tilføjer en stemme eller betaler, accepterer du vilkårene sammen med politikken for acceptabel brug, refusionspolitikken og privatlivspolitikken. Hvis du ikke er enig, må du ikke bruge tjenesten."
       },
       {
         "title": "Hvem må bruge tjenesten",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Lov og tvister",
-        "text": "Følgende ret gælder for vilkårene: {law}. Forbrugere bevarer desuden beskyttelsen efter de ufravigelige regler i det land, hvor de bor, og kan gå til domstolene dér. Skriv til os først: de fleste spørgsmål kan løses uden en tvist."
+        "text": "Loven i det land, hvor vi er registreret, gælder for vilkårene. Forbrugere bevarer desuden beskyttelsen efter de ufravigelige regler i det land, hvor de bor, og kan gå til domstolene dér. Skriv til os først: de fleste spørgsmål kan løses uden en tvist."
       },
       {
         "title": "Ændringer og sprog",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Hvem der har ansvaret for data",
-        "text": "{seller}, {address}. Har du spørgsmål om dine data, så skriv til {supportEmail}."
+        "text": "{seller}. Har du spørgsmål om dine data, så skriv til {supportEmail}."
       },
       {
         "title": "Hvad vi gemmer",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Hvem der modtager data",
-        "text": "Hvis du giver særskilt tilladelse, sendes stemmeprøven og teksten til en ekstern taletjeneste. Uden denne tilladelse laves optagelserne på servere, som vi kontrollerer, og hvoraf nogle kan være lejede. Betalinger håndteres af en betalingstjeneste, og vi ser ikke kortnumre. Virksomheder, der behandler data for os: {subprocessors}. Hvis data forlader Det Europæiske Økonomiske Samarbejdsområde eller Storbritannien, bruger vi de garantier, loven kræver, for eksempel standardkontraktbestemmelser."
+        "text": "Hvis du giver særskilt tilladelse, sendes stemmeprøven og teksten til en ekstern taletjeneste. Uden denne tilladelse laves optagelserne på servere, som vi kontrollerer, og hvoraf nogle kan være lejede. Betalinger håndteres af en betalingstjeneste, og vi ser ikke kortnumre. Virksomheder, der behandler data for os: hosting, beskyttelse og levering af webstedet, leje af regnekraft, talesyntese, betalinger, login. Hvis data forlader Det Europæiske Økonomiske Samarbejdsområde eller Storbritannien, bruger vi de garantier, loven kræver, for eksempel standardkontraktbestemmelser."
       },
       {
         "title": "Hvor længe data gemmes",
-        "text": "En kontos data gemmes, til du sletter dem. En stemme, der er gemt uden login, slettes efter 30 dage. Tekniske logfiler gemmes i højst {logDays} dage. Hvis vi beder dig gennemføre en stemmekontrol (Voice Captcha), bruges optagelsen kun til kontrollen og slettes inden for {voiceCheckDays} dage. Betalingsbilag gemmes, så længe skattelovgivningen kræver det."
+        "text": "En kontos data gemmes, til du sletter dem. Tekniske logfiler og sikkerhedskopier gemmes i højst {logDays} dage. Hvis vi beder dig gennemføre en stemmekontrol (Voice Captcha), bruges optagelsen kun til kontrollen og slettes inden for {voiceCheckDays} dage. Betalingsbilag gemmes, så længe skattelovgivningen kræver det."
       },
       {
         "title": "Øjeblikkelig sletning af en stemme",

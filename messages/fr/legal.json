@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "Le contrat",
-        "text": "Ces conditions forment un contrat entre vous et {seller}, {address} (« nous »), exploitant de ce site et de l’extension de navigateur AI Voice Cloning. En utilisant le service, en ajoutant une voix ou en payant, vous acceptez ces conditions ainsi que la politique d’utilisation acceptable, la politique de remboursement et la politique de confidentialité. Si vous n’êtes pas d’accord, n’utilisez pas le service."
+        "text": "Ces conditions forment un contrat entre vous et {seller} (« nous »), exploitant de ce site et de l’extension de navigateur AI Voice Cloning. En utilisant le service, en ajoutant une voix ou en payant, vous acceptez ces conditions ainsi que la politique d’utilisation acceptable, la politique de remboursement et la politique de confidentialité. Si vous n’êtes pas d’accord, n’utilisez pas le service."
       },
       {
         "title": "Qui peut utiliser le service",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Droit applicable et litiges",
-        "text": "Ces conditions sont soumises au droit suivant : {law}. Les consommateurs conservent en outre la protection des règles impératives du pays où ils vivent et peuvent y saisir la justice. Écrivez-nous d’abord : la plupart des questions se règlent sans litige."
+        "text": "Ces conditions sont soumises au droit du pays où nous sommes enregistrés. Les consommateurs conservent en outre la protection des règles impératives du pays où ils vivent et peuvent y saisir la justice. Écrivez-nous d’abord : la plupart des questions se règlent sans litige."
       },
       {
         "title": "Modifications et langues",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Qui est responsable des données",
-        "text": "{seller}, {address}. Pour toute question sur vos données, écrivez à {supportEmail}."
+        "text": "{seller}. Pour toute question sur vos données, écrivez à {supportEmail}."
       },
       {
         "title": "Ce que nous conservons",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Qui reçoit les données",
-        "text": "Si vous l’autorisez séparément, l’échantillon de voix et le texte sont envoyés à un service vocal tiers. Sans cette autorisation, les enregistrements sont réalisés sur des serveurs que nous contrôlons, dont certains peuvent être loués. Les paiements sont gérés par un prestataire de paiement et nous ne voyons pas les numéros de carte. Entreprises qui traitent des données pour notre compte : {subprocessors}. Si des données quittent l’Espace économique européen ou le Royaume-Uni, nous appliquons les garanties exigées par la loi, comme les clauses contractuelles types."
+        "text": "Si vous l’autorisez séparément, l’échantillon de voix et le texte sont envoyés à un service vocal tiers. Sans cette autorisation, les enregistrements sont réalisés sur des serveurs que nous contrôlons, dont certains peuvent être loués. Les paiements sont gérés par un prestataire de paiement et nous ne voyons pas les numéros de carte. Entreprises qui traitent des données pour notre compte : hébergement, protection et diffusion du site, location de puissance de calcul, synthèse vocale, paiements, connexion. Si des données quittent l’Espace économique européen ou le Royaume-Uni, nous appliquons les garanties exigées par la loi, comme les clauses contractuelles types."
       },
       {
         "title": "Durée de conservation",
-        "text": "Les données d’un compte sont conservées jusqu’à ce que vous les supprimiez. Une voix enregistrée sans connexion est supprimée après 30 jours. Les journaux techniques sont conservés jusqu’à {logDays} jours. Si nous vous demandons une vérification vocale (Voice Captcha), son enregistrement ne sert qu’à cette vérification et est supprimé dans les {voiceCheckDays} jours. Les justificatifs de paiement sont conservés aussi longtemps que l’exige la loi fiscale."
+        "text": "Les données d’un compte sont conservées jusqu’à ce que vous les supprimiez. Les journaux techniques et les sauvegardes sont conservés jusqu’à {logDays} jours. Si nous vous demandons une vérification vocale (Voice Captcha), son enregistrement ne sert qu’à cette vérification et est supprimé dans les {voiceCheckDays} jours. Les justificatifs de paiement sont conservés aussi longtemps que l’exige la loi fiscale."
       },
       {
         "title": "Suppression immédiate d’une voix",

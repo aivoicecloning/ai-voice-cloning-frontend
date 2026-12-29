@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "Umowa",
-        "text": "Ten regulamin jest umową między Tobą a {seller}, {address} („my”), operatorem tej strony i rozszerzenia do przeglądarki AI Voice Cloning. Korzystając z usługi, dodając głos lub płacąc, akceptujesz ten regulamin wraz z zasadami dopuszczalnego użytkowania, zasadami zwrotów i polityką prywatności. Jeśli się nie zgadzasz, nie korzystaj z usługi."
+        "text": "Ten regulamin jest umową między Tobą a {seller} („my”), operatorem tej strony i rozszerzenia do przeglądarki AI Voice Cloning. Korzystając z usługi, dodając głos lub płacąc, akceptujesz ten regulamin wraz z zasadami dopuszczalnego użytkowania, zasadami zwrotów i polityką prywatności. Jeśli się nie zgadzasz, nie korzystaj z usługi."
       },
       {
         "title": "Kto może korzystać z usługi",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Prawo i spory",
-        "text": "Do tego regulaminu stosuje się następujące prawo: {law}. Konsumentów chronią ponadto bezwzględnie obowiązujące przepisy kraju, w którym mieszkają, i mogą oni zwrócić się do tamtejszego sądu. Najpierw napisz do nas: większość spraw da się rozwiązać bez sporu."
+        "text": "Do tego regulaminu stosuje się prawo kraju, w którym jesteśmy zarejestrowani. Konsumentów chronią ponadto bezwzględnie obowiązujące przepisy kraju, w którym mieszkają, i mogą oni zwrócić się do tamtejszego sądu. Najpierw napisz do nas: większość spraw da się rozwiązać bez sporu."
       },
       {
         "title": "Zmiany i języki",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Kto odpowiada za dane",
-        "text": "{seller}, {address}. W sprawach dotyczących Twoich danych pisz na {supportEmail}."
+        "text": "{seller}. W sprawach dotyczących Twoich danych pisz na {supportEmail}."
       },
       {
         "title": "Co przechowujemy",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Kto otrzymuje dane",
-        "text": "Jeśli osobno na to pozwolisz, próbka głosu i tekst są wysyłane do zewnętrznej usługi mowy. Bez tego pozwolenia nagrania powstają na serwerach, które kontrolujemy, a część z nich może być wynajęta. Płatności obsługuje dostawca płatności i nie widzimy numerów kart. Firmy przetwarzające dane w naszym imieniu: {subprocessors}. Jeśli dane opuszczają Europejski Obszar Gospodarczy lub Wielką Brytanię, stosujemy zabezpieczenia wymagane przez prawo, na przykład standardowe klauzule umowne."
+        "text": "Jeśli osobno na to pozwolisz, próbka głosu i tekst są wysyłane do zewnętrznej usługi mowy. Bez tego pozwolenia nagrania powstają na serwerach, które kontrolujemy, a część z nich może być wynajęta. Płatności obsługuje dostawca płatności i nie widzimy numerów kart. Firmy przetwarzające dane w naszym imieniu: hosting, ochrona i dostarczanie strony, wynajem mocy obliczeniowej, synteza mowy, płatności, logowanie. Jeśli dane opuszczają Europejski Obszar Gospodarczy lub Wielką Brytanię, stosujemy zabezpieczenia wymagane przez prawo, na przykład standardowe klauzule umowne."
       },
       {
         "title": "Jak długo przechowujemy dane",
-        "text": "Dane konta przechowujemy, dopóki ich nie usuniesz. Głos zapisany bez logowania jest usuwany po 30 dniach. Dzienniki techniczne przechowujemy maksymalnie {logDays} dni. Jeśli poprosimy Cię o weryfikację głosu (Voice Captcha), jej nagranie służy tylko do tej weryfikacji i jest usuwane w ciągu {voiceCheckDays} dni. Dokumenty płatności przechowujemy tak długo, jak wymaga prawo podatkowe."
+        "text": "Dane konta przechowujemy, dopóki ich nie usuniesz. Dzienniki techniczne i kopie zapasowe przechowujemy maksymalnie {logDays} dni. Jeśli poprosimy Cię o weryfikację głosu (Voice Captcha), jej nagranie służy tylko do tej weryfikacji i jest usuwane w ciągu {voiceCheckDays} dni. Dokumenty płatności przechowujemy tak długo, jak wymaga prawo podatkowe."
       },
       {
         "title": "Natychmiastowe usunięcie głosu",

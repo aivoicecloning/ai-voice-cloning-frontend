@@ -34,7 +34,6 @@
     "title": "Compte",
     "notSignedIn": "Vous n’avez pas ouvert de session",
     "guest": "Connectez-vous pour générer de l’audio. Un nouveau compte reçoit {tokens, number} jetons gratuits.",
-    "retention": "Les voix enregistrées sans connexion sont supprimées au bout de 30 jours.",
     "google": "Se connecter avec Google",
     "telegram": "Se connecter avec Telegram",
     "signInUnavailable": "La connexion n’est pas encore configurée sur ce site.",

@@ -34,7 +34,6 @@
     "title": "Konto",
     "notSignedIn": "Du är inte inloggad",
     "guest": "Logga in för att skapa tal. Ett nytt konto får {tokens, number} gratis tokens.",
-    "retention": "Röster som sparats utan inloggning raderas efter 30 dagar.",
     "google": "Logga in med Google",
     "telegram": "Logga in med Telegram",
     "signInUnavailable": "Inloggning är inte inställd på den här webbplatsen än.",

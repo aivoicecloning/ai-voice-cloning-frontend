@@ -23,15 +23,16 @@ export function loadScript(src: string): Promise<boolean> {
   return loading;
 }
 
-/** Undefined while the script is loading, then whether it has loaded. */
-export function useScript(src: string): boolean | undefined {
+/** Undefined while the script is loading, then whether it has loaded. Without an address nothing is loaded. */
+export function useScript(src: string | undefined): boolean | undefined {
   const [result, setResult] = useState<{ src: string; ready: boolean }>();
 
   useEffect(() => {
+    if (!src) return;
     let current = true;
     void loadScript(src).then(ready => { if (current) setResult({ src, ready }); });
     return () => { current = false; };
   }, [src]);
 
-  return result?.src === src ? result.ready : undefined;
+  return result && result.src === src ? result.ready : undefined;
 }

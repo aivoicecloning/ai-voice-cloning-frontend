@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "Perjanjian",
-        "text": "Terma ini ialah perjanjian antara anda dengan {seller}, {address} (“kami”), pengendali laman ini dan sambungan pelayar AI Voice Cloning. Dengan menggunakan perkhidmatan, menambah suara atau membuat bayaran, anda menerima terma ini bersama-sama dasar penggunaan yang dibenarkan, dasar bayaran balik dan dasar privasi. Jika anda tidak bersetuju, jangan gunakan perkhidmatan ini."
+        "text": "Terma ini ialah perjanjian antara anda dengan {seller} (“kami”), pengendali laman ini dan sambungan pelayar AI Voice Cloning. Dengan menggunakan perkhidmatan, menambah suara atau membuat bayaran, anda menerima terma ini bersama-sama dasar penggunaan yang dibenarkan, dasar bayaran balik dan dasar privasi. Jika anda tidak bersetuju, jangan gunakan perkhidmatan ini."
       },
       {
         "title": "Siapa yang boleh menggunakan perkhidmatan",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Undang-undang dan pertikaian",
-        "text": "Terma ini tertakluk kepada undang-undang berikut: {law}. Pengguna juga kekal dilindungi oleh peraturan mandatori negara tempat mereka tinggal dan boleh membawa perkara itu ke mahkamah di sana. Sila tulis kepada kami dahulu: kebanyakan perkara selesai tanpa pertikaian."
+        "text": "Terma ini tertakluk kepada undang-undang negara tempat kami didaftarkan. Pengguna juga kekal dilindungi oleh peraturan mandatori negara tempat mereka tinggal dan boleh membawa perkara itu ke mahkamah di sana. Sila tulis kepada kami dahulu: kebanyakan perkara selesai tanpa pertikaian."
       },
       {
         "title": "Perubahan dan bahasa",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Siapa yang bertanggungjawab terhadap data",
-        "text": "{seller}, {address}. Untuk soalan tentang data anda, tulis kepada {supportEmail}."
+        "text": "{seller}. Untuk soalan tentang data anda, tulis kepada {supportEmail}."
       },
       {
         "title": "Apa yang kami simpan",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Siapa yang menerima data",
-        "text": "Jika anda membenarkannya secara berasingan, sampel suara dan teks dihantar kepada perkhidmatan pertuturan pihak ketiga. Tanpa kebenaran ini, rakaman dibuat pada pelayan yang kami kawal, yang sebahagiannya mungkin disewa. Bayaran dikendalikan oleh penyedia pembayaran, dan kami tidak melihat nombor kad. Syarikat yang memproses data bagi pihak kami: {subprocessors}. Jika data keluar dari Kawasan Ekonomi Eropah atau United Kingdom, kami menggunakan perlindungan yang dikehendaki undang-undang, seperti klausa kontrak standard."
+        "text": "Jika anda membenarkannya secara berasingan, sampel suara dan teks dihantar kepada perkhidmatan pertuturan pihak ketiga. Tanpa kebenaran ini, rakaman dibuat pada pelayan yang kami kawal, yang sebahagiannya mungkin disewa. Bayaran dikendalikan oleh penyedia pembayaran, dan kami tidak melihat nombor kad. Syarikat yang memproses data bagi pihak kami: pengehosan, perlindungan dan penghantaran laman, sewaan kuasa pengkomputeran, sintesis pertuturan, pembayaran, log masuk. Jika data keluar dari Kawasan Ekonomi Eropah atau United Kingdom, kami menggunakan perlindungan yang dikehendaki undang-undang, seperti klausa kontrak standard."
       },
       {
         "title": "Berapa lama data disimpan",
-        "text": "Data akaun disimpan sehingga anda memadamnya. Suara yang disimpan tanpa log masuk dipadam selepas 30 hari. Log teknikal disimpan paling lama {logDays} hari. Jika kami meminta anda menjalani pemeriksaan suara (Voice Captcha), rakamannya hanya digunakan untuk pemeriksaan itu dan dipadam dalam {voiceCheckDays} hari. Rekod bayaran disimpan selama yang dikehendaki undang-undang cukai."
+        "text": "Data akaun disimpan sehingga anda memadamnya. Log teknikal dan salinan sandaran disimpan paling lama {logDays} hari. Jika kami meminta anda menjalani pemeriksaan suara (Voice Captcha), rakamannya hanya digunakan untuk pemeriksaan itu dan dipadam dalam {voiceCheckDays} hari. Rekod bayaran disimpan selama yang dikehendaki undang-undang cukai."
       },
       {
         "title": "Pemadaman suara serta-merta",

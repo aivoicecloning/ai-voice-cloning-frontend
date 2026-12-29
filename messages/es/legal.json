@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "El contrato",
-        "text": "Estas condiciones son un contrato entre tú y {seller}, {address} («nosotros»), responsable de este sitio web y de la extensión de navegador AI Voice Cloning. Al usar el servicio, añadir una voz o pagar, aceptas estas condiciones junto con la política de uso aceptable, la política de reembolso y la política de privacidad. Si no estás de acuerdo, no uses el servicio."
+        "text": "Estas condiciones son un contrato entre tú y {seller} («nosotros»), responsable de este sitio web y de la extensión de navegador AI Voice Cloning. Al usar el servicio, añadir una voz o pagar, aceptas estas condiciones junto con la política de uso aceptable, la política de reembolso y la política de privacidad. Si no estás de acuerdo, no uses el servicio."
       },
       {
         "title": "Quién puede usar el servicio",
@@ -53,7 +53,7 @@
       },
       {
         "title": "Ley aplicable y conflictos",
-        "text": "A estas condiciones se aplica la siguiente legislación: {law}. Los consumidores conservan además la protección de las normas imperativas del país en que viven y pueden acudir a sus tribunales. Escríbenos primero: la mayoría de las cuestiones se resuelven sin conflicto."
+        "text": "A estas condiciones se aplica la legislación del país en el que estamos registrados. Los consumidores conservan además la protección de las normas imperativas del país en que viven y pueden acudir a sus tribunales. Escríbenos primero: la mayoría de las cuestiones se resuelven sin conflicto."
       },
       {
         "title": "Cambios e idiomas",
@@ -168,7 +168,7 @@
     "sections": [
       {
         "title": "Quién es responsable de los datos",
-        "text": "{seller}, {address}. Si tienes preguntas sobre tus datos, escribe a {supportEmail}."
+        "text": "{seller}. Si tienes preguntas sobre tus datos, escribe a {supportEmail}."
       },
       {
         "title": "Qué guardamos",
@@ -188,11 +188,11 @@
       },
       {
         "title": "Quién recibe los datos",
-        "text": "Si lo autorizas aparte, la muestra de voz y el texto se envían a un servicio de voz externo. Sin ese permiso, las grabaciones se hacen en servidores que controlamos, algunos de los cuales pueden ser alquilados. De los pagos se encarga un proveedor de pagos y no vemos los números de tarjeta. Empresas que tratan datos por encargo nuestro: {subprocessors}. Si los datos salen del Espacio Económico Europeo o del Reino Unido, aplicamos las garantías que exige la ley, como las cláusulas contractuales tipo."
+        "text": "Si lo autorizas aparte, la muestra de voz y el texto se envían a un servicio de voz externo. Sin ese permiso, las grabaciones se hacen en servidores que controlamos, algunos de los cuales pueden ser alquilados. De los pagos se encarga un proveedor de pagos y no vemos los números de tarjeta. Empresas que tratan datos por encargo nuestro: alojamiento, protección y distribución del sitio web, alquiler de capacidad de cálculo, síntesis de voz, pagos, inicio de sesión. Si los datos salen del Espacio Económico Europeo o del Reino Unido, aplicamos las garantías que exige la ley, como las cláusulas contractuales tipo."
       },
       {
         "title": "Cuánto tiempo se conservan los datos",
-        "text": "Los datos de una cuenta se conservan hasta que los eliminas. Una voz guardada sin iniciar sesión se elimina a los 30 días. Los registros técnicos se conservan hasta {logDays} días. Si te pedimos una comprobación de voz (Voice Captcha), su grabación solo se usa para esa comprobación y se elimina en un plazo de {voiceCheckDays} días. Los registros de pago se conservan el tiempo que exija la ley fiscal."
+        "text": "Los datos de una cuenta se conservan hasta que los eliminas. Los registros técnicos y las copias de seguridad se conservan hasta {logDays} días. Si te pedimos una comprobación de voz (Voice Captcha), su grabación solo se usa para esa comprobación y se elimina en un plazo de {voiceCheckDays} días. Los registros de pago se conservan el tiempo que exija la ley fiscal."
       },
       {
         "title": "Eliminación inmediata de una voz",

@@ -13,7 +13,7 @@ declare global {
           initTokenClient(options: {
             client_id: string;
             scope: string;
-            prompt: "select_account";
+            prompt: "select_account" | "";
             callback: (response: { access_token?: string; error?: string }) => void;
             error_callback: (error: { type: string }) => void;
           }): { requestAccessToken(): void };

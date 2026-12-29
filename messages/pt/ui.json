@@ -34,7 +34,6 @@
     "title": "Conta",
     "notSignedIn": "Você não entrou na conta",
     "guest": "Entre para gerar áudio. Uma conta nova recebe {tokens, number} tokens grátis.",
-    "retention": "Vozes salvas sem entrar na conta são excluídas após 30 dias.",
     "google": "Entrar com o Google",
     "telegram": "Entrar com o Telegram",
     "signInUnavailable": "O login ainda não está configurado neste site.",
