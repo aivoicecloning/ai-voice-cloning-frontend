@@ -127,8 +127,6 @@
     "name": "Äänen nimi",
     "namePlaceholder": "Esimerkiksi Oma ääneni",
     "language": "Äänityksen kieli",
-    "transcript": "Mitä äänityksessä sanotaan",
-    "transcriptHint": "Valinnainen. Tarkat sanat tekevät kopiosta lähemmän alkuperäistä.",
     "consent": "Tämä on oma ääneni, tai minulla on puhujan nimenomainen lupa kloonata se. Hyväksyn <terms>käyttöehdot</terms> ja <use>hyväksyttävän käytön säännöt</use> ja suostun äänen käsittelyyn biometrisenä tietona <privacy>tietosuojakäytännön</privacy> mukaisesti.",
     "save": "Tallenna ääni",
     "saving": "Tallennetaan…"
@@ -217,7 +215,6 @@
     "rate_limited": "Liikaa pyyntöjä. Odota minuutti.",
     "consent_required": "Vahvista, että saat käyttää tätä ääntä.",
     "voice_name_invalid": "Anna äänelle enintään 60 merkin nimi.",
-    "transcript_too_long": "Äänityksen teksti on liian pitkä.",
     "language_unsupported": "Tätä kieltä ei vielä tueta.",
     "voice_limit_reached": "Äänten enimmäismäärä on täynnä. Poista yksi, jotta voit lisätä uuden.",
     "project_limit_reached": "Tähän tilaukseen ei voi lisätä enempää projekteja. Poista ensin yksi.",

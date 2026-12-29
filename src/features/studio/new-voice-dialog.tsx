@@ -137,7 +137,6 @@ export function NewVoiceDialog({ sample, onCreated, onClose }: Props) {
       const voice = await library.createVoice({
         name,
         language: String(form.get("language")),
-        transcript: String(form.get("transcript")),
         consentConfirmed: form.has("consent"),
         recording: noise.selected,
       });
@@ -276,12 +275,6 @@ export function NewVoiceDialog({ sample, onCreated, onClose }: Props) {
             </select>
           </label>
         </div>
-
-        <label className="grid gap-1.5 text-[15px]">
-          {t("transcript")}
-          <textarea name="transcript" dir="auto" rows={2} maxLength={1000} className={`${field} py-2`} />
-          <span className="text-sm text-muted">{t("transcriptHint")}</span>
-        </label>
 
         <VoiceConsent />
         <PersonalDataCheckbox />

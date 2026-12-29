@@ -35,7 +35,6 @@ function toForm(voice: NewVoice): FormData {
   form.set("name", voice.name);
   form.set("language", voice.language);
   form.set("recording", voice.recording);
-  form.set("transcript", voice.transcript);
   form.set("consentConfirmed", String(voice.consentConfirmed));
   return form;
 }
