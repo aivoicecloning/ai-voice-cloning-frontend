@@ -176,7 +176,7 @@
       "severalTexts": "Voicing several texts at once",
       "trainings": "Voice trainings per 30 days: {count, number}"
     },
-    "agreement": "I ask you to start the service immediately. I understand that I lose the 14-day right of withdrawal as soon as I start the first generation with the purchased tokens, and I accept the <terms>Terms</terms> and the <refund>Refund Policy</refund>."
+    "agreement": "Please provide the digital content immediately. I can get my money back within 14 days, as long as I have not started the first generation with the purchased tokens. After that, I lose the right of withdrawal. I accept the <terms>Terms</terms> and the <refund>Refund Policy</refund>."
   },
   "admin": {
     "title": "Site statistics",

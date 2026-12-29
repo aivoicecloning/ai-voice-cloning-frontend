@@ -176,7 +176,7 @@
       "severalTexts": "Inläsning av flera texter på en gång",
       "trainings": "Röstträningar per 30 dagar: {count, number}"
     },
-    "agreement": "Jag ber er att starta tjänsten direkt. Jag förstår att jag förlorar min ångerrätt på 14 dagar så snart jag startar den första genereringen med de köpta tokens, och jag godkänner <terms>användarvillkoren</terms> och <refund>återbetalningspolicyn</refund>."
+    "agreement": "Jag ber er att leverera det digitala innehållet direkt. Jag kan få pengarna tillbaka inom 14 dagar, så länge jag inte har startat den första genereringen med de köpta tokens. Därefter förlorar jag min ångerrätt. Jag godkänner <terms>användarvillkoren</terms> och <refund>återbetalningspolicyn</refund>."
   },
   "admin": {
     "title": "Webbplatsens statistik",

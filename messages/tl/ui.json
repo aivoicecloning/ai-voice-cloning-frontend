@@ -176,7 +176,7 @@
       "severalTexts": "Pagbigkas ng ilang teksto nang sabay",
       "trainings": "Mga voice training bawat 30 araw: {count, number}"
     },
-    "agreement": "Hinihiling kong simulan agad ang serbisyo. Nauunawaan kong mawawala ang 14 na araw kong karapatang umatras sa sandaling simulan ko ang unang paggawa gamit ang mga biniling token, at tinatanggap ko ang <terms>mga tuntunin ng paggamit</terms> at ang <refund>patakaran sa refund</refund>."
+    "agreement": "Hinihiling kong ibigay agad ang digital na nilalaman. Mababawi ko ang pera ko sa loob ng 14 na araw, hangga’t hindi ko pa nasisimulan ang unang paggawa gamit ang mga biniling token. Pagkatapos nito, mawawala na ang karapatan kong umatras. Tinatanggap ko ang <terms>mga tuntunin ng paggamit</terms> at ang <refund>patakaran sa refund</refund>."
   },
   "admin": {
     "title": "Estadistika ng site",

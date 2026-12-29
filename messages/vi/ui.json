@@ -176,7 +176,7 @@
       "severalTexts": "Đọc nhiều văn bản cùng lúc",
       "trainings": "Lượt huấn luyện giọng mỗi 30 ngày: {count, number}"
     },
-    "agreement": "Tôi yêu cầu bắt đầu dịch vụ ngay lập tức. Tôi hiểu rằng mình sẽ mất quyền rút khỏi hợp đồng trong 14 ngày khi bắt đầu lần tạo đầu tiên bằng token đã mua, và tôi chấp nhận <terms>điều khoản sử dụng</terms> cùng <refund>chính sách hoàn tiền</refund>."
+    "agreement": "Tôi yêu cầu cung cấp nội dung số ngay lập tức. Tôi có thể nhận lại tiền trong vòng 14 ngày, miễn là chưa bắt đầu lần tạo đầu tiên bằng token đã mua. Sau đó, tôi mất quyền rút khỏi hợp đồng. Tôi chấp nhận <terms>điều khoản sử dụng</terms> và <refund>chính sách hoàn tiền</refund>."
   },
   "admin": {
     "title": "Thống kê trang",

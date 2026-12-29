@@ -176,7 +176,7 @@
       "severalTexts": "Useiden tekstien lukeminen kerralla",
       "trainings": "Äänien koulutukset 30 päivässä: {count, number}"
     },
-    "agreement": "Pyydän aloittamaan palvelun heti. Ymmärrän, että menetän 14 päivän peruuttamisoikeuden, kun käynnistän ensimmäisen luonnin ostetuilla tokeneilla, ja hyväksyn <terms>käyttöehdot</terms> ja <refund>palautuskäytännön</refund>."
+    "agreement": "Pyydän toimittamaan digitaalisen sisällön heti. Voin saada rahani takaisin 14 päivän kuluessa, jos en ole vielä käynnistänyt ensimmäistä luontia ostetuilla tokeneilla. Sen jälkeen menetän peruuttamisoikeuden. Hyväksyn <terms>käyttöehdot</terms> ja <refund>palautuskäytännön</refund>."
   },
   "admin": {
     "title": "Sivuston tilastot",

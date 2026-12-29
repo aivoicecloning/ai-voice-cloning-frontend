@@ -176,7 +176,7 @@
       "severalTexts": "Meerdere teksten tegelijk laten voorlezen",
       "trainings": "Stemtrainingen per 30 dagen: {count, number}"
     },
-    "agreement": "Ik vraag om de dienst meteen te starten. Ik begrijp dat ik mijn herroepingsrecht van 14 dagen verlies zodra ik de eerste generatie met de gekochte tokens start, en ik accepteer de <terms>gebruiksvoorwaarden</terms> en het <refund>terugbetalingsbeleid</refund>."
+    "agreement": "Ik vraag om de digitale inhoud meteen te leveren. Ik kan mijn geld binnen 14 dagen terugkrijgen, zolang ik de eerste generatie met de gekochte tokens nog niet heb gestart. Daarna verlies ik mijn herroepingsrecht. Ik accepteer de <terms>gebruiksvoorwaarden</terms> en het <refund>terugbetalingsbeleid</refund>."
   },
   "admin": {
     "title": "Statistieken van de site",

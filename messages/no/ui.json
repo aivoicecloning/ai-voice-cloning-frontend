@@ -176,7 +176,7 @@
       "severalTexts": "Innlesing av flere tekster på én gang",
       "trainings": "Stemmetreninger per 30 dager: {count, number}"
     },
-    "agreement": "Jeg ber om at tjenesten starter med en gang. Jeg er klar over at jeg mister angreretten på 14 dager så snart jeg starter den første genereringen med de kjøpte tokens, og jeg godtar <terms>bruksvilkårene</terms> og <refund>refusjonsreglene</refund>."
+    "agreement": "Jeg ber om at det digitale innholdet leveres med en gang. Jeg kan få pengene tilbake innen 14 dager, så lenge jeg ikke har startet den første genereringen med de kjøpte tokens. Etter det mister jeg angreretten. Jeg godtar <terms>bruksvilkårene</terms> og <refund>refusjonsreglene</refund>."
   },
   "admin": {
     "title": "Statistikk for nettstedet",
