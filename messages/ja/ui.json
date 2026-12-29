@@ -53,7 +53,6 @@
   },
   "studio": {
     "voices": "声",
-    "recordOwn": "自分の声",
     "filter": "声の言語",
     "allLanguages": "すべての言語",
     "uploadVoice": "声のサンプルをアップロード",

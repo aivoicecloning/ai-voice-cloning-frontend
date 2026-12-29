@@ -400,6 +400,21 @@ test("ready voices and the voices of the person stand in separate tabs", async (
   await expect(voices.getByRole("radio")).toBeChecked();
 });
 
+test("the sample of a voice stops when the other tab is opened, and can be played again", async ({ page }) => {
+  await page.goto("/");
+  await page.locator("[data-tab=ready]:visible").click();
+  const play = page.getByRole("button", { name: /^Listen to / }).first();
+  const stop = page.getByRole("button", { name: /^Stop / });
+  await play.click();
+  await expect(stop).toBeVisible();
+  await page.locator("[data-tab=own]:visible").click();
+  await page.locator("[data-tab=ready]:visible").click();
+  await expect(play).toBeVisible();
+  await expect(stop).toHaveCount(0);
+  await play.click();
+  await expect(stop).toBeVisible();
+});
+
 test("a voice sample is dropped on the card", async ({ page }) => {
   await page.goto("/");
   // The page has come to life when its tabs work.

@@ -53,7 +53,6 @@
   },
   "studio": {
     "voices": "Ääni",
-    "recordOwn": "Oma äänesi",
     "filter": "Äänen kieli",
     "allLanguages": "Kaikki kielet",
     "uploadVoice": "Lataa ääninäyte",

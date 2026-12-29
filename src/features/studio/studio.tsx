@@ -262,6 +262,8 @@ export function Studio({ children, text, onTextChange, isTextWide = false, proje
           className={`grid grid-cols-[minmax(0,1fr)] gap-4 ${isTextWide ? "lg:grid-cols-[calc((100%-15rem)/2)_minmax(0,1fr)]" : "lg:grid-cols-2"}`}
         >
           <VoicePicker
+            // Its own for each tab: the sample of a voice stops together with the button that stops it.
+            key={tab}
             tab={tab}
             voices={voices}
             hasFailed={haveVoicesFailed}

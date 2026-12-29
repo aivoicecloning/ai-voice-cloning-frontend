@@ -72,8 +72,7 @@ export function VoicePicker({ tab, voices, hasFailed, selectedId, onSelect, onAd
           />
         )}
       </div>
-      {/* A voice of the other tab has no button to stop it. */}
-      <audio key={tab} ref={audio} onPause={() => setPlayingId(null)} hidden />
+      <audio ref={audio} onPause={() => setPlayingId(null)} hidden />
     </section>
   );
 }

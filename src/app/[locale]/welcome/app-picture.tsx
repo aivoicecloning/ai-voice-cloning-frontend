@@ -4,10 +4,9 @@ import { Voiceprint } from "@/components/voiceprint";
 import { extension } from "@/lib/site";
 import { Arrow, BrowserWindow, ExtensionIcon, ExtensionTab, Target } from "./browser-window";
 
-const VOICES = ["James", "Emma", "Oliver"];
 const CHOSEN = "James";
 
-/** What opens after a click on the icon: the voices, the text and the finished recording. */
+/** What opens after a click on the icon: the voice of the person, the text and the finished recording. */
 export function AppPicture() {
   const t = useTranslations("welcome");
   const tStudio = useTranslations("studio");
@@ -15,6 +14,7 @@ export function AppPicture() {
   const tVoice = useTranslations("newVoice");
   const panel = "rounded-xl border border-line bg-surface p-4";
   const button = "flex items-center justify-center rounded-lg bg-accent px-4 text-center font-medium text-on-accent";
+  const tab = "flex min-h-8 items-center justify-center gap-1.5 rounded-full px-4";
   const play = "flex shrink-0 items-center justify-center rounded-full";
 
   return (
@@ -24,7 +24,7 @@ export function AppPicture() {
       address={<ExtensionTab />}
       tools={
         <>
-          <Target arrow={<Arrow className="end-[100%] top-[25%] w-46 rtl:-scale-x-100" />}>
+          <Target arrow={<Arrow className="end-[100%] top-[12%] w-32 rtl:-scale-x-100" />}>
             <ExtensionIcon className="size-8" />
           </Target>
           <Icon name="puzzle" className="size-6" />
@@ -32,9 +32,12 @@ export function AppPicture() {
         </>
       }
     >
-      <div data-theme="light" className="grid min-h-0 flex-1 grid-cols-[1.05fr_2fr_1.7fr] grid-rows-[1fr_auto_auto] gap-3 rounded-b-xl bg-bg p-4 text-sm text-ink">
-        <div className="row-span-3 flex min-w-0 flex-col gap-2">
-          <p className="text-base font-semibold">{tProjects("title")}</p>
+      <div data-theme="light" className="grid min-h-0 flex-1 grid-cols-[1.05fr_2fr_1.7fr] grid-rows-[auto_1fr_auto_auto] gap-3 rounded-b-xl bg-bg p-4 text-sm text-ink">
+        <div className="row-span-4 flex min-w-0 flex-col gap-2">
+          <p className="flex items-center justify-between text-base font-semibold">
+            {tProjects("title")}
+            <Icon name="panel" className="size-5 text-muted rtl:-scale-x-100" />
+          </p>
           <p className="rounded-lg bg-accent-soft px-3 py-2.5 font-medium">{tProjects("project")} 1</p>
           <p className="flex items-center gap-2 px-3 py-1.5 text-accent">
             <Icon name="plus" className="size-4" />
@@ -44,27 +47,44 @@ export function AppPicture() {
           <p className={`${button} mt-1 min-h-10 py-1.5`}>{tProjects("create")}</p>
         </div>
 
-        <div className={`${panel} min-w-0 overflow-hidden`}>
-          <p className="text-base font-semibold">{tStudio("voices")}</p>
-          <div className="mt-3 grid grid-cols-2 gap-2.5">
-            <div className="flex h-26 flex-col justify-between rounded-lg bg-accent p-3 text-on-accent">
-              <Icon name="microphone" className="size-5" />
-              <span className="leading-tight font-medium">{tStudio("recordOwn")}</span>
-            </div>
-            {VOICES.map((name) => (
-              <div
-                key={name}
-                className={`flex h-26 min-w-0 flex-col justify-between rounded-lg border p-3 ${name === CHOSEN ? "border-accent bg-accent-soft" : "border-line"}`}
-              >
-                <span className="flex items-center gap-2.5 text-accent">
-                  <span className={`${play} size-8 bg-accent-soft`}>
+        <div className="col-span-2 flex justify-center">
+          <p className="grid grid-cols-2 rounded-full border border-line bg-surface p-1 text-center leading-tight font-medium">
+            <span className={`${tab} bg-accent text-on-accent`}>
+              <Icon name="microphone" className="size-4" />
+              {tStudio("voiceCloning")}
+            </span>
+            <span className={`${tab} text-muted`}>
+              <Icon name="text" className="size-4" />
+              {tStudio("textToSpeech")}
+            </span>
+          </p>
+        </div>
+
+        <div className={`${panel} flex min-w-0 flex-col p-3!`}>
+          <div className="flex min-h-0 flex-1 flex-col gap-2 rounded-lg border border-dashed border-muted/60 p-2.5">
+            <div className="grid grid-cols-2 gap-2.5">
+              <div className="flex h-24 flex-col items-center justify-center gap-1.5 rounded-lg bg-accent px-1.5 text-center text-on-accent">
+                <span className={`${play} size-8 bg-on-accent/15`}>
+                  <Icon name="microphone" className="size-5" />
+                </span>
+                <span className="leading-tight font-medium text-balance">{tStudio("recordYours")}</span>
+              </div>
+              <div className="flex h-24 min-w-0 flex-col justify-between rounded-lg border border-accent bg-accent-soft p-2.5">
+                <span className="flex items-center gap-2 text-accent">
+                  <span className={`${play} size-8 bg-accent text-on-accent`}>
                     <Icon name="play" className="size-4" />
                   </span>
-                  <Voiceprint seed={name} className="h-6 min-w-0 flex-1" />
+                  <Voiceprint seed={CHOSEN} className="h-6 min-w-0 flex-1" />
                 </span>
-                <bdi className="font-medium">{name}</bdi>
+                <bdi className="font-medium">{CHOSEN}</bdi>
               </div>
-            ))}
+            </div>
+            <div className="flex min-h-0 flex-1 flex-col items-center justify-center gap-1 text-center leading-tight">
+              <span className={`${play} size-8 bg-accent-soft text-accent`}>
+                <Icon name="upload" className="size-4" />
+              </span>
+              <span className="font-medium">{tStudio("uploadVoice")}</span>
+            </div>
           </div>
         </div>
 

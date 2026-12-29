@@ -53,7 +53,6 @@
   },
   "studio": {
     "voices": "Φωνή",
-    "recordOwn": "Η φωνή σας",
     "filter": "Γλώσσα φωνής",
     "allLanguages": "Όλες οι γλώσσες",
     "uploadVoice": "Μεταφόρτωση δείγματος φωνής",

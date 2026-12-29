@@ -53,7 +53,6 @@
   },
   "studio": {
     "voices": "Suara",
-    "recordOwn": "Suara anda",
     "filter": "Bahasa suara",
     "allLanguages": "Semua bahasa",
     "uploadVoice": "Muat naik sampel suara",

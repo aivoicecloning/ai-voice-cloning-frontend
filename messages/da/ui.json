@@ -53,7 +53,6 @@
   },
   "studio": {
     "voices": "Stemme",
-    "recordOwn": "Din stemme",
     "filter": "Stemmens sprog",
     "allLanguages": "Alle sprog",
     "uploadVoice": "Upload en stemmeprøve",

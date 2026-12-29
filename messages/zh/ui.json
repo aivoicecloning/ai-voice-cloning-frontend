@@ -53,7 +53,6 @@
   },
   "studio": {
     "voices": "声音",
-    "recordOwn": "你的声音",
     "filter": "声音的语言",
     "allLanguages": "所有语言",
     "uploadVoice": "上传声音样本",

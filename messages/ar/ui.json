@@ -53,7 +53,6 @@
   },
   "studio": {
     "voices": "الصوت",
-    "recordOwn": "أضف صوتك",
     "filter": "لغة الصوت",
     "allLanguages": "كل اللغات",
     "uploadVoice": "رفع عينة صوتية",

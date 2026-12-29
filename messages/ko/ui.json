@@ -53,7 +53,6 @@
   },
   "studio": {
     "voices": "목소리",
-    "recordOwn": "내 목소리",
     "filter": "목소리 언어",
     "allLanguages": "모든 언어",
     "uploadVoice": "목소리 샘플 업로드",

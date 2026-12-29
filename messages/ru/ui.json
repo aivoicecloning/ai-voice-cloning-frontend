@@ -53,7 +53,6 @@
   },
   "studio": {
     "voices": "Голос",
-    "recordOwn": "Свой голос",
     "filter": "Язык голоса",
     "allLanguages": "Все языки",
     "uploadVoice": "Загрузить файл с голосом",
