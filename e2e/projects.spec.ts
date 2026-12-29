@@ -267,6 +267,7 @@ test("a text shows its recordings, and what was typed is not lost", async ({ pag
   await expect(panel.getByRole("checkbox")).toHaveCount(5);
 
   await panel.getByRole("button", { name: "Third", exact: true }).click();
+  await page.locator("[data-tab=ready]:visible").click();
   await page.getByRole("radio").first().check({ force: true });
   await page.getByRole("button", { name: "Generate speech" }).click();
   await expect(listed).toHaveCount(1);
@@ -520,7 +521,7 @@ test("only the project of the opened text has a background", async ({ page, isMo
   await page.goto("/app");
   const panel = panelOf(page);
   const marked = () =>
-    panel.locator("> ul > li > div:first-child").evaluateAll((rows) =>
+    panel.locator("> div > ul > li > div:first-child").evaluateAll((rows) =>
       rows.filter((row) => getComputedStyle(row).backgroundColor !== "rgba(0, 0, 0, 0)").map((row) => row.textContent),
     );
   await panel.getByRole("button", { name: "Third", exact: true }).click();
@@ -599,6 +600,35 @@ test("the panel ends together with the list of recordings", async ({ page, isMob
   expect(await bottomOf(panelOf(page))).toBe(await bottomOf(list));
 });
 
+test("the panel collapses, and the text takes its place", async ({ page, isMobile }) => {
+  test.skip(isMobile, "There is only one column.");
+  await replaceAccount(page);
+  await page.goto("/app");
+  const panel = panelOf(page);
+  const toggle = panel.getByRole("button", { name: "Projects", exact: true });
+  const widthOf = async (name: string) =>
+    Math.round((await page.getByRole("region", { name, exact: true }).boundingBox())!.width);
+  await expect(toggle).toHaveAttribute("aria-expanded", "true");
+  const before = { voice: await widthOf("Voice"), text: await widthOf("Text") };
+
+  await toggle.click();
+  await expect(toggle).toHaveAttribute("aria-expanded", "false");
+  await expect(panel.getByRole("searchbox")).toBeHidden();
+  await expect(panel.getByRole("button")).toHaveCount(1);
+  expect(await widthOf("Voice")).toBe(before.voice);
+  expect(await widthOf("Text")).toBe(before.text + 14 * 16);
+
+  // It is remembered. On a narrow screen there is nothing to collapse.
+  await page.reload();
+  await expect(toggle).toHaveAttribute("aria-expanded", "false");
+  await page.setViewportSize({ width: 390, height: 800 });
+  await expect(page.locator('main summary[aria-label^="Project:"]')).toBeVisible();
+  await page.setViewportSize({ width: 1280, height: 720 });
+  await toggle.click();
+  await expect(panel.getByRole("searchbox")).toBeVisible();
+  expect(await widthOf("Text")).toBe(before.text);
+});
+
 test("another language opens the same project with the text that was typed", async ({ page }) => {
   await replaceAccount(page);
   await page.route("**/api/projects", (route) =>
@@ -634,6 +664,7 @@ test("several texts are voiced at once", async ({ page }) => {
   await panel.getByRole("checkbox", { name: "Fourth" }).check();
   const voiceSelected = page.getByRole("button", { name: "Voice selected (2)" });
   await expect(voiceSelected).toBeDisabled();
+  await page.locator("[data-tab=ready]:visible").click();
   await page.getByRole("radio").first().check({ force: true });
   await voiceSelected.click();
   await expect(voiceSelected).toBeHidden();
@@ -654,6 +685,7 @@ test("without a paid plan several texts are not voiced, and the plans are one cl
   await page.goto("/app");
   await panelOf(page).getByRole("checkbox", { name: "Third" }).check();
   await panelOf(page).getByRole("checkbox", { name: "Fourth" }).check();
+  await page.locator("[data-tab=ready]:visible").click();
   await page.getByRole("radio").first().check({ force: true });
   await page.getByRole("button", { name: "Voice selected (2)" }).click();
   const alert = page.getByRole("alert").filter({ hasText: "Voicing several texts at once is available on paid plans." });
@@ -885,6 +917,7 @@ test("a project with many recordings is loaded in parts, and the server searches
 
   // A new recording is shown at once, also where the server has to be asked.
   await row("Fourth").click();
+  await page.locator("[data-tab=ready]:visible").click();
   await page.getByRole("radio").first().check({ force: true });
   await page.getByRole("button", { name: "Generate speech" }).click();
   await expect(listed).toHaveCount(1);

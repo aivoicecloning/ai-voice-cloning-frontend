@@ -56,7 +56,7 @@ test("One Tap is not offered to a person who has signed in", async ({ page }) =>
 test("One Tap waits until the open window is closed", async ({ page }) => {
   await replaceGoogle(page);
   await page.goto("/");
-  await page.getByRole("button", { name: "Your voice" }).click();
+  await page.getByRole("button", { name: "Record your voice" }).click();
   await expect(page.getByRole("dialog")).toBeVisible();
   await page.waitForTimeout(6000);
   expect(await read(page, "offers")).toBe(0);
@@ -70,7 +70,7 @@ test("One Tap stays when the person goes to another page", async ({ page }) => {
   await expect.poll(() => read(page, "offers"), { timeout: 7000 }).toBe(1);
   await page.locator("header a[href='/']").first().click();
   await expect(page).toHaveURL(/\/$/);
-  await expect(page.getByRole("button", { name: "Your voice" })).toBeVisible();
+  await expect(page.getByRole("tab", { name: "Voice cloning" })).toBeVisible();
   expect(await read(page, "cancellations")).toBe(0);
   await page.evaluate(() => (window as unknown as { accept: () => void }).accept());
   await page.locator("header summary[title=Account]").click();

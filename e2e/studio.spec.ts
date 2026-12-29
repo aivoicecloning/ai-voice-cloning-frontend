@@ -81,7 +81,7 @@ test("a visitor records a voice, Google opens at once, and the voice saves itsel
     if (request.url().endsWith("/api/voices") && request.method() === "POST") saves.push(request.url());
   });
   await page.goto("/");
-  await page.getByRole("button", { name: "Your voice" }).click();
+  await page.getByRole("button", { name: "Record your voice" }).click();
 
   const newVoice = page.getByRole("dialog", { name: "Add a voice" });
   await newVoice.getByRole("button", { name: "Start recording" }).click();
@@ -126,7 +126,7 @@ test("a voice is not saved when Google refuses", async ({ page }) => {
   await replaceGoogle(page);
   await page.route("**/api/session/google", (route) => route.fulfill({ status: 401, json: { code: "google_token_invalid" } }));
   await page.goto("/");
-  await page.getByRole("button", { name: "Your voice" }).click();
+  await page.getByRole("button", { name: "Record your voice" }).click();
   const newVoice = page.getByRole("dialog", { name: "Add a voice" });
   await newVoice.getByRole("button", { name: "Upload a file" }).click();
   await newVoice.locator('input[type="file"]').setInputFiles({ name: "Aunt.wav", mimeType: "audio/wav", buffer: tone(6) });
@@ -139,6 +139,7 @@ test("a voice is not saved when Google refuses", async ({ page }) => {
 test("a visitor signs in to hear the text, the recording starts by itself and the web app opens", async ({ page }) => {
   const orders = await replaceGoogle(page);
   await page.goto("/");
+  await page.locator("[data-tab=ready]:visible").click();
   const voice = page.getByRole("region", { name: "Voice", exact: true }).getByRole("radio").first();
   // The circle itself is hidden, people press its card.
   await voice.check({ force: true });
@@ -183,7 +184,7 @@ test("a quiet microphone is recorded louder, and the browser remembers how much"
     };
   });
   await page.goto("/");
-  await page.getByRole("button", { name: "Your voice" }).click();
+  await page.getByRole("button", { name: "Record your voice" }).click();
   const newVoice = page.getByRole("dialog", { name: "Add a voice" });
   const volume = newVoice.getByRole("slider", { name: "Microphone volume" });
   await expect(volume).toHaveValue("1");
@@ -213,7 +214,7 @@ test("a quiet microphone is recorded louder, and the browser remembers how much"
   expect(loud / quiet).toBeLessThan(10);
 
   await page.reload();
-  await page.getByRole("button", { name: "Your voice" }).click();
+  await page.getByRole("button", { name: "Record your voice" }).click();
   await expect(volume).toHaveValue("8");
 });
 
@@ -254,7 +255,7 @@ test("noise reduction is optional, reversible and uploads only the selected samp
     };
   });
   await page.goto("/");
-  await page.getByRole("button", { name: "Your voice" }).click();
+  await page.getByRole("button", { name: "Record your voice" }).click();
   const dialog = page.getByRole("dialog", { name: "Add a voice" });
   await dialog.getByRole("button", { name: "Upload a file" }).click();
   const input = dialog.locator('input[type="file"]');
@@ -292,7 +293,7 @@ test("replacing a file cancels pending noise reduction", async ({ page }) => {
     await route.continue();
   });
   await page.goto("/");
-  await page.getByRole("button", { name: "Your voice" }).click();
+  await page.getByRole("button", { name: "Record your voice" }).click();
   const dialog = page.getByRole("dialog", { name: "Add a voice" });
   await dialog.getByRole("button", { name: "Upload a file" }).click();
   const input = dialog.locator('input[type="file"]');
@@ -312,7 +313,7 @@ test("replacing a file cancels pending noise reduction", async ({ page }) => {
 
 test("failed noise reduction leaves the original available", async ({ page }) => {
   await page.goto("/");
-  await page.getByRole("button", { name: "Your voice" }).click();
+  await page.getByRole("button", { name: "Record your voice" }).click();
   const dialog = page.getByRole("dialog", { name: "Add a voice" });
   await dialog.getByRole("button", { name: "Upload a file" }).click();
   await dialog.locator('input[type="file"]').setInputFiles({ name: "bad.wav", mimeType: "audio/wav", buffer: Buffer.of(1) });
@@ -326,13 +327,9 @@ test("a visitor makes a voice from a file", async ({ page }) => {
   await replaceGoogle(page);
   await page.goto("/");
   const voices = page.getByRole("region", { name: "Voice", exact: true });
-  await voices.locator("summary").click();
-  const record = voices.getByRole("button", { name: "Record a voice" });
-  await expect(record).toBeVisible();
   const chooser = page.waitForEvent("filechooser");
-  await voices.getByText("Upload a voice sample").click();
+  await voices.locator("label[data-upload]").click();
   await (await chooser).setFiles({ name: "Grandmother.wav", mimeType: "audio/wav", buffer: tone(2) });
-  await expect(record).toBeHidden();
 
   // The file is already in the window and gives the voice its name.
   const newVoice = page.getByRole("dialog", { name: "Add a voice" });
@@ -356,6 +353,66 @@ test("a visitor makes a voice from a file", async ({ page }) => {
   page.on("dialog", (confirmation) => confirmation.accept());
   await voices.getByRole("button", { name: "Delete the voice Grandmother" }).click();
   await expect(voice).toBeHidden();
+});
+
+test("ready voices and the voices of the person stand in separate tabs", async ({ page }) => {
+  await page.route("**/api/voices", (route) =>
+    route.fulfill({
+      json: [
+        { id: OWN_VOICE, name: "Grandmother", language: "de", isPreset: false, isTrained: false },
+        { id: "emma", name: "Emma", language: "en", isPreset: true, isTrained: false },
+        { id: "ivan", name: "Ivan", language: "ru", isPreset: true, isTrained: false },
+      ],
+    }),
+  );
+  await page.goto("/");
+  const voices = page.getByRole("region", { name: "Voice", exact: true });
+  const ready = page.getByRole("tab", { name: "Text to speech" });
+  const own = page.getByRole("tab", { name: "Voice cloning" });
+  const names = () => voices.getByRole("radio").evaluateAll((radios) => radios.map((radio) => radio.nextElementSibling!.textContent));
+  const record = voices.getByRole("button", { name: "Record your voice" });
+
+  // The voices of the person come first.
+  await expect(own).toHaveAttribute("aria-selected", "true");
+  await expect.poll(names).toEqual(["Grandmother"]);
+  await expect(record).toBeVisible();
+  await voices.getByRole("radio").check({ force: true });
+
+  await own.press("ArrowLeft");
+  await expect(ready).toBeFocused();
+  await expect(ready).toHaveAttribute("aria-selected", "true");
+  expect(await names()).toEqual(["Emma", "Ivan"]);
+  await expect(record).toHaveCount(0);
+  await voices.getByLabel("Voice language").selectOption("ru");
+  expect(await names()).toEqual(["Ivan"]);
+  await voices.getByLabel("Voice language").selectOption("");
+  const search = voices.getByRole("searchbox");
+  await search.fill("EMM");
+  expect(await names()).toEqual(["Emma"]);
+  await search.fill("russ");
+  expect(await names()).toEqual(["Ivan"]);
+  await search.fill("nobody");
+  await expect(voices.getByText("Nothing found")).toBeVisible();
+
+  // What was chosen in the other tab stays chosen.
+  await own.click();
+  expect(await names()).toEqual(["Grandmother"]);
+  await expect(voices.getByRole("radio")).toBeChecked();
+});
+
+test("a voice sample is dropped on the card", async ({ page }) => {
+  await page.goto("/");
+  // The page has come to life when its tabs work.
+  await page.getByRole("tab", { name: "Text to speech" }).click();
+  await expect(page.getByRole("radio").first()).toBeAttached();
+  await page.getByRole("tab", { name: "Voice cloning" }).click();
+  const files = await page.evaluateHandle(() => {
+    const data = new DataTransfer();
+    data.items.add(new File([new Uint8Array(9000)], "Uncle.wav", { type: "audio/wav" }));
+    return data;
+  });
+  await page.getByText("Drag a file here").dispatchEvent("drop", { dataTransfer: files });
+  await expect(page.getByRole("dialog", { name: "Add a voice" }).getByLabel("Voice name")).toHaveValue("Uncle");
 });
 
 test("speech cannot be ordered past the website without signing in", async ({ request }) => {
@@ -391,6 +448,7 @@ test("what was typed before the scripts are loaded stays", async ({ page }) => {
   await expect(page.locator("#text-counter")).toHaveText(/^0 of/);
   load();
   await expect(page.locator("#text-counter")).toHaveText(/^11 of/);
+  await page.locator("[data-tab=ready]:visible").click();
   await expect(page.getByRole("radio").first()).toBeAttached();
   await text.press("End");
   await text.pressSequentially(" and later");
@@ -409,7 +467,6 @@ test("a button pressed before the scripts are loaded does its work as soon as it
   for (let press = 0; press < 3; press++) await themeButton(page).click();
   expect(await themeOf(page)).toBe(theme);
   load();
-  await expect(page.getByRole("radio").first()).toBeAttached();
   await expect.poll(() => themeOf(page)).not.toBe(theme);
   const changed = await themeOf(page);
   await page.waitForTimeout(1000);
@@ -422,7 +479,7 @@ test("of several buttons pressed early only the last one counts", async ({ page 
   await expect(themeButton(page)).toBeVisible();
   const theme = await themeOf(page);
   await themeButton(page).click();
-  await page.getByRole("button", { name: "Your voice" }).click();
+  await page.getByRole("button", { name: "Record your voice" }).click();
   load();
   await expect(page.getByRole("dialog")).toBeVisible();
   expect(await themeOf(page)).toBe(theme);
@@ -431,24 +488,25 @@ test("of several buttons pressed early only the last one counts", async ({ page 
 test("an early press is forgotten when the person does something else", async ({ page }) => {
   const load = await holdScripts(page);
   await page.goto("/", { waitUntil: "commit" });
-  await page.getByRole("button", { name: "Your voice" }).click();
+  await page.getByRole("button", { name: "Record your voice" }).click();
   await textOf(page).click();
   load();
-  await expect(page.getByRole("radio").first()).toBeAttached();
-  await page.waitForTimeout(1000);
+  await page.waitForTimeout(2000);
   await expect(page.getByRole("dialog")).toHaveCount(0);
 });
 
 test("a press that the page holds back is repeated until it gets through", async ({ page }) => {
   await page.goto("/");
+  await page.locator("[data-tab=ready]:visible").click();
   await expect(page.getByRole("radio").first()).toBeAttached();
+  await page.getByRole("tab", { name: "Voice cloning" }).click();
   // React does this to a press on a part of the page that has not come to life yet.
   await page.evaluate(() => {
     const holdBack = (event: Event) => event.stopPropagation();
     document.addEventListener("click", holdBack, true);
     setTimeout(() => document.removeEventListener("click", holdBack, true), 1000);
   });
-  await page.getByRole("button", { name: "Your voice" }).click();
+  await page.getByRole("button", { name: "Record your voice" }).click();
   await expect(page.getByRole("dialog")).toHaveCount(0);
   await expect(page.getByRole("dialog")).toBeVisible();
 });
@@ -476,6 +534,7 @@ test("a language chosen before the scripts are loaded is used", async ({ page })
   // The browser fills in the fields again when the person comes back to the page. It is not a choice.
   await page.goto("/about");
   await page.goBack();
+  await page.locator("[data-tab=ready]:visible").click();
   await expect(page.getByRole("radio").first()).toBeAttached();
   await expect(languageOf(page)).toHaveValue("de");
   await expect(page).toHaveURL(/\/de$/);
@@ -507,6 +566,7 @@ test("the text stays when the language changes while the page comes to life", as
 
 test("the text and the voice stay when the language changes", async ({ page }) => {
   await page.goto("/");
+  await page.locator("[data-tab=ready]:visible").click();
   await page.getByRole("radio").nth(1).check({ force: true });
   const nameOfChosen = () => page.getByRole("radio", { checked: true }).evaluate((radio) => radio.nextElementSibling!.textContent);
   const voice = await nameOfChosen();
@@ -540,6 +600,7 @@ test("the page becomes quiet after a change of the language to English", async (
 
 test("a text file longer than the limit cannot be sent", async ({ page }) => {
   await page.goto("/ru");
+  await page.locator("[data-tab=ready]:visible").click();
   await expect(page.getByRole("radio").first()).toBeAttached();
   await page.getByRole("region", { name: "Текст", exact: true }).locator("summary").click();
   await page
@@ -553,6 +614,7 @@ for (const locale of routing.locales) {
   test(`buttons in ${locale} fit their text and the page fits the screen at any width`, async ({ page, isMobile }) => {
     test.skip(isMobile, "sets its own widths");
     await page.goto(`/${locale === "en" ? "" : locale}`);
+    await page.locator("[data-tab=ready]:visible").click();
     await expect(page.getByRole("radio").first()).toBeAttached();
     for (const width of [320, 375, 640, 768, 1024, 1100, 1280]) {
       await page.setViewportSize({ width, height: 900 });

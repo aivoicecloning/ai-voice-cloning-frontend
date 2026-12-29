@@ -12,6 +12,7 @@ import { useSession } from "@/features/session/session";
 import { useUnfinished } from "@/lib/unfinished";
 import { ProjectsPanel } from "./projects-panel";
 import { NEW_TEXT, useDraft } from "./use-draft";
+import { useCollapsed } from "./use-collapsed";
 import { useExpanded } from "./use-expanded";
 import { useTexts } from "./use-texts";
 
@@ -41,6 +42,16 @@ export function Workspace({ projects }: { projects: Project[] }) {
   const { texts, error: loadError } = useTexts(
     projects.filter(({ id }) => search.trim() !== "" || id === project.id || isExpanded(id)),
   );
+
+  const [isCollapsed, setIsCollapsed] = useCollapsed();
+  const problem = error ?? loadError;
+  // The panel shows what went wrong, so it opens for that.
+  const isPanelCollapsed = isCollapsed && problem === undefined;
+
+  function collapse(isCollapsed: boolean) {
+    setError(undefined);
+    setIsCollapsed(isCollapsed);
+  }
 
   const ownTexts = texts[project.id] ?? [];
   const selected = ownTexts.filter(({ id }) => selectedIds.includes(id));
@@ -165,9 +176,10 @@ export function Workspace({ projects }: { projects: Project[] }) {
   }
 
   return (
-    <div className="grid grid-cols-[minmax(0,1fr)] gap-4 lg:grid-cols-[17.5rem_minmax(0,1fr)]">
+    <div className={`grid grid-cols-[minmax(0,1fr)] gap-4 ${isPanelCollapsed ? "lg:grid-cols-[3.5rem_minmax(0,1fr)]" : "lg:grid-cols-[17.5rem_minmax(0,1fr)]"}`}>
       <Studio
         text={draft.text}
+        isTextWide={isPanelCollapsed}
         onTextChange={change}
         project={{
           id: project.id,
@@ -190,8 +202,10 @@ export function Workspace({ projects }: { projects: Project[] }) {
           openedTextId={draft.textId}
           selected={selected}
           search={search}
-          error={error ?? loadError}
+          error={problem}
           isBusy={isBusy}
+          isCollapsed={isPanelCollapsed}
+          onCollapse={collapse}
           isExpanded={isExpanded}
           onSearch={setSearch}
           onExpand={toggleExpanded}

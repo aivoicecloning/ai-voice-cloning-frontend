@@ -29,6 +29,7 @@ import { isActive, useProgress, useRecordings } from "./use-recordings";
 import { TrainVoiceDialog } from "./train-voice-dialog";
 import { canOpenTraining } from "./training-access";
 import { VoicePicker } from "./voice-picker";
+import { VoiceTabs, type VoiceTab } from "./voice-tabs";
 
 /** The latest order. The identifier is known once the server has accepted it. */
 type Order = { number: number; request: NewRecording; recordingId?: string };
@@ -52,6 +53,8 @@ type Props = {
   children: ReactNode;
   text: string;
   onTextChange: (text: string) => void;
+  /** The place of the collapsed panel with the projects goes to the text. */
+  isTextWide?: boolean;
   /** Recordings go to the default project when it is missing. */
   project?: StudioProject;
   /** Shown next to the title of the recordings. */
@@ -59,7 +62,7 @@ type Props = {
 };
 
 /** In the web app its parts are cells of the grid of the page, in the second column. */
-export function Studio({ children, text, onTextChange, project, recordingsNote }: Props) {
+export function Studio({ children, text, onTextChange, isTextWide = false, project, recordingsNote }: Props) {
   const { translationLanguagesQuery, voicesQuery } = useDataQueries();
   const library = useLibrary();
   const t = useTranslations("studio");
@@ -80,6 +83,8 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
   const router = useRouter();
   const openPaywall = usePaywall();
   const [voiceId, setVoiceId] = useState<string>();
+  /** Missing until the person opens one of them. */
+  const [openedTab, setOpenedTab] = useState<VoiceTab>();
   /** Empty while the voice speaks its own language. */
   const [language, setLanguage] = useState("");
   const [newVoice, setNewVoice] = useState<{ sample?: File }>();
@@ -131,6 +136,8 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
   }, [account]);
 
   const chosenVoice = voices?.find(({ id }) => id === voiceId);
+  // Until then it is the one with the chosen voice.
+  const tab = openedTab ?? (chosenVoice?.isPreset ? "ready" : "own");
   const { spoken, canTranslate, spokenLanguages } = speechOptions(chosenVoice, language, translations);
   const maxLength = session?.maxCharacters ?? FREE_LIMITS.characters;
   const selected = project?.selected ?? [];
@@ -216,6 +223,8 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
 
   function deleteVoice(voice: Voice) {
     if (!window.confirm(t("deleteVoiceConfirm", { name: voice.name }))) return;
+    // The tab stays open even without its last voice.
+    setOpenedTab("own");
     void attempt(async () => {
       await library.deleteVoice(voice.id);
       if (voice.id === voiceId) setVoiceId(undefined);
@@ -244,9 +253,16 @@ export function Studio({ children, text, onTextChange, project, recordingsNote }
     <>
       <TokenBadge cost={voiceId ? cost : undefined} />
       {children}
-      <div className={project ? "min-w-0 lg:col-start-2" : "mt-8"}>
-        <div className="grid grid-cols-[minmax(0,1fr)] gap-4 lg:grid-cols-2">
+      <div className={project ? "min-w-0 lg:col-start-2" : "mt-6"}>
+        <div className={`text-center ${project ? "mb-3" : "mb-6"}`}>
+          <VoiceTabs value={tab} onChange={setOpenedTab} />
+        </div>
+        <div
+          // The panel gives 14rem, and the card with the voices stays as wide as it was: half of the rest without the gap.
+          className={`grid grid-cols-[minmax(0,1fr)] gap-4 ${isTextWide ? "lg:grid-cols-[calc((100%-15rem)/2)_minmax(0,1fr)]" : "lg:grid-cols-2"}`}
+        >
           <VoicePicker
+            tab={tab}
             voices={voices}
             hasFailed={haveVoicesFailed}
             selectedId={voiceId}

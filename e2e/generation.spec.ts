@@ -38,6 +38,7 @@ async function replaceSpeech(page: Page) {
     return route.fulfill({ status: 202, json: recordings()[0] });
   });
   await page.goto("/app");
+  await page.locator("[data-tab=ready]:visible").click();
   await expect(page.getByRole("radio").first()).toBeAttached();
   return { orders, recording, questions };
 }

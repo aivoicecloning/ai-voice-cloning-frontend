@@ -101,6 +101,7 @@ test("whoever runs out of tokens pays and continues with the same text, voice an
   const orders = await replacePayments(page, { account: person });
   await page.goto("/app?project=book");
   await type(page);
+  await page.locator("[data-tab=ready]:visible").click();
   const voice = page.getByRole("radio").nth(1);
   await voice.check({ force: true });
   const nameOfChosen = () => page.getByRole("radio", { checked: true }).evaluate((radio) => radio.closest("label")!.textContent);
@@ -174,6 +175,7 @@ test("the home page gives the text back", async ({ page }) => {
 
   // It is given back once.
   await page.reload();
+  await page.locator("[data-tab=ready]:visible").click();
   await expect(page.getByRole("radio").first()).toBeAttached();
   await expect(page.getByRole("textbox", { name: "Text" })).toHaveValue("");
 });
