@@ -91,6 +91,7 @@
       "completed": "Pronto per l’ascolto",
       "failed": "Non registrato, token restituiti"
     },
+    "allowExternal": "Se i nostri server non riescono a creare la registrazione, consento l’invio del campione di voce e del testo a un servizio partner",
     "progressHint": "Possono servire diversi minuti. Puoi chiudere la pagina: la registrazione apparirà nell’elenco qui sotto.",
     "status": {
       "queued": "In coda",
@@ -239,7 +240,7 @@
     "service_unavailable": "Il servizio è temporaneamente non disponibile. Riprova più tardi.",
     "generation_failed": "Impossibile creare la registrazione. Riprova più tardi.",
     "voice_unavailable": "Questa voce è stata eliminata.",
-    "external_required": "Impossibile creare la registrazione. Riprova più tardi.",
+    "external_required": "I nostri server non sono riusciti a creare la registrazione. Consenti l’elaborazione da parte di un servizio partner e riprova.",
     "promo_refused": "Questo codice non esiste, è scaduto o non vale per questo piano.",
     "promo_not_allowed": "I codici promozionali non valgono per questo piano.",
     "already_subscribed": "Hai già un abbonamento. Disdicilo nel menu dell’account per sceglierne un altro.",

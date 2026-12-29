@@ -91,6 +91,7 @@
       "completed": "Tayari kuchezwa",
       "failed": "Haikutengenezwa, tokeni zimerudishwa"
     },
+    "allowExternal": "Ikiwa seva zetu haziwezi kutengeneza rekodi, ruhusu sampuli ya sauti na maandishi kutumwa kwa huduma mshirika",
     "progressHint": "Inaweza kuchukua dakika kadhaa. Unaweza kufunga ukurasa: rekodi itaonekana kwenye orodha hapa chini.",
     "status": {
       "queued": "Inasubiri zamu",
@@ -239,7 +240,7 @@
     "service_unavailable": "Huduma haipatikani kwa muda. Jaribu tena baadaye.",
     "generation_failed": "Rekodi haikuweza kutengenezwa. Jaribu tena baadaye.",
     "voice_unavailable": "Sauti hii imefutwa.",
-    "external_required": "Rekodi haikuweza kutengenezwa. Jaribu tena baadaye.",
+    "external_required": "Seva zetu hazikuweza kutengeneza rekodi. Ruhusu huduma mshirika ifanye kazi na ujaribu tena.",
     "promo_refused": "Msimbo huu wa ofa haupo, umeisha muda au haufai kwa mpango huu.",
     "promo_not_allowed": "Misimbo ya ofa haitumiki kwa mpango huu.",
     "already_subscribed": "Tayari una usajili. Usitishe kwenye menyu ya akaunti ili uchague mwingine.",

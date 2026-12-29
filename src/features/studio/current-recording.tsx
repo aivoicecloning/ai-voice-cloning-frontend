@@ -4,6 +4,7 @@ import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
 import { Icon } from "@/components/icons";
 import { iconButton } from "@/components/styles";
+import { ExternalConsent } from "@/features/session/external-consent";
 import { useAudioUrls } from "@/lib/client-services";
 import type { Recording } from "@/lib/models";
 import { useErrorText } from "@/lib/use-error-text";
@@ -61,6 +62,11 @@ export function CurrentRecording({ recording }: Props) {
           </div>
         )}
       </div>
+      {recording?.errorCode === "external_required" && (
+        <div className="mt-3">
+          <ExternalConsent />
+        </div>
+      )}
     </div>
   );
 }

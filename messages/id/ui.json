@@ -91,6 +91,7 @@
       "completed": "Siap diputar",
       "failed": "Tidak terekam, token dikembalikan"
     },
+    "allowExternal": "Jika server kami tidak dapat membuat rekaman, izinkan pengiriman sampel suara dan teks ke layanan mitra",
     "progressHint": "Prosesnya bisa beberapa menit. Anda boleh menutup halaman: rekaman akan muncul di daftar di bawah.",
     "status": {
       "queued": "Menunggu antrean",
@@ -239,7 +240,7 @@
     "service_unavailable": "Layanan sedang tidak tersedia. Coba lagi nanti.",
     "generation_failed": "Rekaman tidak bisa dibuat. Coba lagi nanti.",
     "voice_unavailable": "Suara ini sudah dihapus.",
-    "external_required": "Rekaman tidak bisa dibuat. Coba lagi nanti.",
+    "external_required": "Server kami tidak bisa membuat rekaman. Izinkan pemrosesan oleh layanan mitra dan coba lagi.",
     "promo_refused": "Kode promo ini tidak ada, sudah kedaluwarsa, atau tidak cocok untuk paket ini.",
     "promo_not_allowed": "Kode promo tidak berlaku untuk paket ini.",
     "already_subscribed": "Anda sudah berlangganan. Batalkan di menu akun untuk memilih yang lain.",

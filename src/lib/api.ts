@@ -39,9 +39,6 @@ function toForm(voice: NewVoice): FormData {
   return form;
 }
 
-/** The website does not ask for permission to use partner services, so nothing is sent to them. */
-const OWN_SERVERS = { allowExternal: false };
-
 function analyticsQuery(period: AnalyticsPeriod, filter: AnalyticsUsersFilter = {}): URLSearchParams {
   const query = new URLSearchParams();
   if (period.from && period.to) {
@@ -66,6 +63,9 @@ export function createApi(fetcher: Fetch): ClientApi {
     signIn: (method: SignInMethod, token: SignInToken) => request<Session>("POST", `session/${method}`, token, undefined, sessionData),
     signOut: () => empty("DELETE", "session"),
     deleteAccount: () => empty("DELETE", "session/account"),
+    /** Whether samples and texts may go to a partner service when our own servers fail. */
+    allowExternal: (isAllowed: boolean) =>
+      request<Session>("PUT", "session/external-consent", { isAllowed }, undefined, sessionData),
 
     listKeys: (signal) => request<ApiKey[]>("GET", "keys", undefined, signal),
     issueKey: (key: NewApiKey) => request<IssuedKey>("POST", "keys", key, undefined, issuedKey),
@@ -103,7 +103,7 @@ export function createApi(fetcher: Fetch): ClientApi {
     mergeSavedTexts: (projectId: string, textIds: string[]) =>
       request<SavedText>("POST", `projects/${projectId}/texts/merge`, { textIds }),
     voiceSavedTexts: (projectId: string, order: VoiceOrder) =>
-      request<Recording[]>("POST", `projects/${projectId}/texts/voice`, { ...order, again: true, ...OWN_SERVERS }),
+      request<Recording[]>("POST", `projects/${projectId}/texts/voice`, { ...order, again: true }),
 
     /** Without a text returns the recordings of the whole project, without a project those of the default one. */
     getRecordings: (skip: number, projectId?: string, { textId, search }: RecordingFilter = {}, signal?: AbortSignal) => {
@@ -115,7 +115,7 @@ export function createApi(fetcher: Fetch): ClientApi {
     },
     getRecordingsById: (ids: string[], signal) =>
       request<RecordingPage>("GET", `speech?${new URLSearchParams(ids.map((id) => ["ids", id]))}`, undefined, signal, recordingPage),
-    createRecording: (recording: NewRecording) => request<Recording>("POST", "speech", { ...recording, ...OWN_SERVERS }),
+    createRecording: (recording: NewRecording) => request<Recording>("POST", "speech", recording),
     renameRecording: (id: string, name: string) => request<Recording>("PUT", `speech/${id}/name`, { name }),
     deleteRecording: (id: string) => empty("DELETE", `speech/${id}`),
     audioUrl: (id: string) => `/api/speech/${id}/audio`,

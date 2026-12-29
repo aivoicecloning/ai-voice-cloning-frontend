@@ -91,6 +91,7 @@
       "completed": "可以播放了",
       "failed": "生成失败，代币已退回"
     },
+    "allowExternal": "如果我们的服务器无法完成录音，允许把声音样本和文本发送给合作服务",
     "progressHint": "可能需要几分钟。你可以关闭页面：录音会出现在下面的列表里。",
     "status": {
       "queued": "排队中",
@@ -239,7 +240,7 @@
     "service_unavailable": "服务暂时不可用，请稍后再试。",
     "generation_failed": "录音生成失败，请稍后再试。",
     "voice_unavailable": "这个声音已被删除。",
-    "external_required": "录音生成失败，请稍后再试。",
+    "external_required": "我们的服务器未能生成录音。请允许合作服务处理后重试。",
     "promo_refused": "该优惠码不存在、已过期或不适用于此方案。",
     "promo_not_allowed": "此方案不能使用优惠码。",
     "already_subscribed": "您已有订阅。如需更换，请先在账户菜单中取消。",

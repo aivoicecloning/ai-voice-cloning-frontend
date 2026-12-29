@@ -91,6 +91,7 @@
       "completed": "Gotowe do odsłuchu",
       "failed": "Nie nagrano, tokeny zwrócone"
     },
+    "allowExternal": "Jeśli nasze serwery nie mogą wykonać nagrania, zgadzam się na wysłanie próbki głosu i tekstu do serwisu partnerskiego",
     "progressHint": "Może to potrwać kilka minut. Możesz zamknąć stronę: nagranie pojawi się na liście poniżej.",
     "status": {
       "queued": "W kolejce",
@@ -239,7 +240,7 @@
     "service_unavailable": "Usługa jest chwilowo niedostępna. Spróbuj później.",
     "generation_failed": "Nie udało się wykonać nagrania. Spróbuj później.",
     "voice_unavailable": "Ten głos został usunięty.",
-    "external_required": "Nie udało się wykonać nagrania. Spróbuj później.",
+    "external_required": "Nasze serwery nie mogły wykonać nagrania. Zezwól na przetwarzanie przez serwis partnerski i spróbuj ponownie.",
     "promo_refused": "Taki kod nie istnieje, wygasł lub nie pasuje do tego planu.",
     "promo_not_allowed": "Kody promocyjne nie działają w tym planie.",
     "already_subscribed": "Masz już subskrypcję. Aby wybrać inną, anuluj ją w menu konta.",

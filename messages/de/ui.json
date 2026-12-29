@@ -91,6 +91,7 @@
       "completed": "Bereit zum Anhören",
       "failed": "Nicht aufgenommen, Token erstattet"
     },
+    "allowExternal": "Falls unsere Server die Aufnahme nicht erstellen können, dürfen Stimmprobe und Text an einen Partnerdienst gesendet werden",
     "progressHint": "Es kann mehrere Minuten dauern. Sie können die Seite schließen: Die Aufnahme erscheint in der Liste unten.",
     "status": {
       "queued": "In der Warteschlange",
@@ -239,7 +240,7 @@
     "service_unavailable": "Der Dienst ist vorübergehend nicht verfügbar. Bitte versuchen Sie es später.",
     "generation_failed": "Die Aufnahme konnte nicht erstellt werden. Bitte versuchen Sie es später.",
     "voice_unavailable": "Diese Stimme wurde gelöscht.",
-    "external_required": "Die Aufnahme konnte nicht erstellt werden. Bitte versuchen Sie es später.",
+    "external_required": "Unsere eigenen Server konnten die Aufnahme nicht erstellen. Erlauben Sie die Verarbeitung durch einen Partnerdienst und versuchen Sie es erneut.",
     "promo_refused": "Dieser Gutscheincode existiert nicht, ist abgelaufen oder gilt nicht für diesen Tarif.",
     "promo_not_allowed": "Für diesen Tarif gelten keine Gutscheincodes.",
     "already_subscribed": "Sie haben bereits ein Abo. Kündigen Sie es im Kontomenü, um ein anderes zu wählen.",

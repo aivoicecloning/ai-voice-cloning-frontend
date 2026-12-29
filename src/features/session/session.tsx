@@ -25,6 +25,7 @@ type SessionContextValue = {
   signIn: (method: SignInMethod, token: SignInToken) => Promise<void>;
   signOut: () => Promise<void>;
   deleteAccount: () => Promise<void>;
+  allowExternal: (isAllowed: boolean) => Promise<void>;
 };
 
 const SessionContext = createContext<SessionContextValue | null>(null);
@@ -100,6 +101,10 @@ export function SessionProvider({ children }: { children: ReactNode }) {
         const ticket = scope.current();
         await api.deleteAccount();
         await changeSession(null, ticket);
+      },
+      allowExternal: async (isAllowed: boolean) => {
+        const ticket = scope.current();
+        await changeSession(await api.allowExternal(isAllowed), ticket);
       },
     };
   }, [api, client, prepare, scope]);

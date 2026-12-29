@@ -91,6 +91,7 @@
       "completed": "Klar til å spilles av",
       "failed": "Ikke tatt opp, tokens returnert"
     },
+    "allowExternal": "Hvis serverne våre ikke kan lage opptaket, tillater jeg at stemmeprøven og teksten sendes til en partnertjeneste",
     "progressHint": "Det kan ta flere minutter. Du kan lukke siden: opptaket dukker opp i listen nedenfor.",
     "status": {
       "queued": "Venter i kø",
@@ -239,7 +240,7 @@
     "service_unavailable": "Tjenesten er midlertidig utilgjengelig. Prøv senere.",
     "generation_failed": "Opptaket kunne ikke lages. Prøv senere.",
     "voice_unavailable": "Denne stemmen er slettet.",
-    "external_required": "Opptaket kunne ikke lages. Prøv senere.",
+    "external_required": "Våre egne servere kunne ikke lage opptaket. Tillat behandling hos en partnertjeneste og prøv igjen.",
     "promo_refused": "Rabattkoden finnes ikke, er utløpt eller passer ikke til denne planen.",
     "promo_not_allowed": "Rabattkoder gjelder ikke for denne planen.",
     "already_subscribed": "Du har allerede et abonnement. Si det opp i kontomenyen for å velge et annet.",

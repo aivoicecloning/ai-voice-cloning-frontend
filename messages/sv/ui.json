@@ -91,6 +91,7 @@
       "completed": "Klart att lyssna på",
       "failed": "Inte inspelat, tokens återlämnade"
     },
+    "allowExternal": "Om våra servrar inte kan göra inspelningen tillåter jag att röstprovet och texten skickas till en partnertjänst",
     "progressHint": "Det kan ta flera minuter. Du kan stänga sidan: inspelningen dyker upp i listan nedan.",
     "status": {
       "queued": "Väntar i kö",
@@ -239,7 +240,7 @@
     "service_unavailable": "Tjänsten är tillfälligt otillgänglig. Försök senare.",
     "generation_failed": "Inspelningen kunde inte göras. Försök senare.",
     "voice_unavailable": "Den här rösten har raderats.",
-    "external_required": "Inspelningen kunde inte göras. Försök senare.",
+    "external_required": "Våra egna servrar kunde inte göra inspelningen. Tillåt behandling hos en partnertjänst och försök igen.",
     "promo_refused": "Rabattkoden finns inte, har gått ut eller passar inte den här planen.",
     "promo_not_allowed": "Rabattkoder gäller inte för den här planen.",
     "already_subscribed": "Du har redan ett abonnemang. Säg upp det i kontomenyn för att välja ett annat.",

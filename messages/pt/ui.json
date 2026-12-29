@@ -91,6 +91,7 @@
       "completed": "Pronto para ouvir",
       "failed": "Não foi gravado, tokens devolvidos"
     },
+    "allowExternal": "Se nossos servidores não conseguirem fazer a gravação, permito enviar a amostra de voz e o texto a um serviço parceiro",
     "progressHint": "Isso pode levar vários minutos. Você pode fechar a página: a gravação aparecerá na lista abaixo.",
     "status": {
       "queued": "Aguardando na fila",
@@ -239,7 +240,7 @@
     "service_unavailable": "O serviço está temporariamente indisponível. Tente mais tarde.",
     "generation_failed": "Não foi possível fazer a gravação. Tente mais tarde.",
     "voice_unavailable": "Esta voz foi excluída.",
-    "external_required": "Não foi possível fazer a gravação. Tente mais tarde.",
+    "external_required": "Nossos servidores não conseguiram fazer a gravação. Permita o processamento por um serviço parceiro e tente novamente.",
     "promo_refused": "Este código não existe, expirou ou não serve para este plano.",
     "promo_not_allowed": "Códigos promocionais não valem para este plano.",
     "already_subscribed": "Você já tem uma assinatura. Cancele-a no menu da conta para escolher outra.",

@@ -2,6 +2,8 @@ export type Session = {
   accountId?: string;
   trainingIncluded?: boolean;
   activeTrainingVoiceIds?: string[];
+  /** Samples and texts may go to a partner service when our own servers fail. */
+  allowExternal?: boolean;
   isGuest: boolean;
   email: string | null;
   displayName: string | null;

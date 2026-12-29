@@ -91,6 +91,7 @@
       "completed": "Dinlemeye hazır",
       "failed": "Kaydedilemedi, tokenlar iade edildi"
     },
+    "allowExternal": "Sunucularımız kaydı oluşturamazsa ses örneğinin ve metnin iş ortağı bir hizmete gönderilmesine izin veriyorum",
     "progressHint": "Bu işlem birkaç dakika sürebilir. Sayfayı kapatabilirsiniz: kayıt aşağıdaki listede görünecek.",
     "status": {
       "queued": "Sırada bekliyor",
@@ -239,7 +240,7 @@
     "service_unavailable": "Hizmet geçici olarak kullanılamıyor. Lütfen daha sonra deneyin.",
     "generation_failed": "Kayıt yapılamadı. Lütfen daha sonra deneyin.",
     "voice_unavailable": "Bu ses silindi.",
-    "external_required": "Kayıt yapılamadı. Lütfen daha sonra deneyin.",
+    "external_required": "Kendi sunucularımız kaydı yapamadı. İş ortağı bir hizmetin işlemesine izin verip tekrar deneyin.",
     "promo_refused": "Bu promosyon kodu yok, süresi dolmuş ya da bu plana uygun değil.",
     "promo_not_allowed": "Promosyon kodları bu planda geçerli değil.",
     "already_subscribed": "Zaten bir aboneliğiniz var. Başka birini seçmek için hesap menüsünden iptal edin.",

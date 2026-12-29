@@ -91,6 +91,7 @@
       "completed": "Klaar om te luisteren",
       "failed": "Niet opgenomen, tokens teruggegeven"
     },
+    "allowExternal": "Als onze servers de opname niet kunnen maken, mogen het stemfragment en de tekst naar een partnerdienst worden gestuurd",
     "progressHint": "Dit kan enkele minuten duren. Je kunt de pagina sluiten: de opname verschijnt in de lijst hieronder.",
     "status": {
       "queued": "In de wachtrij",
@@ -239,7 +240,7 @@
     "service_unavailable": "De dienst is tijdelijk niet beschikbaar. Probeer het later opnieuw.",
     "generation_failed": "De opname kon niet worden gemaakt. Probeer het later opnieuw.",
     "voice_unavailable": "Deze stem is verwijderd.",
-    "external_required": "De opname kon niet worden gemaakt. Probeer het later opnieuw.",
+    "external_required": "Onze eigen servers konden de opname niet maken. Sta verwerking door een partnerdienst toe en probeer het opnieuw.",
     "promo_refused": "Deze kortingscode bestaat niet, is verlopen of past niet bij dit abonnement.",
     "promo_not_allowed": "Kortingscodes werken niet voor deze keuze.",
     "already_subscribed": "Je hebt al een abonnement. Zeg het op in het accountmenu om een ander te kiezen.",

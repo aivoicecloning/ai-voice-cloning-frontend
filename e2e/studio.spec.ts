@@ -434,7 +434,7 @@ test("speech cannot be ordered past the website without signing in", async ({ re
   await request.post("/api/session");
   const [voice] = await (await request.get("/api/voices")).json();
   const response = await request.post("/api/speech", {
-    data: { voiceId: voice.id, text: "Hello", language: null, allowExternal: false },
+    data: { voiceId: voice.id, text: "Hello", language: null },
   });
   expect(response.status()).toBe(401);
   expect((await response.json()).code).toBe("sign_in_required");

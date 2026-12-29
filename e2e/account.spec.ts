@@ -46,6 +46,31 @@ test("the account is deleted in the settings and not in the menu", async ({ page
   expect(removals).toEqual(["/api/session/account"]);
 });
 
+test("the permission for a partner service is saved in the account", async ({ page }) => {
+  let session = { ...person, allowExternal: false };
+  await replaceAccount(page, session);
+  await page.route(/\/api\/session$/, (route) => route.fulfill({ json: session }));
+  await page.route("**/api/session/external-consent", (route) => {
+    expect(route.request().method()).toBe("PUT");
+    session = { ...session, allowExternal: route.request().postDataJSON().isAllowed };
+    return route.fulfill({ json: session });
+  });
+  const consent = accountMenu(page).getByRole("checkbox", { name: "partner service" });
+  const open = async () => {
+    await page.goto("/about");
+    await accountMenu(page).locator("summary").click();
+  };
+  await open();
+  await expect(consent).not.toBeChecked();
+  await consent.click();
+  await expect(consent).toBeChecked();
+  await expect(consent).toBeEnabled();
+  await open();
+  await expect(consent).toBeChecked();
+  await consent.click();
+  await expect(consent).not.toBeChecked();
+});
+
 test("a failed deletion is reported", async ({ page }) => {
   await replaceAccount(page, person, 500);
   await page.goto("/settings");

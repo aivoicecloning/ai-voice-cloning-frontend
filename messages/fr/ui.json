@@ -91,6 +91,7 @@
       "completed": "Prêt à écouter",
       "failed": "Non enregistré, jetons rendus"
     },
+    "allowExternal": "Si nos serveurs ne parviennent pas à créer l’enregistrement, j’autorise l’envoi de l’échantillon de voix et du texte à un service partenaire",
     "progressHint": "Cela peut prendre plusieurs minutes. Vous pouvez fermer la page : l’enregistrement apparaîtra dans la liste ci-dessous.",
     "status": {
       "queued": "En file d’attente",
@@ -239,7 +240,7 @@
     "service_unavailable": "Le service est momentanément indisponible. Réessayez plus tard.",
     "generation_failed": "L’enregistrement n’a pas pu être fait. Réessayez plus tard.",
     "voice_unavailable": "Cette voix a été supprimée.",
-    "external_required": "L’enregistrement n’a pas pu être fait. Réessayez plus tard.",
+    "external_required": "Nos serveurs n’ont pas pu faire l’enregistrement. Autorisez le traitement par un service partenaire et réessayez.",
     "promo_refused": "Ce code promo n’existe pas, a expiré ou ne convient pas à cette offre.",
     "promo_not_allowed": "Les codes promo ne s’appliquent pas à cette offre.",
     "already_subscribed": "Vous avez déjà un abonnement. Résiliez-le dans le menu du compte pour en choisir un autre.",

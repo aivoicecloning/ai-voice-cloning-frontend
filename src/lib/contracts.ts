@@ -32,6 +32,7 @@ export interface SessionApi {
   signIn: (method: SignInMethod, token: SignInToken) => Promise<Session>;
   signOut: () => Promise<null>;
   deleteAccount: () => Promise<null>;
+  allowExternal: (isAllowed: boolean) => Promise<Session>;
 }
 
 export interface KeysApi {

@@ -91,6 +91,7 @@
       "completed": "Ready to play",
       "failed": "Not recorded, tokens returned"
     },
+    "allowExternal": "If our servers cannot make the recording, allow sending the voice sample and the text to a partner service",
     "progressHint": "This may take several minutes. You can close the page: the recording will appear in the list below.",
     "status": {
       "queued": "Waiting in line",
@@ -239,7 +240,7 @@
     "service_unavailable": "The service is temporarily unavailable. Please try again later.",
     "generation_failed": "The recording could not be made. Please try again later.",
     "voice_unavailable": "This voice has been deleted.",
-    "external_required": "The recording could not be made. Please try again later.",
+    "external_required": "Our own servers could not make the recording. Allow processing by a partner service and try again.",
     "promo_refused": "This promo code does not exist, has expired or does not fit this plan.",
     "promo_not_allowed": "Promo codes do not work for this plan.",
     "already_subscribed": "You already have a subscription. Cancel it in the account menu to choose another one.",

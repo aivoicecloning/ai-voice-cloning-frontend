@@ -91,6 +91,7 @@
       "completed": "Sẵn sàng phát",
       "failed": "Không tạo được, đã hoàn token"
     },
+    "allowExternal": "Nếu máy chủ của chúng tôi không tạo được bản ghi, cho phép gửi mẫu giọng và văn bản đến dịch vụ đối tác",
     "progressHint": "Có thể mất vài phút. Bạn có thể đóng trang: bản ghi sẽ xuất hiện trong danh sách bên dưới.",
     "status": {
       "queued": "Đang chờ đến lượt",
@@ -239,7 +240,7 @@
     "service_unavailable": "Dịch vụ tạm thời không hoạt động. Hãy thử lại sau.",
     "generation_failed": "Không tạo được bản ghi. Hãy thử lại sau.",
     "voice_unavailable": "Giọng nói này đã bị xóa.",
-    "external_required": "Không tạo được bản ghi. Hãy thử lại sau.",
+    "external_required": "Máy chủ của chúng tôi không tạo được bản ghi. Hãy cho phép dịch vụ đối tác xử lý và thử lại.",
     "promo_refused": "Mã khuyến mãi này không tồn tại, đã hết hạn hoặc không dùng được cho gói này.",
     "promo_not_allowed": "Mã khuyến mãi không áp dụng cho gói này.",
     "already_subscribed": "Bạn đã có gói đăng ký. Hãy hủy trong menu tài khoản để chọn gói khác.",

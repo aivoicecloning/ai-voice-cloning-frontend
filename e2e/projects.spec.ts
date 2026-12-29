@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test";
 
 type Project = { id: string; name: string; isDefault: boolean };
-type Order = { textIds: string[]; voiceId: string; language: string | null; allowExternal: boolean; again: boolean };
+type Order = { textIds: string[]; voiceId: string; language: string | null; again: boolean };
 type Text = { id: string; name: string | null; text: string };
 type Recording = { id: string; textId: string; name: string | null; number: number; voiceName: string; text: string };
 
@@ -674,7 +674,7 @@ test("several texts are voiced at once", async ({ page }) => {
   await page.getByRole("button", { name: "Voice selected (1)" }).click();
   await expect(page.getByRole("button", { name: "Generate speech" })).toBeVisible();
   expect(orders).toMatchObject([
-    { textIds: ["Third", "Fourth"], language: null, allowExternal: false, again: true },
+    { textIds: ["Third", "Fourth"], language: null, again: true },
     { textIds: ["Second"] },
   ]);
 });

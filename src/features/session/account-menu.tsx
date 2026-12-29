@@ -6,6 +6,7 @@ import { Icon } from "@/components/icons";
 import { secondaryButton } from "@/components/styles";
 import { Link } from "@/i18n/navigation";
 import { FREE_LIMITS } from "@/lib/site";
+import { ExternalConsent } from "./external-consent";
 import { useSession } from "./session";
 import { SignInButtons } from "./sign-in-buttons";
 import { Subscription } from "./subscription";
@@ -48,6 +49,7 @@ export function AccountMenu({ onBuy }: { onBuy: () => void }) {
             </Link>
           </div>
         )}
+        {isSignedIn && <ExternalConsent />}
         {isLoaded && (
           <Link href="/account/support" className={secondaryButton}>
             {t("contact")}

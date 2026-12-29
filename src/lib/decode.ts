@@ -13,6 +13,7 @@ export function sessionData(raw: unknown): Session {
     Number.isFinite(raw.balance) && Number.isFinite(raw.maxCharacters) &&
     (raw.accountId === undefined || typeof raw.accountId === "string") &&
     (raw.trainingIncluded === undefined || typeof raw.trainingIncluded === "boolean") &&
+    (raw.allowExternal === undefined || typeof raw.allowExternal === "boolean") &&
     (raw.activeTrainingVoiceIds === undefined || (Array.isArray(raw.activeTrainingVoiceIds) &&
       raw.activeTrainingVoiceIds.every(id => typeof id === "string"))));
   return raw as Session;
