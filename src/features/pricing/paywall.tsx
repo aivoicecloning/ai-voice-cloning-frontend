@@ -31,6 +31,10 @@ type Props = {
 const isAboutEmail = (error: unknown) =>
   ["email_invalid", "email_refused"].includes(failureCode(error));
 
+/** What stands next to the ticked box, without the links. */
+const readAgreement = (t: ReturnType<typeof useTranslations<"pricing">>) =>
+  t.markup("agreement", { terms: (text) => text, refund: (text) => text });
+
 /** The page the person is on if speech is made there, otherwise the web app. */
 function getReturnPath(locale: Locale) {
   const { pathname, search } = window.location;
@@ -76,7 +80,9 @@ export function Paywall({ choice, onClose }: Props) {
     const number = ++attempt.current;
     const isCancelled = () => number !== attempt.current;
     try {
-      const { url } = await api.createOrder({ ...chosen, returnPath: getReturnPath(locale), email, locale, termsVersion: LEGAL_VERSION });
+      const { url } = await api.createOrder({
+        ...chosen, returnPath: getReturnPath(locale), email, locale, termsVersion: LEGAL_VERSION, agreement: readAgreement(t),
+      });
       if (isCancelled()) return;
       track("package_ordered");
       keepUnfinished();

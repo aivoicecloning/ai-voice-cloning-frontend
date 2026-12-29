@@ -268,6 +268,11 @@
     "personalData": "Jeg accepterer, at mine personoplysninger behandles efter <link>privatlivspolitikken</link>."
   },
   "portal": {
+    "purchases": "Seneste køb",
+    "withdraw": "Fortryd aftalen her",
+    "confirmWithdrawal": "Bekræft fortrydelse",
+    "buyerName": "Fulde navn",
+    "withdrawn": "Fortrydelse modtaget {date}. Bekræftelsen kommer på e-mail.",
     "keys": "API-nøgler",
     "keyName": "Nøglens navn",
     "issue": "Opret nøgle",

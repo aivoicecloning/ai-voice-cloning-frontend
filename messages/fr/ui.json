@@ -268,6 +268,11 @@
     "personalData": "J’accepte le traitement de mes données personnelles selon la <link>politique de confidentialité</link>."
   },
   "portal": {
+    "purchases": "Achats récents",
+    "withdraw": "Se rétracter du contrat ici",
+    "confirmWithdrawal": "Confirmer la rétractation",
+    "buyerName": "Nom et prénom",
+    "withdrawn": "Rétractation reçue le {date}. Une confirmation arrivera par e-mail.",
     "keys": "Clés API",
     "keyName": "Nom de la clé",
     "issue": "Créer une clé",

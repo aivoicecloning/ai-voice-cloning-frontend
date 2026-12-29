@@ -268,6 +268,11 @@
     "personalData": "Saya bersetuju dengan pemprosesan data peribadi saya mengikut <link>dasar privasi</link>."
   },
   "portal": {
+    "purchases": "Pembelian terkini",
+    "withdraw": "Tarik diri daripada perjanjian di sini",
+    "confirmWithdrawal": "Sahkan penarikan diri",
+    "buyerName": "Nama penuh",
+    "withdrawn": "Penarikan diri diterima pada {date}. Pengesahan akan dihantar melalui e-mel.",
     "keys": "Kunci API",
     "keyName": "Nama kunci",
     "issue": "Cipta kunci",

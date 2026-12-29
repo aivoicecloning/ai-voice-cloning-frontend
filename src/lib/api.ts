@@ -15,6 +15,7 @@ import type {
   TokenPackage,
   NewOrder,
   Order,
+  Purchase,
   RecordingPage,
   RecordingFilter,
   AnalyticsPeriod,
@@ -127,6 +128,9 @@ export function createApi(fetcher: Fetch): ClientApi {
     confirmTestPayment: (orderId: string) => empty("POST", `billing/orders/${orderId}/test-payment`),
     /** Stops the payments. The tokens stay until the end of the paid time. */
     cancelSubscription: () => empty("DELETE", "billing/subscription"),
+    getPurchases: (signal) => request<Purchase[]>("GET", "billing/orders", undefined, signal),
+    /** Withdraws from the contract. The money is returned by a person. */
+    withdraw: (orderId: string, name: string, email: string) => empty("POST", `billing/orders/${orderId}/withdrawal`, { name, email }),
 
     /** With "subject", "message", "images" and, when the account has no address, "email". */
     sendSupportMessage: ({ subject, message, email, images }) => {

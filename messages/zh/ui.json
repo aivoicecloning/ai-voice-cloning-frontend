@@ -268,6 +268,11 @@
     "personalData": "我同意按照<link>隐私政策</link>处理我的个人数据。"
   },
   "portal": {
+    "purchases": "最近的购买",
+    "withdraw": "在此撤销合同",
+    "confirmWithdrawal": "确认撤销",
+    "buyerName": "姓名",
+    "withdrawn": "已于 {date} 收到撤销通知。确认邮件将发送给您。",
     "keys": "API 密钥",
     "keyName": "密钥名称",
     "issue": "创建密钥",

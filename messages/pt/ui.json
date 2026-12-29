@@ -268,6 +268,11 @@
     "personalData": "Concordo com o tratamento dos meus dados pessoais conforme a <link>política de privacidade</link>."
   },
   "portal": {
+    "purchases": "Compras recentes",
+    "withdraw": "Desistir do contrato aqui",
+    "confirmWithdrawal": "Confirmar desistência",
+    "buyerName": "Nome completo",
+    "withdrawn": "Desistência recebida em {date}. A confirmação chegará por e-mail.",
     "keys": "Chaves de API",
     "keyName": "Nome da chave",
     "issue": "Criar chave",

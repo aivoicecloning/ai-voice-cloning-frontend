@@ -15,6 +15,7 @@ import type {
   TokenPackage,
   NewOrder,
   Order,
+  Purchase,
   RecordingPage,
   RecordingFilter,
   AnalyticsPeriod,
@@ -100,6 +101,8 @@ export interface BillingApi {
   getOrder: (id: string, signal?: AbortSignal) => Promise<Order>;
   confirmTestPayment: (orderId: string) => Promise<null>;
   cancelSubscription: () => Promise<null>;
+  getPurchases: (signal?: AbortSignal) => Promise<Purchase[]>;
+  withdraw: (orderId: string, name: string, email: string) => Promise<null>;
 }
 
 export interface SupportSender {

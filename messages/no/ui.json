@@ -268,6 +268,11 @@
     "personalData": "Jeg godtar at personopplysningene mine behandles etter <link>personvernerklæringen</link>."
   },
   "portal": {
+    "purchases": "Siste kjøp",
+    "withdraw": "Angre avtalen her",
+    "confirmWithdrawal": "Bekreft angring",
+    "buyerName": "Fullt navn",
+    "withdrawn": "Angremelding mottatt {date}. Bekreftelsen kommer på e-post.",
     "keys": "API-nøkler",
     "keyName": "Navn på nøkkelen",
     "issue": "Opprett nøkkel",

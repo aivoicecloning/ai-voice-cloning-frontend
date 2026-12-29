@@ -268,6 +268,11 @@
     "personalData": "Kişisel verilerimin <link>gizlilik politikasına</link> göre işlenmesini kabul ediyorum."
   },
   "portal": {
+    "purchases": "Son satın almalar",
+    "withdraw": "Sözleşmeden buradan cayın",
+    "confirmWithdrawal": "Caymayı onayla",
+    "buyerName": "Ad ve soyad",
+    "withdrawn": "Cayma bildirimi {date} tarihinde alındı. Onay e-posta ile gelecek.",
     "keys": "API anahtarları",
     "keyName": "Anahtar adı",
     "issue": "Anahtar oluştur",

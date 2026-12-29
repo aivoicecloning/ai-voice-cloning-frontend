@@ -268,6 +268,11 @@
     "personalData": "Saya menyetujui pemrosesan data pribadi saya sesuai <link>kebijakan privasi</link>."
   },
   "portal": {
+    "purchases": "Pembelian terbaru",
+    "withdraw": "Batalkan perjanjian di sini",
+    "confirmWithdrawal": "Konfirmasi pembatalan",
+    "buyerName": "Nama lengkap",
+    "withdrawn": "Pembatalan diterima pada {date}. Konfirmasi akan dikirim lewat email.",
     "keys": "Kunci API",
     "keyName": "Nama kunci",
     "issue": "Buat kunci",

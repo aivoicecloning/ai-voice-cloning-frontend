@@ -165,6 +165,19 @@ export type NewOrder = {
   locale: string;
   /** The date of the terms the buyer has agreed to. */
   termsVersion: string;
+  /** The words next to the ticked box, for the confirmation by email. */
+  agreement: string;
+};
+
+/** A paid order the buyer can withdraw from, or has withdrawn from. */
+export type Purchase = {
+  id: string;
+  packageId: string;
+  tokens: number;
+  /** Zero for a single purchase. */
+  months: number;
+  paidAt: string;
+  withdrawnAt: string | null;
 };
 
 /** Whether it is paid is decided by the backend. "refused" means that the last attempt has failed. */

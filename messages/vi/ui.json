@@ -268,6 +268,11 @@
     "personalData": "Tôi đồng ý cho xử lý dữ liệu cá nhân của mình theo <link>chính sách quyền riêng tư</link>."
   },
   "portal": {
+    "purchases": "Giao dịch mua gần đây",
+    "withdraw": "Rút khỏi hợp đồng tại đây",
+    "confirmWithdrawal": "Xác nhận rút khỏi hợp đồng",
+    "buyerName": "Họ và tên",
+    "withdrawn": "Đã nhận thông báo rút khỏi hợp đồng ngày {date}. Xác nhận sẽ được gửi qua email.",
     "keys": "Khóa API",
     "keyName": "Tên khóa",
     "issue": "Tạo khóa",

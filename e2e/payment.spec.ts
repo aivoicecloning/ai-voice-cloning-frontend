@@ -48,6 +48,7 @@ async function replacePayments(page: Page, { account, outcome = "paid" }: { acco
   );
   await page.route("**/api/billing/packages", (route) => route.fulfill({ json: packages }));
   await page.route("**/api/billing/orders", (route) => {
+    if (route.request().method() === "GET") return route.fulfill({ json: [] });
     const order = route.request().postDataJSON();
     if (order.email === "maria@example") return route.fulfill({ status: 400, json: { code: "email_invalid" } });
     orders.push(order);
@@ -124,7 +125,7 @@ test("whoever runs out of tokens pays and continues with the same text, voice an
   await expect.poll(nameOfChosen).toBe(voiceName);
   await expect(page.getByLabel("Speak in")).toHaveValue("de");
   await expect(page.getByRole("button", { name: "Generate speech" })).toBeEnabled();
-  expect(orders).toEqual([{ packageId: "payg", returnPath: "/app?project=book", locale: "en", termsVersion: LEGAL_VERSION }]);
+  expect(orders).toEqual([{ packageId: "payg", returnPath: "/app?project=book", locale: "en", termsVersion: LEGAL_VERSION, agreement: expect.any(String) }]);
 });
 
 test("a package chosen before the scripts have loaded is not forgotten", async ({ page }) => {
@@ -141,7 +142,7 @@ test("a package chosen before the scripts have loaded is not forgotten", async (
   release();
   await page.getByRole("dialog", { name: "Sign in to buy tokens" }).getByRole("button", { name: "Google" }).click();
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
-  expect(orders).toEqual([{ packageId: "payg", returnPath: "/app", locale: "en", termsVersion: LEGAL_VERSION }]);
+  expect(orders).toEqual([{ packageId: "payg", returnPath: "/app", locale: "en", termsVersion: LEGAL_VERSION, agreement: expect.any(String) }]);
 });
 
 test("a visitor signs in inside the window and gets to the card without choosing again", async ({ page }) => {
@@ -159,7 +160,7 @@ test("a visitor signs in inside the window and gets to the card without choosing
   await expect(notice(page).or(page.getByText("Готово, токены на вашем счёте."))).toBeVisible();
   await expect(page.getByText("Готово, токены на вашем счёте.")).toBeVisible();
   await expect(page).toHaveURL(/\/ru\/app$/);
-  expect(orders).toEqual([{ packageId: "start-year", currency: "RUB", returnPath: "/ru/app", locale: "ru", termsVersion: LEGAL_VERSION }]);
+  expect(orders).toEqual([{ packageId: "start-year", currency: "RUB", returnPath: "/ru/app", locale: "ru", termsVersion: LEGAL_VERSION, agreement: expect.any(String) }]);
 });
 
 test("the home page gives the text back", async ({ page }) => {
@@ -201,7 +202,7 @@ test("an account without an email address is asked for one", async ({ page }) =>
   answer();
   await paywall(page).getByRole("button", { name: "Subscribe" }).click();
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
-  expect(orders.at(-1)).toEqual({ packageId: "studio-year", returnPath: "/app", locale: "en", termsVersion: LEGAL_VERSION, email: "maria@example.com" });
+  expect(orders.at(-1)).toEqual({ packageId: "studio-year", returnPath: "/app", locale: "en", termsVersion: LEGAL_VERSION, agreement: expect.any(String), email: "maria@example.com" });
 });
 
 const currencies = (page: Page) => page.locator("summary").filter({ hasText: /^(USD|EUR|RUB)$/ });
@@ -228,7 +229,7 @@ test("prices are shown and paid in the chosen currency", async ({ page }) => {
 
   await agreeAndBuy(page);
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
-  expect(orders).toEqual([{ packageId: "studio-year", currency: "EUR", returnPath: "/app", locale: "en", termsVersion: LEGAL_VERSION }]);
+  expect(orders).toEqual([{ packageId: "studio-year", currency: "EUR", returnPath: "/app", locale: "en", termsVersion: LEGAL_VERSION, agreement: expect.any(String) }]);
 });
 
 for (const [path, country, prices] of [
@@ -500,7 +501,7 @@ test("holding Enter orders once and does not cancel the payment", async ({ page 
   await agreeAndBuy(page);
   answer();
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
-  expect(orders.at(-1)).toEqual({ packageId: "studio-year", returnPath: "/", locale: "en", termsVersion: LEGAL_VERSION });
+  expect(orders.at(-1)).toEqual({ packageId: "studio-year", returnPath: "/", locale: "en", termsVersion: LEGAL_VERSION, agreement: expect.any(String) });
 });
 
 test("an order that has failed can be repeated without choosing again", async ({ page }) => {
@@ -512,7 +513,7 @@ test("an order that has failed can be repeated without choosing again", async ({
   await expect(paywall(page)).not.toContainText("$");
   await paywall(page).getByRole("button", { name: "Subscribe" }).click();
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
-  expect(orders).toEqual([{ packageId: "studio-year", returnPath: "/app", locale: "en", termsVersion: LEGAL_VERSION }]);
+  expect(orders).toEqual([{ packageId: "studio-year", returnPath: "/app", locale: "en", termsVersion: LEGAL_VERSION, agreement: expect.any(String) }]);
 });
 
 test("an email address the payment system refuses can be replaced", async ({ page }) => {
@@ -528,7 +529,7 @@ test("an email address the payment system refuses can be replaced", async ({ pag
   await email.fill("other@example.com");
   await paywall(page).getByRole("button", { name: "Subscribe" }).click();
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
-  expect(orders).toEqual([{ packageId: "studio-year", returnPath: "/app", locale: "en", termsVersion: LEGAL_VERSION, email: "other@example.com" }]);
+  expect(orders).toEqual([{ packageId: "studio-year", returnPath: "/app", locale: "en", termsVersion: LEGAL_VERSION, agreement: expect.any(String), email: "other@example.com" }]);
 });
 
 for (const outcome of ["refused", "canceled"] as const) {
@@ -581,7 +582,7 @@ test("a year is cheaper, and the button says only what it does", async ({ page }
   await expect(buy(page)).toHaveText("Subscribe");
   await agreeAndBuy(page);
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
-  expect(orders).toEqual([{ packageId: "start-month", returnPath: "/app", locale: "en", termsVersion: LEGAL_VERSION }]);
+  expect(orders).toEqual([{ packageId: "start-month", returnPath: "/app", locale: "en", termsVersion: LEGAL_VERSION, agreement: expect.any(String) }]);
 });
 
 test("a promo code is sent with the order and can be corrected", async ({ page }) => {
@@ -606,7 +607,7 @@ test("a promo code is sent with the order and can be corrected", async ({ page }
   await promo.fill("MINUS20");
   await agreeAndBuy(page);
   await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
-  expect(orders).toEqual([{ packageId: "studio-year", promoCode: "MINUS20", returnPath: "/", locale: "en", termsVersion: LEGAL_VERSION }]);
+  expect(orders).toEqual([{ packageId: "studio-year", promoCode: "MINUS20", returnPath: "/", locale: "en", termsVersion: LEGAL_VERSION, agreement: expect.any(String) }]);
 });
 
 test("a subscription is shown in the account and can be canceled", async ({ page }) => {
@@ -632,6 +633,41 @@ test("a subscription is shown in the account and can be canceled", async ({ page
   await page.getByRole("button", { name: "Cancel subscription" }).click();
   await expect(page.getByRole("main").getByText("Works until Jan 24, 2027")).toBeVisible();
   await expect(page.getByRole("button", { name: "Cancel subscription" })).toHaveCount(0);
+});
+
+test("the buyer withdraws from a contract in the account", async ({ page }) => {
+  const orders = await replacePayments(page, { account: person });
+  await page.goto("/ru/pricing");
+  await agreeAndBuy(page);
+  await expect(page.getByRole("heading", { name: "Card" })).toBeVisible();
+  // What the person has seen, in their language and without the markup of the links.
+  expect(orders.at(-1)!.agreement).toMatch(/^Прошу сразу предоставить цифровой контент\..* политику возврата\.$/);
+
+  const purchase = { id: "01a2c19a-6a21-751a-a7bf-a3c9af06e8f5", packageId: "studio-month", tokens: 700_000, months: 1, paidAt: "2026-12-28T12:00:00Z" };
+  const sent: object[] = [];
+  let isBroken = true;
+  await page.route("**/api/billing/orders", (route) =>
+    route.fulfill({ json: [{ ...purchase, withdrawnAt: sent.length ? "2026-12-29T12:00:00Z" : null }] }),
+  );
+  await page.route(`**/api/billing/orders/${purchase.id}/withdrawal`, (route) => {
+    if (isBroken) return route.fulfill({ status: 503, json: { code: "service_unavailable" } });
+    sent.push(route.request().postDataJSON());
+    return route.fulfill({ status: 204 });
+  });
+  await page.goto("/account/subscriptions");
+  await page.getByRole("button", { name: "Withdraw from contract here" }).click();
+  const window = page.getByRole("dialog", { name: "Withdraw from contract here" });
+  await expect(window).toContainText("Studio, Dec 28, 2026");
+  await expect(window).toContainText(purchase.id);
+  await window.getByLabel("Full name").fill("Maria Test");
+  await expect(window.getByLabel("Email for the answer")).toHaveValue("maria@example.com");
+  await window.getByRole("button", { name: "Confirm withdrawal" }).click();
+  await expect(window.getByRole("alert")).toContainText("temporarily unavailable");
+  isBroken = false;
+  await window.getByRole("button", { name: "Confirm withdrawal" }).click();
+  await expect(page.getByText("Withdrawal received on Dec 29, 2026. A confirmation will come by email.")).toBeVisible();
+  await expect(page.getByRole("button", { name: "Withdraw from contract here" })).toHaveCount(0);
+  expect(sent).toEqual([{ name: "Maria Test", email: "maria@example.com" }]);
 });
 
 test("the pricing page says what comes with every plan", async ({ page }) => {

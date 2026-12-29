@@ -4,6 +4,7 @@ import { useTranslations } from "next-intl";
 import { card } from "@/components/styles";
 import { useSession } from "@/features/session/session";
 import { Subscription } from "@/features/session/subscription";
+import { Purchases } from "./purchases";
 
 export function Subscriptions() {
   const t = useTranslations("portal");
@@ -22,6 +23,7 @@ export function Subscriptions() {
           </div>
         )}
       </div>
+      <Purchases />
     </>
   );
 }
