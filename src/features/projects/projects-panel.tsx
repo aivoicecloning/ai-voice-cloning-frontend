@@ -60,7 +60,7 @@ export function ProjectsPanel(props: Props) {
   return (
     <nav
       aria-label={t("title")}
-      className={`${card} flex max-h-[45dvh] flex-col gap-3 p-3 lg:row-span-3 lg:max-h-none lg:contain-size`}
+      className={`${card} flex max-h-[45dvh] flex-col gap-3 p-3 lg:row-span-3 lg:mt-15.5 lg:max-h-none lg:contain-size`}
     >
       <div className="hidden items-center justify-between lg:flex">
         {!isCollapsed && <h2 className="ps-1 text-lg font-semibold">{t("title")}</h2>}

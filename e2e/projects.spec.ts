@@ -1,4 +1,4 @@
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test, type Locator, type Page } from "@playwright/test";
 
 type Project = { id: string; name: string; isDefault: boolean };
 type Order = { textIds: string[]; voiceId: string; language: string | null; again: boolean };
@@ -610,6 +610,9 @@ test("the panel collapses, and the text takes its place", async ({ page, isMobil
     Math.round((await page.getByRole("region", { name, exact: true }).boundingBox())!.width);
   await expect(toggle).toHaveAttribute("aria-expanded", "true");
   const before = { voice: await widthOf("Voice"), text: await widthOf("Text") };
+  // It begins on the same line as the cards, below the tabs.
+  const topOf = async (part: Locator) => Math.round((await part.boundingBox())!.y);
+  expect(await topOf(panel)).toBe(await topOf(page.getByRole("region", { name: "Text", exact: true })));
 
   await toggle.click();
   await expect(toggle).toHaveAttribute("aria-expanded", "false");
