@@ -108,6 +108,7 @@
   },
   "newVoice": {
     "title": "Lägg till en röst",
+    "signInFirst": "Logga in för att lägga till en röst",
     "record": "Spela in",
     "upload": "Ladda upp en fil",
     "recordHint": "Tala i 10 till 30 sekunder i ett tyst rum. Du kan läsa det här högt:",

@@ -108,6 +108,7 @@
   },
   "newVoice": {
     "title": "Legg til en stemme",
+    "signInFirst": "Logg inn for å legge til en stemme",
     "record": "Ta opp",
     "upload": "Last opp en fil",
     "recordHint": "Snakk i 10 til 30 sekunder i et stille rom. Du kan lese dette høyt:",

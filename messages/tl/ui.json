@@ -108,6 +108,7 @@
   },
   "newVoice": {
     "title": "Magdagdag ng boses",
+    "signInFirst": "Mag-sign in para magdagdag ng boses",
     "record": "Mag-record",
     "upload": "Mag-upload ng file",
     "recordHint": "Magsalita nang 10 hanggang 30 segundo sa tahimik na silid. Puwede mo itong basahin nang malakas:",

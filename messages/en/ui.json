@@ -108,6 +108,7 @@
   },
   "newVoice": {
     "title": "Add a voice",
+    "signInFirst": "Sign in to add a voice",
     "record": "Record",
     "upload": "Upload a file",
     "recordHint": "Speak for 10 to 30 seconds in a quiet room. You can read this aloud:",

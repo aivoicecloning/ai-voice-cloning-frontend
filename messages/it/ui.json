@@ -108,6 +108,7 @@
   },
   "newVoice": {
     "title": "Aggiungi una voce",
+    "signInFirst": "Accedi per aggiungere una voce",
     "record": "Registra",
     "upload": "Carica un file",
     "recordHint": "Parla da 10 a 30 secondi in una stanza silenziosa. Puoi leggere questo testo ad alta voce:",

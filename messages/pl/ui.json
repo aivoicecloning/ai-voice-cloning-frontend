@@ -108,6 +108,7 @@
   },
   "newVoice": {
     "title": "Dodaj głos",
+    "signInFirst": "Zaloguj się, aby dodać głos",
     "record": "Nagraj",
     "upload": "Prześlij plik",
     "recordHint": "Mów od 10 do 30 sekund w cichym pokoju. Możesz przeczytać na głos ten tekst:",

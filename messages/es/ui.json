@@ -108,6 +108,7 @@
   },
   "newVoice": {
     "title": "Añadir una voz",
+    "signInFirst": "Inicia sesión para añadir una voz",
     "record": "Grabar",
     "upload": "Subir un archivo",
     "recordHint": "Habla entre 10 y 30 segundos en una habitación silenciosa. Puedes leer esto en voz alta:",

@@ -108,6 +108,7 @@
   },
   "newVoice": {
     "title": "Ajouter une voix",
+    "signInFirst": "Connectez-vous pour ajouter une voix",
     "record": "Enregistrer",
     "upload": "Envoyer un fichier",
     "recordHint": "Parlez de 10 à 30 secondes dans une pièce calme. Vous pouvez lire ceci à voix haute :",

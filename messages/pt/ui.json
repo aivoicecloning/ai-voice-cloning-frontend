@@ -108,6 +108,7 @@
   },
   "newVoice": {
     "title": "Adicionar uma voz",
+    "signInFirst": "Entre para adicionar uma voz",
     "record": "Gravar",
     "upload": "Enviar um arquivo",
     "recordHint": "Fale de 10 a 30 segundos em um ambiente silencioso. Você pode ler isto em voz alta:",

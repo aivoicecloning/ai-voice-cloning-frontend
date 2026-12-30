@@ -72,9 +72,13 @@ async function replaceGoogle(page: Page) {
   return orders;
 }
 
+/** The window that opens when a guest presses something that needs an account. */
+const signInWindow = (page: Page) => page.getByRole("dialog", { name: "Sign in to add a voice" });
+const continueWithGoogle = (page: Page) => signInWindow(page).getByRole("button", { name: "Sign in with Google" }).click();
+
 const asked = (page: Page) => page.evaluate(() => (window as unknown as { asked?: string[] }).asked ?? []);
 
-test("a visitor records a voice, Google opens at once, and the voice saves itself", async ({ page }) => {
+test("a visitor signs in when the recording is started, and then records and saves a voice", async ({ page }) => {
   const orders = await replaceGoogle(page);
   const saves: string[] = [];
   page.on("request", (request) => {
@@ -84,27 +88,32 @@ test("a visitor records a voice, Google opens at once, and the voice saves itsel
   await page.getByRole("button", { name: "Record your voice" }).click();
 
   const newVoice = page.getByRole("dialog", { name: "Add a voice" });
-  await newVoice.getByRole("button", { name: "Start recording" }).click();
+  const begin = newVoice.getByRole("button", { name: "Start recording" });
+  await begin.click();
+  await expect(signInWindow(page).getByRole("button", { name: "Sign in with Telegram" })).toBeVisible();
+
+  // Closing the window of Google and then ours leaves the window of the voice as it was.
+  await page.evaluate(() => Object.assign(window, { isGoogleClosed: true }));
+  await continueWithGoogle(page);
+  expect(await asked(page)).toEqual(["select_account"]);
+  await signInWindow(page).getByRole("button", { name: "Close" }).click();
+  await expect(signInWindow(page)).toBeHidden();
+  await expect(begin).toBeVisible();
+
+  // The microphone waits for another press.
+  await page.evaluate(() => Object.assign(window, { isGoogleClosed: false }));
+  await begin.click();
+  await continueWithGoogle(page);
+  await expect(signInWindow(page)).toBeHidden();
+  await expect(newVoice.getByRole("button", { name: "Stop" })).toBeHidden();
+  await begin.click();
   await expect(newVoice.getByRole("button", { name: "Stop" })).toContainText("0:06", { timeout: 10_000 });
   await newVoice.getByRole("button", { name: "Stop" }).click();
   await newVoice.getByLabel("Voice name").fill("Test voice");
   await newVoice.getByLabel(/my own voice/).check();
 
-  // Closing the window of Google saves nothing and keeps the recording.
-  const save = newVoice.getByRole("button", { name: "Save the voice" });
-  await page.evaluate(() => Object.assign(window, { isGoogleClosed: true }));
-  await save.click();
-  expect(await asked(page)).toEqual([""]);
-  await expect(save).toBeEnabled();
-  await expect(newVoice.locator("audio")).toBeVisible();
-  await expect(newVoice.getByRole("alert")).toBeHidden();
-  expect(saves).toHaveLength(0);
-
-  // Without the choice of an account and without a window of ours.
-  await page.evaluate(() => Object.assign(window, { isGoogleClosed: false }));
-  await save.click();
+  await newVoice.getByRole("button", { name: "Save the voice" }).click();
   await expect(newVoice).toBeHidden();
-  expect(await asked(page)).toEqual(["", ""]);
   await expect(page.getByRole("dialog")).toHaveCount(0);
   expect(saves).toHaveLength(1);
   const voice = page.getByRole("radio", { name: /Test voice/ });
@@ -132,7 +141,9 @@ test("a voice is not saved when Google refuses", async ({ page }) => {
   await newVoice.locator('input[type="file"]').setInputFiles({ name: "Aunt.wav", mimeType: "audio/wav", buffer: tone(6) });
   await newVoice.getByLabel(/my own voice/).check();
   await newVoice.getByRole("button", { name: "Save the voice" }).click();
-  await expect(newVoice.getByRole("alert")).toHaveText("Google sign-in failed. Please try again.");
+  await continueWithGoogle(page);
+  await expect(signInWindow(page).getByRole("alert")).toHaveText("Google sign-in failed. Please try again.");
+  await signInWindow(page).getByRole("button", { name: "Close" }).click();
   await expect(newVoice.getByRole("button", { name: "Save the voice" })).toBeEnabled();
 });
 
@@ -183,6 +194,9 @@ test("a quiet microphone is recorded louder, and the browser remembers how much"
       return output.stream;
     };
   });
+  await page.route("**/api/session", (route) =>
+    route.fulfill({ json: { isGuest: false, email: "maria@example.com", displayName: "Maria", balance: 300, maxCharacters: 5000, isAdmin: false } }),
+  );
   await page.goto("/");
   await page.getByRole("button", { name: "Record your voice" }).click();
   const newVoice = page.getByRole("dialog", { name: "Add a voice" });
@@ -279,6 +293,7 @@ test("noise reduction is optional, reversible and uploads only the selected samp
   await expect.poll(size).toBe(44 + 6 * 48000 * 2);
   await dialog.getByLabel(/my own voice/).check();
   await save.click();
+  await continueWithGoogle(page);
   await expect.poll(() => uploads).toEqual([["denoised.wav"]]);
   await original.click();
   await save.click();
@@ -335,7 +350,9 @@ test("a visitor makes a voice from a file", async ({ page }) => {
   const newVoice = page.getByRole("dialog", { name: "Add a voice" });
   await expect(newVoice.getByLabel("Voice name")).toHaveValue("Grandmother");
   await newVoice.getByLabel(/my own voice/).check();
+  // The voice is saved by itself after signing in.
   await newVoice.getByRole("button", { name: "Save the voice" }).click();
+  await continueWithGoogle(page);
   await expect(newVoice.getByRole("alert")).toContainText("at least 5 seconds");
 
   await newVoice

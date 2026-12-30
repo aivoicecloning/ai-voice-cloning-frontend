@@ -108,6 +108,7 @@
   },
   "newVoice": {
     "title": "Ongeza sauti",
+    "signInFirst": "Ingia ili kuongeza sauti",
     "record": "Rekodi",
     "upload": "Pakia faili",
     "recordHint": "Zungumza kwa sekunde 10 hadi 30 katika chumba tulivu. Unaweza kusoma hii kwa sauti:",

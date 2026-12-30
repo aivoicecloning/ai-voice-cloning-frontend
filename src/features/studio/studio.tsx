@@ -66,6 +66,7 @@ export function Studio({ children, text, onTextChange, isTextWide = false, proje
   const { translationLanguagesQuery, voicesQuery } = useDataQueries();
   const library = useLibrary();
   const t = useTranslations("studio");
+  const tSignIn = useTranslations("signIn");
   const tProjects = useTranslations("projects");
   const projectId = project?.id;
   const track = useTrack();
@@ -358,13 +359,18 @@ export function Studio({ children, text, onTextChange, isTextWide = false, proje
 
       {requestToSignInFor && (
         <SignInDialog
-          cost={requestToSignInFor.text.trim().length}
+          title={tSignIn("title")}
           onSignedIn={() => {
             setRequestToSignInFor(undefined);
             void generate(requestToSignInFor, true);
           }}
           onClose={() => setRequestToSignInFor(undefined)}
-        />
+        >
+          <p className="mt-4">{tSignIn("lead")}</p>
+          <p className="mt-2 text-muted">
+            {tSignIn("tokens", { free: FREE_LIMITS.signUpTokens, cost: requestToSignInFor.text.trim().length })}
+          </p>
+        </SignInDialog>
       )}
       {newVoice && (
         <NewVoiceDialog

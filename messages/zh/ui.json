@@ -108,6 +108,7 @@
   },
   "newVoice": {
     "title": "添加声音",
+    "signInFirst": "登录后添加声音",
     "record": "录音",
     "upload": "上传文件",
     "recordHint": "在安静的房间里说 10 到 30 秒。可以朗读这段话：",

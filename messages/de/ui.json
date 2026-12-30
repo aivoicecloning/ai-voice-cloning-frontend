@@ -108,6 +108,7 @@
   },
   "newVoice": {
     "title": "Stimme hinzufügen",
+    "signInFirst": "Melden Sie sich an, um eine Stimme hinzuzufügen",
     "record": "Aufnehmen",
     "upload": "Datei hochladen",
     "recordHint": "Sprechen Sie 10 bis 30 Sekunden in einem ruhigen Raum. Sie können diesen Text vorlesen:",

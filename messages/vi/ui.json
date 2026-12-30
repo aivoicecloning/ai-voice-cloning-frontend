@@ -108,6 +108,7 @@
   },
   "newVoice": {
     "title": "Thêm giọng nói",
+    "signInFirst": "Đăng nhập để thêm giọng nói",
     "record": "Thu âm",
     "upload": "Tải tệp lên",
     "recordHint": "Hãy nói từ 10 đến 30 giây trong phòng yên tĩnh. Bạn có thể đọc to đoạn này:",

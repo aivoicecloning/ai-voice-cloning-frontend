@@ -48,11 +48,12 @@ export const startTelegram: StartLogin = (clientId, locale, success, fail) => {
   if (isBlocked) fail("popup_blocked");
 };
 
-const googleLogin = (prompt: "select_account" | ""): StartLogin => (clientId, _locale, success, fail) => {
+/** Always lets the person choose an account. */
+export const startGoogle: StartLogin = (clientId, _locale, success, fail) => {
   const client = window.google!.accounts.oauth2.initTokenClient({
     client_id: clientId,
     scope: "openid email profile",
-    prompt,
+    prompt: "select_account",
     callback: ({ access_token, error }) => {
       if (access_token) success({ accessToken: access_token });
       else if (error !== "access_denied") fail("google_token_invalid");
@@ -64,9 +65,3 @@ const googleLogin = (prompt: "select_account" | ""): StartLogin => (clientId, _l
   });
   client.requestAccessToken();
 };
-
-/** Always lets the person choose an account. */
-export const startGoogle = googleLogin("select_account");
-
-/** The shortest way: the window closes by itself when Google knows the person and has asked them before. */
-export const continueWithGoogle = googleLogin("");

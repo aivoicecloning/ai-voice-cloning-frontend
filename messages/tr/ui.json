@@ -108,6 +108,7 @@
   },
   "newVoice": {
     "title": "Ses ekle",
+    "signInFirst": "Ses eklemek için giriş yapın",
     "record": "Kaydet",
     "upload": "Dosya yükle",
     "recordHint": "Sessiz bir odada 10 ile 30 saniye arasında konuşun. Bunu yüksek sesle okuyabilirsiniz:",

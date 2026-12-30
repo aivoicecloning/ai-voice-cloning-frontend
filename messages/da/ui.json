@@ -108,6 +108,7 @@
   },
   "newVoice": {
     "title": "Tilføj en stemme",
+    "signInFirst": "Log ind for at tilføje en stemme",
     "record": "Optag",
     "upload": "Upload en fil",
     "recordHint": "Tal i 10 til 30 sekunder i et stille rum. Du kan læse dette højt:",

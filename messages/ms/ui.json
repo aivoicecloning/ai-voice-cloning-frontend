@@ -108,6 +108,7 @@
   },
   "newVoice": {
     "title": "Tambah suara",
+    "signInFirst": "Log masuk untuk menambah suara",
     "record": "Rakam",
     "upload": "Muat naik fail",
     "recordHint": "Bercakaplah selama 10 hingga 30 saat di dalam bilik yang sunyi. Anda boleh membaca ini dengan kuat:",

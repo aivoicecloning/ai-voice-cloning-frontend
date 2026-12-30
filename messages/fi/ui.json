@@ -108,6 +108,7 @@
   },
   "newVoice": {
     "title": "Lisää ääni",
+    "signInFirst": "Kirjaudu sisään lisätäksesi äänen",
     "record": "Äänitä",
     "upload": "Lataa tiedosto",
     "recordHint": "Puhu 10–30 sekuntia hiljaisessa huoneessa. Voit lukea tämän ääneen:",
