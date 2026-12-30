@@ -20,6 +20,7 @@
     "showTexts": "Teks projek “{name}”",
     "merge": "Gabungkan",
     "voiceSelected": "Suarakan yang dipilih ({count})",
+    "signInTitle": "Daftar atau log masuk untuk menggunakan aplikasi web.",
     "signIn": "Log masuk untuk menyimpan teks dan rakaman dalam projek.",
     "openApp": "Buka aplikasi",
     "openAppHint": "Halaman ini untuk rakaman pantas. Projek dan teks yang disimpan ada dalam aplikasi."

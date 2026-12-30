@@ -20,6 +20,7 @@
     "showTexts": "Textes du projet « {name} »",
     "merge": "Fusionner",
     "voiceSelected": "Lire la sélection ({count})",
+    "signInTitle": "Inscrivez-vous ou connectez-vous pour utiliser l’application web.",
     "signIn": "Connectez-vous pour ranger textes et enregistrements dans des projets.",
     "openApp": "Ouvrir l’application",
     "openAppHint": "Cette page sert à générer rapidement un audio. Les projets et les textes enregistrés sont dans l’application."

@@ -16,9 +16,12 @@ export function ProjectsApp() {
   if (!projects) return error ? <p className="text-record">{errorText(error)}</p> : null;
   if (projects.length === 0) {
     return (
-      <div className="grid justify-items-start gap-5 py-6">
-        <p className="text-lg text-muted">{t("signIn")}</p>
-        <SignInButtons />
+      <div className="grid min-h-[70dvh] content-center justify-items-center gap-6 py-6 text-center">
+        <h1 className="text-2xl font-semibold text-balance sm:text-3xl">{t("signInTitle")}</h1>
+        <div className="grid w-full max-w-xl justify-items-center gap-4 rounded-2xl border-2 border-accent bg-surface px-5 py-10 sm:px-10">
+          <p className="mb-2 text-lg text-balance">{t("signIn")}</p>
+          <SignInButtons />
+        </div>
       </div>
     );
   }

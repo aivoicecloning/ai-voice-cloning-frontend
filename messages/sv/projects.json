@@ -20,6 +20,7 @@
     "showTexts": "Texter i projektet ”{name}”",
     "merge": "Slå ihop",
     "voiceSelected": "Läs in valda ({count})",
+    "signInTitle": "Registrera dig eller logga in för att använda webbappen.",
     "signIn": "Logga in för att samla texter och inspelningar i projekt.",
     "openApp": "Öppna appen",
     "openAppHint": "Den här sidan är till för en snabb inspelning. Projekt och sparade texter finns i appen."

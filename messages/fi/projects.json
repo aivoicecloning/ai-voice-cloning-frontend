@@ -20,6 +20,7 @@
     "showTexts": "Projektin ”{name}” tekstit",
     "merge": "Yhdistä",
     "voiceSelected": "Lue valitut ääneen ({count})",
+    "signInTitle": "Rekisteröidy tai kirjaudu sisään käyttääksesi verkkosovellusta.",
     "signIn": "Kirjaudu sisään, niin voit säilyttää tekstit ja tallenteet projekteissa.",
     "openApp": "Avaa sovellus",
     "openAppHint": "Tällä sivulla teet nopean tallenteen. Projektit ja tallennetut tekstit ovat sovelluksessa."

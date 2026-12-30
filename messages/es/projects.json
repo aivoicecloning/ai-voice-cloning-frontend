@@ -20,6 +20,7 @@
     "showTexts": "Textos del proyecto «{name}»",
     "merge": "Unir",
     "voiceSelected": "Convertir seleccionados ({count})",
+    "signInTitle": "Regístrate o inicia sesión para usar la aplicación web.",
     "signIn": "Inicia sesión para guardar textos y grabaciones en proyectos.",
     "openApp": "Abrir la aplicación",
     "openAppHint": "Esta página es para una grabación rápida. Los proyectos y los textos guardados están en la aplicación."

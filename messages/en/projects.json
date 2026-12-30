@@ -20,6 +20,7 @@
     "showTexts": "Texts of the project “{name}”",
     "merge": "Merge",
     "voiceSelected": "Voice selected ({count})",
+    "signInTitle": "Please register or sign in to use the web app.",
     "signIn": "Sign in to keep texts and recordings in projects.",
     "openApp": "Open the app",
     "openAppHint": "This page is for a quick recording. Projects and saved texts are in the app."

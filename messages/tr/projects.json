@@ -20,6 +20,7 @@
     "showTexts": "“{name}” projesinin metinleri",
     "merge": "Birleştir",
     "voiceSelected": "Seçilenleri seslendir ({count})",
+    "signInTitle": "Web uygulamasını kullanmak için kaydolun veya giriş yapın.",
     "signIn": "Metinleri ve kayıtları projelerde saklamak için giriş yapın.",
     "openApp": "Uygulamayı aç",
     "openAppHint": "Bu sayfa hızlı bir kayıt içindir. Projeler ve kaydedilen metinler uygulamadadır."

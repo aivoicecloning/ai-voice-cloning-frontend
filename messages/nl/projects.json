@@ -20,6 +20,7 @@
     "showTexts": "Teksten van het project ‘{name}’",
     "merge": "Samenvoegen",
     "voiceSelected": "Selectie laten voorlezen ({count})",
+    "signInTitle": "Registreer je of log in om de webapp te gebruiken.",
     "signIn": "Log in om teksten en opnames in projecten te bewaren.",
     "openApp": "App openen",
     "openAppHint": "Deze pagina is voor een snelle opname. Projecten en opgeslagen teksten staan in de app."

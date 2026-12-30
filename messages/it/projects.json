@@ -20,6 +20,7 @@
     "showTexts": "Testi del progetto «{name}»",
     "merge": "Unisci",
     "voiceSelected": "Trasforma i selezionati ({count})",
+    "signInTitle": "Registrati o accedi per usare l’app web.",
     "signIn": "Accedi per conservare testi e registrazioni nei progetti.",
     "openApp": "Apri l’app",
     "openAppHint": "Questa pagina serve per una registrazione veloce. I progetti e i testi salvati sono nell’app."

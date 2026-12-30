@@ -20,6 +20,7 @@
     "showTexts": "Tekster i projektet “{name}”",
     "merge": "Flet",
     "voiceSelected": "Indtal valgte ({count})",
+    "signInTitle": "Opret en konto eller log ind for at bruge webappen.",
     "signIn": "Log ind for at samle tekster og optagelser i projekter.",
     "openApp": "Åbn appen",
     "openAppHint": "Denne side er til en hurtig optagelse. Projekter og gemte tekster ligger i appen."

@@ -20,6 +20,7 @@
     "showTexts": "项目“{name}”的文本",
     "merge": "合并",
     "voiceSelected": "为所选内容生成语音 ({count})",
+    "signInTitle": "请注册或登录以使用网页应用。",
     "signIn": "登录后即可将文本和录音保存在项目中。",
     "openApp": "打开应用",
     "openAppHint": "此页面用于快速生成语音。项目和已保存的文本都在应用中。"

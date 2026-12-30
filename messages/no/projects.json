@@ -20,6 +20,7 @@
     "showTexts": "Tekster i prosjektet «{name}»",
     "merge": "Slå sammen",
     "voiceSelected": "Les inn valgte ({count})",
+    "signInTitle": "Registrer deg eller logg inn for å bruke nettappen.",
     "signIn": "Logg inn for å samle tekster og opptak i prosjekter.",
     "openApp": "Åpne appen",
     "openAppHint": "Denne siden er for et raskt opptak. Prosjekter og lagrede tekster finner du i appen."

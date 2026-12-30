@@ -20,6 +20,7 @@
     "showTexts": "Mga teksto ng proyektong “{name}”",
     "merge": "Pagsamahin",
     "voiceSelected": "Bigkasin ang mga napili ({count})",
+    "signInTitle": "Magparehistro o mag-sign in para magamit ang web app.",
     "signIn": "Mag-sign in para maitago ang mga teksto at recording sa mga proyekto.",
     "openApp": "Buksan ang app",
     "openAppHint": "Para sa mabilis na recording ang pahinang ito. Nasa app ang mga proyekto at naka-save na teksto."

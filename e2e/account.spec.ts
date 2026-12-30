@@ -117,7 +117,8 @@ for (const [method, account] of Object.entries({ Google: person, Telegram: { ...
     await expect(page.getByText("A private text")).toBeVisible();
     await accountMenu(page).locator("summary").click();
     await accountMenu(page).getByRole("button", { name: "Sign out" }).click();
-    await expect(page.getByText("Sign in to keep texts and recordings in projects.")).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Please register or sign in to use the web app." })).toBeVisible();
+    await expect(page.getByRole("main").getByRole("button", { name: "Sign in with Google" })).toBeVisible();
     await expect(page.getByText("A private text")).toHaveCount(0);
   });
 }
