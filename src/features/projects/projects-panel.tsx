@@ -39,6 +39,9 @@ type Props = {
   onDeleteProject: (project: Project) => void;
 };
 
+/** The collapsed panel is a button at the edge of the window, away from the cards. The page is 72rem wide, a scrollbar takes 1rem. */
+const COLLAPSED = "lg:size-14 lg:items-center lg:justify-center lg:ms-[calc(-0.7rem-max(0rem,(100vw-73rem)/2))]";
+
 /**
  * Projects and their texts. Ends together with the list of recordings next to it, longer lists are scrolled inside. Narrow
  * screens show only the texts of the current project.
@@ -60,7 +63,7 @@ export function ProjectsPanel(props: Props) {
   return (
     <nav
       aria-label={t("title")}
-      className={`${card} flex max-h-[45dvh] flex-col gap-3 p-3 lg:row-span-3 lg:mt-15.5 lg:max-h-none lg:contain-size`}
+      className={`${card} flex max-h-[45dvh] flex-col gap-3 lg:row-span-3 lg:mt-15.5 lg:max-h-none lg:contain-size ${isCollapsed ? `max-lg:p-3 ${COLLAPSED}` : "p-3"}`}
     >
       <div className="hidden items-center justify-between lg:flex">
         {!isCollapsed && <h2 className="ps-1 text-lg font-semibold">{t("title")}</h2>}
@@ -70,7 +73,7 @@ export function ProjectsPanel(props: Props) {
           aria-expanded={!isCollapsed}
           aria-label={t("title")}
           title={t("title")}
-          className={`${iconButton} -my-1 size-9! ${isCollapsed ? "mx-auto" : ""}`}
+          className={`${iconButton} -my-1 size-9!`}
         >
           <Icon name="panel" className="size-6 rtl:-scale-x-100" />
         </button>
