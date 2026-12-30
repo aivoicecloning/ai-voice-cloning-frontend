@@ -621,15 +621,19 @@ test("the panel collapses, and the text takes its place", async ({ page, isMobil
   expect(await widthOf("Voice")).toBe(before.voice);
   expect(await widthOf("Text")).toBe(before.text + 14 * 16);
 
-  // Only a button is left, at the edge of the window and on the line of the cards.
+  // Only a button is left, next to the cards and on their line.
   expect(await topOf(panel)).toBe(await topOf(page.getByRole("region", { name: "Text", exact: true })));
   for (const width of [1024, 1160, 1920, 1280]) {
     await page.setViewportSize({ width, height: 720 });
     const button = (await panel.boundingBox())!;
     expect([button.width, button.height]).toEqual([56, 56]);
-    expect(button.x).toBeGreaterThanOrEqual(4);
-    expect(button.x).toBeLessThanOrEqual(24);
-    expect(button.x + button.width).toBeLessThan((await page.getByRole("region", { name: "Voice", exact: true }).boundingBox())!.x);
+    expect(button.x).toBeGreaterThanOrEqual(8);
+    const voice = (await page.getByRole("region", { name: "Voice", exact: true }).boundingBox())!;
+    expect(voice.x - button.x - button.width).toBeCloseTo(16, 0);
+    // The cards are in the middle of the page.
+    const text = (await page.getByRole("region", { name: "Text", exact: true }).boundingBox())!;
+    const right = (await page.evaluate(() => document.documentElement.clientWidth)) - text.x - text.width;
+    if (width >= 1280) expect(Math.abs(voice.x - right)).toBeLessThanOrEqual(2);
   }
 
   // It is remembered. On a narrow screen there is nothing to collapse.

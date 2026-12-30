@@ -19,6 +19,13 @@ import { useTexts } from "./use-texts";
 /** The address remembers the project, so that it survives a reload and can be bookmarked. */
 const remember = (projectId: string) => window.history.replaceState(null, "", `?project=${projectId}`);
 
+/**
+ * The button of the collapsed panel stands next to the cards, and the cards in the middle of the page: everything moves by
+ * half of the button with its gap. In a narrower window there is less room for that. The page is 72rem wide.
+ */
+const COLLAPSED =
+  "lg:grid-cols-[3.5rem_minmax(0,1fr)] lg:-ms-[min(2.25rem,0.75rem+max(0rem,(100vw-73rem)/2))] lg:me-[min(2.25rem,0.75rem+max(0rem,(100vw-73rem)/2))]";
+
 /** Projects with their texts on one side, the studio for the opened text on the other. */
 export function Workspace({ projects }: { projects: Project[] }) {
   const library = useLibrary();
@@ -176,7 +183,7 @@ export function Workspace({ projects }: { projects: Project[] }) {
   }
 
   return (
-    <div className={`grid grid-cols-[minmax(0,1fr)] gap-4 ${isPanelCollapsed ? "lg:grid-cols-[3.5rem_minmax(0,1fr)]" : "lg:grid-cols-[17.5rem_minmax(0,1fr)]"}`}>
+    <div className={`grid grid-cols-[minmax(0,1fr)] gap-4 ${isPanelCollapsed ? COLLAPSED : "lg:grid-cols-[17.5rem_minmax(0,1fr)]"}`}>
       <Studio
         text={draft.text}
         isTextWide={isPanelCollapsed}
