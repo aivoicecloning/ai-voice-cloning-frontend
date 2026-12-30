@@ -353,7 +353,13 @@ async function holdAnswer(page: Page, url: string) {
 }
 
 const preparing = (page: Page) => page.getByRole("dialog", { name: "Preparing payment for the selected plan…" });
-const cancel = (page: Page) => preparing(page).getByRole("button", { name: "Cancel" }).click();
+/** Nobody is as quick as a test: a click in the first half a second counts as the second half of a double click on "Buy". */
+async function cancel(page: Page) {
+  const button = preparing(page).getByRole("button", { name: "Cancel" });
+  await button.waitFor();
+  await page.waitForTimeout(600);
+  await button.click();
+}
 
 test("the account menu opens the prices and orders nothing", async ({ page }) => {
   const orders = await replacePayments(page, { account: person });

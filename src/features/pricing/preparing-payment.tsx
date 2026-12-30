@@ -1,4 +1,5 @@
 import { useTranslations } from "next-intl";
+import { useState, type MouseEvent } from "react";
 import { Dialog } from "@/components/dialog";
 import { Icon } from "@/components/icons";
 import { Spinner } from "@/components/spinner";
@@ -16,6 +17,10 @@ export function PreparingPayment({ onCancel }: Props) {
   const t = useTranslations("pricing");
   const tDialog = useTranslations("dialog");
 
+  /** The second half of a double click on "Buy" can land on the button to cancel. */
+  const [openedAt] = useState(() => performance.now());
+  const isAccidental = (event: MouseEvent) => event.detail > 1 || (event.detail > 0 && event.timeStamp - openedAt < 500);
+
   return (
     <Dialog isBare title={t("preparing")} onClose={onCancel} className="w-[min(26rem,calc(100vw-2rem))]">
       <div className="grid justify-items-center text-center">
@@ -29,9 +34,8 @@ export function PreparingPayment({ onCancel }: Props) {
         <form method="dialog" className="mt-6">
           <button
             type="submit"
-            // The second half of a double click on "Buy" can land here.
-            onClick={(event) => event.detail > 1 && event.preventDefault()}
-            // So does Enter that is still held down.
+            onClick={(event) => isAccidental(event) && event.preventDefault()}
+            // Enter that is still held down lands here too.
             onKeyDown={(event) => event.repeat && event.preventDefault()}
             className={`${secondaryButton} min-w-40`}
           >
