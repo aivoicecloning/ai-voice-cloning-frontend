@@ -5,7 +5,6 @@ import { useTranslations } from "next-intl";
 import { useLayoutEffect, useEffect, useEffectEvent, useRef, useState, type ReactNode } from "react";
 import { Spinner } from "@/components/spinner";
 import { card, field, primaryButton } from "@/components/styles";
-import { useTrack } from "@/features/analytics/track";
 import { usePaywall } from "@/features/pricing/paywall-provider";
 import { useSession } from "@/features/session/session";
 import { SignInDialog } from "@/features/session/sign-in-dialog";
@@ -69,7 +68,6 @@ export function Studio({ children, text, onTextChange, isTextWide = false, proje
   const tSignIn = useTranslations("signIn");
   const tProjects = useTranslations("projects");
   const projectId = project?.id;
-  const track = useTrack();
   const { nameOf, sort } = useLanguageNames();
   const { session, isSignedIn, account, isLoaded, setSignInError, refresh } = useSession();
 
@@ -202,7 +200,6 @@ export function Studio({ children, text, onTextChange, isTextWide = false, proje
         setOrder(undefined);
         throw reason;
       }
-      track("speech_created");
       refreshBalance();
       project?.onOrdered(recording);
       if (hasJustSignedIn && !projectId) {

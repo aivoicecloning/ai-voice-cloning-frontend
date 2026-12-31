@@ -6,7 +6,6 @@ import { useEffect, useRef, useState, type ChangeEvent, type FormEvent } from "r
 import { Dialog } from "@/components/dialog";
 import { Icon } from "@/components/icons";
 import { field, primaryButton, secondaryButton } from "@/components/styles";
-import { useTrack } from "@/features/analytics/track";
 import { PersonalDataCheckbox } from "@/features/consent/personal-data";
 import { useSession } from "@/features/session/session";
 import { SignInDialog } from "@/features/session/sign-in-dialog";
@@ -42,7 +41,6 @@ export function NewVoiceDialog({ sample, onCreated, onClose }: Props) {
   const t = useTranslations("newVoice");
   const locale = useLocale();
   const errorText = useErrorText();
-  const track = useTrack();
   const { isSignedIn, setSignInError } = useSession();
   /** What a guest was about to do. */
   const [signInFor, setSignInFor] = useState<"recording" | "saving">();
@@ -118,7 +116,6 @@ export function NewVoiceDialog({ sample, onCreated, onClose }: Props) {
         consentConfirmed: form.has("consent"),
         recording: noise.selected,
       });
-      track("voice_created");
       onCreated(voice);
     } catch (reason) {
       setError(errorText(reason));

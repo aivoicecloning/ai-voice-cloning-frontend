@@ -1,4 +1,5 @@
-type EventName = "page_view" | "voice_created" | "speech_created" | "signed_in" | "package_ordered";
+/** Voices and recordings are counted by the server, whichever program orders them. */
+type EventName = "page_view" | "signed_in" | "package_ordered";
 
 export function makeTracker(allowed: () => boolean, send: (event: EventName) => void) {
   return (event: EventName) => {

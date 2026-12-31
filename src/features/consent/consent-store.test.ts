@@ -17,7 +17,7 @@ test("a refusal survives blocked storage and re-subscription", async () => {
   stop();
   const unsubscribe = store.subscribe(() => {});
   const send = vi.fn();
-  makeTracker(store.isAllowed, send)("speech_created");
+  makeTracker(store.isAllowed, send)("signed_in");
   expect(send).not.toHaveBeenCalled();
   unsubscribe();
   expect(dispose).toHaveBeenCalledTimes(2);
