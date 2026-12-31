@@ -76,6 +76,7 @@
     "speakIn": "Sprechen auf",
     "translateHint": "Ein Text in einer anderen Sprache wird übersetzt",
     "noTranslateHint": "Der Text muss in der Sprache der Stimme sein",
+    "keepSeed": "Seed beibehalten",
     "generate": "Vertonen",
     "generating": "Wird erzeugt…",
     "cost": "Kostet {tokens, plural, one {# Token} other {# Token}}",

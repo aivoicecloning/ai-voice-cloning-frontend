@@ -76,6 +76,7 @@
     "speakIn": "読み上げる言語",
     "translateHint": "別の言語のテキストは翻訳されます",
     "noTranslateHint": "テキストは声の言語で入力してください",
+    "keepSeed": "seed を固定",
     "generate": "音声を作成",
     "generating": "作成中…",
     "cost": "{tokens, plural, other {# トークン}}を使用",

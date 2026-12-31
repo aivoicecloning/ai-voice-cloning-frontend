@@ -76,6 +76,7 @@
     "speakIn": "Język nagrania",
     "translateHint": "Tekst w innym języku zostanie przetłumaczony",
     "noTranslateHint": "Tekst musi być w języku głosu",
+    "keepSeed": "Zachowaj seed",
     "generate": "Generuj mowę",
     "generating": "Generowanie…",
     "cost": "Koszt: {tokens, plural, one {# token} few {# tokeny} many {# tokenów} other {# tokena}}",

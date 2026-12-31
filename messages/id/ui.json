@@ -76,6 +76,7 @@
     "speakIn": "Bahasa ucapan",
     "translateHint": "Teks dalam bahasa lain akan diterjemahkan",
     "noTranslateHint": "Teks harus dalam bahasa suara",
+    "keepSeed": "Pertahankan seed",
     "generate": "Buat ucapan",
     "generating": "Membuat…",
     "cost": "Biaya {tokens, plural, other {# token}}",

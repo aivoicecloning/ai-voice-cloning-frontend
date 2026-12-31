@@ -76,6 +76,7 @@
     "speakIn": "Wika ng pagsasalita",
     "translateHint": "Isasalin ang tekstong nasa ibang wika",
     "noTranslateHint": "Dapat nasa wika ng boses ang teksto",
+    "keepSeed": "Panatilihin ang seed",
     "generate": "Gumawa ng pagsasalita",
     "generating": "Ginagawa…",
     "cost": "Halaga: {tokens, plural, one {# token} other {# na token}}",

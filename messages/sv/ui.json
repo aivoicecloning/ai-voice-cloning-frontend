@@ -76,6 +76,7 @@
     "speakIn": "Tala på",
     "translateHint": "En text på ett annat språk översätts",
     "noTranslateHint": "Texten måste vara på röstens språk",
+    "keepSeed": "Behåll seed",
     "generate": "Skapa tal",
     "generating": "Skapar…",
     "cost": "Kostar {tokens, plural, one {# token} other {# tokens}}",

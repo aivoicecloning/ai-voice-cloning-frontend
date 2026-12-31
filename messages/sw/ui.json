@@ -76,6 +76,7 @@
     "speakIn": "Lugha ya usemi",
     "translateHint": "Maandishi ya lugha nyingine yatatafsiriwa",
     "noTranslateHint": "Maandishi lazima yawe katika lugha ya sauti",
+    "keepSeed": "Tumia seed ileile",
     "generate": "Tengeneza usemi",
     "generating": "Inatengeneza…",
     "cost": "Gharama: {tokens, plural, one {tokeni #} other {tokeni #}}",

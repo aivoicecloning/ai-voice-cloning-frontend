@@ -76,6 +76,7 @@
     "speakIn": "朗读语言",
     "translateHint": "其他语言的文本会先翻译",
     "noTranslateHint": "文本需要使用声音的语言",
+    "keepSeed": "固定 seed",
     "generate": "生成语音",
     "generating": "正在生成…",
     "cost": "需要 {tokens, plural, other {# 个代币}}",

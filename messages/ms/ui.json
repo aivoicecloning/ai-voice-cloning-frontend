@@ -76,6 +76,7 @@
     "speakIn": "Bahasa pertuturan",
     "translateHint": "Teks dalam bahasa lain akan diterjemahkan",
     "noTranslateHint": "Teks mestilah dalam bahasa suara",
+    "keepSeed": "Kekalkan seed",
     "generate": "Jana pertuturan",
     "generating": "Menjana…",
     "cost": "Kos {tokens, plural, other {# token}}",

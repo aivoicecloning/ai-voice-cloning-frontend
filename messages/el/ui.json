@@ -76,6 +76,7 @@
     "speakIn": "Γλώσσα ομιλίας",
     "translateHint": "Κείμενο σε άλλη γλώσσα θα μεταφραστεί",
     "noTranslateHint": "Το κείμενο πρέπει να είναι στη γλώσσα της φωνής",
+    "keepSeed": "Διατήρηση του seed",
     "generate": "Δημιουργία ομιλίας",
     "generating": "Δημιουργία…",
     "cost": "Κόστος: {tokens, plural, one {# token} other {# token}}",

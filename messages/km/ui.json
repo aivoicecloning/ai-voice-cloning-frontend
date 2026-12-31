@@ -76,6 +76,7 @@
     "speakIn": "ភាសានិយាយ",
     "translateHint": "អត្ថបទជាភាសាផ្សេងនឹងត្រូវបកប្រែ",
     "noTranslateHint": "អត្ថបទត្រូវតែជាភាសានៃសំឡេង",
+    "keepSeed": "រក្សា seed ដដែល",
     "generate": "បង្កើតសំឡេង",
     "generating": "កំពុងបង្កើត…",
     "cost": "ប្រើ {tokens} ថូខឹន",

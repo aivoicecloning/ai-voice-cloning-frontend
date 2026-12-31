@@ -76,6 +76,7 @@
     "speakIn": "Озвучить на языке",
     "translateHint": "Текст на другом языке будет переведён",
     "noTranslateHint": "Текст должен быть на языке голоса",
+    "keepSeed": "Зафиксировать seed",
     "generate": "Озвучить",
     "generating": "Записываем…",
     "cost": "Стоимость: {tokens, plural, one {# токен} few {# токена} many {# токенов} other {# токена}}",

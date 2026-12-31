@@ -76,6 +76,7 @@
     "speakIn": "Spreek in het",
     "translateHint": "Een tekst in een andere taal wordt vertaald",
     "noTranslateHint": "De tekst moet in de taal van de stem zijn",
+    "keepSeed": "Seed behouden",
     "generate": "Audio maken",
     "generating": "Bezig…",
     "cost": "Kost {tokens, plural, one {# token} other {# tokens}}",

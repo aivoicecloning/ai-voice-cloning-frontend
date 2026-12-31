@@ -76,6 +76,7 @@
     "speakIn": "말하는 언어",
     "translateHint": "다른 언어의 텍스트는 번역됩니다",
     "noTranslateHint": "텍스트는 목소리 언어로 입력해 주세요",
+    "keepSeed": "seed 고정",
     "generate": "음성 만들기",
     "generating": "만드는 중…",
     "cost": "{tokens, plural, other {토큰 #개}} 사용",

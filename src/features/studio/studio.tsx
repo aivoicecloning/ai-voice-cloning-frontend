@@ -88,6 +88,9 @@ export function Studio({ children, text, onTextChange, isTextWide = false, proje
   const [openedTab, setOpenedTab] = useState<VoiceTab>();
   /** Empty while the voice speaks its own language. */
   const [language, setLanguage] = useState("");
+  const [isSeedKept, setIsSeedKept] = useState(false);
+  /** Missing until there is a recording to take it from. */
+  const [keptSeed, setKeptSeed] = useState<number>();
   const [newVoice, setNewVoice] = useState<{ sample?: File }>();
   const [voiceToTrain, setVoiceToTrain] = useState<Voice>();
   const [isSending, setIsSending] = useState(false);
@@ -122,6 +125,7 @@ export function Studio({ children, text, onTextChange, isTextWide = false, proje
     setVoiceToTrain(undefined);
     setNewVoice(undefined);
     onTextChange("");
+    keepSeed(false);
     setOrder(undefined);
     setError(undefined);
   });
@@ -153,6 +157,12 @@ export function Studio({ children, text, onTextChange, isTextWide = false, proje
     isSending || (!!order && !!ordered && isActive(ordered) && !!request && sameOrder(request, order.request));
   const canGenerate = request !== undefined && cost > 0 && text.length <= maxLength && !isGenerating;
 
+  function keepSeed(isKept: boolean) {
+    setIsSeedKept(isKept);
+    // The one of the latest recording, which has just been heard.
+    setKeptSeed(isKept ? ((ordered ?? recordings?.[0])?.seed ?? undefined) : undefined);
+  }
+
   const generation = useRef(0);
   useLayoutEffect(() => () => { generation.current++; }, [account, projectId]);
 
@@ -182,8 +192,9 @@ export function Studio({ children, text, onTextChange, isTextWide = false, proje
     await attempt(async () => {
       let recording: Recording;
       try {
-        recording = await library.createRecording(project, request);
+        recording = await library.createRecording(project, keptSeed === undefined ? request : { ...request, seed: keptSeed });
         if (generation.current !== ticket) return;
+        if (isSeedKept) setKeptSeed(recording.seed ?? undefined);
         const accepted = projectId ? { ...request, textId: recording.textId } : request;
         setOrder({ ...next, request: accepted, recordingId: recording.id });
       } catch (reason) {
@@ -206,7 +217,7 @@ export function Studio({ children, text, onTextChange, isTextWide = false, proje
     if (!project || intent?.kind !== "batch") return;
     setIsSending(true);
     setOrder(undefined);
-    await attempt(() => project.onVoice(intent.input));
+    await attempt(() => project.onVoice({ ...intent.input, seed: keptSeed }));
     refreshBalance();
     setIsSending(false);
   }
@@ -300,7 +311,18 @@ export function Studio({ children, text, onTextChange, isTextWide = false, proje
               ))}
             </select>
           </label>
-          <p className="text-[15px] text-muted">{t(canTranslate ? "translateHint" : "noTranslateHint")}</p>
+          <div className="grid gap-2 text-[15px] text-muted">
+            <p>{t(canTranslate ? "translateHint" : "noTranslateHint")}</p>
+            <label className="flex gap-2">
+              <input
+                type="checkbox"
+                checked={isSeedKept}
+                onChange={(event) => keepSeed(event.target.checked)}
+                className="mt-1 size-4 shrink-0 accent-accent"
+              />
+              {t("keepSeed")}
+            </label>
+          </div>
           {selected.length > 0 ? (
             <button
               type="button"

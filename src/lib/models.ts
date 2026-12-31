@@ -102,7 +102,7 @@ export type SavedText = {
 };
 
 /** How to voice several saved texts at once. Those that already have recordings get one more. */
-export type VoiceOrder = { textIds: string[]; voiceId: string; language: string | null };
+export type VoiceOrder = { textIds: string[]; voiceId: string; language: string | null; seed?: number };
 
 export type Recording = {
   id: string;
@@ -123,6 +123,8 @@ export type Recording = {
   usedFallback: boolean;
   errorCode: string | null;
   createdAt: string;
+  /** Ordering with it again repeats the way of speaking. Old recordings do not have it. */
+  seed?: number | null;
 };
 
 export type NewRecording = {
@@ -133,6 +135,8 @@ export type NewRecording = {
   projectId?: string;
   /** The saved text to voice, which gets the new words. When missing, a text with the same words is found or added. */
   textId?: string;
+  /** A new one when missing. */
+  seed?: number;
 };
 
 /** What a person may do besides spending tokens. */

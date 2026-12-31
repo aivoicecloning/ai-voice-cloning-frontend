@@ -76,6 +76,7 @@
     "speakIn": "बोलने की भाषा",
     "translateHint": "दूसरी भाषा के टेक्स्ट का अनुवाद किया जाएगा",
     "noTranslateHint": "टेक्स्ट आवाज़ की भाषा में होना चाहिए",
+    "keepSeed": "seed वही रखें",
     "generate": "ऑडियो बनाएँ",
     "generating": "बन रहा है…",
     "cost": "लागत: {tokens, plural, one {# टोकन} other {# टोकन}}",

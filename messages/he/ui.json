@@ -76,6 +76,7 @@
     "speakIn": "שפת הדיבור",
     "translateHint": "טקסט בשפה אחרת יתורגם",
     "noTranslateHint": "הטקסט צריך להיות בשפת הקול",
+    "keepSeed": "לשמור על אותו seed",
     "generate": "יצירת דיבור",
     "generating": "יוצרים…",
     "cost": "עלות: {tokens, plural, one {אסימון אחד} two {שני אסימונים} other {# אסימונים}}",

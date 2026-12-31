@@ -76,6 +76,7 @@
     "speakIn": "Ngôn ngữ đọc",
     "translateHint": "Văn bản bằng ngôn ngữ khác sẽ được dịch",
     "noTranslateHint": "Văn bản phải bằng ngôn ngữ của giọng",
+    "keepSeed": "Giữ nguyên seed",
     "generate": "Tạo giọng đọc",
     "generating": "Đang tạo…",
     "cost": "Tốn {tokens, plural, other {# token}}",

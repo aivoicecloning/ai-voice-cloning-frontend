@@ -139,3 +139,49 @@ for (const reducedMotion of ["reduce", "no-preference"] as const) {
     expect(Math.min(...turns)).toBeGreaterThanOrEqual(1000);
   });
 }
+
+test("the ticked box keeps the seed for the next recordings", async ({ page }) => {
+  const seeds: (number | undefined)[] = [];
+  const recordings: object[] = [];
+  await page.route("**/api/session", (route) =>
+    route.fulfill({ json: { isGuest: false, email: "maria@example.com", balance: 3000, maxCharacters: 5000, isAdmin: false } }),
+  );
+  await page.route("**/api/voices", (route) =>
+    route.fulfill({ json: [{ id: "emma", name: "Emma", language: "en", isPreset: true }] }),
+  );
+  await page.route("**/api/languages/translation", (route) => route.fulfill({ json: ["en"] }));
+  await page.route("**/api/projects", (route) => route.fulfill({ json: [{ id: "default", name: "Default", isDefault: true }] }));
+  await page.route(/\/api\/projects\/default\/texts\?/, (route) => route.fulfill({ json: [] }));
+  await page.route(/\/api\/speech(\?|$)/, (route) => {
+    if (route.request().method() === "GET") return route.fulfill({ json: { items: recordings, total: recordings.length } });
+    const { text, seed } = route.request().postDataJSON();
+    seeds.push(seed);
+    const number = recordings.length + 1;
+    recordings.unshift({
+      id: String(number), projectId: "default", textId: "text", name: null, title: text, number, voiceName: "Emma", text,
+      translatedText: null, language: "en", status: "completed", cost: text.length, usedFallback: false, errorCode: null,
+      createdAt: new Date().toISOString(), seed: seed ?? 100 + number,
+    });
+    return route.fulfill({ status: 202, json: recordings[0] });
+  });
+  await page.goto("/app");
+  await page.locator("[data-tab=ready]:visible").click();
+  await page.getByRole("radio").first().check({ force: true });
+  const speak = async (text: string) => {
+    const count = seeds.length;
+    await page.getByRole("textbox", { name: "Text", exact: true }).fill(text);
+    await generate(page);
+    await expect.poll(() => seeds.length).toBe(count + 1);
+  };
+  const box = page.getByLabel("Keep the seed");
+
+  await expect(box).not.toBeChecked();
+  await speak("One");
+  await speak("Two");
+  await box.check();
+  await speak("Three");
+  await speak("Four");
+  await box.uncheck();
+  await speak("Five");
+  expect(seeds).toEqual([undefined, undefined, 102, 102, undefined]);
+});

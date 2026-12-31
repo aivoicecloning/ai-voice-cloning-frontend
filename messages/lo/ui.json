@@ -76,6 +76,7 @@
     "speakIn": "ພາສາທີ່ເວົ້າ",
     "translateHint": "ຂໍ້ຄວາມໃນພາສາອື່ນຈະຖືກແປ",
     "noTranslateHint": "ຂໍ້ຄວາມຕ້ອງເປັນພາສາຂອງສຽງ",
+    "keepSeed": "ໃຊ້ seed ເດີມ",
     "generate": "ສ້າງສຽງເວົ້າ",
     "generating": "ກຳລັງສ້າງ…",
     "cost": "ໃຊ້ {tokens} ໂທເຄັນ",

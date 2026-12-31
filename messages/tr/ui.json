@@ -76,6 +76,7 @@
     "speakIn": "Konuşma dili",
     "translateHint": "Başka dildeki metin çevrilir",
     "noTranslateHint": "Metin, sesin dilinde olmalı",
+    "keepSeed": "Seed'i sabitle",
     "generate": "Seslendir",
     "generating": "Oluşturuluyor…",
     "cost": "Ücret: {tokens, plural, one {# token} other {# token}}",

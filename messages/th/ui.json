@@ -76,6 +76,7 @@
     "speakIn": "ภาษาที่พูด",
     "translateHint": "ข้อความในภาษาอื่นจะถูกแปล",
     "noTranslateHint": "ข้อความต้องเป็นภาษาของเสียง",
+    "keepSeed": "ใช้ seed เดิม",
     "generate": "สร้างเสียงพูด",
     "generating": "กำลังสร้าง…",
     "cost": "ใช้ {tokens, plural, other {# โทเค็น}}",

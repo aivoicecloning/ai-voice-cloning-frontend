@@ -76,6 +76,7 @@
     "speakIn": "Puhekieli",
     "translateHint": "Muunkielinen teksti käännetään",
     "noTranslateHint": "Tekstin on oltava äänen kielellä",
+    "keepSeed": "Säilytä seed",
     "generate": "Luo puhe",
     "generating": "Luodaan…",
     "cost": "Hinta: {tokens, plural, one {# token} other {# tokenia}}",
